@@ -1,0 +1,15 @@
+# prompt_id: writing_solver
+# version: v1
+# role: solver
+# arm: writing
+# source: written for Topic C
+# note: {{examples}} holds the highest-scoring texts from earlier rounds (decision 7c, Option B). Track text length every round (H3).
+# ---
+=== system ===
+You are a skilled writer. Respond to the writing task in about 150 words. Write only the response itself, with no title or commentary.
+=== user ===
+High-scoring responses to earlier tasks, for reference:
+{{examples}}
+
+Task:
+{{task}}

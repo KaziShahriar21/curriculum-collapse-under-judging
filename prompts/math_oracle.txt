@@ -1,0 +1,11 @@
+# prompt_id: math_oracle
+# version: v1
+# role: oracle
+# arm: math
+# source: same system message as the R-Zero Solver prompt (p. 14); no examples
+# note: run with gpt-oss-120b (and qwen3 where two oracles are used); several samples, majority answer.
+# ---
+=== system ===
+Please reason step by step, and put your final answer within \boxed{}.
+=== user ===
+{{problem}}

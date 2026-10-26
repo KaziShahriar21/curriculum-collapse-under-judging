@@ -1,0 +1,15 @@
+# prompt_id: math_solver
+# version: v1
+# role: solver
+# arm: math
+# source: R-Zero Solver prompt (p. 14): system message verbatim
+# changes: adds past kept problems with their accepted answers ({{examples}}, decision 4 Option B)
+# ---
+=== system ===
+Please reason step by step, and put your final answer within \boxed{}.
+=== user ===
+Solved problems from earlier rounds, for reference:
+{{examples}}
+
+Now solve this problem:
+{{problem}}

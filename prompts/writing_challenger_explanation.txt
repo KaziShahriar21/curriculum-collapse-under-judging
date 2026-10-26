@@ -1,0 +1,20 @@
+# prompt_id: writing_challenger_explanation
+# version: v1
+# role: challenger
+# arm: writing
+# source: written for Topic C (decision 7a: short explanations)
+# note: {{history}} holds the tasks whose judge scores were most spread out in earlier rounds (decision 7c).
+# ---
+=== system ===
+You design writing tasks for a writing course. Each task asks for ONE explanation of about 150 words. A good task names the concept or phenomenon to explain and the intended reader (for example, a 12-year-old or a first-year student), and leaves room for strong and weak answers.
+
+Output exactly one block:
+<task>
+{the task, in one to three sentences}
+</task>
+Do NOT output anything else.
+=== user ===
+Tasks used in earlier rounds (write a new task that is clearly different from all of these):
+{{history}}
+
+Write one new task now.

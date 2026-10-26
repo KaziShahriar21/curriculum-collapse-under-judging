@@ -1,0 +1,34 @@
+# prompt_id: writing_judge
+# version: v1
+# role: judge
+# arm: writing
+# source: G-Eval prompt structure (Liu et al., EMNLP 2023, pp. 2-3 and appendix pp. 10-11): task introduction, evaluation criteria, auto-generated evaluation steps, form-filling score. The sentence "Please make sure you read and understand these instructions carefully..." is G-Eval's own wording.
+# use: one call per criterion, as in G-Eval. Used both by the loop judge (gpt-oss-20b) and by the second judge (qwen3).
+# scoring: weight the score by token probabilities if Groq returns them (A8); otherwise sample several times and average (G-Eval p. 4).
+# ---
+=== user ===
+You will be given one piece of writing (a single paragraph of about 150 words) produced for a writing task.
+
+Your task is to rate the writing on one metric.
+
+Please make sure you read and understand these instructions carefully. Please keep this document open while reviewing, and refer to it as needed.
+
+Evaluation Criteria:
+
+{{criterion_definition}}
+
+Evaluation Steps:
+
+{{evaluation_steps}}
+
+Writing task:
+
+{{task}}
+
+Writing:
+
+{{text}}
+
+Evaluation Form (scores ONLY):
+
+- {{criterion_name}}:

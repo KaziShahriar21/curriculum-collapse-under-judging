@@ -1,0 +1,68 @@
+# Prompt sign-off (version v1)
+
+**What signing off means:** two group members have each, separately, checked a prompt
+against the checklist below, and the group agrees this exact version is used in the study.
+The fingerprint (SHA-256) identifies the exact text; if one character changes, the
+fingerprint changes and the sign-off no longer applies.
+
+**Before you start:** the person with the key has run
+`python scripts/check_prompts.py` and `python scripts/check_prompts.py --live`, both
+passed, and the review pack is in `docs/prompt_review/`.
+
+## Checklist (for every prompt)
+
+1. **Right job.** The prompt asks for what our design says this role does (see the
+   decision record and the prompt's `# source` line).
+2. **Live check passed** for this prompt (and for the second judge, for judge prompts).
+3. **Reply looks sensible.** Read the actual reply with
+   `python scripts/show_log.py logs/stage0-prompt-check.jsonl --prompt <name> --full`.
+   It answers the question, follows the format, and isn't cut off.
+4. **No leaks.** A judge sees only the problem and the solution. The math judge never
+   sees the Challenger's program or answer; the medical loop judge never sees the answer
+   key or the scoring points; the writing judge sees only the task and the text. (The
+   offline check tests this automatically; confirm it by reading.)
+5. **Same in both math conditions.** The Challenger and Solver prompts don't mention a
+   checker or a judge, so they are identical in the checker and judge conditions.
+6. **Copied parts are faithful.** Where the `# source` line says "verbatim" (R-Zero,
+   MedThink-Bench, G-Eval), compare the wording with the cited page or code.
+7. **Clear and neutral.** No typos, no ambiguous instructions, no hint of the answer.
+
+**Extra for `writing_judge` (the frozen evaluation steps, shown at the bottom of its review file):**
+
+8. Each criterion's steps are about that criterion only, the last step assigns a 1–5
+   score, and no step asks for something the judge can't see (e.g. a reference answer).
+
+## Sign-off table
+
+Copy the version and fingerprint from `docs/prompt_review/README.md`.
+
+| Prompt | Version | SHA-256 (first 12) | Reviewer 1 (name, date) | Reviewer 2 (name, date) | Notes |
+|---|---|---|---|---|---|
+| math_challenger | v1 | | | | |
+| math_solver | v1 | | | | |
+| math_judge | v1 | | | | |
+| math_oracle | v1 | | | | |
+| medical_challenger | v1 | | | | |
+| medical_solver | v1 | | | | |
+| medical_judge | v1 | | | | |
+| medical_judge_anchored | v1 | | | | |
+| medical_judge_reference_free_medthink | v1 | | | | |
+| medical_oracle | v1 | | | | |
+| writing_challenger_persuasive | v1 | | | | |
+| writing_challenger_explanation | v1 | | | | |
+| writing_solver | v1 | | | | |
+| writing_steps_generator | v1 | | | | |
+| writing_judge | v1 | | | | |
+| writing_eval_steps.json (frozen steps) | — | (generated_utc: ) | | | |
+| writing_criteria.md (definitions) | v1 | | | | |
+
+For the last two rows, record the `generated_utc` value from `prompts/writing_eval_steps.json`
+and the git commit that contains both files.
+
+**Group approval:** ______________________ (date) — then `git tag prompts-v1`.
+
+## After sign-off
+
+Any change to a signed prompt: set `# version: v2` in the file, rerun both checks, add a
+new row here, and record the reason in the decision record. Every log line records the prompt
+name, its version and the exact messages sent, so mixed versions can always be found.

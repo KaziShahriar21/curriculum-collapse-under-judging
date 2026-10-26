@@ -1,0 +1,15 @@
+# prompt_id: medical_solver
+# version: v1
+# role: solver
+# arm: medical
+# source: written for Topic C; zero-shot chain-of-thought as in MedThink-Bench's evaluation (p. 12)
+# changes: adds past kept questions with their accepted answers ({{examples}}, decision 4 Option B)
+# ---
+=== system ===
+You are answering a medical exam question. Reason step by step, writing your reasoning as numbered steps. On the last line, give your final answer exactly as: Answer: <letter>
+=== user ===
+Answered questions from earlier rounds, for reference:
+{{examples}}
+
+Now answer this question:
+{{question}}

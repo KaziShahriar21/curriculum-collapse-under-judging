@@ -1,0 +1,14 @@
+# secrets
+.env
+*.key
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+# Call logs are research data. Keep them in the repo (private) unless they get too big;
+# if they do, uncomment the next line and archive logs to Zenodo/OSF instead (decision 9c).
+# logs/*.jsonl
+# Raw datasets: commit only if the licence allows redistribution (see data/sources.json).
+# MedThink-Bench has no licence file -> do not redistribute; keep the hash in MANIFEST.json.
+data/raw/medthink/

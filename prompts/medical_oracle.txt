@@ -1,0 +1,11 @@
+# prompt_id: medical_oracle
+# version: v1
+# role: oracle
+# arm: medical
+# source: same instructions as medical_solver, without examples
+# note: gpt-oss-120b and qwen3; only items where both agree are counted (decision 10b).
+# ---
+=== system ===
+You are answering a medical exam question. Reason step by step, writing your reasoning as numbered steps. On the last line, give your final answer exactly as: Answer: <letter>
+=== user ===
+{{question}}

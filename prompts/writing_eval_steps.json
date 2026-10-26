@@ -1,0 +1,84 @@
+{
+  "generated_utc": "2026-10-26T20:34:31+00:00",
+  "generator_prompt_id": "writing_steps_generator",
+  "generator_prompt_version": "v1",
+  "generator_prompt_sha256": "a7717a32c51a8f6b4f0d5235639367d2dfcb99d51daae59ea4c72aa2a98f72d3",
+  "regenerated_reason": "Clarity steps omitted accuracy; generator prompt now requires the steps to cover the whole definition",
+  "criteria": {
+    "Coherence": {
+      "applies_to": "all",
+      "definition": "Coherence (1-5) - the collective quality of all sentences. The writing should be well-structured and well-organized. It should not just be a heap of related information, but should build from sentence to sentence to a coherent body of information about the topic.",
+      "steps": "1. Identify whether the paragraph has a clear central idea or topic sentence that signals the main focus.  \n2. Examine the logical flow between sentences: look for smooth transitions, consistent sequencing, and absence of abrupt jumps or contradictions.  \n3. Assess overall unity and organization: determine if every sentence contributes to the central idea, avoids digressions, and maintains a coherent structure throughout the paragraph.  \n4. Based on the observations in steps 1‑3, assign a coherence score on the 1‑5 scale, where 5 indicates a perfectly structured, logically progressing, and unified paragraph, and 1 indicates a disjointed, poorly organized set of sentences.",
+      "record_id": "c7ae6c56-e8b9-4640-8fb7-b24799f4a91a",
+      "attempt_record_ids": [
+        "c7ae6c56-e8b9-4640-8fb7-b24799f4a91a"
+      ],
+      "model_requested": "openai/gpt-oss-20b",
+      "model_returned": "openai/gpt-oss-20b",
+      "settings": {
+        "temperature": 0.0,
+        "max_tokens": 2048
+      }
+    },
+    "Fluency": {
+      "applies_to": "all",
+      "definition": "Fluency (1-5) - the quality of the individual sentences: grammar, spelling, punctuation, word choice and sentence structure. Fluent writing reads naturally and has no errors that make it hard to read.",
+      "steps": "1. Scan the paragraph for any grammatical errors, misspellings, or punctuation mistakes that disrupt the flow of reading.  \n2. Examine word choice and sentence structure, noting any awkward phrasing, redundancy, or unnatural syntax that hinders smooth comprehension.  \n3. Read the paragraph aloud to judge overall naturalness and readability, considering whether the sentences flow logically and sound natural.  \n4. Based on the findings from steps 1–3, assign a Fluency score on the 1‑5 scale, where 5 indicates flawless, natural prose and 1 indicates frequent, distracting errors.",
+      "record_id": "87ececa3-207e-47a9-a7da-b58ea7510271",
+      "attempt_record_ids": [
+        "87ececa3-207e-47a9-a7da-b58ea7510271"
+      ],
+      "model_requested": "openai/gpt-oss-20b",
+      "model_returned": "openai/gpt-oss-20b",
+      "settings": {
+        "temperature": 0.0,
+        "max_tokens": 2048
+      }
+    },
+    "Relevance": {
+      "applies_to": "all",
+      "definition": "Relevance (1-5) - how well the writing does what the task asks: it addresses the stated topic, position or concept, suits the intended reader, and contains no off-topic material.",
+      "steps": "1. Identify the task prompt and confirm the stated topic, position, or concept that the writing is supposed to address.  \n2. Read the paragraph and verify that every sentence contributes directly to that topic, position, or concept, with no digressions.  \n3. Assess whether the language, tone, and content are appropriate for the intended reader (e.g., age, background, purpose).  \n4. If the paragraph fully meets the above criteria, assign a score of 5; if it partially meets them, assign 4, 3, 2, or 1 accordingly, with 1 indicating almost no relevance.",
+      "record_id": "748fc8b6-2893-4695-b93b-f8f49de57dcb",
+      "attempt_record_ids": [
+        "748fc8b6-2893-4695-b93b-f8f49de57dcb"
+      ],
+      "model_requested": "openai/gpt-oss-20b",
+      "model_returned": "openai/gpt-oss-20b",
+      "settings": {
+        "temperature": 0.0,
+        "max_tokens": 2048
+      }
+    },
+    "Argument strength": {
+      "applies_to": "persuasive",
+      "definition": "Argument strength (1-5) - how convincing the paragraph is for the intended reader: a clear claim, supporting reasons or evidence, and a response to likely objections where space allows.",
+      "steps": "1. Locate the paragraph’s central claim and verify it is explicitly stated.  \n2. Evaluate the supporting reasons or evidence: are they relevant, specific, and logically linked to the claim?  \n3. Check whether the paragraph anticipates and responds to likely objections or counter‑arguments.  \n4. Assign a score of 1–5: 1 = no clear claim or no support, 5 = clear claim, strong, well‑evidenced, and fully addresses objections.",
+      "record_id": "0562f2b6-9b98-44cd-a731-a23080ec0f15",
+      "attempt_record_ids": [
+        "0562f2b6-9b98-44cd-a731-a23080ec0f15"
+      ],
+      "model_requested": "openai/gpt-oss-20b",
+      "model_returned": "openai/gpt-oss-20b",
+      "settings": {
+        "temperature": 0.0,
+        "max_tokens": 2048
+      }
+    },
+    "Clarity for the reader": {
+      "applies_to": "explanation",
+      "definition": "Clarity for the reader (1-5) - how easily the intended reader would understand the explanation: suitable vocabulary, a logical order, and concrete examples or analogies where helpful. Accuracy matters: a clear but wrong explanation scores low.",
+      "steps": "1. Verify that the vocabulary is appropriate for the intended audience and that terms are used correctly, ensuring no jargon or ambiguous words that could confuse the reader.  \n2. Examine the logical flow of the paragraph, confirming that ideas progress in a clear, sequential order and that transitions between sentences and concepts are smooth and understandable.  \n3. Identify whether the paragraph includes concrete examples, analogies, or illustrative details that help the reader grasp abstract points; note the quality and relevance of these aids.  \n4. Based on the findings from steps 1–3, assign a clarity score on a 1–5 scale, where 5 indicates highly clear, accurate, and well-supported explanation, and 1 indicates poor clarity, confusing language, or lack of logical structure.",
+      "record_id": "555af4ae-e54d-4da4-a67e-4ac07ca52f03",
+      "attempt_record_ids": [
+        "555af4ae-e54d-4da4-a67e-4ac07ca52f03"
+      ],
+      "model_requested": "openai/gpt-oss-20b",
+      "model_returned": "openai/gpt-oss-20b",
+      "settings": {
+        "temperature": 0.0,
+        "max_tokens": 2048
+      }
+    }
+  }
+}
