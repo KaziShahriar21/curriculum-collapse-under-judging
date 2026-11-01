@@ -35,6 +35,7 @@ import hashlib
 import json
 import os
 import random
+import re
 import subprocess
 import threading
 import time
@@ -226,7 +227,9 @@ class LoggedLLM:
             "extra": extra or {},
         }
 
+        self._last_headers = {}
         resp, attempts, err, latency, started = self._send(model, messages, settings)
+        record["rate_limits"] = self._last_headers or None
         record["timestamp_utc"] = started
         record["attempts"] = attempts
         record["latency_s"] = latency
@@ -251,7 +254,18 @@ class LoggedLLM:
             t0 = time.monotonic()
             try:
                 kwargs = {k: v for k, v in settings.items() if v is not None}
-                resp = self.client.chat.completions.create(model=model, messages=messages, **kwargs)
+                completions = self.client.chat.completions
+                raw_api = getattr(completions, "with_raw_response", None)
+                if raw_api is not None:
+                    # Same call, but also keeps the HTTP headers, which carry Groq's
+                    # rate-limit counters (x-ratelimit-*), needed for A9.
+                    raw = raw_api.create(model=model, messages=messages, **kwargs)
+                    resp = raw.parse()
+                    self._last_headers = {k.lower(): v for k, v in raw.headers.items()
+                                          if k.lower().startswith("x-ratelimit")}
+                else:
+                    resp = completions.create(model=model, messages=messages, **kwargs)
+                    self._last_headers = {}
                 return resp, attempts, None, round(time.monotonic() - t0, 3), started
             except Exception as e:  # noqa: BLE001
                 last_err = f"{type(e).__name__}: {e}"
@@ -259,6 +273,13 @@ class LoggedLLM:
                 # Groq's free tier answers 413 "Request too large ... tokens per minute (TPM)"
                 # when the per-minute token budget is used up; waiting a minute fixes it.
                 tpm = status == 413 and "per minute" in str(e).lower()
+                if tpm:
+                    # "Limit 8000, Requested 8735": if this ONE request is bigger than the
+                    # whole per-minute limit, waiting cannot help. Lower max_tokens instead.
+                    m = re.search(r"Limit\s+(\d+),\s*Requested\s+(\d+)", str(e))
+                    if m and int(m.group(2)) > int(m.group(1)):
+                        return None, attempts, last_err + " [single request exceeds the per-minute limit: lower max_tokens]", \
+                            round(time.monotonic() - t0, 3), started
                 retryable = status in (408, 409, 429, 500, 502, 503, 504) or status is None or tpm
                 if not retryable:
                     return None, attempts, last_err, round(time.monotonic() - t0, 3), started

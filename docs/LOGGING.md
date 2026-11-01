@@ -33,6 +33,7 @@ Nothing is ever edited or deleted in a log file.
 | `logprobs` | Token log-probabilities, if requested |
 | `usage` | prompt / completion / total tokens |
 | `response_id`, `system_fingerprint` | Provider identifiers, for audit |
+| `rate_limits` | Groq's rate-limit counters returned with the reply (`x-ratelimit-*`: requests per day, tokens per minute, remaining, reset times); used for A9 |
 | `latency_s` | Seconds the successful request took |
 | `attempts` | How many tries were needed (retries after rate limits) |
 | `error` | `null` if the call succeeded; otherwise the error text |

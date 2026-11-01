@@ -189,3 +189,50 @@ def test_freeze_workflow(tmp_path):
         load_split("math_probe_newer", root=repo)
     for p in repo.rglob("*"):
         p.chmod(p.stat().st_mode | stat.S_IWUSR)
+
+
+# ---------------------------------------------------------------- stage 1 smoke
+class RawFake(SmartFake):
+    """Also offers with_raw_response (headers) and logprobs, like the real SDK."""
+    def __init__(self, reject_above=None):
+        super().__init__()
+        self.reject_above = reject_above
+        outer = self
+
+        class _Raw:
+            def __init__(self, resp):
+                self._resp = resp
+                self.headers = {"x-ratelimit-limit-requests": "1000", "x-ratelimit-remaining-requests": "990",
+                                "x-ratelimit-limit-tokens": "8000", "x-ratelimit-remaining-tokens": "7000",
+                                "content-type": "application/json"}
+
+            def parse(self):
+                return self._resp
+
+        def raw_create(model, messages, **kw):
+            if outer.reject_above and kw.get("max_tokens", 0) > outer.reject_above:
+                e = Exception("Request too large on tokens per minute (TPM): Limit 8000, Requested 16400")
+                e.status_code = 413
+                raise e
+            r = outer.create(model, messages, **kw)
+            if kw.get("logprobs"):
+                r.choices[0].message.content = " 4"
+                r.choices[0].logprobs = {"content": [{"token": " 4", "logprob": -0.2, "top_logprobs": [
+                    {"token": " 4", "logprob": -0.2}, {"token": " 5", "logprob": -1.8}]}]}
+            return _Raw(r)
+        self.chat.completions.with_raw_response = types.SimpleNamespace(create=raw_create)
+
+
+def test_stage1_smoke(tmp_path, monkeypatch):
+    import stage1_smoke as s
+    from topic_c.writing import load_criteria
+    monkeypatch.setattr(s, "judge_messages", lambda c, t, x: (types.SimpleNamespace(prompt_id="writing_judge", version="v1"),
+                                                              [{"role": "user", "content": "Evaluation Form x"}]))
+    monkeypatch.setattr(s.LoggedLLM, "_pace", lambda self: None)
+    a9, sizes, a8 = s.main([], client=RawFake(reject_above=8192), log_dir=tmp_path, out_path=tmp_path / "r.md")
+    assert a9["openai/gpt-oss-20b"]["x-ratelimit-limit-tokens"] == "8000"
+    assert "content-type" not in a9["openai/gpt-oss-20b"]
+    assert sizes == {4096: True, 8192: True, 16384: False}
+    assert all(v is True for v in a8.values())
+    text = (tmp_path / "r.md").read_text()
+    assert "Largest max_tokens accepted for gpt-oss-20b: 8192" in text and '"5": 0.165' in text
