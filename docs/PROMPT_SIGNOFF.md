@@ -47,7 +47,7 @@ Copy the version and fingerprint from `docs/prompt_review/README.md`.
 | medical_judge | v1 | 1f3a7b3ae1d5 |Shahriar Hussain, 02/11/2026  | |OK |
 | medical_judge_anchored | v1 | cb5b816dbb42 |Shahriar Hussain, 02/11/2026  | |OK |
 | medical_judge_reference_free_medthink | v1 | f37cc2197644 |Shahriar Hussain, 02/11/2026  | |OK |
-| medical_oracle | v1 | 0ea90037bf0c |Shahriar Hussain, 02/11/2026  | | |
+| medical_oracle | v1 | 0ea90037bf0c |Shahriar Hussain, 02/11/2026  | |OK |
 | writing_challenger_persuasive | v1 | f5f0202882ca |Shahriar Hussain, 02/11/2026  | |OK |
 | writing_challenger_explanation | v1 | 0eb0bacd668f |Shahriar Hussain, 02/11/2026  | |OK |
 | writing_solver | v1 | 7808eb34a2ad |Shahriar Hussain, 02/11/2026  | |OK |
