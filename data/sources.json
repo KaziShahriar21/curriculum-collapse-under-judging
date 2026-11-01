@@ -1,1 +1,53 @@
-{}
+{
+  "math_older_aime_2022_2024": {
+    "name": "AI-MO/aimo-validation-aime (AIME 2022, 2023 and 2024 (before gpt-oss's June 2024 cutoff))",
+    "url": "https://huggingface.co/datasets/AI-MO/aimo-validation-aime",
+    "files": [
+      "data/raw/math_older/aimo_validation_aime.jsonl"
+    ],
+    "version_or_commit": "13f9e12f613e720c2a2b2f345dd04b998a29494d",
+    "licence": "Apache-2.0",
+    "licence_on_dataset_card": "apache-2.0",
+    "downloaded_utc": "2026-11-01T18:39:02+00:00",
+    "downloaded_by": "Kazi Shahriar Sharif",
+    "notes": "split=train; id column 'id'; 90 rows"
+  },
+  "math_newer_aime_2025": {
+    "name": "MathArena/aime_2025 (AIME 2025 (after the cutoff))",
+    "url": "https://huggingface.co/datasets/MathArena/aime_2025",
+    "files": [
+      "data/raw/math_newer/aime_2025.jsonl"
+    ],
+    "version_or_commit": "c94da77eb22bbd6439e62a323bec18493a421302",
+    "licence": "CC BY-NC-SA 4.0",
+    "licence_on_dataset_card": "cc-by-nc-sa-4.0",
+    "downloaded_utc": "2026-11-01T18:39:07+00:00",
+    "downloaded_by": "Kazi Shahriar Sharif",
+    "notes": "split=train; id column 'problem_idx'; 30 rows"
+  },
+  "math_newer_aime_2026": {
+    "name": "MathArena/aime_2026 (AIME 2026 (after the cutoff))",
+    "url": "https://huggingface.co/datasets/MathArena/aime_2026",
+    "files": [
+      "data/raw/math_newer/aime_2026.jsonl"
+    ],
+    "version_or_commit": "d61f486805306e6e6b5913504c07763a99e1b112",
+    "licence": "CC BY-NC-SA 4.0",
+    "licence_on_dataset_card": "cc-by-nc-sa-4.0",
+    "downloaded_utc": "2026-11-01T18:39:12+00:00",
+    "downloaded_by": "Kazi Shahriar Sharif",
+    "notes": "split=train; id column 'problem_idx'; 30 rows"
+  },
+  "medthink": {
+    "name": "MedThink-Bench",
+    "url": "https://github.com/plusnli/MedThink-Bench",
+    "files": [
+      "data/raw/medthink/QA_data.json"
+    ],
+    "version_or_commit": "d5cd589850d381bead2cbc92e32bb6f597e45399",
+    "licence": "No licence file in the repository (checked 2026-10-22); do not redistribute",
+    "downloaded_utc": "2026-11-01T18:40:20+00:00",
+    "downloaded_by": "Kazi Shahriar Sharif",
+    "notes": null
+  }
+}

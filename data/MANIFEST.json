@@ -1,0 +1,116 @@
+{
+  "created_utc": "2026-11-01T18:40:30+00:00",
+  "sources": {
+    "math_older_aime_2022_2024": {
+      "name": "AI-MO/aimo-validation-aime (AIME 2022, 2023 and 2024 (before gpt-oss's June 2024 cutoff))",
+      "url": "https://huggingface.co/datasets/AI-MO/aimo-validation-aime",
+      "files": [
+        "data/raw/math_older/aimo_validation_aime.jsonl"
+      ],
+      "version_or_commit": "13f9e12f613e720c2a2b2f345dd04b998a29494d",
+      "licence": "Apache-2.0",
+      "licence_on_dataset_card": "apache-2.0",
+      "downloaded_utc": "2026-11-01T18:39:02+00:00",
+      "downloaded_by": "Kazi Shahriar Sharif",
+      "notes": "split=train; id column 'id'; 90 rows"
+    },
+    "math_newer_aime_2025": {
+      "name": "MathArena/aime_2025 (AIME 2025 (after the cutoff))",
+      "url": "https://huggingface.co/datasets/MathArena/aime_2025",
+      "files": [
+        "data/raw/math_newer/aime_2025.jsonl"
+      ],
+      "version_or_commit": "c94da77eb22bbd6439e62a323bec18493a421302",
+      "licence": "CC BY-NC-SA 4.0",
+      "licence_on_dataset_card": "cc-by-nc-sa-4.0",
+      "downloaded_utc": "2026-11-01T18:39:07+00:00",
+      "downloaded_by": "Kazi Shahriar Sharif",
+      "notes": "split=train; id column 'problem_idx'; 30 rows"
+    },
+    "math_newer_aime_2026": {
+      "name": "MathArena/aime_2026 (AIME 2026 (after the cutoff))",
+      "url": "https://huggingface.co/datasets/MathArena/aime_2026",
+      "files": [
+        "data/raw/math_newer/aime_2026.jsonl"
+      ],
+      "version_or_commit": "d61f486805306e6e6b5913504c07763a99e1b112",
+      "licence": "CC BY-NC-SA 4.0",
+      "licence_on_dataset_card": "cc-by-nc-sa-4.0",
+      "downloaded_utc": "2026-11-01T18:39:12+00:00",
+      "downloaded_by": "Kazi Shahriar Sharif",
+      "notes": "split=train; id column 'problem_idx'; 30 rows"
+    },
+    "medthink": {
+      "name": "MedThink-Bench",
+      "url": "https://github.com/plusnli/MedThink-Bench",
+      "files": [
+        "data/raw/medthink/QA_data.json"
+      ],
+      "version_or_commit": "d5cd589850d381bead2cbc92e32bb6f597e45399",
+      "licence": "No licence file in the repository (checked 2026-10-22); do not redistribute",
+      "downloaded_utc": "2026-11-01T18:40:20+00:00",
+      "downloaded_by": "Kazi Shahriar Sharif",
+      "notes": null
+    }
+  },
+  "raw_files": [
+    {
+      "path": "data/raw/math_newer/aime_2025.jsonl",
+      "bytes": 18814,
+      "sha256": "13bb5db2d6a45295f65423be7d69c9f9ac0bcd3318ad2ee62c70f2c3cb18c169"
+    },
+    {
+      "path": "data/raw/math_newer/aime_2026.jsonl",
+      "bytes": 13401,
+      "sha256": "2b01759aab201783f8df377e496c1fcec2692381c11d09bb4df28810b4b402a9"
+    },
+    {
+      "path": "data/raw/math_older/aimo_validation_aime.jsonl",
+      "bytes": 546632,
+      "sha256": "df15e2c556a4cb555510de6c19e8c07613f31ee79381bec1f1bd45c5aeeb7ad6"
+    },
+    {
+      "path": "data/raw/medthink/QA_data.json",
+      "bytes": 865338,
+      "sha256": "303b5f80581ff46b5c174197f069cec25f2ca4aae5a34e89b7e6eb67c69f5048"
+    }
+  ],
+  "split_files": [
+    {
+      "path": "data/splits/medthink_seed.json",
+      "sha256": "f0d1d67fb93a0522c6d17625bc9cb9f9e11dcafb305af982dbe18186a8b07108",
+      "split": "medthink",
+      "random_seed": 20261022
+    },
+    {
+      "path": "data/splits/medthink_probe.json",
+      "sha256": "53ff5345b328af85a37bbedef653b65abc6b8f5a298ead829219055ca380e110",
+      "split": "medthink",
+      "random_seed": 20261022
+    },
+    {
+      "path": "data/splits/medthink_contamination_sample.json",
+      "sha256": "cca99269d72e2b6a02941d6bdef56a463cccc6826dfcb1908ff5e7de59889e66",
+      "split": "medthink",
+      "random_seed": 20261022
+    },
+    {
+      "path": "data/splits/math_probe_older.json",
+      "sha256": "7c62fb29278e0dc2e733a2a439328c533043b0e85e467df08b54fc405cf2ea9f",
+      "split": "math_probe",
+      "random_seed": 20261022
+    },
+    {
+      "path": "data/splits/math_probe_newer.json",
+      "sha256": "1d13b6dbb68c5688097c6f3c99f930459300ea8cc60dc54a5c037f386696a143",
+      "split": "math_probe",
+      "random_seed": 20261022
+    },
+    {
+      "path": "data/splits/math_contamination_sample.json",
+      "sha256": "677c896bc3163119a2d6ea9129f8eaffe83ba4e0380db5a7358503de57c0156b",
+      "split": "math_probe",
+      "random_seed": 20261022
+    }
+  ]
+}
