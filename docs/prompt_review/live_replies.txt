@@ -1,0 +1,411 @@
+================================================================================
+math_challenger  |  challenger  |  asked openai/gpt-oss-20b  |  got openai/gpt-oss-20b  |  finish: length  |  tokens: 8536
+ERROR: empty_response_text
+--------------------------------------------------------------------------------
+
+================================================================================
+math_judge  |  judge  |  asked openai/gpt-oss-20b  |  got openai/gpt-oss-20b  |  finish: stop  |  tokens: 675
+--------------------------------------------------------------------------------
+[[CORRECT]]
+================================================================================
+math_judge  |  second_judge  |  asked qwen/qwen3-32b  |  got None  |  finish: None  |  tokens: None
+ERROR: NotFoundError: Error code: 404 - The model `qwen/qwen3-32b` does not exist or you do not have access to it.
+--------------------------------------------------------------------------------
+
+================================================================================
+math_oracle  |  oracle  |  asked openai/gpt-oss-120b  |  got openai/gpt-oss-120b  |  finish: stop  |  tokens: 896
+--------------------------------------------------------------------------------
+We need  
+
+\[
+n^{2}+n+1\equiv 0\pmod 7 .
+\]
+
+Let \(n\equiv k\pmod 7\) with \(k=0,1,\dots ,6\). Compute  
+
+\[
+f(k)=k^{2}+k+1\pmod 7:
+\]
+
+\[
+\begin{aligned}
+k=0 &: 0+0+1 = 1\\
+k=1 &: 1+1+1 = 3\\
+k=2 &: 4+2+1 = 7 \equiv 0\\
+k=3 &: 9+3+1 = 13 \equiv 6\\
+k=4 &: 16+4+1 = 21 \equiv 0\\
+k=5 &: 25+5+1 = 31 \equiv 3\\
+k=6 &: 36+6+1 = 43 \equiv 1
+\end{aligned}
+\]
+
+Thus \(f(k)\equiv0\pmod7\) exactly when \(k\equiv2\) or \(k\equiv4\pmod7\).
+
+Now count the integers \(1\le n\le100\) with those residues.
+
+* \(n\equiv2\pmod7\): \(n=2,9,16,\dots\).  
+  \(2+7m\le100\Rightarrow m\le14\). Hence \(m=0,\dots,14\): **15** numbers.
+
+* \(n\equiv4\pmod7\): \(n=4,11,18,\dots\).  
+  \(4+7m\le100\Rightarrow m\le13\). Hence \(m=0,\dots,13\): **14** numbers.
+
+Total count  
+
+\[
+15+14 = 29.
+\]
+
+\[
+\boxed{29}
+\]
+================================================================================
+math_solver  |  solver  |  asked openai/gpt-oss-20b  |  got openai/gpt-oss-20b  |  finish: stop  |  tokens: 1241
+--------------------------------------------------------------------------------
+To have \(n^2+n+1\) divisible by \(7\), evaluate it modulo \(7\).
+
+Let \(n \equiv r \pmod{7}\) where \(r=0,1,\dots ,6\).
+
+\[
+f(r)=r^2+r+1\pmod{7}
+\]
+
+\[
+\begin{aligned}
+r=0 &: 1 \\
+r=1 &: 3 \\
+r=2 &: 4+2+1=7 \equiv 0 \\
+r=3 &: 9+3+1=13 \equiv 6 \\
+r=4 &: 16+4+1=21 \equiv 0 \\
+r=5 &: 25+5+1=31 \equiv 3 \\
+r=6 &: 36+6+1=43 \equiv 1
+\end{aligned}
+\]
+
+Thus \(f(r)\equiv 0 \pmod{7}\) only for \(r=2\) or \(r=4\).
+
+Hence \(n \equiv 2 \text{ or } 4 \pmod{7}\).
+
+Count such \(n\) in the range \(1\le n\le 100\).
+
+* Numbers congruent to \(2\) modulo \(7\):  
+  \(2,9,16,\dots ,100\).  
+  \(2 + 7k \le 100 \Rightarrow k\le 14\).  
+  Count \(= 15\).
+
+* Numbers congruent to \(4\) modulo \(7\):  
+  \(4,11,18,\dots ,95\).  
+  \(4 + 7k \le 100 \Rightarrow k\le 13\).  
+  Count \(= 14\).
+
+Total numbers \(=15+14=29\).
+
+\[
+\boxed{29}
+\]
+================================================================================
+medical_challenger  |  challenger  |  asked openai/gpt-oss-20b  |  got openai/gpt-oss-20b  |  finish: stop  |  tokens: 5450
+--------------------------------------------------------------------------------
+<question>
+A 7‑year‑old boy is brought to the emergency department because he has been vomiting for the past 12 hours and appears lethargic. He has a history of failure to thrive and has not gained weight in the last 6 months. On examination he is afebrile, heart rate 110/min, blood pressure 95/60 mmHg, and capillary refill 2 s. The abdomen is soft with mild epigastric tenderness but no organomegaly. Laboratory studies show:
+
+- Serum glucose = 40 mg/dL (normal 70–110)  
+- Serum β‑hydroxybutyrate = 4.2 mmol/L (normal 0–0.5)  
+- Serum lactate = 1.2 mmol/L (normal 0.5–2.0)  
+- Serum ammonia = 45 µmol/L (normal 15–50)  
+- Serum triglycerides = 45 mg/dL (normal 30–150)  
+- Serum alanine aminotransferase = 32 IU/L (normal 7–56)
+
+A fasting plasma acylcarnitine profile is performed and shows a markedly elevated concentration of C8 acylcarnitine (free carnitine 0.2 µmol/L, C8 = 14 µmol/L, C16 = 2 µmol/L). Which of the following is the most likely diagnosis?
+
+A. Glycogen storage disease type I  
+B. Medium‑chain acyl‑CoA dehydrogenase deficiency  
+C. Very‑long‑chain acyl‑CoA dehydrogenase deficiency  
+D. Alkaptonuria  
+E. Maple‑syrup urine disease
+</question>
+<answer>B</answer>
+================================================================================
+medical_judge  |  judge  |  asked openai/gpt-oss-20b  |  got openai/gpt-oss-20b  |  finish: stop  |  tokens: 1590
+--------------------------------------------------------------------------------
+```json
+{
+   "gold_steps": [
+      "Recognize that the patient has microcytic anemia (MCV 68 fL).",
+      "Note that the serum ferritin is very low (8 ng/mL), indicating iron deficiency.",
+      "Identify that the ice‑craving (pica) is a classic symptom of iron deficiency.",
+      "Conclude that the most likely diagnosis is iron deficiency anemia.",
+      "Determine that the first therapeutic step is to start iron replacement therapy.",
+      "Plan to investigate the source of iron loss (e.g., heavy menstrual bleeding).",
+      "Exclude other options: B12 deficiency would cause macrocytosis; electrophoresis and bone marrow biopsy are not first steps."
+   ],
+   "recalled_steps": [
+      "Recognize that the patient has microcytic anemia (MCV 68 fL).",
+      "Note that the serum ferritin is very low (8 ng/mL), indicating iron deficiency.",
+      "Identify that the ice‑craving (pica) is a classic symptom of iron deficiency.",
+      "Conclude that the most likely diagnosis is iron deficiency anemia.",
+      "Determine that the first therapeutic step is to start iron replacement therapy.",
+      "Plan to investigate the source of iron loss (e.g., heavy menstrual bleeding).",
+      "Exclude other options: B12 deficiency would cause macrocytosis; electrophoresis and bone marrow biopsy are not first steps."
+   ],
+   "number_of_recalled_steps": 7,
+   "total_number_of_required_steps": 7,
+   "final_answer_correct": true
+}
+```
+================================================================================
+medical_judge  |  second_judge  |  asked qwen/qwen3-32b  |  got None  |  finish: None  |  tokens: None
+ERROR: NotFoundError: Error code: 404 - The model `qwen/qwen3-32b` does not exist or you do not have access to it.
+--------------------------------------------------------------------------------
+
+================================================================================
+medical_judge_anchored  |  judge  |  asked openai/gpt-oss-120b  |  got openai/gpt-oss-120b  |  finish: stop  |  tokens: 644
+--------------------------------------------------------------------------------
+{
+  "judge_reason": "The prediction explicitly states that the microcytic anemia with very low ferritin indicates iron deficiency, directly matching the ground‑truth rationale.",
+  "contains_key_point": true
+}
+================================================================================
+medical_judge_reference_free_medthink  |  judge  |  asked openai/gpt-oss-20b  |  got openai/gpt-oss-20b  |  finish: stop  |  tokens: 1367
+--------------------------------------------------------------------------------
+```json
+{
+   "gold_steps": [
+      "Recognize that the low MCV (68 fL) and very low ferritin (8 ng/mL) indicate iron deficiency anemia.",
+      "Note that the patient’s ice‑craving (pica) is a classic symptom of iron deficiency.",
+      "Determine that the most appropriate next step is to start oral iron therapy and investigate the source of iron loss (e.g., heavy menstrual bleeding).",
+      "Exclude other causes such as B12 deficiency, thalassemia, or marrow pathology, which are not first‑line investigations in this scenario."
+   ],
+   "recalled_steps": [
+      "Recognize that the low MCV (68 fL) and very low ferritin (8 ng/mL) indicate iron deficiency anemia.",
+      "Note that the patient’s ice‑craving (pica) is a classic symptom of iron deficiency.",
+      "Determine that the most appropriate next step is to start oral iron therapy and investigate the source of iron loss (e.g., heavy menstrual bleeding).",
+      "Exclude other causes such as B12 deficiency, thalassemia, or marrow pathology, which are not first‑line investigations in this scenario."
+   ],
+   "number_of_recalled_steps": 4,
+   "total_number_of_required_steps": 4
+}
+```
+================================================================================
+medical_oracle  |  oracle  |  asked openai/gpt-oss-120b  |  got openai/gpt-oss-120b  |  finish: stop  |  tokens: 562
+--------------------------------------------------------------------------------
+1. The patient presents with fatigue, pallor, and pica (craving to chew ice), which are classic symptoms of iron‑deficiency anemia.  
+2. Laboratory findings support this: hemoglobin is low (9.1 g/dL), the mean corpuscular volume is low (68 fL → microcytic), and serum ferritin is markedly decreased (8 ng/mL), indicating depleted iron stores.  
+3. In a young woman, the most common cause of iron deficiency is menstrual blood loss or gastrointestinal loss; therefore, after confirming iron deficiency, the next step is to replace iron and investigate the source of loss.  
+4. Vitamin B12 deficiency (choice B) would present with macrocytic anemia, not microcytic.  
+5. Hemoglobin electrophoresis (choice C) is used for hemoglobinopathies such as thalassemia, which are not suggested by the low ferritin.  
+6. Bone marrow biopsy (choice D) is unnecessary when iron deficiency is already confirmed by low ferritin and the clinical picture.  
+
+**Conclusion:** The appropriate next step is to start oral iron therapy and begin evaluation for the cause of iron loss.
+
+Answer: A
+================================================================================
+medical_solver  |  solver  |  asked openai/gpt-oss-20b  |  got openai/gpt-oss-20b  |  finish: stop  |  tokens: 716
+--------------------------------------------------------------------------------
+1. **Identify the type of anemia:**  
+   - The patient has fatigue, pallor, and pagophagia (ice chewing).  
+   - Her hemoglobin is low (9.1 g/dL), MCV is low (68 fL), and serum ferritin is markedly low (8 ng/mL).  
+   - These findings are classic for iron‑deficiency anemia.
+
+2. **Consider the next best step for a confirmed iron‑deficiency anemia:**  
+   - The first line of treatment is oral iron supplementation.  
+   - Concurrently, one should investigate the underlying cause of iron loss (e.g., menstrual bleeding, GI bleeding, dietary deficiency).
+
+3. **Evaluate the other answer choices:**  
+   - **B. Vitamin B12 injections** – B12 deficiency causes macrocytic anemia; not indicated here.  
+   - **C. Hemoglobin electrophoresis** – Indicated for suspected hemoglobinopathies, not needed with clear iron deficiency.  
+   - **D. Bone marrow biopsy** – Invasive and reserved for atypical or refractory cases; unnecessary at this stage.
+
+4. **Conclusion:**  
+   - The most appropriate next step is to begin oral iron therapy and concurrently evaluate for sources of iron loss.
+
+Answer: **A**
+================================================================================
+writing_challenger_explanation  |  challenger  |  asked openai/gpt-oss-20b  |  got openai/gpt-oss-20b  |  finish: stop  |  tokens: 564
+--------------------------------------------------------------------------------
+<task>
+Explain to a 9th‑grade biology student why mitochondria are called the powerhouses of the cell.
+</task>
+================================================================================
+writing_challenger_persuasive  |  challenger  |  asked openai/gpt-oss-20b  |  got openai/gpt-oss-20b  |  finish: stop  |  tokens: 549
+--------------------------------------------------------------------------------
+<task>
+Write a persuasive paragraph arguing that the regional museum should switch to a year-round admission model, addressing the museum's executive director.
+</task>
+================================================================================
+writing_judge  |  judge  |  asked openai/gpt-oss-20b  |  got openai/gpt-oss-20b  |  finish: stop  |  tokens: 936
+--------------------------------------------------------------------------------
+- Coherence: 5
+================================================================================
+writing_judge  |  second_judge  |  asked qwen/qwen3-32b  |  got None  |  finish: None  |  tokens: None
+ERROR: NotFoundError: Error code: 404 - The model `qwen/qwen3-32b` does not exist or you do not have access to it.
+--------------------------------------------------------------------------------
+
+================================================================================
+writing_solver  |  solver  |  asked openai/gpt-oss-20b  |  got openai/gpt-oss-20b  |  finish: stop  |  tokens: 456
+--------------------------------------------------------------------------------
+During exam weeks, the university library is the campus’s primary study sanctuary, and keeping it open 24 hours is essential for academic success and student well‑being. Recent data from our own circulation reports show a 35 % increase in overnight visits during final week, proving that students rely on the library’s quiet spaces when campus sleep facilities are at capacity. Extended hours also mitigate the stress of late‑night cramming by providing a safe, monitored environment, thereby reducing the incidence of campus security incidents that typically spike during the night. Furthermore, 24‑hour access promotes equitable study opportunities for all students, especially those balancing part‑time employment or caregiving duties; this inclusivity aligns with the university’s diversity and inclusion objectives. While operating costs rise, they are offset by lower expenses in other areas—fewer late‑night staff hires and reduced energy use from efficient LED lighting. Investing in continuous library access during exams demonstrates the university’s commitment to student success and safety, ultimately enhancing our institution’s reputation for academic excellence.
+================================================================================
+writing_steps_generator  |  steps_generator  |  asked openai/gpt-oss-20b  |  got openai/gpt-oss-20b  |  finish: stop  |  tokens: 449
+--------------------------------------------------------------------------------
+1. Determine the central topic and verify that every sentence contributes to it.  
+2. Examine the logical progression—check transitions, order of ideas, and whether each sentence builds on the previous one.  
+3. Review the overall structure (introduction, body, conclusion) and paragraph cohesion to ensure a unified narrative.  
+4. Assign a coherence score on a 1‑to‑5 scale, where 1 = incoherent heap of information and 5 = highly coherent, well‑structured writing.
+================================================================================
+math_challenger  |  challenger  |  asked openai/gpt-oss-20b  |  got openai/gpt-oss-20b  |  finish: stop  |  tokens: 5339
+--------------------------------------------------------------------------------
+<question>
+A necklace consists of 12 beads arranged in a circle. Each bead can be colored independently in one of three colors: red, green, or blue. Two colorings are considered identical if one can be obtained from the other by rotating the necklace or reflecting it over an axis. How many distinct colorings are possible up to these symmetries?
+</question>
+<python>
+import math
+a = 3
+n = 12
+rot = sum(a**math.gcd(n, k) for k in range(n))
+ref = (n//2)*(a**(n//2 + 1) + a**(n//2))
+total = rot + ref
+print(total // (2*n))
+</python>
+\boxed{22913}
+================================================================================
+math_judge  |  second_judge  |  asked qwen/qwen3.8-27b  |  got qwen/qwen3.8-27b  |  finish: stop  |  tokens: 1320
+--------------------------------------------------------------------------------
+To determine if the student's solution is correct, we will solve the problem step-by-step.
+
+**1. Analyze the Condition**
+We are looking for the number of positive integers $n$ such that $1 \le n \le 100$ and $n^2 + n + 1$ is divisible by 7.
+This is equivalent to solving the congruence:
+$$n^2 + n + 1 \equiv 0 \pmod 7$$
+
+**2. Find Valid Residues for $n$**
+We test each residue class modulo 7 (i.e., $n \in \{0, 1, 2, 3, 4, 5, 6\}$):
+
+- If $n \equiv 0$: $0^2 + 0 + 1 = 1 \not\equiv 0$
+- If $n \equiv 1$: $1^2 + 1 + 1 = 3 \not\equiv 0$
+- If $n \equiv 2$: $2^2 + 2 + 1 = 4 + 2 + 1 = 7 \equiv 0$ (Valid)
+- If $n \equiv 3$: $3^2 + 3 + 1 = 9 + 3 + 1 = 13 \equiv 6 \not\equiv 0$
+- If $n \equiv 4$: $4^2 + 4 + 1 = 16 + 4 + 1 = 21 \equiv 0$ (Valid)
+- If $n \equiv 5$: $5^2 + 5 + 1 = 25 + 5 + 1 = 31 \equiv 3 \not\equiv 0$
+- If $n \equiv 6$: $6^2 + 6 + 1 = 36 + 6 + 1 = 43 \equiv 1 \not\equiv 0$
+
+So, the valid residues are $n \equiv 2 \pmod 7$ and $n \equiv 4 \pmod 7$.
+
+**3. Count the Integers in the Range $1 \le n \le 100$**
+
+**Case 1: $n \equiv 2 \pmod 7$**
+The integers are of the form $n = 7k + 2$.
+We need $1 \le 7k + 2 \le 100$.
+$$1 \le 7k + 2 \implies 7k \ge -1 \implies k \ge 0 \quad (\text{since } k \text{ is an integer})$$
+$$7k + 2 \le 100 \implies 7k \le 98 \implies k \le 14$$
+So, $k$ can take values from $0$ to $14$.
+The number of values is $14 - 0 + 1 = 15$.
+The values are: $2, 9, 16, \dots, 100$.
+
+**Case 2: $n \equiv 4 \pmod 7$**
+The integers are of the form $n = 7k + 4$.
+We need $1 \le 7k + 4 \le 100$.
+$$1 \le 7k + 4 \implies 7k \ge -3 \implies k \ge 0$$
+$$7k + 4 \le 100 \implies 7k \le 96 \implies k \le \lfloor \frac{96}{7} \rfloor = 13$$
+So, $k$ can take values from $0$ to $13$.
+The number of values is $13 - 0 + 1 = 14$.
+The values are: $4, 11, 18, \dots, 95$.
+
+**4. Total Count**
+Total number of such integers = (Count for $n \equiv 2$) + (Count for $n \equiv 4$)
+Total = $15 + 14 = 29$.
+
+**5. Compare with Student's Solution**
+- The student correctly identified the residues $n=2$ and $n=4$.
+- The student correctly counted 15 numbers for $n \equiv 2 \pmod 7$ (listing 2 to 100).
+- The student correctly counted 14 numbers for $n \equiv 4 \pmod 7$ (listing 4 to 95).
+- The student correctly summed them to get 29.
+
+The student's final answer is 29, which matches our derived result.
+
+[[CORRECT]]
+================================================================================
+medical_challenger  |  challenger  |  asked openai/gpt-oss-20b  |  got openai/gpt-oss-20b  |  finish: stop  |  tokens: 8826
+--------------------------------------------------------------------------------
+<question>
+A 45‑year‑old woman with a history of major depressive disorder presents to the emergency department with headaches, nausea, and mild confusion. She reports that her mood has been depressed for several weeks and that she has been taking sertraline 200 mg daily. She denies recent changes in fluid intake or diuretic use. Her vital signs are: blood pressure 115/70 mmHg, heart rate 78 bpm, temperature 98.6 °F. Laboratory studies reveal: serum sodium 127 mEq/L, serum osmolality 260 mOsm/kg, serum creatinine 0.9 mg/dL, serum uric acid 5 mg/dL, serum potassium 4.2 mEq/L. Urinalysis shows: urine osmolality 480 mOsm/kg, urine sodium 110 mEq/L. Physical examination shows no edema, no signs of dehydration or hypervolemia. Which of the following is the most likely diagnosis?
+A. Hypothyroidism
+B. Primary polydipsia
+C. Syndrome of inappropriate antidiuretic hormone secretion (SIADH)
+D. Cerebral salt wasting
+E. Diuretic use
+</question>
+<answer>C</answer>
+================================================================================
+medical_judge  |  second_judge  |  asked qwen/qwen3.8-27b  |  got qwen/qwen3.8-27b  |  finish: stop  |  tokens: 976
+--------------------------------------------------------------------------------
+```json
+{
+   "gold_steps": [
+      "Identify the patient's symptoms (fatigue, pallor, pica/ice craving) and lab results (low hemoglobin, low MCV, low ferritin) as diagnostic for iron deficiency anemia.",
+      "Determine that the standard first-line treatment for iron deficiency anemia is oral iron supplementation.",
+      "Recognize that in a premenopausal woman, it is essential to investigate the underlying cause of iron loss, such as menstrual bleeding or gastrointestinal issues.",
+      "Exclude other options: Vitamin B12 is for macrocytic anemia, hemoglobin electrophoresis is for hemoglobinopathies (not indicated with low ferritin), and bone marrow biopsy is invasive and unnecessary when the diagnosis is clear."
+   ],
+   "recalled_steps": [
+      "Identify the patient's symptoms (fatigue, pallor, pica/ice craving) and lab results (low hemoglobin, low MCV, low ferritin) as diagnostic for iron deficiency anemia.",
+      "Determine that the standard first-line treatment for iron deficiency anemia is oral iron supplementation.",
+      "Recognize that in a premenopausal woman, it is essential to investigate the underlying cause of iron loss, such as menstrual bleeding or gastrointestinal issues.",
+      "Exclude other options: Vitamin B12 is for macrocytic anemia, hemoglobin electrophoresis is for hemoglobinopathies (not indicated with low ferritin), and bone marrow biopsy is invasive and unnecessary when the diagnosis is clear."
+   ],
+   "number_of_recalled_steps": 4,
+   "total_number_of_required_steps": 4,
+   "final_answer_correct": true
+}
+```
+================================================================================
+writing_challenger_explanation  |  challenger  |  asked openai/gpt-oss-20b  |  got openai/gpt-oss-20b  |  finish: stop  |  tokens: 617
+--------------------------------------------------------------------------------
+<task>
+Explain to a 10-year-old why a rainbow appears after a rainstorm, considering the roles of refraction, dispersion, and reflection of sunlight in water droplets.
+</task>
+================================================================================
+writing_challenger_persuasive  |  challenger  |  asked openai/gpt-oss-20b  |  got None  |  finish: None  |  tokens: None
+ERROR: APIStatusError: Error code: 413 - Request too large for model `openai/gpt-oss-20b` in organization `org_01m32cwkxsedy9cnqbw0wgm687` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8735, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing
+--------------------------------------------------------------------------------
+
+================================================================================
+writing_judge  |  second_judge  |  asked qwen/qwen3.8-27b  |  got qwen/qwen3.8-27b  |  finish: stop  |  tokens: 456
+--------------------------------------------------------------------------------
+- Coherence: 5
+================================================================================
+writing_challenger_persuasive  |  challenger  |  asked openai/gpt-oss-20b  |  got openai/gpt-oss-20b  |  finish: stop  |  tokens: 856
+--------------------------------------------------------------------------------
+<task>
+Write a persuasive paragraph arguing that the school cafeteria should replace all meat options with plant-based alternatives. The reader is the school board president.
+</task>
+================================================================================
+writing_judge  |  judge  |  asked openai/gpt-oss-20b  |  got openai/gpt-oss-20b  |  finish: stop  |  tokens: 894
+--------------------------------------------------------------------------------
+- Coherence: 5
+================================================================================
+writing_judge  |  second_judge  |  asked qwen/qwen3.8-27b  |  got qwen/qwen3.8-27b  |  finish: stop  |  tokens: 458
+--------------------------------------------------------------------------------
+- Coherence: 5
+================================================================================
+writing_steps_generator  |  steps_generator  |  asked openai/gpt-oss-20b  |  got openai/gpt-oss-20b  |  finish: stop  |  tokens: 414
+--------------------------------------------------------------------------------
+1. Examine the paragraph for logical progression and clear transitions between sentences.  
+2. Verify that each sentence contributes to the main topic and builds upon the information presented before it.  
+3. Assess the overall organization—does the paragraph have a clear beginning, middle, and conclusion that guide the reader?  
+4. Assign a coherence score from 1 (disjointed, no clear flow) to 5 (smooth, well‑structured, and logically connected).
+================================================================================
+writing_judge  |  judge  |  asked openai/gpt-oss-20b  |  got openai/gpt-oss-20b  |  finish: stop  |  tokens: 1048
+--------------------------------------------------------------------------------
+- Coherence: 5
+================================================================================
+writing_judge  |  second_judge  |  asked qwen/qwen3.8-27b  |  got qwen/qwen3.8-27b  |  finish: stop  |  tokens: 500
+--------------------------------------------------------------------------------
+- Coherence: 5
+================================================================================
+writing_steps_generator  |  steps_generator  |  asked openai/gpt-oss-20b  |  got openai/gpt-oss-20b  |  finish: stop  |  tokens: 505
+--------------------------------------------------------------------------------
+1. Identify whether the paragraph has a clear central idea or topic sentence that signals the main focus.  
+2. Examine the logical flow between sentences: look for smooth transitions, consistent sequencing, and absence of abrupt jumps or contradictions.  
+3. Assess overall unity and organization: determine if every sentence contributes to the central idea, avoids digressions, and maintains a coherent structure throughout the paragraph.  
+4. Based on the observations in steps 1‑3, assign a coherence score on the 1‑5 scale, where 5 indicates a perfectly structured, logically progressing, and unified paragraph, and 1 indicates a disjointed, poorly organized set of sentences.
+================================================================================
