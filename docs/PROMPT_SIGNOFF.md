@@ -53,8 +53,8 @@ Copy the version and fingerprint from `docs/prompt_review/README.md`.
 | writing_solver | v1 | 7808eb34a2ad | | | |
 | writing_steps_generator | v1 | a7717a32c51a | | | |
 | writing_judge | v1 | 87bcf0fbe7eb | | | |
-| writing_eval_steps.json (frozen steps) | — | (generated_utc: ) | | | |
-| writing_criteria.md (definitions) | v1 | | | | |
+| writing_eval_steps.json (frozen steps) | — | 2026-10-26T20:34:31+00:00 | | | |
+| writing_criteria.md (definitions) | v1 | 2026-10-26T20:34:31+00:00 | | | |
 
 For the last two rows, record the `generated_utc` value from `prompts/writing_eval_steps.json`
 and the git commit that contains both files.
