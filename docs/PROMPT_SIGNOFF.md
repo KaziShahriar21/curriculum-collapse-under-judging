@@ -38,23 +38,23 @@ Copy the version and fingerprint from `docs/prompt_review/README.md`.
 
 | Prompt | Version | SHA-256 (first 12) | Reviewer 1 (name, date) | Reviewer 2 (name, date) | Notes |
 |---|---|---|---|---|---|
-| math_challenger | v1 | e33fcd6046c2 | | | |
-| math_solver | v1 | 435888955e0e | | | |
-| math_judge | v1 | f25e61afa8b3 | | | |
-| math_oracle | v1 | e9e31fa584fc | | | |
-| medical_challenger | v1 | 737120288b93 | | | |
-| medical_solver | v1 | 27edde2aff67 | | | |
-| medical_judge | v1 | 1f3a7b3ae1d5 | | | |
-| medical_judge_anchored | v1 | cb5b816dbb42 | | | |
-| medical_judge_reference_free_medthink | v1 | f37cc2197644 | | | |
-| medical_oracle | v1 | 0ea90037bf0c | | | |
-| writing_challenger_persuasive | v1 | f5f0202882ca | | | |
-| writing_challenger_explanation | v1 | 0eb0bacd668f | | | |
-| writing_solver | v1 | 7808eb34a2ad | | | |
-| writing_steps_generator | v1 | a7717a32c51a | | | |
-| writing_judge | v1 | 87bcf0fbe7eb | | | |
-| writing_eval_steps.json (frozen steps) | — | generated 2026-10-26T20:34:31Z, commit 989b249 | | | |
-| writing_criteria.md (definitions) | v1 | commit 989b249 | | | |
+| math_challenger | v1 | e33fcd6046c2 |Shahriar Hussain, 02/11/2026 | | |
+| math_solver | v1 | 435888955e0e |Shahriar Hussain, 02/11/2026  | | |
+| math_judge | v1 | f25e61afa8b3 |Shahriar Hussain, 02/11/2026  | | |
+| math_oracle | v1 | e9e31fa584fc |Shahriar Hussain, 02/11/2026 | | |
+| medical_challenger | v1 | 737120288b93 |Shahriar Hussain, 02/11/2026  | | |
+| medical_solver | v1 | 27edde2aff67 |Shahriar Hussain, 02/11/2026  | | |
+| medical_judge | v1 | 1f3a7b3ae1d5 |Shahriar Hussain, 02/11/2026  | | |
+| medical_judge_anchored | v1 | cb5b816dbb42 |Shahriar Hussain, 02/11/2026  | | |
+| medical_judge_reference_free_medthink | v1 | f37cc2197644 |Shahriar Hussain, 02/11/2026  | | |
+| medical_oracle | v1 | 0ea90037bf0c |Shahriar Hussain, 02/11/2026  | | |
+| writing_challenger_persuasive | v1 | f5f0202882ca |Shahriar Hussain, 02/11/2026  | | |
+| writing_challenger_explanation | v1 | 0eb0bacd668f |Shahriar Hussain, 02/11/2026  | | |
+| writing_solver | v1 | 7808eb34a2ad |Shahriar Hussain, 02/11/2026  | | |
+| writing_steps_generator | v1 | a7717a32c51a |Shahriar Hussain, 02/11/2026  | | |
+| writing_judge | v1 | 87bcf0fbe7eb |Shahriar Hussain, 02/11/2026  | | |
+| writing_eval_steps.json (frozen steps) | — | generated 2026-10-26T20:34:31Z, commit 989b249 |Shahriar Hussain, 02/11/2026  | | |
+| writing_criteria.md (definitions) | v1 | commit 989b249 |Shahriar Hussain, 02/11/2026 | | |
 
 For the last two rows, record the `generated_utc` value from `prompts/writing_eval_steps.json`
 and the git commit that contains both files.
