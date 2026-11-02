@@ -34,3 +34,17 @@ If both say **no**, the writing judge uses the planned fallback (A8): sample the
 - gpt-oss-20b: 8000 tokens per minute and 1000 requests per day on this key.
 - Largest max_tokens accepted for gpt-oss-20b: 16384.
 - Use these numbers for the budget decision (decision record item 13).
+
+
+
+## Daily limits (console.groq.com/settings/limits, 2 Nov 2026)
+
+| Model | Requests/min | Requests/day | Tokens/min | Tokens/day |
+|---|---|---|---|---|
+| openai/gpt-oss-20b | 30 | 1,000 | 8,000 | 200,000 |
+| openai/gpt-oss-120b | 30 | 1,000 | 8,000 | 200,000 |
+| qwen/qwen3.8-27b | 30 | 1,000 | 8,000 | 200,000 |
+
+## A18: JudgeBench smoke test (2 Nov 2026)
+
+JudgeBench commit e2c52c284e735e139b3daa61c206ee208f36c461, Arena-Hard judge, gpt-oss-20b, 5 pairs, GROQ_MAX_TOKENS=4096, PYTHONUTF8=1: ran to completion (about 37 s per pair). Output in logs/stage1-judgebench/.
