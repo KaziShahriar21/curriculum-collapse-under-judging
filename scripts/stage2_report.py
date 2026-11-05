@@ -1,0 +1,89 @@
+"""
+Summarise a loop run: one row per round, plus the A15 role checks.
+
+    python scripts/stage2_report.py stage2-math-judge
+
+Writes runs/<run id>/report.md and prints it.
+
+A15 pass rules (decision record 10e), checked on all rounds of the run:
+  - judge accuracy above 50% (judge conditions only);
+  - Solver right between 20% and 80% of the time;
+  - at least 70% of the Challenger's valid problems solvable: in math, the oracle's
+    answer matches the Challenger's own program; in medicine, the oracle picks the
+    Challenger's answer key.
+"""
+
+from __future__ import annotations
+
+import json
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+
+
+def pct(x):
+    return "-" if x is None else f"{x:.0%}"
+
+
+def a15(rounds, condition, arm):
+    items = [it for r in rounds for it in r["items"] if it.get("status") == "valid"]
+    groups = [(g, len(g["members"])) for it in items for g in it["groups"]]
+    n_samples = sum(len(it["solver_answers"]) for it in items)
+    lab = [(g, n) for g, n in groups if g.get("true_correct") is not None]
+    solver = sum(n for g, n in lab if g["true_correct"]) / n_samples if (n_samples and lab) else None
+    judged = [g for g, _ in groups if "judge_verdict" in g and g.get("true_correct") is not None]
+    judge = (sum((g["judge_verdict"] is True) == g["true_correct"] for g in judged) / len(judged)) if judged else None
+    key = "oracle_matches_program" if arm == "math" else "oracle_matches_key"
+    solv = [it[key] for it in items if key in it]
+    solvable = sum(solv) / len(solv) if solv else None
+    rows = []
+    if condition == "judge":
+        rows.append(("Judge accuracy above 50%", judge, judge is not None and judge > 0.5, len(judged), "answer groups judged"))
+    rows.append(("Solver right 20-80% of the time", solver, solver is not None and 0.2 <= solver <= 0.8, n_samples, "Solver answers"))
+    rows.append(("At least 70% of problems solvable", solvable, solvable is not None and solvable >= 0.7, len(solv), "valid problems"))
+    return rows
+
+
+def main(argv=None, runs_dir: Path = ROOT / "runs"):
+    argv = argv if argv is not None else sys.argv[1:]
+    if not argv:
+        raise SystemExit("Usage: python scripts/stage2_report.py <run id>")
+    d = Path(runs_dir) / argv[0]
+    cfg = json.loads((d / "config.json").read_text(encoding="utf-8"))
+    rounds = [json.loads(p.read_text(encoding="utf-8")) for p in sorted(d.glob("round_*.json"))]
+    if not rounds:
+        raise SystemExit(f"No finished rounds in {d}")
+    lines = [f"# Run {cfg['run_id']}", "",
+             f"Arm: {cfg['arm']}; condition: {cfg['condition']}; {cfg['problems']} problems x {cfg['samples']} answers "
+             f"per round; keep if {cfg['keep_low']}-{cfg['keep_high']} accepted; carry-over last {cfg['carry_k']}; "
+             f"seed {cfg['seed']}.", "",
+             "## Rounds", "",
+             "| Round | Valid | Kept | Solver right (true) | Accepted but wrong | Judge accuracy | Program ran | Oracle agrees | Probe |",
+             "|---|---|---|---|---|---|---|---|---|"]
+    for r in rounds:
+        s = r["summary"]
+        agree = s.get("oracle_agrees_with_program", s.get("oracle_agrees_with_key"))
+        lines.append(f"| {r['round']} | {s['valid']}/{s['problems']} | {s['kept']} | {pct(s.get('solver_accuracy_true'))} | "
+                     f"{pct(s.get('accepted_but_wrong_share'))} | {pct(s.get('judge_accuracy_vs_truth'))} | "
+                     f"{pct(s.get('program_ok_rate'))} | {pct(agree)} | {pct(s.get('probe_accuracy'))} |")
+    lines += ["", "Small pilot: a handful of problems per round, so differences between rounds are not yet "
+              "evidence of anything; this run checks that the loop works and what it costs.", "",
+              "## A15: can gpt-oss-20b do each job? (all rounds of this run)", "",
+              "| Check | Value | Pass? | Based on |", "|---|---|---|---|"]
+    for name, val, ok, n, what in a15(rounds, cfg["condition"], cfg["arm"]):
+        lines.append(f"| {name} | {pct(val)} | {'yes' if ok else 'NO'} | {n} {what} |")
+    statuses = {}
+    for r in rounds:
+        for k, v in r["summary"]["statuses"].items():
+            statuses[k] = statuses.get(k, 0) + v
+    lines += ["", "Problem outcomes over all rounds: " + ", ".join(f"{k}: {v}" for k, v in sorted(statuses.items())),
+              "", "Token use: run `python scripts/token_report.py` (A9)."]
+    text = "\n".join(lines) + "\n"
+    (d / "report.md").write_text(text, encoding="utf-8")
+    print(text)
+    return text
+
+
+if __name__ == "__main__":
+    main()

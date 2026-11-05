@@ -272,6 +272,10 @@ class LoggedLLM:
                 status = getattr(e, "status_code", None) or getattr(getattr(e, "response", None), "status_code", None)
                 # Groq's free tier answers 413 "Request too large ... tokens per minute (TPM)"
                 # when the per-minute token budget is used up; waiting a minute fixes it.
+                if status == 429 and "per day" in str(e).lower():
+                    # Daily allowance used up: waiting minutes will not help. Stop and let
+                    # the caller resume tomorrow (finished calls are reused from the log).
+                    return None, attempts, "DAILY_LIMIT: " + last_err, round(time.monotonic() - t0, 3), started
                 tpm = status == 413 and "per minute" in str(e).lower()
                 if tpm:
                     # "Limit 8000, Requested 8735": if this ONE request is bigger than the

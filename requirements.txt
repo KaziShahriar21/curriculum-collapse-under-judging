@@ -1,5 +1,6 @@
 openai>=1.40
 pytest>=7
+sympy>=1.12
 # only for scripts/download_math.py (run once):
 # datasets
 # huggingface_hub

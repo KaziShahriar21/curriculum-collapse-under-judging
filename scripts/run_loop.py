@@ -1,0 +1,84 @@
+"""
+Run the self-teaching loop for the math or medical arm.
+
+    # see how many calls and tokens a run would take, without any API call:
+    python scripts/run_loop.py --arm math --condition judge --rounds 5 --dry-run
+
+    # run it (resumable: run the same command again to continue)
+    python scripts/run_loop.py --arm math --condition judge --rounds 5
+
+Results go to runs/<run id>/ (one JSON file per round); every API call is logged in
+logs/<run id>.jsonl. If Groq's daily limit is reached the script stops cleanly; run the
+same command the next day and it continues where it stopped (finished calls are reused
+from the log, so nothing is paid for twice).
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT / "scripts"))
+
+from topic_c.loop import Loop, LoopConfig, StopForToday, estimate  # noqa: E402
+
+
+def build_config(args) -> LoopConfig:
+    run_id = args.run_id or f"{args.stage}-{args.arm}-{args.condition}"
+    return LoopConfig(run_id=run_id, arm=args.arm, condition=args.condition, rounds=args.rounds,
+                      problems=args.problems, samples=args.samples, probe_n=args.probe_n,
+                      oracle=not args.no_oracle, stage=args.stage)
+
+
+def main(argv=None, client=None, runs_dir=None, log_dir=None, root=ROOT):
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--arm", choices=["math", "medical"], required=True)
+    ap.add_argument("--condition", choices=["checker", "judge"], default="judge")
+    ap.add_argument("--rounds", type=int, default=5)
+    ap.add_argument("--problems", type=int, default=6, help="Challenger problems per round")
+    ap.add_argument("--samples", type=int, default=10, help="Solver answers per problem")
+    ap.add_argument("--probe-n", type=int, default=0, help="probe questions answered each round")
+    ap.add_argument("--no-oracle", action="store_true")
+    ap.add_argument("--stage", default="stage2")
+    ap.add_argument("--run-id", default=None)
+    ap.add_argument("--dry-run", action="store_true", help="only print the estimated calls and tokens")
+    ap.add_argument("--min-gap", type=float, default=2.0, help="seconds between calls (rate limits)")
+    ap.add_argument("--skip-verify", action="store_true", help=argparse.SUPPRESS)
+    args = ap.parse_args(argv)
+    cfg = build_config(args)
+    cfg.check()
+
+    est = estimate(cfg)
+    print(f"Run id: {cfg.run_id}")
+    print(f"Estimate (rough; {est['assumed_tokens_per_call']} tokens per call is a guess until measured): "
+          f"gpt-oss-20b {est['calls_gpt_oss_20b']} calls ~{est['tokens_gpt_oss_20b']:,} tokens "
+          f"(~{est['days_at_200k_per_day']} days of the free daily limit); "
+          f"gpt-oss-120b {est['calls_gpt_oss_120b']} calls.")
+    if args.dry_run:
+        return None
+
+    if not args.skip_verify:
+        import freeze_data
+        freeze_data.cmd_verify(None)          # stops with an error if the data changed
+
+    from topic_c.calllog import LoggedLLM
+    llm = LoggedLLM(run_id=cfg.run_id, log_dir=log_dir or (root / "logs"), client=client,
+                    min_seconds_between_calls=args.min_gap)
+    loop = Loop(cfg, llm, **({"runs_dir": runs_dir} if runs_dir else {}), root=root)
+    try:
+        done = loop.run()
+    except StopForToday as e:
+        print(f"\nStopped: Groq's daily limit was reached ({str(e)[:160]}).\n"
+              "Run the same command tomorrow to continue; finished calls are reused.")
+        return "stopped"
+    print(f"\nDone: {len(done)} rounds in {loop.dir.relative_to(root) if loop.dir.is_relative_to(root) else loop.dir}")
+    print("Next: python scripts/stage2_report.py " + cfg.run_id)
+    return done
+
+
+if __name__ == "__main__":
+    main()

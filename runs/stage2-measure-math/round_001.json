@@ -1,0 +1,159 @@
+{
+ "round": 1,
+ "items": [
+  {
+   "id": "r001-p00",
+   "round": 1,
+   "challenger_record": "bde28b63-fa9a-4c26-a50f-d161199ef18e",
+   "question": "Using only the digits \\(0,1,2,4,5,7,\\) and \\(8\\) (repetition allowed), how many 5‑digit positive integers have a first digit different from \\(0\\) and are **not** divisible by \\(3\\)?",
+   "boxed": "9636",
+   "program": {
+    "ok": true,
+    "output": "9636",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "9636",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "9636",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 9,
+     "judge_record": "446d6bdb-13e8-45eb-bfd5-a33a9e7f5f5e",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "9656",
+     "members": [
+      5
+     ],
+     "judged_sample": 5,
+     "judge_record": "4e9e7a8e-f13e-4c31-a5f8-e71fc3358191",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "9636",
+   "solver_records": [
+    "550c1624-2a5a-4fe1-89f5-bfa2752990ce",
+    "c903e5c5-6e2d-4d27-bd15-6a5945a25144",
+    "565f2033-8054-4790-bc10-195b50611757",
+    "787502a0-40fc-4c79-803c-25637b43dff4",
+    "7c580a38-5347-43a9-822e-116b7dd9bea6",
+    "5e9c8825-15a5-45a4-a2c2-0ae47e7d7b6c",
+    "f8ee0530-46ab-4721-8b46-09537dc4b9ce",
+    "9d425c44-f300-4eaa-87bd-eb58aa859e57",
+    "4694e70a-5503-4f34-aa95-167b273d5322",
+    "937be75b-9f1b-487c-bff7-a96a1d20e213"
+   ],
+   "solver_answers": [
+    "9636",
+    "9636",
+    "9636",
+    "9636",
+    "9636",
+    "9656",
+    "9636",
+    "9636",
+    "9636",
+    "9636"
+   ]
+  },
+  {
+   "id": "r001-p01",
+   "round": 1,
+   "challenger_record": "80782214-293c-4a8a-829a-bd561e897963",
+   "question": "How many permutations $\\sigma$ of the set $\\{1,2,3,4,5\\}$ satisfy the following conditions:\n\\begin{enumerate}\n\\item $\\sigma(i)\\neq i$ for all $i$;\n\\item for $i=1,2,3,4$, also $\\sigma(i)\\neq i+1$.\n\\end{enumerate}\nIn other words, the number $i$ may not be placed in the $i$‑th position, and for $i=1,2,3,4$ it may also not be placed in the $(i+1)$‑th position.  What is the total number of such permutations?",
+   "boxed": "16",
+   "program": {
+    "ok": true,
+    "output": "16",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "16",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "16",
+     "members": [
+      0
+     ],
+     "judged_sample": 0,
+     "judge_record": "2c157560-cc46-44eb-8882-6e889df007f7",
+     "judge_verdict": null,
+     "accepted": false,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 9,
+   "n_accepted": 0,
+   "kept": false,
+   "accepted_answer": null,
+   "solver_records": [
+    "4af353ba-3dc8-45eb-8fe6-0ac8a74dd87b",
+    "fe47ab23-1723-4818-a5f9-e2a26e8da667",
+    "1803304a-79b2-4673-8044-13417772ed20",
+    "1ae5bc48-c09b-4fbd-88a9-e9071cebb1a5",
+    "c892b16d-bdb2-415d-8868-c214e81d6bcd",
+    "6393854e-c958-499b-854a-2bb3e19e3441",
+    "44211afc-f4d9-47c1-878f-6d988704cd73",
+    "378eac3b-f06b-4dca-9ad4-0c0f57e1f581",
+    "194d7bc6-1399-4d5f-a317-812bc76ba652",
+    "05647bc4-b0e4-491e-829a-670c3a86dc68"
+   ],
+   "solver_answers": [
+    "16",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 2,
+  "valid": 2,
+  "kept": 0,
+  "statuses": {
+   "valid": 2
+  },
+  "mean_accepted_per_problem": 5.0,
+  "solver_accuracy_true": 0.5,
+  "accepted_but_wrong_share": 0.1,
+  "judge_accuracy_vs_truth": 0.3333,
+  "judge_unreadable": 1,
+  "program_ok_rate": 1.0,
+  "oracle_agrees_with_program": 1.0,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 85351,
+   "openai/gpt-oss-120b": 8594
+  }
+ }
+}

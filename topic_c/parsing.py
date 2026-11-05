@@ -70,12 +70,13 @@ def extract_verdict(text: Optional[str]) -> Optional[bool]:
 
 
 def extract_letter(text: Optional[str]) -> Optional[str]:
-    """Final 'Answer: X' letter (A-E) for medical questions."""
+    """Final 'Answer: X' letter (A-L) for medical questions."""
     text = strip_thinking(text)
     if not text:
         return None
     plain = re.sub(r"[*_`]", "", text)          # ignore markdown bold/italics: **Answer:** A
-    found = re.findall(r"(?i:answer)\s*(?:is)?\s*[:\uff1a]\s*\(?([A-E])\)?(?![A-Za-z])", plain)
+    # A-L: MedThink-Bench probe questions have up to 10-12 options (MMLU-Pro style)
+    found = re.findall(r"(?i:answer)\s*(?:is)?\s*[:\uff1a]\s*\(?([A-L])\)?(?![A-Za-z])", plain)
     return found[-1] if found else None
 
 
