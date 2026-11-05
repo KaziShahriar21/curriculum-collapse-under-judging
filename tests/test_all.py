@@ -88,7 +88,8 @@ def test_bad_labels_rejected(tmp_path):
 def test_all_prompts_load_and_render():
     for path in sorted(PROMPT_DIR.glob("*.txt")):
         p = load_prompt(path.stem)
-        assert p.version == "v1" and "user" in p.sections, path.name
+        expected = "v2" if path.stem in ("math_solver", "medical_solver") else "v1"   # v2: visible working
+        assert p.version == expected and "user" in p.sections, path.name
         msgs = p.render(**{n: f"<{n}>" for n in p.placeholders()})
         assert all("{{" not in m["content"] for m in msgs), path.name
 
@@ -141,3 +142,14 @@ def test_tpm_413_is_retried(tmp_path, monkeypatch):
     llm = LoggedLLM("t413", log_dir=tmp_path, client=TPM())
     rec = _call(llm)
     assert rec["error"] is None and rec["attempts"] == 2
+
+
+def test_solver_live_check_needs_visible_working():
+    import sys
+    sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
+    from check_prompts import PLAN
+    v = PLAN["math_solver"][3]
+    assert v("\\boxed{29}")[0] is False                              # answer only
+    assert v("We check residues mod 7 ... " * 6 + "\\boxed{29}")[0] is True
+    m = PLAN["medical_solver"][3]
+    assert m("Answer: A")[0] is False

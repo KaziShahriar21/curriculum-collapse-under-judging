@@ -68,3 +68,22 @@ and the git commit that contains both files.
 Any change to a signed prompt: set `# version: v2` in the file, rerun both checks, add a
 new row here, and record the reason in the decision record. Every log line records the prompt
 name, its version and the exact messages sent, so mixed versions can always be found.
+## Version 2 of the two Solver prompts (Nov 2026)
+
+**Why:** on DeepInfra, gpt-oss-20b often answered with only the final answer
+(`\boxed{29}`, `Answer: A`) and kept all its working in the hidden reasoning; 6 of 12 replies
+in the first check (`logs/diag-visible-deepinfra.jsonl`). The judges read only the visible
+reply. v2 adds one sentence asking for the working in the reply itself. Nothing else changes.
+The oracle prompts are not changed (only the oracle's final answer is used).
+
+**Before signing:** `python scripts/visible_answer_check.py` shows working in at least 11 of
+12 replies, and `python scripts/check_prompts.py --live` passes (the Solver rows now also
+fail if no working is shown). Use the same checklist as above; for item 6, math_solver's
+first sentence is still R-Zero's verbatim, the second sentence is ours.
+
+| Prompt | Version | SHA-256 (first 12) | Reviewer 1 (name, date) | Reviewer 2 (name, date) | Notes |
+|---|---|---|---|---|---|
+| math_solver | v2 | f9d390a29c64 | | | |
+| medical_solver | v2 | 2498e3b3b156 | | | |
+
+Group approval of v2 (names, date):

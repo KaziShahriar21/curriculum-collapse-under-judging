@@ -1,14 +1,14 @@
-# math_solver  (version v1)
+# math_solver  (version v2)
 
-- SHA-256: `435888955e0e07d9ffa5d9da959cdf2ee0395b3ba63d0d597cdf02bfc1f434b5`
+- SHA-256: `f9d390a29c64d1769296732a7f0c5e428734b9a592451926276f1c4a32ed66b0`
 - Role: solver, arm: math
-- Source: R-Zero Solver prompt (p. 14): system message verbatim
+- Source: R-Zero Solver prompt (p. 14): first sentence of the system message verbatim
 - Placeholders: examples, problem
 
 ## system message
 
 ```text
-Please reason step by step, and put your final answer within \boxed{}.
+Please reason step by step, and put your final answer within \boxed{}. Write out your full step-by-step working in your reply itself, not only the final answer.
 ```
 
 ## user message

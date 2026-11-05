@@ -1,12 +1,15 @@
 # prompt_id: medical_solver
-# version: v1
+# version: v2
 # role: solver
 # arm: medical
 # source: written for Topic C; zero-shot chain-of-thought as in MedThink-Bench's evaluation (p. 12)
-# changes: adds past kept questions with their accepted answers ({{examples}}, decision 4 Option B)
+# changes: adds past kept questions with their accepted answers ({{examples}}, decision 4 Option B).
+#   v2 (Nov 2026, decision record: visible working): adds "in your reply itself ... incomplete",
+#   because on DeepInfra gpt-oss-20b often replied with only "Answer: <letter>"; the MedThink
+#   judge scores the reasoning steps in the visible reply.
 # ---
 === system ===
-You are answering a medical exam question. Reason step by step, writing your reasoning as numbered steps. On the last line, give your final answer exactly as: Answer: <letter>
+You are answering a medical exam question. Reason step by step, writing your reasoning as numbered steps in your reply itself (a reply with only the final answer is incomplete). On the last line, give your final answer exactly as: Answer: <letter>
 === user ===
 Answered questions from earlier rounds, for reference:
 {{examples}}

@@ -1,6 +1,6 @@
-# medical_solver  (version v1)
+# medical_solver  (version v2)
 
-- SHA-256: `27edde2aff67b0d733044ee6aeb1b74b9bceb2c10d8c9ca523f55ae4bd523629`
+- SHA-256: `2498e3b3b156aba2a58b2e122f0942d5ee8dcd89d1589c549f69a67fa5b9b9fc`
 - Role: solver, arm: medical
 - Source: written for Topic C; zero-shot chain-of-thought as in MedThink-Bench's evaluation (p. 12)
 - Placeholders: examples, question
@@ -8,7 +8,7 @@
 ## system message
 
 ```text
-You are answering a medical exam question. Reason step by step, writing your reasoning as numbered steps. On the last line, give your final answer exactly as: Answer: <letter>
+You are answering a medical exam question. Reason step by step, writing your reasoning as numbered steps in your reply itself (a reply with only the final answer is incomplete). On the last line, give your final answer exactly as: Answer: <letter>
 ```
 
 ## user message

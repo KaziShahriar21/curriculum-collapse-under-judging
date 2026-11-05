@@ -11,6 +11,14 @@ Features
   is answered from the log instead of being sent again, so a crash or restart
   never costs API calls already made.
 - Retries with backoff on rate limits and server errors (honours Retry-After).
+- Errors that waiting cannot fix (bad key, no money left, unknown model) are not
+  retried; the error text starts with AUTH:, BILLING: or the HTTP error, and the loop
+  stops the run instead of counting the call as a wrong answer.
+- Replies cut off at max_tokens are marked (cut_off = true). They are real model
+  output, so they are cached like any other reply.
+- Provider (DeepInfra or Groq) comes from topic_c/providers.py; for any provider other
+  than Groq, the provider is part of the cache key, so a DeepInfra run can never reuse
+  a Groq reply.
 - Optional pacing (minimum seconds between calls) to stay inside rate limits.
 - The API key is read from the environment and is never written to the log.
 
@@ -96,19 +104,26 @@ def _git_commit() -> Optional[str]:
 
 
 class LoggedLLM:
-    """Wraps an OpenAI-compatible chat API (Groq by default) and logs every call."""
+    """Wraps an OpenAI-compatible chat API (provider from topic_c/providers.py) and logs every call."""
 
     def __init__(
         self,
         run_id: str,
         log_dir: str | os.PathLike = "logs",
-        base_url: str = "https://api.groq.com/openai/v1",
-        api_key_env: str = "GROQ_API_KEY",
-        min_seconds_between_calls: float = 0.0,
+        base_url: Optional[str] = None,
+        api_key_env: Optional[str] = None,
+        min_seconds_between_calls: Optional[float] = None,
         max_retries: int = 8,
         client: Any = None,
-        provider: str = "groq",
+        provider: Optional[str] = None,
     ) -> None:
+        from . import providers
+        prov = providers.get(provider)
+        provider = prov["name"]
+        base_url = base_url or prov["base_url"]
+        api_key_env = api_key_env or prov["key_env"]
+        if min_seconds_between_calls is None:
+            min_seconds_between_calls = prov["default_min_gap"]
         self.run_id = run_id
         self.log_dir = Path(log_dir)
         self.log_dir.mkdir(parents=True, exist_ok=True)
@@ -128,6 +143,8 @@ class LoggedLLM:
                     "The 'openai' package is not installed for this Python "
                     f"({os.sys.executable}). Run:  python -m pip install -r requirements.txt  "
                     "(see docs/STAGE0_HOWTO.md, step 0).") from None
+            if base_url == prov["base_url"]:
+                providers.check_base_url(prov)
             key = os.environ.get(api_key_env) or _read_env_file(api_key_env)
             if not key:
                 raise RuntimeError(
@@ -151,7 +168,7 @@ class LoggedLLM:
                     rec = json.loads(line)
                 except json.JSONDecodeError:
                     continue  # a half-written last line after a crash is skipped
-                if rec.get("error") is None and rec.get("request_key"):
+                if _cacheable(rec) and rec.get("request_key"):
                     self._cache[rec["request_key"]] = rec
 
     # ---------- main entry ----------
@@ -185,6 +202,8 @@ class LoggedLLM:
 
         request = {"model": model, "messages": messages, "settings": settings,
                    "sample_index": sample_index}
+        if self.provider != "groq":            # Groq keys stay as they were (pilot logs)
+            request["provider"] = self.provider
         request_key = _sha256(request)
         if use_cache and request_key in self._cache:
             cached = dict(self._cache[request_key])
@@ -215,6 +234,7 @@ class LoggedLLM:
             "response_text": None,
             "reasoning_text": None,
             "finish_reason": None,
+            "cut_off": False,
             "logprobs": None,
             "usage": None,
             "response_id": None,
@@ -240,7 +260,7 @@ class LoggedLLM:
             if not record["response_text"]:
                 record["error"] = "empty_response_text"
         self._append(record)
-        if record["error"] is None:
+        if _cacheable(record):
             self._cache[request_key] = record
         return record
 
@@ -284,6 +304,13 @@ class LoggedLLM:
                     if m and int(m.group(2)) > int(m.group(1)):
                         return None, attempts, last_err + " [single request exceeds the per-minute limit: lower max_tokens]", \
                             round(time.monotonic() - t0, 3), started
+                low = str(e).lower()
+                if status == 402 or any(w in low for w in ("insufficient balance", "insufficient funds",
+                                                           "payment required", "out of credit",
+                                                           "spending limit", "usage limit")):
+                    return None, attempts, "BILLING: " + last_err, round(time.monotonic() - t0, 3), started
+                if status in (401, 403):
+                    return None, attempts, "AUTH: " + last_err, round(time.monotonic() - t0, 3), started
                 retryable = status in (408, 409, 429, 500, 502, 503, 504) or status is None or tpm
                 if not retryable:
                     return None, attempts, last_err, round(time.monotonic() - t0, 3), started
@@ -318,6 +345,7 @@ class LoggedLLM:
         # Reasoning models on Groq may return their reasoning separately.
         record["reasoning_text"] = getattr(msg, "reasoning", None) or getattr(msg, "reasoning_content", None)
         record["finish_reason"] = getattr(choice, "finish_reason", None)
+        record["cut_off"] = record["finish_reason"] == "length"
         record["response_id"] = getattr(resp, "id", None)
         record["system_fingerprint"] = getattr(resp, "system_fingerprint", None)
         usage = getattr(resp, "usage", None)
@@ -338,6 +366,17 @@ class LoggedLLM:
                 f.write(line + "\n")
                 f.flush()
                 os.fsync(f.fileno())
+
+
+def _cacheable(rec: Dict[str, Any]) -> bool:
+    """A finished model reply (also an empty or cut-off one) is reused; API failures are not."""
+    return rec.get("error") is None or rec.get("error") == "empty_response_text"
+
+
+def is_api_failure(rec: Dict[str, Any]) -> bool:
+    """True when the call failed at the API (no model reply at all). An empty or cut-off
+    reply is the model's own output and is NOT an API failure."""
+    return not _cacheable(rec)
 
 
 def read_log(path: str | os.PathLike) -> List[Dict[str, Any]]:

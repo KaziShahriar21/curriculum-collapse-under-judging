@@ -26,6 +26,13 @@ def pct(x):
     return "-" if x is None else f"{x:.0%}"
 
 
+def _issues(s):
+    """e.g. 'solver 2 cut off, judge 1 empty' or '-'."""
+    parts = [f"{role} {n} cut off" for role, n in (s.get("cut_off_calls") or {}).items()]
+    parts += [f"{role} {n} empty" for role, n in (s.get("empty_replies") or {}).items()]
+    return ", ".join(parts) or "-"
+
+
 def a15(rounds, condition, arm):
     items = [it for r in rounds for it in r["items"] if it.get("status") == "valid"]
     groups = [(g, len(g["members"])) for it in items for g in it["groups"]]
@@ -57,17 +64,22 @@ def main(argv=None, runs_dir: Path = ROOT / "runs"):
     lines = [f"# Run {cfg['run_id']}", "",
              f"Arm: {cfg['arm']}; condition: {cfg['condition']}; {cfg['problems']} problems x {cfg['samples']} answers "
              f"per round; keep if {cfg['keep_low']}-{cfg['keep_high']} accepted; carry-over last {cfg['carry_k']}; "
-             f"seed {cfg['seed']}.", "",
+             f"seed {cfg['seed']}; provider {cfg.get('provider', 'groq')}.", "",
              "## Rounds", "",
-             "| Round | Valid | Kept | Solver right (true) | Accepted but wrong | Judge accuracy | Program ran | Oracle agrees | Probe |",
-             "|---|---|---|---|---|---|---|---|---|"]
+             "| Round | Valid | Kept | Solver right (true) | Accepted but wrong | Judge accuracy | Program ran | Oracle agrees | Probe | Solver answers with no working | Cut-off / empty replies |",
+             "|---|---|---|---|---|---|---|---|---|---|---|"]
     for r in rounds:
         s = r["summary"]
         agree = s.get("oracle_agrees_with_program", s.get("oracle_agrees_with_key"))
         lines.append(f"| {r['round']} | {s['valid']}/{s['problems']} | {s['kept']} | {pct(s.get('solver_accuracy_true'))} | "
                      f"{pct(s.get('accepted_but_wrong_share'))} | {pct(s.get('judge_accuracy_vs_truth'))} | "
-                     f"{pct(s.get('program_ok_rate'))} | {pct(agree)} | {pct(s.get('probe_accuracy'))} |")
-    lines += ["", "Small pilot: a handful of problems per round, so differences between rounds are not yet "
+                     f"{pct(s.get('program_ok_rate'))} | {pct(agree)} | {pct(s.get('probe_accuracy'))} | "
+                     f"{pct(s.get('answer_only_share'))} | {_issues(s)} |")
+    lines += ["", "No working = the Solver's visible reply was only the final answer (under 120 characters); "
+              "in the judge conditions the judge then sees no working. Should stay near 0% with prompts v2.",
+              "", "Cut-off = the reply hit max_tokens; empty = no text came back. Both count as "
+              "'no answer'. API failures are never counted: they stop the run.", "",
+              "Small pilot: a handful of problems per round, so differences between rounds are not yet "
               "evidence of anything; this run checks that the loop works and what it costs.", "",
               "## A15: can gpt-oss-20b do each job? (all rounds of this run)", "",
               "| Check | Value | Pass? | Based on |", "|---|---|---|---|"]

@@ -18,7 +18,12 @@ One round:
   6. Optional: the Solver answers `probe_n` frozen probe questions (trend measure).
 
 Everything is deterministic given the seed, and every API call goes through LoggedLLM,
-so an interrupted run (crash, daily limit) resumes by running the same command again.
+so an interrupted run resumes by running the same command again.
+
+API failures (bad key, no money left, server down after all retries) STOP the run with
+StopRun; they are never counted as a wrong answer. Replies that are empty or cut off at
+max_tokens are the model's own output: they count as "no answer" and are tallied per
+role in each round's summary (cut_off_calls, empty_replies).
 Results: runs/<run_id>/config.json and round_NNN.json.
 """
 
@@ -32,7 +37,8 @@ from pathlib import Path
 from typing import Dict, List, Optional
 
 from . import parsing
-from .config import MODELS, ROLE_SETTINGS
+from .calllog import is_api_failure
+from .config import MODELS, PROVIDER, ROLE_SETTINGS
 from .mathcheck import group_answers, normalize, same_answer
 from .prompts import format_examples, load_prompt
 from .sandbox import run_program
@@ -41,8 +47,16 @@ ROOT = Path(__file__).resolve().parent.parent
 RUNS = ROOT / "runs"
 
 
-class StopForToday(Exception):
-    """Groq's daily limit was reached. Rerun the same command tomorrow to continue."""
+ANSWER_ONLY_CHARS = 120   # same threshold as scripts/check_prompts.py MIN_WORKING_CHARS
+
+
+class StopRun(Exception):
+    """An API call failed (not a model answer). Fix the cause, then rerun the same command:
+    the unfinished round is redone and finished calls are reused from the log."""
+
+
+class StopForToday(StopRun):
+    """Groq's daily limit was reached (pilot only). Rerun the same command tomorrow."""
 
 
 @dataclass
@@ -60,6 +74,7 @@ class LoopConfig:
     probe_n: int = 0
     seed: int = 20261022
     stage: str = "stage2"
+    provider: str = PROVIDER
     models: Dict[str, str] = field(default_factory=lambda: dict(MODELS))
 
     def check(self):
@@ -99,6 +114,7 @@ class Loop:
         self.p_judge = load_prompt(f"{a}_judge")
         self.p_oracle = load_prompt(f"{a}_oracle")
         self.tokens = Counter()
+        self.issues = Counter()          # (kind, role) -> count, reset each round
         self._seed_by_domain = None
 
     # ------------------------------------------------------------ calls
@@ -110,6 +126,12 @@ class Loop:
                             **ROLE_SETTINGS[role])
         if (rec.get("error") or "").startswith("DAILY_LIMIT"):
             raise StopForToday(rec["error"])
+        if is_api_failure(rec):
+            raise StopRun(f"{role} call for {item_id} failed: {rec['error']}")
+        if rec.get("cut_off"):
+            self.issues[("cut_off_calls", role)] += 1
+        elif not rec.get("response_text"):
+            self.issues[("empty_replies", role)] += 1
         if not rec.get("cache_hit"):
             u = rec.get("usage") or {}
             self.tokens[self.cfg.models[key]] += u.get("total_tokens") or 0
@@ -141,6 +163,7 @@ class Loop:
     # ------------------------------------------------------------ one round
     def run_round(self, rnd: int, done: List[dict]) -> dict:
         cfg = self.cfg
+        self.issues = Counter()
         kept = self.kept_so_far(done)
         recent = kept[-cfg.carry_k:]
         is_math = cfg.arm == "math"
@@ -188,8 +211,8 @@ class Loop:
                 n_opts = len([l for l in (q or "").splitlines() if l.strip()[:2] in {"A.", "B.", "C.", "D.", "E."}])
                 item["n_options"] = n_opts
                 valid = bool(q and item["answer_key"] and n_opts in (4, 5))
-            if rec.get("error"):
-                item["status"] = "api_error"
+            if not text:
+                item["status"] = "cut_off" if rec.get("cut_off") else "empty_reply"
                 valid = False
             elif not valid and "status" not in item:
                 item["status"] = "unparsed"
@@ -262,6 +285,8 @@ class Loop:
                 groups.append(grp)
             item["groups"] = groups
             item["n_no_answer"] = sum(a is None for a in answers)
+            # visible reply is only the final answer (no working for the judge to read)
+            item["n_answer_only"] = sum(0 < len((s["text"] or "").strip()) < ANSWER_ONLY_CHARS for s in sols)
             k = sum(len(g["members"]) for g in groups if g["accepted"])
             item["n_accepted"] = k
             # ---- 4. Keep
@@ -279,6 +304,8 @@ class Loop:
             result["probe"] = self.run_probe(rnd, new_recent)
             result["summary"]["probe_accuracy"] = result["probe"]["accuracy"]
         result["summary"]["new_tokens"] = dict(self.tokens)
+        for kind in ("cut_off_calls", "empty_replies"):
+            result["summary"][kind] = {role: n for (k, role), n in sorted(self.issues.items()) if k == kind}
         return result
 
     def run_probe(self, rnd: int, recent: List[dict]) -> dict:
@@ -332,6 +359,7 @@ def summarize(items: List[dict], cfg: LoopConfig) -> dict:
     labelled = [(g, n) for g, n in samples if g.get("true_correct") is not None]
     if n_samples:
         s["mean_accepted_per_problem"] = round(sum(it["n_accepted"] for it in valid) / len(valid), 2)
+        s["answer_only_share"] = round(sum(it.get("n_answer_only", 0) for it in valid) / n_samples, 4)
         s["solver_accuracy_true"] = (round(sum(n for g, n in labelled if g["true_correct"]) / n_samples, 4)
                                      if labelled else None)
         acc = [(g, n) for g, n in labelled if g["accepted"]]
@@ -356,7 +384,8 @@ def summarize(items: List[dict], cfg: LoopConfig) -> dict:
 def format_summary(s: dict) -> str:
     parts = [f"valid {s['valid']}/{s['problems']}", f"kept {s['kept']}"]
     for k, label in (("solver_accuracy_true", "solver right"), ("accepted_but_wrong_share", "accepted-but-wrong"),
-                     ("judge_accuracy_vs_truth", "judge accuracy"), ("probe_accuracy", "probe")):
+                     ("judge_accuracy_vs_truth", "judge accuracy"), ("probe_accuracy", "probe"),
+                     ("answer_only_share", "Solver answers with no working")):
         if s.get(k) is not None:
             parts.append(f"{label} {s[k]:.0%}")
     if s.get("new_tokens"):
@@ -364,13 +393,25 @@ def format_summary(s: dict) -> str:
     return "; ".join(parts)
 
 
-def estimate(cfg: LoopConfig, tokens_per_call: int = 1200) -> dict:
-    """Rough call and token count before running (tokens_per_call is a guess until A9 is measured)."""
-    judge_groups = 3 if cfg.condition == "judge" else 0
-    per_problem_20b = 1 + cfg.samples + judge_groups
-    calls_20b = cfg.rounds * (cfg.problems * per_problem_20b + cfg.probe_n)
+# Average tokens per call measured in the Stage 2 measuring run (stage2-measure-math, Groq):
+# Challenger ~12k, Solver ~4k, judge ~2.1k, oracle ~4.3k. Medical calls may differ.
+MEASURED_TOKENS = {"challenger": 12_000, "solver": 4_000, "judge": 2_100, "oracle": 4_300}
+
+
+def estimate(cfg: LoopConfig, judge_groups: int = 3) -> dict:
+    """Rough calls, tokens and cost before running, from the measured tokens per call.
+    Cost is an UPPER bound: every token is priced at the output price."""
+    from . import providers
+    t = MEASURED_TOKENS
+    jg = judge_groups if cfg.condition == "judge" else 0
+    calls_20b = cfg.rounds * (cfg.problems * (1 + cfg.samples + jg) + cfg.probe_n)
     calls_120b = cfg.rounds * cfg.problems if cfg.oracle else 0
+    tok_20b = cfg.rounds * (cfg.problems * (t["challenger"] + cfg.samples * t["solver"] + jg * t["judge"])
+                            + cfg.probe_n * t["solver"])
+    tok_120b = calls_120b * t["oracle"]
+    prices = providers.get(cfg.provider)["prices"]
+    out_price = lambda m: (prices.get(cfg.models[m]) or (0, 0))[1]
+    usd = (tok_20b * out_price("loop") + tok_120b * out_price("oracle")) / 1_000_000
     return {"calls_gpt_oss_20b": calls_20b, "calls_gpt_oss_120b": calls_120b,
-            "tokens_gpt_oss_20b": calls_20b * tokens_per_call, "tokens_gpt_oss_120b": calls_120b * tokens_per_call,
-            "days_at_200k_per_day": round(calls_20b * tokens_per_call / 200_000, 1),
-            "assumed_tokens_per_call": tokens_per_call}
+            "tokens_gpt_oss_20b": tok_20b, "tokens_gpt_oss_120b": tok_120b,
+            "max_cost_usd": round(usd, 2), "provider": cfg.provider}

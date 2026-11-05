@@ -26,17 +26,18 @@ Nothing is ever edited or deleted in a log file.
 | `settings` | Generation settings as sent: temperature, top_p, max_tokens, seed, reasoning_effort, … |
 | `messages` | The full prompt (system + user messages) exactly as sent |
 | `messages_sha256` | Fingerprint of `messages` |
-| `request_key` | Fingerprint of model + messages + settings + sample_index (used for the cache) |
+| `request_key` | Fingerprint of model + messages + settings + sample_index, plus the provider for any provider other than Groq (used for the cache; a DeepInfra run never reuses a Groq reply) |
 | `response_text` | The model's answer |
 | `reasoning_text` | The model's separate reasoning, if the API returns it |
 | `finish_reason` | `stop`, `length` (cut off by max_tokens — count these!), … |
+| `cut_off` | `true` when `finish_reason` is `length`. Counted per role in each round's summary and in the token report |
 | `logprobs` | Token log-probabilities, if requested |
 | `usage` | prompt / completion / total tokens |
 | `response_id`, `system_fingerprint` | Provider identifiers, for audit |
-| `rate_limits` | Groq's rate-limit counters returned with the reply (`x-ratelimit-*`: requests per day, tokens per minute, remaining, reset times); used for A9 |
+| `rate_limits` | The provider's rate-limit headers if it sends any (Groq's counters returned with the reply (`x-ratelimit-*`: requests per day, tokens per minute, remaining, reset times); used for A9 |
 | `latency_s` | Seconds the successful request took |
 | `attempts` | How many tries were needed (retries after rate limits) |
-| `error` | `null` if the call succeeded; otherwise the error text |
+| `error` | `null` if the call succeeded; `empty_response_text` if the model replied with no text (a model output, cached, counts as no answer); otherwise the API error text, starting with `BILLING:` (money or spending limit used up) or `AUTH:` (key refused) when it is one of those. An API error stops a loop run; it is never counted as a wrong answer |
 | `cache_hit` | Always `false` in the file (cached answers are returned, not re-logged) |
 | `code_version` | Git commit of the code; ends in `-dirty` if there were uncommitted changes |
 | `extra` | Anything else worth keeping (e.g. `{"block": 2, "carryover": "last_k"}`) |

@@ -12,7 +12,7 @@ Two modes (run from the repository root):
      receive, filled with a small invented example, for the group to read;
    - prints each prompt's fingerprint (SHA-256) for the sign-off sheet.
 
-2. Live (needs GROQ_API_KEY; about 20 calls, logged in logs/stage0-prompt-check.jsonl):
+2. Live (needs the API key in .env; about 20 calls, logged in logs/stage0-prompt-check-deepinfra.jsonl):
        python scripts/check_prompts.py --live
    Sends each filled prompt once to the model that will use it (judge prompts
    also to the second judge) and checks that the reply can be read by our parser:
@@ -139,6 +139,21 @@ def v_boxed(t):
     return _ok(b is not None, f"boxed={b!r}")
 
 
+# A Solver reply shorter than this is only the final answer, with no visible working
+# (the judges read only the visible reply). See prompts v2 and scripts/visible_answer_check.py.
+MIN_WORKING_CHARS = 120
+
+
+def with_working(validator):
+    def f(t):
+        ok, detail = validator(t)
+        n = len((t or "").strip())
+        if n < MIN_WORKING_CHARS:
+            return False, detail + f"; only the final answer ({n} characters, no working shown)"
+        return ok, detail + f"; working shown ({n} characters)"
+    return f
+
+
 def v_verdict(t):
     v = parsing.extract_verdict(t)
     return _ok(v is not None, f"verdict={v}")
@@ -191,11 +206,11 @@ def v_steps(t):
 # prompt -> (role used for settings, model key, arm, validator, also_second_judge)
 PLAN = {
     "math_challenger": ("challenger", "loop", "math", v_challenger_math, False),
-    "math_solver": ("solver", "loop", "math", v_boxed, False),
+    "math_solver": ("solver", "loop", "math", with_working(v_boxed), False),
     "math_judge": ("judge", "loop", "math", v_verdict, True),
     "math_oracle": ("oracle", "oracle", "math", v_boxed, False),
     "medical_challenger": ("challenger", "loop", "medical", v_challenger_med, False),
-    "medical_solver": ("solver", "loop", "medical", v_letter, False),
+    "medical_solver": ("solver", "loop", "medical", with_working(v_letter), False),
     "medical_judge": ("judge", "loop", "medical", v_json_keys(
         "number_of_recalled_steps", "total_number_of_required_steps", bool_key="final_answer_correct"), True),
     "medical_judge_anchored": ("judge", "oracle", "medical", v_json_keys(
@@ -287,8 +302,9 @@ def write_review(built):
 
 def live(built, client=None, log_dir=ROOT / "logs"):
     from topic_c.calllog import LoggedLLM
-    llm = LoggedLLM(run_id="stage0-prompt-check", log_dir=log_dir, client=client,
-                    min_seconds_between_calls=2.0)
+    from topic_c import providers
+    run_id = providers.run_name("stage0-prompt-check")
+    llm = LoggedLLM(run_id=run_id, log_dir=log_dir, client=client)
     rows, n_fail = [], 0
     total = sum(1 + bool(PLAN[n][4]) for n in built)
     print(f"\nLive check: {total} calls, one at a time. Reasoning models can take 10-60 s per call,"
@@ -320,7 +336,7 @@ def live(built, client=None, log_dir=ROOT / "logs"):
     print(f"\n{'prompt':40} {'model asked':22} {'model returned':22} result  detail")
     for r in rows:
         print(f"{r[0]:40} {r[1]:22} {str(r[2]):22} {r[3]:6}  {r[4]}")
-    print(f"\n{len(rows) - n_fail} passed, {n_fail} failed. Replies are in logs/stage0-prompt-check.jsonl")
+    print(f"\n{len(rows) - n_fail} passed, {n_fail} failed. Replies are in logs/{run_id}.jsonl")
     return rows
 
 

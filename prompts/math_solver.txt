@@ -1,12 +1,15 @@
 # prompt_id: math_solver
-# version: v1
+# version: v2
 # role: solver
 # arm: math
-# source: R-Zero Solver prompt (p. 14): system message verbatim
-# changes: adds past kept problems with their accepted answers ({{examples}}, decision 4 Option B)
+# source: R-Zero Solver prompt (p. 14): first sentence of the system message verbatim
+# changes: adds past kept problems with their accepted answers ({{examples}}, decision 4 Option B).
+#   v2 (Nov 2026, decision record: visible working): adds the second sentence of the system message,
+#   because on DeepInfra gpt-oss-20b often put all its working in the hidden reasoning and replied
+#   with only \boxed{...}; the judge reads only the visible reply.
 # ---
 === system ===
-Please reason step by step, and put your final answer within \boxed{}.
+Please reason step by step, and put your final answer within \boxed{}. Write out your full step-by-step working in your reply itself, not only the final answer.
 === user ===
 Solved problems from earlier rounds, for reference:
 {{examples}}

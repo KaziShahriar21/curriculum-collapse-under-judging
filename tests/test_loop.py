@@ -41,9 +41,11 @@ def test_sandbox():
 # ---------------------------------------------------------------- fake Groq
 class LoopFake:
     """Plausible replies for each prompt. Challenger questions are numbered so none repeat."""
-    def __init__(self, daily_limit_after=None):
+    def __init__(self, daily_limit_after=None, fail_after=None, fail_status=402, cut_solver_every=None):
         self.calls, self.n_q, self.n_s = 0, 0, 0
         self.daily_limit_after = daily_limit_after
+        self.fail_after, self.fail_status = fail_after, fail_status
+        self.cut_solver_every, self.n_solver_calls = cut_solver_every, 0
         self.chat = types.SimpleNamespace(completions=types.SimpleNamespace(create=self.create))
 
     def reply(self, msgs):
@@ -80,8 +82,18 @@ class LoopFake:
             e.status_code = 429
             e.response = types.SimpleNamespace(status_code=429, headers={})
             raise e
-        msg = types.SimpleNamespace(content=self.reply(messages), reasoning=None)
-        ch = types.SimpleNamespace(message=msg, finish_reason="stop", logprobs=None)
+        if self.fail_after and self.calls > self.fail_after:
+            e = Exception("Insufficient balance" if self.fail_status == 402 else "server error")
+            e.status_code = self.fail_status
+            e.response = types.SimpleNamespace(status_code=self.fail_status, headers={})
+            raise e
+        text, finish = self.reply(messages), "stop"
+        if self.cut_solver_every and "Solved problems from earlier rounds" in "\n".join(m["content"] for m in messages):
+            self.n_solver_calls += 1
+            if self.n_solver_calls % self.cut_solver_every == 0:
+                text, finish = "", "length"             # reasoning used up max_tokens
+        msg = types.SimpleNamespace(content=text, reasoning=None)
+        ch = types.SimpleNamespace(message=msg, finish_reason=finish, logprobs=None)
         return types.SimpleNamespace(choices=[ch], model=model, id="r", system_fingerprint=None,
                                      usage=types.SimpleNamespace(prompt_tokens=100, completion_tokens=50, total_tokens=150))
 
@@ -133,13 +145,14 @@ def test_math_checker_loop_and_report(frozen_root, tmp_path):
     assert it["n_accepted"] == 6 and it["kept"]                          # 6 of 10 answers were "4"
     assert it["oracle_matches_program"] is True
     assert "judge_verdict" not in it["groups"][0]                       # no judge in checker condition
+    assert done[0]["summary"]["answer_only_share"] == 1.0                # fake replies show no working
     assert done[0]["probe"]["n"] == 4
     # round 2's Solver prompt carries the kept problems from round 1
-    log = [json.loads(l) for l in open(tmp_path / "logs" / "stage2-math-checker.jsonl")]
+    log = [json.loads(l) for l in open(tmp_path / "logs" / "stage2-math-checker-deepinfra.jsonl")]
     r2_solver = [r for r in log if r["round"] == 2 and r["role"] == "solver" and not r["item_id"].startswith("probe")]
     assert "Problem 1: what is 2+2?" in r2_solver[0]["messages"][-1]["content"]
     import stage2_report
-    text = stage2_report.main(["stage2-math-checker"], runs_dir=tmp_path / "runs")
+    text = stage2_report.main(["stage2-math-checker-deepinfra"], runs_dir=tmp_path / "runs")
     assert "Solver right 20-80%" in text and "| 1 |" in text
 
 
@@ -159,7 +172,7 @@ def test_math_judge_distinct_answers_and_resume(frozen_root, tmp_path):
     assert item["n_accepted"] == 6 and item["kept"]
     assert done[0]["summary"]["judge_accuracy_vs_truth"] == 1.0
     # after the daily-limit stop, the rerun replayed finished calls from the log instead of paying again
-    log = [json.loads(l) for l in open(tmp_path / "logs" / "stage2-math-judge.jsonl")]
+    log = [json.loads(l) for l in open(tmp_path / "logs" / "stage2-math-judge-deepinfra.jsonl")]
     ok = [r for r in log if r["error"] is None]
     assert len(ok) == len({r["request_key"] for r in ok})                # no call made twice
     assert first_calls > 0
@@ -183,8 +196,73 @@ def test_medical_loop_uses_seed_examples_in_round_1(frozen_root, tmp_path):
 def test_token_report(tmp_path):
     import token_report
     (tmp_path / "logs").mkdir()
-    recs = [{"run_id": "x", "model_requested": "m", "role": "solver", "error": None, "timestamp_utc": "2026-11-03T01:00:00",
-             "usage": {"prompt_tokens": 100, "completion_tokens": 50, "total_tokens": 150}}] * 4
+    m = "openai/gpt-oss-20b"
+    rec = {"run_id": "x", "provider": "deepinfra", "model_requested": m, "role": "solver", "error": None,
+           "timestamp_utc": "2026-11-03T01:00:00",
+           "usage": {"prompt_tokens": 1_000_000, "completion_tokens": 1_000_000, "total_tokens": 2_000_000}}
+    recs = [rec] * 4 + [dict(rec, error="BILLING: no money", usage=None)] + \
+        [dict(rec, error="empty_response_text", cut_off=True)]
     (tmp_path / "logs" / "x.jsonl").write_text("".join(json.dumps(r) + "\n" for r in recs))
     rows, per_day = token_report.main([], log_dir=tmp_path / "logs", out=tmp_path / "t.md")
-    assert rows[("x", "m", "solver")]["calls"] == 4 and per_day[("2026-11-03", "m")] == 600
+    row = rows[("x", "deepinfra", m, "solver")]
+    assert row["calls"] == 5 and row["errors"] == 1 and row["cut_off"] == 1
+    assert abs(row["usd"] - 5 * (0.03 + 0.14)) < 1e-9                  # DeepInfra prices
+    assert per_day[("2026-11-03", "deepinfra", m)] == 10_000_000
+
+
+def test_api_failure_stops_run_and_is_not_counted(frozen_root, tmp_path):
+    fake = LoopFake(fail_after=20, fail_status=402)
+    assert _run(frozen_root, tmp_path, ["--arm", "math", "--condition", "judge", "--rounds", "1",
+                                        "--problems", "2"], fake) == "stopped"
+    assert not list((tmp_path / "runs").glob("*/round_*.json"))           # unfinished round not saved
+    log = [json.loads(l) for l in open(tmp_path / "logs" / "stage2-math-judge-deepinfra.jsonl")]
+    assert log[-1]["error"].startswith("BILLING:") and log[-1]["attempts"] == 1   # not retried
+    # after topping up, the same command finishes and reuses the 20 paid calls
+    fake2 = LoopFake()
+    done = _run(frozen_root, tmp_path, ["--arm", "math", "--condition", "judge", "--rounds", "1",
+                                        "--problems", "2"], fake2)
+    assert len(done) == 1 and fake2.calls < fake.calls + 30
+
+
+def test_server_error_after_retries_stops_run(frozen_root, tmp_path, monkeypatch):
+    import topic_c.calllog as cl
+    monkeypatch.setattr(cl.time, "sleep", lambda s: None)
+    fake = LoopFake(fail_after=5, fail_status=503)
+    assert _run(frozen_root, tmp_path, ["--arm", "math", "--condition", "checker", "--rounds", "1",
+                                        "--problems", "1"], fake) == "stopped"
+
+
+def test_cut_off_replies_are_counted_not_fatal(frozen_root, tmp_path):
+    fake = LoopFake(cut_solver_every=5)
+    done = _run(frozen_root, tmp_path, ["--arm", "math", "--condition", "checker", "--rounds", "1",
+                                        "--problems", "2"], fake)
+    s = done[0]["summary"]
+    assert s["cut_off_calls"] == {"solver": 4}                           # 20 Solver calls, every 5th cut
+    assert sum(it["n_no_answer"] for it in done[0]["items"]) == 4
+    log = [json.loads(l) for l in open(tmp_path / "logs" / "stage2-math-checker-deepinfra.jsonl")]
+    assert sum(r["cut_off"] for r in log) == 4
+    # rerunning replays the cut-off replies from the log instead of paying for them again
+    from topic_c.calllog import LoggedLLM
+    llm = LoggedLLM("stage2-math-checker-deepinfra", log_dir=tmp_path / "logs", client=LoopFake())
+    cut = [r for r in log if r["cut_off"]][0]
+    assert cut["request_key"] in llm._cache
+
+
+def test_provider_tables_and_cache_key(tmp_path, monkeypatch):
+    from topic_c import providers
+    from topic_c.calllog import LoggedLLM
+    monkeypatch.delenv("LLM_PROVIDER", raising=False)
+    assert providers.get("deepinfra")["models"] == {"loop": "openai/gpt-oss-20b", "oracle": "openai/gpt-oss-120b",
+                                                    "second_judge": "Qwen/Qwen3.8-27B"}
+    assert providers.run_name("stage2-x", "deepinfra") == "stage2-x-deepinfra"
+    assert providers.run_name("stage2-x", "groq") == "stage2-x"
+    msgs = [{"role": "user", "content": "hi"}]
+    g = LoggedLLM("same", log_dir=tmp_path / "g", client=LoopFake(), provider="groq")
+    d = LoggedLLM("same", log_dir=tmp_path / "d", client=LoopFake(), provider="deepinfra")
+    kw = dict(arm="calibration", condition="none", round=0, role="other", temperature=0.0)
+    rg, rd = g.call(msgs, "openai/gpt-oss-20b", **kw), d.call(msgs, "openai/gpt-oss-20b", **kw)
+    assert rg["request_key"] != rd["request_key"]                        # never shares a cache
+    assert rd["provider"] == "deepinfra" and rd["base_url"].startswith("https://api.deepinfra.com")
+    monkeypatch.setenv("LLM_PROVIDER", "nope")
+    with pytest.raises(RuntimeError):
+        providers.active_name()

@@ -1,5 +1,9 @@
 # Stage 2, part 1: first runs of the loop (Member A)
 
+> **Nov 2026: we switched to DeepInfra.** Do `docs/DEEPINFRA_SWITCH.md` first. Run names now
+> end with `-deepinfra` (e.g. `stage2-math-judge-deepinfra`), there is no daily limit, and the
+> Groq notes below about the free plan no longer apply.
+
 Stage 2 asks: can the study work at all? Part 1 runs the self-teaching loop for real for the
 first time, on maths and medicine. (Part 2, the writing round and the Solver-examples test,
 comes next.)
@@ -59,7 +63,7 @@ its estimated cost without running it.)
 
 After each run:
 ```bash
-python scripts/stage2_report.py stage2-math-judge
+python scripts/stage2_report.py stage2-math-judge-deepinfra
 python scripts/token_report.py
 git add runs logs docs
 git commit -m "Stage 2: <which run>"

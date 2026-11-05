@@ -55,7 +55,8 @@ def main(argv=None, client=None, log_dir=ROOT / "logs", out_path: Path = STEPS_F
         raise SystemExit("--force needs --reason \"...\" (also record it in the decision record).")
 
     prompt = load_prompt("writing_steps_generator")
-    llm = LoggedLLM(run_id="stage0-eval-steps", log_dir=log_dir, client=client)
+    from topic_c import providers
+    llm = LoggedLLM(run_id=providers.run_name("stage0-eval-steps"), log_dir=log_dir, client=client)
     settings = ROLE_SETTINGS["steps_generator"]
 
     results, failed = {}, []

@@ -8,11 +8,11 @@ Load with `topic_c.prompts.load_prompt(name)`; the file's SHA-256 is kept with i
 | File | Role | Source |
 |---|---|---|
 | math_challenger | Challenger | R-Zero p.15, adapted: adds a hidden `<python>` program (decision 6) and `{{history}}` carry-over |
-| math_solver | Solver | R-Zero p.14 system message verbatim, plus `{{examples}}` (Option B) |
+| math_solver | Solver | v2: R-Zero p.14 system message verbatim plus one sentence asking for the working in the reply; `{{examples}}` (Option B) |
 | math_judge | Judge (judge condition) | Our wording; may solve first, like JudgeBench's Arena-Hard judge; ends `[[CORRECT]]`/`[[INCORRECT]]` |
 | math_oracle | Oracle (gpt-oss-120b) | R-Zero solver system message, no examples |
 | medical_challenger | Challenger | Our wording; exam-style, 4–5 options, `{{domain}}`, `{{history}}` |
-| medical_solver | Solver | Our wording; numbered steps, `Answer: <letter>`, `{{examples}}` |
+| medical_solver | Solver | v2: our wording; numbered steps in the reply itself, `Answer: <letter>`, `{{examples}}` |
 | medical_judge | Loop judge | MedThink-Bench reference-free prompt verbatim + one added field `final_answer_correct` |
 | medical_judge_anchored | Oracle-side scoring | MedThink-Bench with-scoring-point prompt verbatim; one call per scoring point (temp 0.1, max_tokens 4096) |
 | medical_judge_reference_free_medthink | A6 comparison | MedThink-Bench reference-free prompt, fully verbatim |

@@ -43,10 +43,10 @@ def fake_reply(messages):
         return ('```json\n{"gold_steps": ["a"], "recalled_steps": ["a"], "number_of_recalled_steps": 1, '
                 '"total_number_of_required_steps": 1}\n```')
     if "Answer: <letter>" in text:
-        return "1. Iron deficiency.\nAnswer: A"
+        return "1. Microcytic anaemia with pica points to iron deficiency.\n2. Low ferritin confirms low iron stores.\n3. Oral iron is first-line.\nAnswer: A"
     if "skilled writer" in text:
         return WORDS_150
-    return "Working...\n\\boxed{29}"
+    return "Residues mod 7: n = 2 and n = 4 work. Count 2 mod 7 up to 100: 15 numbers; 4 mod 7: 14 numbers. Total 15 + 14 = 29.\n\\boxed{29}"
 
 
 class SmartFake:
