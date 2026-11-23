@@ -5,11 +5,11 @@ What it does
   For each criterion in prompts/writing_criteria.md it asks the loop judge model
   (gpt-oss-20b) to write 3-4 numbered evaluation steps, using
   prompts/writing_steps_generator.txt. This is G-Eval's "auto chain-of-thought"
-  (Liu et al., 2023, pp. 2-3). Every call is logged in logs/stage0-eval-steps.jsonl.
+  (Liu et al., 2023, pp. 2-3). Every call is logged in logs/stage0-eval-steps-<provider>.jsonl.
   The steps are saved to prompts/writing_eval_steps.json, which is then made
   read-only. The writing judge reads its steps from that file for the whole study.
 
-Run (from the repository root, with GROQ_API_KEY set):
+Run (from the repository root, with the API key in .env):
     python scripts/generate_eval_steps.py
 
 If a reply is not 3-4 numbered steps, the script asks again (up to 3 tries per

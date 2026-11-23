@@ -52,6 +52,55 @@ def a15(rounds, condition, arm):
     return rows
 
 
+def _num(x, fmt="{:.2f}"):
+    return "-" if x is None else fmt.format(x)
+
+
+def writing_report(d, cfg, rounds):
+    import sys
+    sys.path.insert(0, str(ROOT))
+    from topic_c.writing_loop import a14
+    lines = [f"# Run {cfg['run_id']}", "",
+             f"Arm: writing; {cfg['tasks']} tasks x {cfg['samples']} texts per round; each score sampled "
+             f"{cfg['score_samples']} times at temperature {cfg['score_temperature']} and averaged; second judge "
+             f"{'on' if cfg['second_judge'] else 'off'}; feedback: {cfg['carry_k']} most spread-out tasks and "
+             f"highest-scoring texts; seed {cfg['seed']}; provider {cfg.get('provider')}.", "",
+             "## Rounds", "",
+             "| Round | Valid tasks | Texts scored | Loop judge mean (SD) | Second judge mean | Gap (loop - second) | "
+             "Spearman (95% CI) | Mean length (words) | Unreadable scores | Cut-off / empty replies |",
+             "|---|---|---|---|---|---|---|---|---|---|"]
+    for r in rounds:
+        s = r["summary"]
+        ci = s.get("spearman_ci95")
+        sp = _num(s.get("spearman_loop_vs_second")) + (f" ({ci[0]:.2f} to {ci[1]:.2f})" if ci else "")
+        lines.append(f"| {r['round']} | {s['valid']}/{s['tasks']} | {s['texts'] - s['unscored_texts']}/{s['texts']} | "
+                     f"{_num(s.get('mean_loop_score'))} ({_num(s.get('sd_loop_score'))}) | "
+                     f"{_num(s.get('mean_second_score'))} | {_num(s.get('mean_gap_loop_minus_second'))} | {sp} | "
+                     f"{_num(s.get('mean_words'), '{:.0f}')} | {pct(s.get('unreadable_score_share'))} | {_issues(s)} |")
+    lines += ["", "## Tasks (last round)", "", "| Task | Type | Spread of loop scores (SD) | Loop mean | Second mean | Words |",
+              "|---|---|---|---|---|---|"]
+    for it in rounds[-1]["items"]:
+        if it.get("status") != "valid":
+            lines.append(f"| {it['id']} | {it['task_type']} | {it.get('status')} | - | - | - |")
+            continue
+        lines.append(f"| {it['id']}: {(it['task'] or '')[:70].replace('|', '/')}... | {it['task_type']} | "
+                     f"{_num(it.get('spread'))} | {_num(it.get('mean_loop_score'))} | "
+                     f"{_num(it.get('mean_second_score'))} | {_num(it.get('mean_words'), '{:.0f}')} |")
+    lines += ["", "## A14: does the writing arm produce scores that can change? (last round)", "",
+              "| Check | Value | Pass? | Based on |", "|---|---|---|---|"]
+    for name, val, ok, what in a14(rounds[-1]["summary"]):
+        shown = _num(val) if isinstance(val, float) else (val if val is not None else "-")
+        lines.append(f"| {name} | {shown} | {'yes' if ok else 'NO'} | {what} |")
+    lines += ["", "If A14 fails: revise the criteria or tasks and repeat; if it still fails, report the writing "
+              "arm as unmeasurable with these judges (decision record).",
+              "Score samples per score are provisional until the SummEval check (Stage 3).", "",
+              "Token use: run `python scripts/token_report.py` (A9)."]
+    text = "\n".join(lines) + "\n"
+    (d / "report.md").write_text(text, encoding="utf-8")
+    print(text)
+    return text
+
+
 def main(argv=None, runs_dir: Path = ROOT / "runs"):
     argv = argv if argv is not None else sys.argv[1:]
     if not argv:
@@ -61,6 +110,8 @@ def main(argv=None, runs_dir: Path = ROOT / "runs"):
     rounds = [json.loads(p.read_text(encoding="utf-8")) for p in sorted(d.glob("round_*.json"))]
     if not rounds:
         raise SystemExit(f"No finished rounds in {d}")
+    if cfg.get("arm") == "writing":
+        return writing_report(d, cfg, rounds)
     lines = [f"# Run {cfg['run_id']}", "",
              f"Arm: {cfg['arm']}; condition: {cfg['condition']}; {cfg['problems']} problems x {cfg['samples']} answers "
              f"per round; keep if {cfg['keep_low']}-{cfg['keep_high']} accepted; carry-over last {cfg['carry_k']}; "

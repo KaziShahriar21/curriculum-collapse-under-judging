@@ -356,6 +356,14 @@ def main(argv=None, client=None, log_dir=ROOT / "logs"):
         print("Static checks: OK (placeholders as expected; no judge sees an answer key or program)")
     if not STEPS_FILE.exists():
         print("Note: evaluation steps for the writing judge are not generated yet.")
+    else:
+        from topic_c.writing import check_steps_match_criteria
+        stale = check_steps_match_criteria(json.loads(STEPS_FILE.read_text(encoding="utf-8"))["criteria"])
+        if stale:
+            print(f"\nThe frozen evaluation steps were made from an older version of the criteria for {stale}.\n"
+                  "Regenerate them first:  python scripts/generate_eval_steps.py --force --reason \"criteria v2\"")
+            if args.live:
+                raise SystemExit("Live check not run: the writing judge would use out-of-date steps.")
     rows = live(built, client=client, log_dir=log_dir) if args.live else None
     if problems or (rows and any(r[3] == "FAIL" for r in rows)):
         raise SystemExit(1)

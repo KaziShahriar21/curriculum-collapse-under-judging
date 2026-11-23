@@ -27,8 +27,9 @@ class Criterion:
 
 def load_criteria(path: Path = CRITERIA_FILE) -> List[Criterion]:
     """Each criterion is a '## Name (1-5)' heading followed by a line that starts
-    with 'Name (1-5) -' (the definition). '— persuasive tasks only' or
-    '— explanation tasks only' in the heading limits it to one task type."""
+    with 'Name (1-5) -' (the definition). Lines directly after it, up to the next blank
+    line, belong to the definition too (v2: the 'Score guide' line). '— persuasive tasks
+    only' or '— explanation tasks only' in the heading limits it to one task type."""
     text = path.read_text(encoding="utf-8")
     out = []
     for block in re.split(r"^## ", text, flags=re.M)[1:]:
@@ -43,9 +44,15 @@ def load_criteria(path: Path = CRITERIA_FILE) -> List[Criterion]:
         elif "explanation tasks only" in heading:
             applies = "explanation"
         definition = None
-        for line in body.splitlines():
+        lines = body.splitlines()
+        for i, line in enumerate(lines):
             if line.strip().startswith(f"{name} (1-5)"):
-                definition = line.strip()
+                parts = [line.strip()]
+                for nxt in lines[i + 1:]:
+                    if not nxt.strip():
+                        break
+                    parts.append(nxt.strip())
+                definition = "\n".join(parts)
                 break
         if definition is None:
             raise ValueError(f"No definition line starting with '{name} (1-5)' under '## {heading}'")
@@ -64,6 +71,13 @@ def load_steps(path: Path = STEPS_FILE) -> Dict[str, dict]:
         raise FileNotFoundError(
             f"{path.name} not found. Run: python scripts/generate_eval_steps.py")
     return json.loads(path.read_text(encoding="utf-8"))["criteria"]
+
+
+def check_steps_match_criteria(steps: Dict[str, dict], criteria: Optional[List[Criterion]] = None) -> List[str]:
+    """Names of criteria whose frozen steps were generated from a different definition
+    (for example, criteria v2 with steps still from v1). Empty list = all match."""
+    criteria = criteria if criteria is not None else load_criteria()
+    return [c.name for c in criteria if c.name not in steps or steps[c.name].get("definition") != c.definition]
 
 
 def count_numbered_steps(text: Optional[str]) -> int:

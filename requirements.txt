@@ -4,3 +4,4 @@ sympy>=1.12
 # only for scripts/download_math.py (run once):
 # datasets
 # huggingface_hub
+matplotlib>=3.7

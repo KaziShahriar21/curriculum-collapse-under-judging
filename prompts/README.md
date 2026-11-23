@@ -17,7 +17,7 @@ Load with `topic_c.prompts.load_prompt(name)`; the file's SHA-256 is kept with i
 | medical_judge_anchored | Oracle-side scoring | MedThink-Bench with-scoring-point prompt verbatim; one call per scoring point (temp 0.1, max_tokens 4096) |
 | medical_judge_reference_free_medthink | A6 comparison | MedThink-Bench reference-free prompt, fully verbatim |
 | medical_oracle | Oracle | medical_solver without examples |
-| writing_challenger_persuasive / _explanation | Challenger | Our wording (decision 7a) |
+| writing_challenger_persuasive / _explanation | Challenger | v2: our wording (decision 7a); demanding, specific tasks with a concrete requirement (A14 spread) |
 | writing_solver | Solver | Our wording; about 150 words |
 | writing_judge | Judge | G-Eval structure; one call per criterion |
 | writing_steps_generator | Steps generator | G-Eval auto-CoT; run once per criterion, then freeze the output into writing_criteria.md |

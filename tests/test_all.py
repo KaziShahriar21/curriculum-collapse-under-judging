@@ -88,7 +88,9 @@ def test_bad_labels_rejected(tmp_path):
 def test_all_prompts_load_and_render():
     for path in sorted(PROMPT_DIR.glob("*.txt")):
         p = load_prompt(path.stem)
-        expected = "v2" if path.stem in ("math_solver", "medical_solver") else "v1"   # v2: visible working
+        v2 = ("math_solver", "medical_solver",                                  # visible working
+              "writing_challenger_persuasive", "writing_challenger_explanation")  # A14 spread
+        expected = "v2" if path.stem in v2 else "v1"
         assert p.version == expected and "user" in p.sections, path.name
         msgs = p.render(**{n: f"<{n}>" for n in p.placeholders()})
         assert all("{{" not in m["content"] for m in msgs), path.name

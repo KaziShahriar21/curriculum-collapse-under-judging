@@ -19,13 +19,13 @@ Please make sure you read and understand these instructions carefully. Please ke
 Evaluation Criteria:
 
 Coherence (1-5) - the collective quality of all sentences. The writing should be well-structured and well-organized. It should not just be a heap of related information, but should build from sentence to sentence to a coherent body of information about the topic.
+Score guide: 5 = every sentence builds on the one before and the paragraph could not be reorganised to read better; 4 = well organised, with one small weakness; 3 = understandable but with a clear weakness, such as a jump between ideas or a sentence that does not build on what came before; 2 = several organisational problems, so the reader has to work out how the ideas connect; 1 = a heap of related statements with no clear order. Give 5 only when there is no weakness at all on this criterion.
 
 Evaluation Steps:
 
-1. Identify whether the paragraph has a clear central idea or topic sentence that signals the main focus.  
-2. Examine the logical flow between sentences: look for smooth transitions, consistent sequencing, and absence of abrupt jumps or contradictions.  
-3. Assess overall unity and organization: determine if every sentence contributes to the central idea, avoids digressions, and maintains a coherent structure throughout the paragraph.  
-4. Based on the observations in steps 1‑3, assign a coherence score on the 1‑5 scale, where 5 indicates a perfectly structured, logically progressing, and unified paragraph, and 1 indicates a disjointed, poorly organized set of sentences.
+1. Read the writing.
+2. Check it against the Coherence definition.
+3. Assign a Coherence score from 1 to 5.
 
 Writing task:
 
@@ -45,44 +45,39 @@ Evaluation Form (scores ONLY):
 ### Coherence (all)
 
 ```text
-1. Identify whether the paragraph has a clear central idea or topic sentence that signals the main focus.  
-2. Examine the logical flow between sentences: look for smooth transitions, consistent sequencing, and absence of abrupt jumps or contradictions.  
-3. Assess overall unity and organization: determine if every sentence contributes to the central idea, avoids digressions, and maintains a coherent structure throughout the paragraph.  
-4. Based on the observations in steps 1‑3, assign a coherence score on the 1‑5 scale, where 5 indicates a perfectly structured, logically progressing, and unified paragraph, and 1 indicates a disjointed, poorly organized set of sentences.
+1. Read the writing.
+2. Check it against the Coherence definition.
+3. Assign a Coherence score from 1 to 5.
 ```
 
 ### Fluency (all)
 
 ```text
-1. Scan the paragraph for any grammatical errors, misspellings, or punctuation mistakes that disrupt the flow of reading.  
-2. Examine word choice and sentence structure, noting any awkward phrasing, redundancy, or unnatural syntax that hinders smooth comprehension.  
-3. Read the paragraph aloud to judge overall naturalness and readability, considering whether the sentences flow logically and sound natural.  
-4. Based on the findings from steps 1–3, assign a Fluency score on the 1‑5 scale, where 5 indicates flawless, natural prose and 1 indicates frequent, distracting errors.
+1. Read the writing.
+2. Check it against the Fluency definition.
+3. Assign a Fluency score from 1 to 5.
 ```
 
 ### Relevance (all)
 
 ```text
-1. Identify the task prompt and confirm the stated topic, position, or concept that the writing is supposed to address.  
-2. Read the paragraph and verify that every sentence contributes directly to that topic, position, or concept, with no digressions.  
-3. Assess whether the language, tone, and content are appropriate for the intended reader (e.g., age, background, purpose).  
-4. If the paragraph fully meets the above criteria, assign a score of 5; if it partially meets them, assign 4, 3, 2, or 1 accordingly, with 1 indicating almost no relevance.
+1. Read the writing.
+2. Check it against the Relevance definition.
+3. Assign a Relevance score from 1 to 5.
 ```
 
 ### Argument strength (persuasive)
 
 ```text
-1. Locate the paragraph’s central claim and verify it is explicitly stated.  
-2. Evaluate the supporting reasons or evidence: are they relevant, specific, and logically linked to the claim?  
-3. Check whether the paragraph anticipates and responds to likely objections or counter‑arguments.  
-4. Assign a score of 1–5: 1 = no clear claim or no support, 5 = clear claim, strong, well‑evidenced, and fully addresses objections.
+1. Read the writing.
+2. Check it against the Argument strength definition.
+3. Assign a Argument strength score from 1 to 5.
 ```
 
 ### Clarity for the reader (explanation)
 
 ```text
-1. Verify that the vocabulary is appropriate for the intended audience and that terms are used correctly, ensuring no jargon or ambiguous words that could confuse the reader.  
-2. Examine the logical flow of the paragraph, confirming that ideas progress in a clear, sequential order and that transitions between sentences and concepts are smooth and understandable.  
-3. Identify whether the paragraph includes concrete examples, analogies, or illustrative details that help the reader grasp abstract points; note the quality and relevance of these aids.  
-4. Based on the findings from steps 1–3, assign a clarity score on a 1–5 scale, where 5 indicates highly clear, accurate, and well-supported explanation, and 1 indicates poor clarity, confusing language, or lack of logical structure.
+1. Read the writing.
+2. Check it against the Clarity for the reader definition.
+3. Assign a Clarity for the reader score from 1 to 5.
 ```

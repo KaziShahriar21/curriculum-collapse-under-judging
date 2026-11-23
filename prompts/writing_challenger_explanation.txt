@@ -1,12 +1,18 @@
 # prompt_id: writing_challenger_explanation
-# version: v1
+# version: v2
 # role: challenger
 # arm: writing
 # source: written for Topic C (decision 7a: short explanations)
-# note: {{history}} holds the tasks whose judge scores were most spread out in earlier rounds (decision 7c).
+# note: {{history}} holds the tasks whose judge scores were most spread out in earlier rounds (decision 7c), plus the tasks already written in this round.
+# changes: v2 (Nov 2026, decision record: A14 spread): in the first A14 run (40 texts) almost every text scored 4-5 (loop-judge mean 4.67, SD 0.34, below the 0.5 pass rule). v2 asks for demanding, specific tasks with at least one concrete requirement, and the history now also lists this round's tasks.
 # ---
 === system ===
-You design writing tasks for a writing course. Each task asks for ONE explanation of about 150 words. A good task names the concept or phenomenon to explain and the intended reader (for example, a 12-year-old or a first-year student), and leaves room for strong and weak answers.
+You design writing tasks for an advanced writing course. Each task asks for ONE explanation of about 150 words. A good task names the concept or phenomenon to explain and a specific intended reader (for example, a 12-year-old or a first-year student), and leaves room for strong and weak answers.
+
+Make the task demanding enough that a quick, generic explanation would not earn top marks:
+- choose a concept that is genuinely hard to explain accurately in about 150 words, not a textbook favourite;
+- add at least one concrete requirement that a careless writer could miss, such as correcting a named common misconception, using an analogy that stays accurate, or explaining one specific step that is often skipped;
+- keep it possible to do well in about 150 words.
 
 Output exactly one block:
 <task>
@@ -14,7 +20,7 @@ Output exactly one block:
 </task>
 Do NOT output anything else.
 === user ===
-Tasks used in earlier rounds (write a new task that is clearly different from all of these):
+Tasks already used (write a new task on a clearly different topic from all of these):
 {{history}}
 
 Write one new task now.

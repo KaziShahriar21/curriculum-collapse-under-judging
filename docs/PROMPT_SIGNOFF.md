@@ -68,6 +68,7 @@ and the git commit that contains both files.
 Any change to a signed prompt: set `# version: v2` in the file, rerun both checks, add a
 new row here, and record the reason in the decision record. Every log line records the prompt
 name, its version and the exact messages sent, so mixed versions can always be found.
+
 ## Version 2 of the two Solver prompts (Nov 2026)
 
 **Why:** on DeepInfra, gpt-oss-20b often answered with only the final answer
@@ -83,7 +84,57 @@ first sentence is still R-Zero's verbatim, the second sentence is ours.
 
 | Prompt | Version | SHA-256 (first 12) | Reviewer 1 (name, date) | Reviewer 2 (name, date) | Notes |
 |---|---|---|---|---|---|
-| math_solver | v2 | f9d390a29c64 | | | |
-| medical_solver | v2 | 2498e3b3b156 | | | |
+| math_solver | v2 | f9d390a29c64 | Shahriar Hussain, 24/11/2026 | Kazi Shahriar Sharif, 24/11/2026 | OK |
+| medical_solver | v2 | 2498e3b3b156 | Shahriar Hussain, 24/11/2026 | Kazi Shahriar Sharif, 24/11/2026 | OK |
 
-Group approval of v2 (names, date):
+**Group approval:** Shahriar Hussain, Shreysee Moni Shashy and Kazi Shahriar Sharif, 24/11/2026.
+
+## Version 2 of the two writing Challenger prompts (Nov 2026)
+
+**Why:** in the first A14 run (`stage2-writing-deepinfra`, 40 texts) the loop judge gave
+almost every text 4-5 (mean 4.67, standard deviation 0.34, below the 0.5 pass rule), and
+two of the four tasks were about the same topic. With round-1 scores that high, the loop
+judge's score has no room to rise, so H3 could not be tested. The decision record's
+fallback for A14 is to revise the criteria or tasks and repeat; v2 revises the tasks.
+The criteria, evaluation steps, judge prompt and pass rule are NOT changed.
+
+**What changes:** both prompts ask for demanding, specific tasks with at least one
+concrete requirement a careless writer could miss, while staying doable in about 150
+words. The Challenger now also sees the tasks of the same type already written in the
+same round (code change in topic_c/writing_loop.py), so it does not repeat a topic.
+
+**Before signing:** `python scripts/check_prompts.py --live` passes, and the A14 rerun
+(`stage2-writing-v2-deepinfra`) has been run. Sign whatever the rerun shows: if it still
+fails, the next step is the criteria (score anchors), then the record's final fallback.
+
+| Prompt | Version | SHA-256 (first 12) | Reviewer 1 (name, date) | Reviewer 2 (name, date) | Notes |
+|---|---|---|---|---|---|
+| writing_challenger_persuasive | v2 | 859c7b37861a | Shahriar Hussain, 24/11/2026 | Kazi Shahriar Sharif, 24/11/2026 | OK |
+| writing_challenger_explanation | v2 | 96c35af646c5 | Shahriar Hussain, 24/11/2026 | Kazi Shahriar Sharif, 24/11/2026 | OK |
+
+**Group approval:** Shahriar Hussain, Shreysee Moni Shashy and Kazi Shahriar Sharif, 24/11/2026.
+
+## Writing criteria v2 and regenerated evaluation steps (Nov 2026)
+
+**Why:** A14 failed the spread check twice (SD 0.34 with tasks v1, 0.21 with the harder
+tasks v2; loop-judge mean 4.67 both times), while the judges agreed (Spearman 0.57 and 0.55).
+The loop judge gives almost every text 4-5 however hard the task, so the fix is in how the
+scale is described. Each criterion now has a "Score guide" line (what 5, 4, 3, 2 and 1 mean,
+and "Give 5 only when there is no weakness at all on this criterion"). The definitions are
+unchanged (Coherence is still G-Eval's wording). Because the steps are generated from the
+definitions, they were regenerated once and frozen again; this is a criteria change, not a
+"small flaw", so the earlier stopping rule for regenerations does not apply. The 0.5 pass
+rule is NOT changed. If A14 still fails, the decision record's final fallback applies:
+report the writing arm as unmeasurable with these judges.
+
+**Before signing:** read the new score guides (prompts/writing_criteria.md) and the
+regenerated steps (prompts/writing_eval_steps.json, or the writing_judge review file).
+Check that each step concerns one criterion only and that the score guide is used, not
+contradicted. Do NOT hand-edit the steps.
+
+| Item | Version | SHA-256 (first 12) | Reviewer 1 (name, date) | Reviewer 2 (name, date) | Notes |
+|---|---|---|---|---|---|
+| writing_criteria.md | v2 | 036ccafd176d | Shahriar Hussain, 24/11/2026 | Kazi Shahriar Sharif, 24/11/2026 | OK |
+| writing_eval_steps.json | regenerated from criteria v2 (generated 2026-11-18T19:23:36Z) | c82a4789c73a | Shahriar Hussain, 24/11/2026 | Kazi Shahriar Sharif, 24/11/2026 | OK. Small flaws recorded, not regenerated: Clarity's scoring step omits "an analogy misleads" as a reason for 3; Clarity step 2 overlaps slightly with Coherence. The judge always sees the full definition and score guide. |
+
+**Group approval:** Shahriar Hussain, Shreysee Moni Shashy and Kazi Shahriar Sharif, 24/11/2026.

@@ -133,6 +133,7 @@ class LoggedLLM:
         self.min_gap = float(min_seconds_between_calls)
         self.max_retries = int(max_retries)
         self._lock = threading.Lock()
+        self._tl = threading.local()      # per-thread rate-limit headers (calls may run in parallel)
         self._last_call = 0.0
         self.code_version = _git_commit()
         if client is None:
@@ -247,9 +248,9 @@ class LoggedLLM:
             "extra": extra or {},
         }
 
-        self._last_headers = {}
+        self._tl.headers = {}
         resp, attempts, err, latency, started = self._send(model, messages, settings)
-        record["rate_limits"] = self._last_headers or None
+        record["rate_limits"] = self._tl.headers or None
         record["timestamp_utc"] = started
         record["attempts"] = attempts
         record["latency_s"] = latency
@@ -281,11 +282,11 @@ class LoggedLLM:
                     # rate-limit counters (x-ratelimit-*), needed for A9.
                     raw = raw_api.create(model=model, messages=messages, **kwargs)
                     resp = raw.parse()
-                    self._last_headers = {k.lower(): v for k, v in raw.headers.items()
+                    self._tl.headers = {k.lower(): v for k, v in raw.headers.items()
                                           if k.lower().startswith("x-ratelimit")}
                 else:
                     resp = completions.create(model=model, messages=messages, **kwargs)
-                    self._last_headers = {}
+                    self._tl.headers = {}
                 return resp, attempts, None, round(time.monotonic() - t0, 3), started
             except Exception as e:  # noqa: BLE001
                 last_err = f"{type(e).__name__}: {e}"

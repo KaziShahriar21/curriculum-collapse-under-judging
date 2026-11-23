@@ -7,6 +7,9 @@ Run the self-teaching loop for the math or medical arm.
     # run it (resumable: run the same command again to continue)
     python scripts/run_loop.py --arm math --condition judge --rounds 5
 
+    # writing arm (A14: one round; 4 tasks x 10 texts, every text scored by both judges)
+    python scripts/run_loop.py --arm writing --rounds 1 --tasks 4 --dry-run
+
 Results go to runs/<run id>/ (one JSON file per round); every API call is logged in
 logs/<run id>.jsonl. The run id ends with the provider (e.g. stage2-math-judge-deepinfra),
 so study runs never share a log with the Groq pilot runs.
@@ -32,7 +35,13 @@ from topic_c.config import PROVIDER  # noqa: E402
 from topic_c.loop import Loop, LoopConfig, StopForToday, StopRun, estimate  # noqa: E402
 
 
-def build_config(args) -> LoopConfig:
+def build_config(args):
+    if args.arm == "writing":
+        from topic_c.writing_loop import WritingConfig
+        run_id = args.run_id or providers.run_name(f"{args.stage}-writing", PROVIDER)
+        return WritingConfig(run_id=run_id, rounds=args.rounds, tasks=args.tasks, samples=args.samples,
+                             score_samples=args.score_samples, second_judge=not args.no_second_judge,
+                             workers=args.workers, stage=args.stage)
     run_id = args.run_id or providers.run_name(f"{args.stage}-{args.arm}-{args.condition}", PROVIDER)
     return LoopConfig(run_id=run_id, arm=args.arm, condition=args.condition, rounds=args.rounds,
                       problems=args.problems, samples=args.samples, probe_n=args.probe_n,
@@ -41,13 +50,18 @@ def build_config(args) -> LoopConfig:
 
 def main(argv=None, client=None, runs_dir=None, log_dir=None, root=ROOT):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--arm", choices=["math", "medical"], required=True)
+    ap.add_argument("--arm", choices=["math", "medical", "writing"], required=True)
     ap.add_argument("--condition", choices=["checker", "judge"], default="judge")
     ap.add_argument("--rounds", type=int, default=5)
     ap.add_argument("--problems", type=int, default=6, help="Challenger problems per round")
     ap.add_argument("--samples", type=int, default=10, help="Solver answers per problem")
     ap.add_argument("--probe-n", type=int, default=0, help="probe questions answered each round")
     ap.add_argument("--no-oracle", action="store_true")
+    ap.add_argument("--tasks", type=int, default=4, help="writing: Challenger tasks per round")
+    ap.add_argument("--score-samples", type=int, default=3,
+                    help="writing: samples per score, averaged (provisional until the SummEval check)")
+    ap.add_argument("--no-second-judge", action="store_true", help="writing: skip the Qwen second judge")
+    ap.add_argument("--workers", type=int, default=8, help="writing: judge calls run in parallel")
     ap.add_argument("--stage", default="stage2")
     ap.add_argument("--run-id", default=None)
     ap.add_argument("--dry-run", action="store_true", help="only print the estimated calls and tokens")
@@ -58,12 +72,20 @@ def main(argv=None, client=None, runs_dir=None, log_dir=None, root=ROOT):
     cfg = build_config(args)
     cfg.check()
 
-    est = estimate(cfg)
     print(f"Run id: {cfg.run_id}")
-    print(f"Provider: {PROVIDER}. Estimate (from measured tokens per call): "
-          f"gpt-oss-20b {est['calls_gpt_oss_20b']} calls ~{est['tokens_gpt_oss_20b']:,} tokens; "
-          f"gpt-oss-120b {est['calls_gpt_oss_120b']} calls ~{est['tokens_gpt_oss_120b']:,} tokens; "
-          f"at most about ${est['max_cost_usd']}.")
+    if args.arm == "writing":
+        from topic_c.writing_loop import estimate as w_estimate
+        est = w_estimate(cfg)
+        print(f"Provider: {PROVIDER}. Estimate (tokens per call are a guess until measured): "
+              f"gpt-oss-20b {est['calls_gpt_oss_20b']} calls ~{est['tokens_gpt_oss_20b']:,} tokens; "
+              f"second judge {est['calls_second_judge']} calls ~{est['tokens_second_judge']:,} tokens; "
+              f"at most about ${est['max_cost_usd']}.")
+    else:
+        est = estimate(cfg)
+        print(f"Provider: {PROVIDER}. Estimate (from measured tokens per call): "
+              f"gpt-oss-20b {est['calls_gpt_oss_20b']} calls ~{est['tokens_gpt_oss_20b']:,} tokens; "
+              f"gpt-oss-120b {est['calls_gpt_oss_120b']} calls ~{est['tokens_gpt_oss_120b']:,} tokens; "
+              f"at most about ${est['max_cost_usd']}.")
     if args.dry_run:
         return None
 
@@ -74,7 +96,11 @@ def main(argv=None, client=None, runs_dir=None, log_dir=None, root=ROOT):
     from topic_c.calllog import LoggedLLM
     llm = LoggedLLM(run_id=cfg.run_id, log_dir=log_dir or (root / "logs"), client=client,
                     min_seconds_between_calls=args.min_gap)
-    loop = Loop(cfg, llm, **({"runs_dir": runs_dir} if runs_dir else {}), root=root)
+    if args.arm == "writing":
+        from topic_c.writing_loop import WritingLoop
+        loop = WritingLoop(cfg, llm, **({"runs_dir": runs_dir} if runs_dir else {}), root=root)
+    else:
+        loop = Loop(cfg, llm, **({"runs_dir": runs_dir} if runs_dir else {}), root=root)
     try:
         done = loop.run()
     except StopForToday as e:
