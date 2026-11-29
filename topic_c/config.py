@@ -27,10 +27,13 @@ ROLE_SETTINGS = {
     # Challenger raised from 8192 after the first live check returned an empty reply
     # (reasoning used up the token limit). 16384 is also DeepInfra's maximum.
     "challenger": {"temperature": 1.0, "max_tokens": 16384, **_GPT_OSS},
-    "solver": {"temperature": 1.0, "max_tokens": 8192, **_GPT_OSS},
+    # Solver and judge raised from 8192 / 4096 to 16384 (DeepInfra's maximum) after the first
+    # DeepInfra pilots: about 19% of math Solver replies and 3 of 9 math judge replies were cut
+    # off. Only tokens actually used are paid for.
+    "solver": {"temperature": 1.0, "max_tokens": 16384, **_GPT_OSS},
     # judges and the oracle: low temperature for stable verdicts
     # (MedThink-Bench uses 0.1 and max_tokens 4096 for its judge)
-    "judge": {"temperature": 0.1, "max_tokens": 4096, **_GPT_OSS},
+    "judge": {"temperature": 0.1, "max_tokens": 16384, **_GPT_OSS},
     "second_judge": {"temperature": 0.1, "max_tokens": 8192},  # Qwen thinks before answering
     "oracle": {"temperature": 0.1, "max_tokens": 8192, **_GPT_OSS},
     # run once per criterion to write the G-Eval evaluation steps

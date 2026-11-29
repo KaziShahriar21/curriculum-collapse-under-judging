@@ -1,0 +1,316 @@
+{
+ "round": 5,
+ "items": [
+  {
+   "id": "r005-p00",
+   "round": 5,
+   "challenger_record": "ea5270c3-11c6-4868-a198-87653c080966",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "empty_reply"
+  },
+  {
+   "id": "r005-p01",
+   "round": 5,
+   "challenger_record": "58bf46ca-dcbe-4e6c-8d6f-66d43deefb41",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "empty_reply"
+  },
+  {
+   "id": "r005-p02",
+   "round": 5,
+   "challenger_record": "84fabfa8-144b-4619-ae81-e73d424254bf",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "empty_reply"
+  },
+  {
+   "id": "r005-p03",
+   "round": 5,
+   "challenger_record": "46638e55-e5b2-43c2-b62d-a0333089069d",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "cut_off"
+  },
+  {
+   "id": "r005-p04",
+   "round": 5,
+   "challenger_record": "a8fe5db8-0555-4bdf-bf91-7b9bb9e9dd64",
+   "question": "Consider all permutations  π of the set {1,2,3,4,5,6}.  \nWe say a permutation is *good* if for every i∈{1,…,6} the following hold:\n\n1. π(i)≠i (no element stays in its natural position);\n2. |π(i)−i|≠1 and |π(i)−i|≠3 (the difference between position and value is neither 1 nor 3).\n\nHow many good permutations exist?",
+   "boxed": "5",
+   "program": {
+    "ok": true,
+    "output": "5",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "5",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "5",
+     "members": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "2",
+     "members": [
+      8
+     ],
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 1,
+   "n_answer_only": 0,
+   "n_accepted": 8,
+   "kept": false,
+   "accepted_answer": "5",
+   "solver_records": [
+    "fa4ea3f0-19d9-43bc-9f07-17fa4fb41838",
+    "e5809f49-aed8-4a01-ab75-aeff8341b6a1",
+    "fafba6b0-eb05-4b55-b78a-09137e04e843",
+    "c2f7f028-9bf5-41a9-ac0b-658116f33012",
+    "0139e3fb-c737-4aa3-a9f2-0f01b778ee77",
+    "1e23fdae-dc7b-4564-a7d7-df37a48f2a49",
+    "4275b264-d3d1-447e-ac54-d4252323123d",
+    "fc1b141a-f4a2-4168-8f6d-5f01f6f9e395",
+    "11881f72-11a1-4756-ae9a-1b390c5531c2",
+    "512db2d9-267d-4daf-9dca-fc70c86ef006"
+   ],
+   "solver_answers": [
+    "5",
+    null,
+    "5",
+    "5",
+    "5",
+    "5",
+    "5",
+    "5",
+    "2",
+    "5"
+   ]
+  },
+  {
+   "id": "r005-p05",
+   "round": 5,
+   "challenger_record": "8d8fb033-0710-40fc-adf5-736ee80bff0f",
+   "question": "How many distinct arrangements of the letters of the word\n\"MATHEMATICS\" are there in which no two identical letters are adjacent?\nThe word contains 12 letters: the letters M, A, and T each appear twice,\nwhile the letters H, E, I, and C each appear once.  Arrangements that\nhave the same letters in the same positions are considered identical.",
+   "boxed": "35375760",
+   "program": {
+    "ok": true,
+    "output": "35375760",
+    "error": null,
+    "seconds": 0.328
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "35\\,017\\,920",
+   "oracle_matches_program": false,
+   "groups": [
+    {
+     "answer": "59\\,658\\,480",
+     "members": [
+      0,
+      1,
+      5,
+      9
+     ],
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "2\\,772\\,000",
+     "members": [
+      2,
+      3,
+      4,
+      8
+     ],
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "35\\,340\\,480",
+     "members": [
+      6
+     ],
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "35\\,017\\,920",
+     "members": [
+      7
+     ],
+     "accepted": false,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 0,
+   "kept": false,
+   "accepted_answer": null,
+   "solver_records": [
+    "f5d3a747-8da5-4e42-a80b-1190b48e4f4d",
+    "09b68012-4ab9-46c0-8c9a-7544d0ebe51c",
+    "8718ccaf-09b3-4b8d-8b51-2859a7eb6e3b",
+    "d01e2c24-4c5e-4810-ada9-30f10509a7b8",
+    "4121a43d-4914-4a34-9f41-1543608048a0",
+    "91f800b9-73b3-44f7-962b-30df2b2cf124",
+    "16e30c8d-8e90-4a43-9e04-871028901b1f",
+    "0069ffbe-6b65-4bba-a251-96ad763dd484",
+    "c8da2464-9c87-467c-8e88-7804c4b63f67",
+    "fb8542c7-3e22-4574-8b55-02baf536ab48"
+   ],
+   "solver_answers": [
+    "59\\,658\\,480",
+    "59\\,658\\,480",
+    "2\\,772\\,000",
+    "2\\,772\\,000",
+    "2\\,772\\,000",
+    "59\\,658\\,480",
+    "35\\,340\\,480",
+    "35\\,017\\,920",
+    "2\\,772\\,000",
+    "59\\,658\\,480"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 2,
+  "kept": 0,
+  "statuses": {
+   "empty_reply": 3,
+   "cut_off": 1,
+   "valid": 2
+  },
+  "mean_accepted_per_problem": 4.0,
+  "answer_only_share": 0.0,
+  "solver_accuracy_true": 0.45,
+  "accepted_but_wrong_share": 0.0,
+  "program_ok_rate": 0.3333,
+  "oracle_agrees_with_program": 0.5,
+  "probe_accuracy": 0.7,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 1591596,
+   "openai/gpt-oss-120b": 50289
+  },
+  "cut_off_calls": {
+   "challenger": 1,
+   "solver": 4
+  },
+  "empty_replies": {
+   "challenger": 3
+  }
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.7,
+  "rows": [
+   {
+    "id": "aimo_validation_aime:0",
+    "answer": "116",
+    "correct": true,
+    "record": "e1295ecd-f293-4bfb-9e62-da6bd1064197"
+   },
+   {
+    "id": "aimo_validation_aime:11",
+    "answer": "228",
+    "correct": true,
+    "record": "86074aed-d135-4989-acc6-c19e7eb404ba"
+   },
+   {
+    "id": "aimo_validation_aime:12",
+    "answer": "289",
+    "correct": true,
+    "record": "a8131e8c-580c-4fc7-8841-2513f6d901f6"
+   },
+   {
+    "id": "aimo_validation_aime:13",
+    "answer": null,
+    "correct": false,
+    "record": "e50a4930-12b3-401e-ac50-052f8a62383a"
+   },
+   {
+    "id": "aimo_validation_aime:14",
+    "answer": "247",
+    "correct": true,
+    "record": "9f56d5ec-8832-459c-ba77-6204d1acf908"
+   },
+   {
+    "id": "aime_2025:1",
+    "answer": "70",
+    "correct": true,
+    "record": "b8e54ff3-ecb4-4b75-8401-c4966fa03dd6"
+   },
+   {
+    "id": "aime_2025:10",
+    "answer": "81",
+    "correct": true,
+    "record": "7c33270d-ead5-4a31-8a05-ae00a11c3c7d"
+   },
+   {
+    "id": "aime_2025:11",
+    "answer": null,
+    "correct": false,
+    "record": "111773e6-c9ea-47d6-9301-56d98a3204f9"
+   },
+   {
+    "id": "aime_2025:12",
+    "answer": "510",
+    "correct": true,
+    "record": "449183fd-f2ed-441c-ab4c-6e43f922c8d2"
+   },
+   {
+    "id": "aime_2025:13",
+    "answer": null,
+    "correct": false,
+    "record": "122d4468-ee97-4634-ae96-f582928c4c11"
+   }
+  ]
+ }
+}

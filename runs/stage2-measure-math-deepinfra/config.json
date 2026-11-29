@@ -1,0 +1,21 @@
+{
+  "run_id": "stage2-measure-math-deepinfra",
+  "arm": "math",
+  "condition": "judge",
+  "rounds": 1,
+  "problems": 2,
+  "samples": 10,
+  "keep_low": 3,
+  "keep_high": 7,
+  "carry_k": 5,
+  "oracle": true,
+  "probe_n": 0,
+  "seed": 20261022,
+  "stage": "stage2",
+  "provider": "deepinfra",
+  "models": {
+    "loop": "openai/gpt-oss-20b",
+    "oracle": "openai/gpt-oss-120b",
+    "second_judge": "Qwen/Qwen3.8-27B"
+  }
+}

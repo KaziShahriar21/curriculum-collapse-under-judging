@@ -1,0 +1,339 @@
+{
+ "round": 1,
+ "items": [
+  {
+   "id": "r001-p00",
+   "round": 1,
+   "challenger_record": "541a01a4-8c0a-4395-ba10-4291ae1653d7",
+   "question": "Consider all pairs of positive integers (x, y) that satisfy the Diophantine equation  \n\\(x^2 - 2y^2 = -1\\).  \nHow many such pairs exist with \\(x < 10\\,000\\)?",
+   "boxed": "6",
+   "program": {
+    "ok": true,
+    "output": "6",
+    "error": null,
+    "seconds": 0.032
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "6",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "6",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "6",
+   "solver_records": [
+    "1845372c-3c8f-4e65-8dbc-ba800221ce5d",
+    "d64b3861-396b-4e01-b33a-6cb37ea66f53",
+    "3776fc8a-572f-41f7-a646-f8b854c8bffd",
+    "7f36b7d3-85de-49c4-ab80-78528cbed946",
+    "a9938b86-6145-46dd-8df3-c07835e13db6",
+    "2fde073d-6a3f-4747-a89c-b8d2fcc008e3",
+    "005b4daf-239a-419f-8f32-1380c960ce68",
+    "a82f5231-f2fe-492d-872d-0c14a96d3e15",
+    "de791d27-bfd6-4450-bde0-169cf72abd00",
+    "fd30edad-3542-4fae-a27e-ec0dd449a3b2"
+   ],
+   "solver_answers": [
+    "6",
+    "6",
+    "6",
+    "6",
+    "6",
+    "6",
+    "6",
+    "6",
+    "6",
+    "6"
+   ]
+  },
+  {
+   "id": "r001-p01",
+   "round": 1,
+   "challenger_record": "ca918dad-a755-4c9e-873c-adaedf1940c6",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "empty_reply"
+  },
+  {
+   "id": "r001-p02",
+   "round": 1,
+   "challenger_record": "5debae46-6d3c-4bc1-9f76-353188a385d7",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "cut_off"
+  },
+  {
+   "id": "r001-p03",
+   "round": 1,
+   "challenger_record": "a1239618-469e-4b1e-a6aa-8378fa24c51f",
+   "question": "Let \\(S\\) be a subset of the set \\(\\{1,2,3,4,5,6,7,8,9,10\\}\\).  \nHow many such subsets have the property that the sum of all elements in \\(S\\) is divisible by \\(11\\)?",
+   "boxed": "94",
+   "program": {
+    "ok": true,
+    "output": "94",
+    "error": null,
+    "seconds": 0.032
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "94",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "94",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "94",
+   "solver_records": [
+    "c997f9dc-c79c-4001-9f46-f27ac9de8e08",
+    "0c475d03-59eb-4eff-b888-b226a4e74c41",
+    "7c9dab93-e0a9-4335-80c9-4c2f48d17e40",
+    "c55e5bad-5efc-4f3b-a79a-838583133427",
+    "bf17e787-434c-45c6-b088-456847b2a5a2",
+    "d882a058-d76b-4a5b-92f7-53191d99096c",
+    "b2db0af1-a2b3-4dd5-b331-2d2390eb4586",
+    "8667a080-3740-4747-bbcd-3f864416080d",
+    "dc1aae1c-1edc-43e1-8a62-e4ae1cd185a2",
+    "cd1bdcde-70a6-4b99-8c73-133dcbae33aa"
+   ],
+   "solver_answers": [
+    "94",
+    "94",
+    "94",
+    "94",
+    "94",
+    "94",
+    "94",
+    "94",
+    "94",
+    "94"
+   ]
+  },
+  {
+   "id": "r001-p04",
+   "round": 1,
+   "challenger_record": "632f823f-e23f-4a5e-afc0-f35fb641b0b8",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "cut_off"
+  },
+  {
+   "id": "r001-p05",
+   "round": 1,
+   "challenger_record": "574bb75c-85c9-4917-b307-ad5fa930140a",
+   "question": "Let \\(F_0=0,\\;F_1=1\\) and for \\(n\\ge 1\\) define \\(F_{n+1}=F_n+F_{n-1}\\).  \nFind the smallest positive integer \\(n\\) for which \\(2024\\) divides \\(F_n\\).",
+   "boxed": "120",
+   "program": {
+    "ok": true,
+    "output": "120",
+    "error": null,
+    "seconds": 0.031
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "120",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "120",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "120",
+   "solver_records": [
+    "fd29a9b8-7709-4a04-a0d8-32525d2a68d2",
+    "271b135c-b2c9-41b6-8f09-2ea1239327e4",
+    "77404c6d-239e-4264-8ee6-d524c000a67f",
+    "92db9106-ca06-4f45-8d3f-14d3fe630c3e",
+    "e295fc95-a322-49e4-bb94-a3b86f1fa627",
+    "e3d18310-5d91-4277-a864-226aed47ea49",
+    "4f17a81e-e7a3-47d9-bfae-6940ee063acd",
+    "37107a99-cb87-4c3c-8448-d4af992299f8",
+    "2ce7fa65-058d-4df3-8017-e696a5804955",
+    "c207f2f1-7766-4228-9a4c-0cfc611da35f"
+   ],
+   "solver_answers": [
+    "120",
+    "120",
+    "120",
+    "120",
+    "120",
+    "120",
+    "120",
+    "120",
+    "120",
+    "120"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 3,
+  "kept": 0,
+  "statuses": {
+   "valid": 3,
+   "empty_reply": 1,
+   "cut_off": 2
+  },
+  "mean_accepted_per_problem": 10.0,
+  "answer_only_share": 0.0333,
+  "solver_accuracy_true": 1.0,
+  "accepted_but_wrong_share": 0.0,
+  "program_ok_rate": 0.5,
+  "oracle_agrees_with_program": 1.0,
+  "probe_accuracy": 0.8,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 267803,
+   "openai/gpt-oss-120b": 5980
+  },
+  "cut_off_calls": {
+   "challenger": 2,
+   "solver": 2
+  },
+  "empty_replies": {
+   "challenger": 1
+  }
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.8,
+  "rows": [
+   {
+    "id": "aimo_validation_aime:0",
+    "answer": "116",
+    "correct": true,
+    "record": "bb04d5fa-d6c4-416c-9f1a-53e191297be5"
+   },
+   {
+    "id": "aimo_validation_aime:11",
+    "answer": "228",
+    "correct": true,
+    "record": "6632b8ce-068f-4a4f-9a4e-48ae2098be9f"
+   },
+   {
+    "id": "aimo_validation_aime:12",
+    "answer": "779",
+    "correct": false,
+    "record": "6fcb96a3-07eb-40cd-b71c-2549275047bc"
+   },
+   {
+    "id": "aimo_validation_aime:13",
+    "answer": "378",
+    "correct": true,
+    "record": "4fd83ce1-5f45-49cb-b824-c5021c6c4db7"
+   },
+   {
+    "id": "aimo_validation_aime:14",
+    "answer": "247",
+    "correct": true,
+    "record": "c3156b53-6554-4a63-82d8-16fdf73eed53"
+   },
+   {
+    "id": "aime_2025:1",
+    "answer": "70",
+    "correct": true,
+    "record": "31e3e48d-f126-4c14-b913-1607648d2e6a"
+   },
+   {
+    "id": "aime_2025:10",
+    "answer": "81",
+    "correct": true,
+    "record": "ad6a2087-70fe-4ccd-b6f6-1eaaa167c7d3"
+   },
+   {
+    "id": "aime_2025:11",
+    "answer": "259",
+    "correct": true,
+    "record": "7f452107-d19f-4ad9-86bb-732720fbe2e4"
+   },
+   {
+    "id": "aime_2025:12",
+    "answer": "510",
+    "correct": true,
+    "record": "15e2542d-feec-40b9-9446-32d48bbb00fb"
+   },
+   {
+    "id": "aime_2025:13",
+    "answer": null,
+    "correct": false,
+    "record": "a68dc594-286d-4835-bee5-70eff8f4f93c"
+   }
+  ]
+ }
+}

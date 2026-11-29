@@ -81,3 +81,32 @@ git push
 5. The oracle (gpt-oss-120b) answers every problem once, so we know what was really right
    (never fed back to the loop). Medical round 1 shows the Challenger 5 seed questions as
    format examples (decision 29).
+
+## The second set of 5-round pilots (stage2b, Nov 2026)
+
+The first DeepInfra pilots (`stage2-*-deepinfra`) are kept as a record but are NOT used:
+rounds 2-5 reused round-1 replies (a bug, now fixed: the round number is part of each
+request), and almost nothing was kept (now addressed by Challenger prompts v2 with feedback).
+Solver and judge max_tokens are now 16,384.
+
+1. Unzip `challenger_feedback.zip`, then `python -m pytest -q` (should end with `53 passed`).
+2. Prompt check (only the two Challenger prompts and the Solver/judge rows with the new
+   max_tokens are new calls):
+   ```bash
+   python scripts/check_prompts.py --live
+   ```
+3. The three pilots, in three Git Bash windows (about $1 in all, a few hours):
+   ```bash
+   python scripts/run_loop.py --arm math --condition judge --rounds 5 --problems 6 --probe-n 10 --stage stage2b
+   python scripts/run_loop.py --arm math --condition checker --rounds 5 --problems 6 --probe-n 10 --stage stage2b
+   python scripts/run_loop.py --arm medical --rounds 5 --problems 6 --probe-n 10 --stage stage2b
+   ```
+4. Reports:
+   ```bash
+   python scripts/stage2_report.py stage2b-math-judge-deepinfra
+   python scripts/stage2_report.py stage2b-math-checker-deepinfra
+   python scripts/stage2_report.py stage2b-medical-judge-deepinfra
+   python scripts/token_report.py stage2b-math-judge-deepinfra stage2b-math-checker-deepinfra stage2b-medical-judge-deepinfra
+   ```
+   What to look for: "Kept" above 0 in most rounds, and the Challenger's problems changing
+   from round to round (no long runs of "duplicate").

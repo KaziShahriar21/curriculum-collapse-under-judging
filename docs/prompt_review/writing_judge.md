@@ -23,9 +23,10 @@ Score guide: 5 = every sentence builds on the one before and the paragraph could
 
 Evaluation Steps:
 
-1. Read the writing.
-2. Check it against the Coherence definition.
-3. Assign a Coherence score from 1 to 5.
+1. Identify the paragraph’s main topic and check that each sentence contributes to that central idea.  
+2. Examine the logical flow: ensure that each sentence follows naturally from the one before, using clear transitions or implied connections.  
+3. Look for any abrupt jumps, unrelated statements, or sentences that do not build on prior content; note the severity of such weaknesses.  
+4. Assign a score: 5 if every sentence builds on the previous with no weaknesses; 4 if only one minor issue; 3 if a clear jump or weak link exists; 2 if several organizational problems force the reader to infer connections; 1 if the paragraph is a disordered heap of statements.
 
 Writing task:
 
@@ -45,39 +46,44 @@ Evaluation Form (scores ONLY):
 ### Coherence (all)
 
 ```text
-1. Read the writing.
-2. Check it against the Coherence definition.
-3. Assign a Coherence score from 1 to 5.
+1. Identify the paragraph’s main topic and check that each sentence contributes to that central idea.  
+2. Examine the logical flow: ensure that each sentence follows naturally from the one before, using clear transitions or implied connections.  
+3. Look for any abrupt jumps, unrelated statements, or sentences that do not build on prior content; note the severity of such weaknesses.  
+4. Assign a score: 5 if every sentence builds on the previous with no weaknesses; 4 if only one minor issue; 3 if a clear jump or weak link exists; 2 if several organizational problems force the reader to infer connections; 1 if the paragraph is a disordered heap of statements.
 ```
 
 ### Fluency (all)
 
 ```text
-1. Read the writing.
-2. Check it against the Fluency definition.
-3. Assign a Fluency score from 1 to 5.
+1. Read each sentence carefully, noting any grammatical errors, misspellings, or punctuation mistakes that could impede comprehension.  
+2. Examine word choice and sentence structure for awkward phrasing, redundancy, or unnatural constructions that disrupt the flow of the paragraph.  
+3. Judge the overall naturalness of the writing: does it read smoothly, or do errors and clumsy sentences slow the reader down?  
+4. Based on the findings, assign a score: 5 = no errors and reads naturally; 4 = one or two minor slips or slightly awkward phrasings; 3 = several errors or awkward sentences; 2 = frequent errors that slow the reader; 1 = errors make the writing hard to understand.
 ```
 
 ### Relevance (all)
 
 ```text
-1. Read the writing.
-2. Check it against the Relevance definition.
-3. Assign a Relevance score from 1 to 5.
+1. Identify the task prompt and list all stated requirements (topic, position, intended reader, and any specific elements to include).  
+2. Read the paragraph and verify that it addresses each requirement, staying on topic and targeting the intended reader.  
+3. Note any omissions, misinterpretations, or off‑topic material that detracts from meeting the prompt.  
+4. Assign a relevance score: 5 if every requirement is fully met with no off‑topic content; 4 if only one small gap or minor off‑topic material; 3 if a requirement is missing or mishandled; 2 if the paragraph only partly addresses the task; 1 if it fails to address the task.
 ```
 
 ### Argument strength (persuasive)
 
 ```text
-1. Read the writing.
-2. Check it against the Argument strength definition.
-3. Assign a Argument strength score from 1 to 5.
+1. Identify whether the paragraph states a clear, specific claim aimed at the intended reader.  
+2. Check that the paragraph offers strong, specific reasons or evidence that directly support the claim.  
+3. Verify that the paragraph anticipates and addresses at least one likely objection or counter‑argument.  
+4. Assign a score: 5 if claim, support, and objection handling are all strong and no weaknesses; 4 if one of these elements is weak; 3 if support is generic or no objection is addressed; 2 if the claim is unclear or weak; 1 if there is no discernible argument.
 ```
 
 ### Clarity for the reader (explanation)
 
 ```text
-1. Read the writing.
-2. Check it against the Clarity for the reader definition.
-3. Assign a Clarity for the reader score from 1 to 5.
+1. Identify the target reader and confirm that the vocabulary and concepts are appropriate for that level.  
+2. Check that the paragraph follows a logical order, with each sentence building clearly on the previous one.  
+3. Verify that any examples or analogies are concrete, accurate, and help the reader grasp the idea.  
+4. Assign a score: 5 if the explanation is fully clear, correct, and helpful; 4 if it is clear with one minor issue; 3 if it is mostly understandable but contains some vague or slightly technical parts; 2 if it is hard to follow or contains factual errors; 1 if it is confusing or largely wrong.
 ```

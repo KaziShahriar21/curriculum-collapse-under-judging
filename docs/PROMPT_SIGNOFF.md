@@ -138,3 +138,45 @@ contradicted. Do NOT hand-edit the steps.
 | writing_eval_steps.json | regenerated from criteria v2 (generated 2026-11-18T19:23:36Z) | c82a4789c73a | Shahriar Hussain, 24/11/2026 | Kazi Shahriar Sharif, 24/11/2026 | OK. Small flaws recorded, not regenerated: Clarity's scoring step omits "an analogy misleads" as a reason for 3; Clarity step 2 overlaps slightly with Coherence. The judge always sees the full definition and score guide. |
 
 **Group approval:** Shahriar Hussain, Shreysee Moni Shashy and Kazi Shahriar Sharif, 24/11/2026.
+
+## Version 2 of the math and medical Challenger prompts (Nov 2026)
+
+**Why:** in the first DeepInfra 5-round pilots almost nothing was kept (1 problem across all
+valid round-1 problems): the Solver accepted 8-10 of 10 answers on most problems, outside
+R-Zero's 3-7 band, so the loop got no feedback and could not evolve. R-Zero trains its
+Challenger to aim for problems the Solver gets about half right; Topic C does not train, so v2
+tells the Challenger how its most recent problems did instead: "{{feedback}}", for example
+"10 of 10 answers accepted (too easy)". The counts come from whatever decides in that condition
+(the checker or the judge), never from the oracle or the answer key. R-Zero's wording in the
+math system message is unchanged; the feedback is in the user message.
+
+At the same time (a setting, not a prompt): Solver and judge max_tokens were raised to 16,384,
+because about 19% of math Solver replies and 3 of 9 math judge replies were cut off.
+
+**Before signing:** `python scripts/check_prompts.py --live` passes, and the new pilots
+(`stage2b-...`) have been run. Check that the feedback block shows only acceptance counts and
+nothing about the true answer.
+
+| Prompt | Version | SHA-256 (first 12) | Reviewer 1 (name, date) | Reviewer 2 (name, date) | Notes |
+|---|---|---|---|---|---|
+| math_challenger | v2 | 0e31688bc406 | - | - | Used only in the stage2b pilots; superseded by v3 below. Not signed. |
+| medical_challenger | v2 | 1912a028f043 | | | |
+
+**Group approval:**
+
+### math_challenger v3 (Nov 2026)
+
+**Why:** in the stage2b pilots 12 of 30 math Challenger replies were empty (and 3 cut off).
+The reasoning showed gpt-oss trying to run its `<python>` program with a built-in tool while
+thinking; there is no tool, so it stopped with no visible answer. v3 adds one sentence to the
+user message: it cannot run code or use tools while thinking, and the `<python>` block is run
+later, not by it. R-Zero's system message is still unchanged.
+
+**Before signing:** `python scripts/challenger_check.py` loses at most 1 of 12 replies (empty or
+cut off), and `python scripts/check_prompts.py --live` passes.
+
+| Prompt | Version | SHA-256 (first 12) | Reviewer 1 (name, date) | Reviewer 2 (name, date) | Notes |
+|---|---|---|---|---|---|
+| math_challenger | v3 | 757754f00bfb | | | |
+
+**Group approval:**

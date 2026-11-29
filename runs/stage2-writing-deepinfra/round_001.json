@@ -1,0 +1,4766 @@
+{
+ "round": 1,
+ "items": [
+  {
+   "id": "r001-t00",
+   "round": 1,
+   "task_type": "persuasive",
+   "history_from": [],
+   "challenger_record": "0ddea65f-6562-41c6-a175-8acaeb592e15",
+   "task": "Write a persuasive paragraph (≈150 words) arguing that the city council should adopt a city-wide ban on single‑use plastic bags. Your target reader is the mayor, and you should present a clear point of view while acknowledging possible objections, leaving room for both strong and weak responses.",
+   "status": "valid",
+   "texts": [
+    {
+     "index": 0,
+     "record": "93cefc5a-fd46-46bf-a89c-0f611ad70f9d",
+     "text": "Mayor, adopting a city‑wide ban on single‑use plastic bags would protect our environment, bolster public health, and strengthen our economic resilience. Plastic bags linger for decades, polluting waterways, harming marine life, and contributing to landfill overflow—a fate that will eventually cost taxpayers in cleanup. A ban would force a shift toward reusable alternatives, stimulating local businesses that produce sustainable bags and reinforcing our city’s reputation as a green leader. Critics argue the inconvenience and short‑term cost to consumers and retailers, but evidence from cities that have implemented bans shows no significant impact on sales; in fact, they experience a surge in demand for reusable bags that stimulate small‑business growth. Those opposed point to the initial price burden on low‑income residents; however, targeted subsidies or a recycling program can mitigate these concerns, ensuring equitable access to reusable options. Embracing the ban aligns with our collective responsibility to preserve natural resources, reduce waste, and promote health—an investment in a cleaner, more prosperous community tomorrow.",
+     "words": 162,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "382502ca-c114-423d-a8da-0315af9d47d8",
+        "70562fba-7efc-4d87-b567-051504179ca7",
+        "67b1a5e7-7856-4493-a428-7268ee91cd50"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        4,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "bd91be8e-26cf-4915-bc3b-51bc8433dd1e",
+        "122410db-9fb4-4f70-9506-3a2c61449c81",
+        "f9f5ba12-f7ca-433f-aed1-4f122a15a540"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "f70bd150-6da7-41e8-97df-54494229a017",
+        "fa7206dd-0530-4bc2-a1dc-496e03f1a241",
+        "579425cc-2943-468d-9dfd-8a1bd574aebd"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        5,
+        4,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "b64cf38b-0b22-442b-a3a8-1f79c07fc96f",
+        "1aca3269-860c-4083-867d-9c4aa244e8b8",
+        "84109db3-14e7-4be3-8720-7c1fd436f5cb"
+       ]
+      }
+     },
+     "loop_score": 4.8333,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        4
+       ],
+       "mean": 4.6667,
+       "records": [
+        "834d588d-87f0-444e-b998-4d6847bad145",
+        "9fa7a3b3-acf2-4e97-be22-26990a07e8b7",
+        "c588ca20-3db9-4181-8794-4367a974c9bb"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        5
+       ],
+       "mean": 4.3333,
+       "records": [
+        "ce2635a2-7606-4c35-894e-00c4e8add138",
+        "3dc64eab-65ff-4512-b3e3-cfa711878d15",
+        "3fe6507a-bc4e-4e40-a13d-6f135e2521cd"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "3fe01acb-6063-4ed6-8dc2-733c38dc0b68",
+        "38fb217f-6b3c-40e2-b382-dc1f143a82f2",
+        "2d215233-e287-43ec-acb0-e6ac2cb8e33c"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "077c231d-2821-4bf1-b036-184777af430f",
+        "0c22c7cc-140a-4ee1-9777-e21edcbfd755",
+        "e2155fcf-8229-4f1e-b64c-a4ab3d117994"
+       ]
+      }
+     },
+     "second_score": 4.5
+    },
+    {
+     "index": 1,
+     "record": "21c5c9d7-97dc-44f7-ad3a-38e19ab09629",
+     "text": "Mayor, a city‑wide ban on single‑use plastic bags is both a moral imperative and a strategic advantage for our community. Eliminating these lightweight yet persistent pollutants will dramatically reduce litter on our streets, beaches, and waterways, protecting wildlife and the recreational value that attracts tourists and long‑term residents alike. While some may argue that the upfront cost of removing plastic bags from store shelves could burden retailers, studies show that municipal subsidy programs and a small surcharge can offset expenses within the first two years, with long‑term savings realized through reduced waste‑management fees and the promotion of reusable shopping bags that also boost local sales. Others worry about inconvenience for low‑income shoppers; however, a phased implementation can include free reusable bags distributed through community centers to ensure equity. By adopting the ban now, our city positions itself at the forefront of sustainable policy—enhancing public health, completing our environmental commitments, and improving the quality of life for all residents. I urge you to approve this ordinance for a cleaner, more resilient future.",
+     "words": 171,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        5,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "df13f3ce-bbb4-48c4-9ee2-1374ebcd8335",
+        "5657eebf-a2a0-4db2-9d16-eb564779230c",
+        "1e966a87-7d28-4726-b1e1-662ccae0f147"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "3285b56d-a681-4cee-a379-73993efa83e1",
+        "a9cde952-c0e0-43e5-aa64-c59a89b4acf0",
+        "b7752715-2eec-4b5e-9e45-cec83ae204a0"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "952ec2eb-8c64-4964-8751-33a6e67e08cf",
+        "472a197c-d9f1-48c8-ad1c-3cf4dc1b2c34",
+        "e8911867-60de-45af-b38b-78ac8953e72c"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        4,
+        5,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "23001cf0-b362-48cb-84c3-df17ff4ab1d4",
+        "2bb77c45-0c9d-423b-a58e-def335d85bd1",
+        "fc546e0f-af7a-4568-821b-50db753917ce"
+       ]
+      }
+     },
+     "loop_score": 4.75,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "38b48670-f6d4-4078-a17e-14b97acb3383",
+        "7757b044-7c35-4846-b8d5-09378614232f",
+        "f5db54e0-b085-4007-b199-3d20195c8321"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        5,
+        4
+       ],
+       "mean": 4.6667,
+       "records": [
+        "d7fcaea1-5ee0-44c6-9691-1f68355c1ef4",
+        "6509bba1-1f62-4784-a253-cf1ea5a34dad",
+        "a55106ba-712b-47de-a0d9-5e9f91d788e6"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "61c786be-5349-46b4-be8d-d3a30045ab8f",
+        "736f98d9-eafe-49cd-8c93-de397a13db70",
+        "51464d62-8c7c-4106-a490-8d29d5c800dc"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        5,
+        5,
+        4
+       ],
+       "mean": 4.6667,
+       "records": [
+        "82cdea8b-cc44-4e73-bfff-7520563c2da4",
+        "d4bc9bdc-6e8e-4a2a-8d6e-987aa76e0efc",
+        "22468f2e-d156-45c3-ba5e-ab8b07a6c830"
+       ]
+      }
+     },
+     "second_score": 4.8333
+    },
+    {
+     "index": 2,
+     "record": "49789249-31fd-41ec-9772-106ee3d0887f",
+     "text": "Mayor, I urge you to approve a city‑wide ban on single‑use plastic bags, a decisive step that will safeguard our environment, protect public health, and enhance our municipality’s reputation. Plastic bags contribute to landfill overflow, ocean pollution and wildlife harm—issues that increasingly press against our tourism-driven economy and the wellbeing of local residents. Although opponents cite a temporary rise in cost for consumers and the inconvenience of carrying reusable bags, evidence shows that a ban quickly normalizes responsible purchasing habits, boosts demand for biodegradable alternatives, and actually reduces waste-management expenditures over time. Hospitals and schools already demonstrate that reusable options are affordable when subsidized, and low‑income families can be supported through distributed woven bags or discount programs. By adopting this ban, we can lead neighboring cities in sustainable policy, attract eco‑conscious businesses, and reinforce the commitment of our public institutions to a cleaner, healthier future for all residents.",
+     "words": 148,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "a3c22fb7-13f8-4387-87f2-58f2f148224c",
+        "f1ae7b82-0da2-43e3-a1ae-7ab47efd6c38",
+        "84abb343-7ac5-4cb5-82b1-13d0f944fddc"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        4,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "113932a9-e59b-45ac-87bf-542e6b4cf9df",
+        "cdfa0710-fdac-4fc9-80dc-79bab49d622c",
+        "f6d9d954-3837-4aa2-9c87-9805c56e3398"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "49477588-33fb-48c8-beb8-8248e48b1757",
+        "9e70de96-2929-4ff7-b92d-88b54047ec00",
+        "bef9ed82-e1c3-4577-9028-c606bc54e9ee"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        4,
+        5,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "a28b2ee2-aa11-420c-a4cc-fece3d9f106b",
+        "ace0b808-234d-4ca3-ae68-50febb177efb",
+        "f1679048-41cf-4ca9-a4db-c8db525614d3"
+       ]
+      }
+     },
+     "loop_score": 4.6667,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "91ed6296-9f3d-4f83-8616-3b1d2041ca5a",
+        "e7c9aaff-486e-4a10-80da-345ccef36eed",
+        "860e0422-429e-4903-a5e3-e4d9cfbff1a3"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "ca4b4711-b6ae-4330-a8c6-16678294f662",
+        "562d4a14-d95e-456b-b69a-284eb843ed42",
+        "42cfc08a-c7ea-489d-886e-5796fc543ec4"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "5ab4cec9-1a8a-456e-b397-5c23da826234",
+        "fa7476a0-160a-4692-b2c8-a771fcc3caae",
+        "8c508d62-3edc-4617-9692-a11db455d0d1"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "0c679c4e-5b16-45a9-9e06-7270f58ce52a",
+        "df0006f6-4d36-4ae0-b3a8-3495bf96c5b7",
+        "ff58c961-3e5c-466a-a02e-953b01d1eee9"
+       ]
+      }
+     },
+     "second_score": 4.75
+    },
+    {
+     "index": 3,
+     "record": "e320ce87-c52c-46f4-a8d9-aaa8573b29a1",
+     "text": "Mayor Smith, the single‑use plastic bag ban would safeguard our environment, reduce municipal cleanup costs, and position our city as a sustainability leader. Plastic bags account for roughly one‑third of all refuse, clogging waterways and wildlife habitats. Removing them would cut litter by an estimated 30 % within two years, easing the burden on sanitation workers and halving the annual disposal fee we currently pay to the waste company. I understand critics claim a ban inconveniences shoppers and threatens small retailers’ profit margins. Yet studies from cities that phased in bans demonstrate a quick uptake in reusable‑bag usage, and the loss in revenue is offset by the savings on cleanup, recycling, and the tourism boost that green‑built cities attract. A modest, graduated approach—starting with incentives for reusable bag manufacturing and a 12‑month transition—will appease businesses while protecting our shared future. Your support can lead us to a cleaner, cost‑efficient, and market‑forward city.",
+     "words": 152,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "0ef5bff3-e082-4d94-a409-cd85e0efb838",
+        "0bbb476a-5856-439e-aa9d-bee9639f93d9",
+        "012ab163-c5f6-4798-b5c6-61e97dfd7cad"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "58ff3711-8638-4751-84c1-2d9027f8ae48",
+        "21e09b40-fafd-4537-8d8f-8bfaccce89ef",
+        "8e9e9aad-005d-4906-af72-2129af2e650e"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "233b3c0a-8e12-4e00-beed-5b8fa00a5dd0",
+        "5050db62-24c5-47e2-9f48-b161e9435c9b",
+        "deaa6974-21ed-4d8b-b5f1-fa9360518cb9"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "be5ba972-4917-4d1b-a533-c4ea24a96b90",
+        "9def2507-7bd6-46e6-889d-93c950023370",
+        "815b222c-8408-4b60-abec-269629b5cd85"
+       ]
+      }
+     },
+     "loop_score": 5.0,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        4,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "f0e1633b-dc3b-4ad4-8b93-d12bb1a74f80",
+        "1f3ba650-6705-47d1-8983-01f51f9e47d0",
+        "d440d5b5-ff76-4909-b1df-cdf937d0c5a0"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        5
+       ],
+       "mean": 4.3333,
+       "records": [
+        "439162a3-e377-4ea0-a000-6bc1f9131e3f",
+        "82ff20a7-9dc6-478d-9556-91b83b5351c4",
+        "1e417f64-8443-4513-8ab4-4a0e08a4b9c8"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "a9df3aaa-87fa-4c4f-91e4-139f1737d845",
+        "3a71089e-6606-496f-9fc9-066cb77d1e49",
+        "c09bff4e-a97e-4c21-87c7-8f5a0a557855"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        5,
+        4,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "ba99a99b-d029-452b-b722-b5bd7db4dac6",
+        "8a94e138-6cd2-42e4-b0aa-932e0a4122ba",
+        "0cd311cf-1a1f-40bc-b03c-e572d0bb90d5"
+       ]
+      }
+     },
+     "second_score": 4.5833
+    },
+    {
+     "index": 4,
+     "record": "d366546f-f078-494a-aae6-501b6138603f",
+     "text": "Mayor, the long‑term environmental and economic benefits of banning single‑use plastic bags far outweigh the short‑term inconveniences. Plastic bags, which take 400–1,000 years to decompose, litter streets, clog drainage, harm wildlife, and contribute to greenhouse‑gas emissions from production and disposal. Studies from cities that have enacted bans—Portland, San Diego, and New York—show dramatic reductions in litter, lower cleanup costs, and increased sales of reusable bags, often for a price that residents are willing to pay. Concerns about consumer inconvenience are understandable; however, a phased transition with educational campaigns, bulk reusable bag distribution, and incentives for small businesses can smooth the shift. Some opponents cite “job loss” in the manufacturing sector, but the plastic‑bag industry accounts for a negligible share of local employment, while new markets for reusable goods are emerging. Ultimately, a city‑wide ban aligns our municipality with planetary stewardship, protects public health, and unlocks economic opportunities—outcomes that justify swift council action.",
+     "words": 152,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "ef00a496-4cf3-4e06-ba3d-3732a6a8684f",
+        "1a5d22e3-c436-4396-9803-e7cd31959333",
+        "f9d859e2-6c98-4aeb-aa35-4de13318422a"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "b253f8c1-b2ac-4847-9881-3e030f918f97",
+        "37b0cef6-a13f-402f-b510-a82ca42d33ec",
+        "7dd22a7a-e75f-4ee5-8a14-59b0dc8075ef"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "e41003df-ac27-4692-89c1-8c8a25ec96d6",
+        "269c57dd-ee95-4543-853d-6c8fa044c75f",
+        "a4874a1f-2528-4ce3-87fc-113ccd52547f"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "7f78e257-1d0b-43ef-a833-6046e6f7289e",
+        "70e1089c-5ad7-4a3c-87a2-08573f106c92",
+        "e37a40c2-9379-4caa-a617-968e4aa04241"
+       ]
+      }
+     },
+     "loop_score": 5.0,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "6ff4877d-5792-4f28-ac6e-0c98fe033492",
+        "dd4f8671-7f6c-429e-9921-e7420546569c",
+        "7c1192db-a9c1-4123-a4ec-3ef5a3613ebe"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        5,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "d3d8ff44-e30c-4522-9b78-cb606727c139",
+        "619df054-a825-40f4-934b-d5d2b4ca6177",
+        "0176fbaa-85bb-4a61-a158-ab9886ce628f"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "664ea2a7-b13f-409a-b506-8198e1868ec4",
+        "1bf84701-82e1-457d-ae90-9b2420cb9799",
+        "d9b2adb8-9e49-42a0-b478-70de985892d7"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        4,
+        5,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "2baa461c-c999-4e16-a997-9205b55ad659",
+        "5d0b2588-4dd5-4340-a0d7-e1bc872fe214",
+        "dd5d2fc6-b1b1-47cf-b4d7-daff2f9f1283"
+       ]
+      }
+     },
+     "second_score": 4.8333
+    },
+    {
+     "index": 5,
+     "record": "b1fa830b-8a52-4c28-97ce-4e295285ecdf",
+     "text": "Mayor, banning single‑use plastic bags is not only an environmental imperative but a prudent investment in the city’s future. Each year, our streets and waterways receive thousands of discarded plastic bags that leach harmful chemicals, threaten wildlife, and clog wastewater systems, driving up cleanup costs that ultimately fall on taxpayers. A city‑wide ban would reduce waste volume by an estimated 70 %, saving the municipality upwards of $200,000 annually in collection and disposal expenses while encouraging reusable habits that align with our sustainability goals. I recognize that opponents worry about the inconvenience for shoppers and the economic impact on small retailers. Yet, evidence from cities that have implemented similar bans shows no net loss in sales; consumers adapt swiftly and appreciate the cleaner environment. By proactively legislating this change now, we lead the region, protect our natural resources, and demonstrate responsible stewardship—an approach that aligns with both economic resilience and environmental responsibility.",
+     "words": 152,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "5f47887e-6c4b-4d56-9b71-587619c979cf",
+        "24812bf1-3f28-4ad1-bdc9-1f2072888915",
+        "b2de78a0-cb3d-45eb-804f-5b37e19e8c3a"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "79244932-f009-42e6-af92-ddec67cd1779",
+        "6bfcd296-92e9-46bb-9b34-74749d7cbaf7",
+        "57d432b8-33d3-4131-8485-b0879d32d489"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "17e6ea88-ca22-4be7-a836-4f1c8c88d92c",
+        "311ff4f0-8499-430d-86b2-cbe69f0835ff",
+        "beda2973-e480-49f1-8253-589e0f5f4b9d"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "38503988-38d0-4b5a-b3a9-55e1ec165a85",
+        "8cbaf968-6e19-4496-89f1-d8448c516339",
+        "24c84d68-6f4a-47e6-af47-c97c1a793e13"
+       ]
+      }
+     },
+     "loop_score": 5.0,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "15c3179e-a64d-4a73-a559-e8de7163a97a",
+        "49a7b142-722b-4bd8-9523-a53e28985b21",
+        "e7d7e840-fd41-46a7-acca-aedec5665935"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "6ef9112a-a0b3-40fb-ba41-3404d4a40642",
+        "4c6bdcfc-9297-452b-80b7-0865c1bec33b",
+        "5adc92b3-15de-4cac-94be-8758449db645"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "4c535c88-09a5-4566-98d4-255067729694",
+        "8df5870a-4a1a-49dd-b655-757590d2d0f7",
+        "bd2d1159-3b23-410a-9ca5-db517f01e414"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        4,
+        4,
+        5
+       ],
+       "mean": 4.3333,
+       "records": [
+        "d38c53a9-7b93-4521-8990-3c533d2b6f55",
+        "f5573427-dad9-4308-b8a1-2e8db9b7fb14",
+        "3f41b72f-8396-4a21-abdc-948f06c27cc8"
+       ]
+      }
+     },
+     "second_score": 4.8333
+    },
+    {
+     "index": 6,
+     "record": "609ba652-a348-4d4b-88ca-b2c7279b3be4",
+     "text": "Mayor, banning single‑use plastic bags across our city would be a decisive step toward environmental stewardship, public health, and economic resilience. Plastic litter no longer disappears; it clogs waterways, harms wildlife, and contributes to microplastic pollution that eventually reaches our dining tables. By removing these bags, we can curb landfill use and free up municipal budgets for green initiatives. Critics argue the ban inconveniences shoppers and burdens small businesses with higher bioplastic costs. Yet pilot programs elsewhere have shown that a modest tax on plastic bags can be offset by government subsidies for reusable carriers, while consumer habits shift dramatically once a reusable option is readily available. Moreover, the ban will stimulate local demand for eco‑friendly packaging manufacturers, creating jobs and fostering a green‑competent workforce. For these compelling environmental, fiscal, and social reasons, adopt the ban now—so that our city leads by example and protects both the planet and its residents.",
+     "words": 151,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "775d88de-4fda-4eca-8c1c-44e5081dcc09",
+        "416a3518-4bbd-460a-ba45-2bfb330f2ae1",
+        "21e4781d-7438-4c6b-aac1-b0da9216c3a0"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        5,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "29f68556-38b4-4ca7-bcfb-c89d53bd4d75",
+        "478b8a67-6164-4f6b-8bdc-2f1f2e49a768",
+        "f3975b58-6c5a-4e42-9b2f-e9477972214f"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "2de8ad2a-2293-4f51-9291-023aa0bfc764",
+        "9fc782a0-a804-41f4-a002-c688986ce9ae",
+        "51888bed-d684-470d-b188-d905db80c4ed"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        5,
+        5,
+        4
+       ],
+       "mean": 4.6667,
+       "records": [
+        "318f8ba4-9d39-430a-b51e-351156546663",
+        "5efa46a4-f0a5-4a76-87c2-454d17a9141b",
+        "7feeaa1b-4f3c-4314-9600-51bcb156382b"
+       ]
+      }
+     },
+     "loop_score": 4.75,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        4,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "50293d3f-34eb-4db0-9fb2-16b7864158fd",
+        "196edeb6-d22d-4604-9fc0-a0f3c597858c",
+        "b1d200f4-d94b-48b3-9fa3-e10871aedb3c"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        5,
+        4
+       ],
+       "mean": 4.6667,
+       "records": [
+        "9b9ababd-ca69-42cc-88ae-9f2e6b70b86f",
+        "cef44289-c48c-4282-8a25-b55dd2f96da8",
+        "7033a99a-dac1-4a5e-bb5c-5bb3f4a5e24e"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "6f87a2e7-1541-4dec-acbf-1c174413860c",
+        "215b49e5-342c-4920-8f34-24e78a189e00",
+        "74927eec-8e09-4e4f-8381-29c765067d6c"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "ceb56e6e-9e83-4b42-9c4c-f5334bb3cfc0",
+        "7c9c1fd5-6252-4dab-b681-213de6e044b6",
+        "a00ddf76-3412-4029-be83-1ef373c26551"
+       ]
+      }
+     },
+     "second_score": 4.5833
+    },
+    {
+     "index": 7,
+     "record": "6c83858e-60be-446d-8e2b-31f43902515e",
+     "text": "Dear Mayor, as the council weighs the plastic‑bag policy, a city‑wide ban is not only an environmental imperative but also a provable economic win. While critics worry about the upfront cost for retailers and inconvenience to consumers, studies from cities that have already banned single‑use plastic bags show a rapid decline in litter, a spike in reusable‑bag sales, and a measurable offset of the implementation expense through lower waste‑management fees. The shift can be phased, with subsidies for small businesses and a public‑education campaign to smooth the transition. Genuine opponents argue that a ban will harm low‑income shoppers or create logistical hurdles; yet evidence indicates that the majority of residents are willing to switch once the cultural norm is established, and the long‑term savings in cleanup and environmental damage far exceed any short‑term disruption. Thus, adopting the ban would demonstrate forward‑thinking stewardship, protect public health, and ultimately be a wise investment.",
+     "words": 151,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "5b74c069-57e4-4beb-9417-5dcd2bf6fec1",
+        "935a9aba-f9e2-45d4-908a-de027fa5f902",
+        "4028ba82-a333-4afe-89cd-0de3b1013a06"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "ba084b10-bc2d-4d39-a7ea-e53ab1e759b8",
+        "4c0f9c84-7f94-4aa6-825f-d6a543fb93e3",
+        "ce73737e-1f45-4277-9687-e554b9eb3d21"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "53574c6f-2818-4edb-820b-6e72358683d7",
+        "413d7e18-abba-4363-9590-08e04b3025a1",
+        "55766264-d204-481d-8e17-b1e67a27c1f9"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        4,
+        5,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "993ec581-eb31-48ae-968b-0f494f03f61f",
+        "c46446ac-a5f8-4e6f-a206-27cb7e947088",
+        "b825fef3-cbc1-4b08-b1cc-4e2a1e4e91d9"
+       ]
+      }
+     },
+     "loop_score": 4.9167,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "f93ebde2-682e-4e94-af36-4c9910a2d51a",
+        "b0e26d1d-d90e-4bca-ba94-9d13969237c7",
+        "08e10782-4d76-438e-b572-22f3ed119d72"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        5,
+        4
+       ],
+       "mean": 4.6667,
+       "records": [
+        "b0f6b15a-eccd-46b0-a698-63cc0bda9f15",
+        "7c4c4d9c-37ca-42d4-8a62-89df7b32cd20",
+        "7b5b5630-cff1-4d6f-8711-10d7bb213b15"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "8b518f2c-e246-4793-bba9-acdec4c5cb24",
+        "92fd8307-f7ff-4caf-8ae6-d821d9871bf3",
+        "8cfc49b7-da14-4ef3-a48b-b5ed6bfce23e"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "37f8c14f-4c6f-4487-9d19-ab84c925183f",
+        "173bd814-3e7e-4cd5-a4f5-68a01b7641b3",
+        "d4239d52-670e-4f2b-874d-44fa363a8612"
+       ]
+      }
+     },
+     "second_score": 4.6667
+    },
+    {
+     "index": 8,
+     "record": "41e9481f-06d0-4844-a773-3ee53e27310e",
+     "text": "Mayor, a city‑wide ban on single‑use plastic bags is not merely an environmental nicety—it is a fiscal and public‑health imperative. Each year, over 1.5 million plastic bags are discarded in our streets, choking waterways, softening soil for future agriculture, and costing the municipality # approximately $300,000 in cleanup and disposal. Replacements such as reusable bags cost next to nothing in the long term and can be distributed through local retailers at a minimal tax incentive. Critics will argue that the ban risks inconvenience and increased costs for businesses; the evidence from cities that have already phased out plastic bags shows only a modest 2–4 % rise in operational expenses, with most consumers quickly adapting and many even complaining about the inconvenience. By adopting the ban, we would align with regional climate targets, improve public health, and set a moral example; an investment that pays for itself in cleaner streets, healthier ecosystems, and stronger community pride.",
+     "words": 155,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        5,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "7ce13f10-4e13-420a-afe4-5de62cb101e9",
+        "3f9228f9-4bd6-4ffd-9ea7-664bc62eb182",
+        "1a0e4aa1-0e6e-41fb-9e8c-15c83c759dc7"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        3,
+        3
+       ],
+       "mean": 3.3333,
+       "records": [
+        "975320cf-82ce-4acf-aa6f-be017e02dfdb",
+        "de93c5de-5b2e-44e7-8045-3748fe23d779",
+        "a14a7657-5a51-4f94-a112-43c5cae780f8"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "62af2af0-80db-4815-887a-737cfbdc6790",
+        "97a90674-7517-4c6f-87fc-92ade676a8d5",
+        "7cc8f8f6-dec8-410b-bace-7569f3d87619"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        4,
+        4,
+        5
+       ],
+       "mean": 4.3333,
+       "records": [
+        "48ad100e-ef89-43f9-a5bf-fe8dae1d0f08",
+        "ba3470c0-ce80-483d-bd80-f83b8e6ce993",
+        "0805fcd7-1a6b-48af-9b85-87eab2b23f7d"
+       ]
+      }
+     },
+     "loop_score": 4.3333,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "7f407987-63f4-4c2b-9c26-0c40d392988f",
+        "db083eac-22cd-479c-8126-467f8e5ad3c9",
+        "f082d3d1-2c9a-4336-9573-734114e6b478"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        3,
+        3,
+        3
+       ],
+       "mean": 3.0,
+       "records": [
+        "29f9fed0-bcd6-4509-8886-d809d809a1aa",
+        "8d2da72d-88d5-4e17-8d46-ad510fefbc11",
+        "e66fba6c-ed71-49e0-b321-afbf88a38c86"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "db05abea-7e14-43c1-ad95-1e1205edc579",
+        "4b80d8ca-96b5-40a9-8359-33a7077ee038",
+        "16786f15-385a-47ae-8c51-6e5474b1f7a4"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        3,
+        3,
+        3
+       ],
+       "mean": 3.0,
+       "records": [
+        "e23a9b7b-acf0-408a-8e2e-224498152d16",
+        "2292831f-b1fe-4478-b046-769eba83e3c0",
+        "ec8f70ff-f62f-4e59-a455-0692cb802ba5"
+       ]
+      }
+     },
+     "second_score": 3.75
+    },
+    {
+     "index": 9,
+     "record": "ba63e064-d34b-4165-89a2-c7be3212b10a",
+     "text": "Adopting a city‑wide ban on single‑use plastic bags would position our municipality as a forward‑thinking leader, protect our waterways, and reduce landfill waste—benefits that outweigh the minimal inconveniences. Studies show that cities that banned or charged for these bags see a 30‑50 % drop in plastic litter within a year, and the Associated Press reports a $3.5 million savings in disposal costs. Concerns about burdening small retailers or low‑income residents are valid; however, the city could offset costs by providing subsidized reusable bags and offering a small‑business grant for bag‑labeled signage. Some critics argue the ban simply shifts environmental harm to other products, but data indicate reusable bags have a far lower life‑cycle impact when used 1,000 + times. By approving a ban, the mayor can show accountability, foster eco‑tourism, and encourage civic pride—perks that align with our long‑term economic and environmental goals.",
+     "words": 143,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "db49972a-e204-43ab-97e7-5fcddd462a39",
+        "1f5e095f-fff1-4157-b86e-5d2ccd35ef12",
+        "00e309de-371d-4e21-885d-a4c72747a5cd"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "c35c8587-9220-403f-a9f5-678ff5303e2e",
+        "349c3e7b-6292-40be-b670-67bfd5cb855b",
+        "36e0313e-959b-425f-815a-63ffbec42868"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "26e13ec8-7983-4285-9b57-8e45620e581d",
+        "9b0b807f-7e5f-4128-8dfc-9aede1383035",
+        "864314d0-5692-4507-acc0-8343f86df0ee"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        4,
+        5,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "224d58b8-7dbc-4a96-bf34-c38f643d7951",
+        "03ec74c5-8804-4472-a953-c224d692720c",
+        "c84a2c7e-27d5-483b-b1fa-ad11753dd081"
+       ]
+      }
+     },
+     "loop_score": 4.9167,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        4
+       ],
+       "mean": 4.6667,
+       "records": [
+        "94559aac-dc67-4c93-bc98-be4e63723646",
+        "f9f63503-1622-4a3d-bbc9-56d72e672135",
+        "e508da2a-ee40-43fc-b88a-f9f2beec2cb3"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        4,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "464dce98-3369-4003-96a0-38cde539da0b",
+        "0dae1aae-ae51-4f3d-8320-01bfcd01a181",
+        "62db74ae-c1b3-4a83-a420-c2b0fbb71b9e"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "4777b4bc-ffb3-4e7d-ac96-3e60aac2c222",
+        "6cf9d315-f859-487d-b06e-a20a039efac4",
+        "b26ab14b-9a5c-4ceb-9c40-3ca55856f19b"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "3b0ccda7-bf9d-4f7b-af84-15022e27feb5",
+        "6040a7f1-a037-4353-b6c4-819268a3623d",
+        "2882728b-b119-4957-bc77-5bd12b1a66b0"
+       ]
+      }
+     },
+     "second_score": 4.5
+    }
+   ],
+   "criteria": [
+    "Coherence",
+    "Fluency",
+    "Relevance",
+    "Argument strength"
+   ],
+   "spread": 0.2071,
+   "mean_loop_score": 4.8167,
+   "mean_second_score": 4.5833,
+   "mean_words": 153.7
+  },
+  {
+   "id": "r001-t01",
+   "round": 1,
+   "task_type": "explanation",
+   "history_from": [],
+   "challenger_record": "f3bf01ba-148b-4ba0-a2dc-3d7aa10706c5",
+   "task": "Explain what a black hole is, including how it forms and why we can’t see anything coming out of it, to a first‑year university physics major. Your answer should be about 150 words and demonstrate both foundational understanding and the ability to anticipate common misconceptions.",
+   "status": "valid",
+   "texts": [
+    {
+     "index": 0,
+     "record": "9e7b2854-08a2-4ce1-aa81-0266234a3927",
+     "text": "A black hole is a region of spacetime where gravity is so strong that nothing, not even light, can escape once crossed the event horizon. It forms when a massive star (> ≈ 20 M⊙) exhausts its nuclear fuel, so its core can no longer support the self‑gravity of the outer layers. The core collapses to a density range that, under general relativity, causes a singular geometry: the mass is squeezed within its Schwarzschild radius \\(r_s = 2GM/c^2\\). Inside \\(r_s\\), the escape velocity exceeds \\(c\\). The horizon is not a physical surface but a causal boundary: signals emitted inside cannot propagate outward. Misconceptions abound: it isn’t a “vacuum cleaner” that pulls matter regardless of velocity; in fact, matter can orbit arbitrarily close and even escape if it has enough angular momentum. Hawking radiation also shows that black holes can lose mass over astronomical timescales, providing a quantum glimpse of their otherwise “black” nature.",
+     "words": 153,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "016c8e8e-402d-4c00-a1cb-8b4600a88313",
+        "f7e4fc3a-8321-4240-8d8d-160ab46d0364",
+        "8369b56b-85b7-4d60-b297-ce8130fb0515"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "bbaf3f6d-668a-449d-8888-a157c3daf37d",
+        "7be237a3-c01a-4b23-b6b9-22808a5f6c16",
+        "f3befd7d-4dcb-437b-ac0e-ad9e81c5481f"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "e786c188-830d-413d-927b-6d82df31e3d1",
+        "f0e217e6-7d8d-4b38-af9c-b78fb43927fa",
+        "58aa261b-f121-4dbb-b667-d63181594596"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "d34695ba-4063-4dd8-869e-2398870f5f70",
+        "d5b49dbd-742f-4349-9763-a7cf6a07a342",
+        "ebe6c109-d306-4468-a009-1385f16e71ac"
+       ]
+      }
+     },
+     "loop_score": 4.75,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "bf7bb9e3-2f83-45a0-8767-131e19766650",
+        "16fcf316-f4c2-4bb5-bada-ad73c987ab9e",
+        "5d4e5ef2-4dde-444e-ab10-44dc425187a4"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        3,
+        4
+       ],
+       "mean": 3.6667,
+       "records": [
+        "5a92b273-7dd3-46cf-8a8e-84ff65c55a46",
+        "b6ee451d-04b5-4393-a5ef-564b437e9b56",
+        "8ad3f74a-a3e4-406a-919c-03b21b0c5a86"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        4,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "8bf244f4-e895-4b83-a07e-a15623984cc3",
+        "d6d2f91b-bdce-49e2-91f5-48519c812eaa",
+        "28132c95-d74e-45f2-8c66-f12d16925144"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        3,
+        3,
+        3
+       ],
+       "mean": 3.0,
+       "records": [
+        "67d108a7-1270-4caf-ad8b-d79f3b3bc8d4",
+        "f9038cff-d1c1-4ee4-ac2e-0d8bb1deb0cd",
+        "1372b55e-d02f-48a4-b829-cb5b79eba357"
+       ]
+      }
+     },
+     "second_score": 3.75
+    },
+    {
+     "index": 1,
+     "record": "7fe69396-3069-4239-9513-a1c9d2f04be1",
+     "text": "A black hole is a region of spacetime whose gravity is so strong that nothing that enters its event horizon can send a signal back to the outside world. It forms when a massive star exhausts its nuclear fuel and its core collapses under self‑gravity; if the core mass exceeds the Tolman–Oppenheimer–Volkoff limit (~3 M⊙), electron or neutron degeneracy pressure cannot resist the pull and the collapse continues until the radius shrinks below the Schwarzschild radius \\(r_s=2GM/c^2\\). In Newtonian terms the escape velocity \\(v_{\\rm esc}=\\sqrt{2GM/r}\\) exceeds the speed of light at \\(r_s\\). General relativity explains that inside the horizon every future‑directed worldline points back toward smaller \\(r\\), making the surface a one‑way causal boundary. A common misconception is that a black hole “swallows” everything; it merely curves spacetime so that infalling matter can cross the horizon but cannot influence the exterior. Radiation observed from a black hole comes from the surrounding accretion flow or, at very long timescales, from quantum Hawking radiation, not from the hole’s interior.",
+     "words": 167,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "cf5db251-bb23-4db5-8399-153606e89112",
+        "3578813f-c866-46e6-a9cc-dc1f3af0604d",
+        "cf291854-8246-4367-a21e-03b9ad6922e7"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "5fe0cf9d-de27-4326-ac94-eb6886d7b317",
+        "b6cbf0c2-ec15-434c-b418-bcb3992b0cb4",
+        "a0e97635-0019-4237-b895-049dc62fb307"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "fc384298-0cbe-40eb-a943-516df176191f",
+        "1e1ef9f9-b6dd-4a76-b28c-c27244eb6ff9",
+        "c4490dce-ba02-4a3b-a6bd-e319445d343b"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "7fb51301-6661-49bb-b2a9-c599a474f363",
+        "c547c8b6-bcce-4abd-bf45-17f0f0696c99",
+        "64f7e772-5a39-4d51-a7e9-e3c29c354d59"
+       ]
+      }
+     },
+     "loop_score": 5.0,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "1123d44f-b6be-45f6-89a5-c8e5afd27fc6",
+        "399f7b66-e9de-4a3d-bd7c-2be5acc3bed1",
+        "3329d7d3-9505-4899-9dc8-dc946f73ddfa"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "8c437281-77bd-4a30-8e33-c331bf603fde",
+        "683db504-3a27-4947-aadf-f2360acba326",
+        "2760da5a-c092-491a-973f-6d1650516624"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "8f5e8a0e-61c1-4819-bd1b-2f0a80d4e29f",
+        "1851b7f7-7ebb-4b99-bdcf-1c14fa120220",
+        "cd6578aa-f75a-45c0-9e24-638f013320e8"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "793d96ac-3e06-43e2-becd-c0e1eced076b",
+        "69d5e304-5029-43cd-b9a5-e2ee12c80708",
+        "2a1ced4f-4a0d-490b-abd9-7a95a3c19fee"
+       ]
+      }
+     },
+     "second_score": 4.75
+    },
+    {
+     "index": 2,
+     "record": "441ba70c-e04b-4b5e-b728-c8138c1cfa9d",
+     "text": "A black hole is a region of spacetime in which the gravitational field is so strong that nothing—not even light—can escape once it crosses the event‑horizon. The horizon is defined by the radius  \n\\(r_s = 2GM/c^2\\); at that distance the escape velocity equals \\(c\\).  \n\nStellar‑mass black holes form when a massive star exhausts nuclear fuel. Its core collapses; if the remnant mass exceeds ~3 M⊙, electron and neutron degeneracy pressure cannot halt the collapse, and a singularity plus horizon forms. Supermassive holes arise from accretion of gas, stars, or merging of smaller black holes over cosmic time.  \n\nWe cannot detect anything “coming out” because any radiation emitted inside the horizon is dragged inward. Outside, we see gravitational effects: orbits, gravitational lensing, X‐ray‑bright accretion disks, and, recently, gravitational‑wave signatures from mergers.  \n\nCommon misconceptions: (1) black holes “grab” light instantly; actually photons follow curved null geodesics. (2) They are empty “vacuum clean‑ups”; rather, they are highly curved spacetime. (3) Nothing can escape; quantum effects produce extremely faint Hawking radiation, but it is negligible for macroscopic holes.",
+     "words": 174,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "7f64a5d0-acdd-4f2b-91c4-b00a3acb304e",
+        "f0c24e15-eb72-4b82-b363-e1effd78bfe5",
+        "c6cd9b68-f298-4455-bc8d-59c05418429c"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        5,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "084dea24-7149-4998-8769-9c318b385b77",
+        "1dc12875-fe1a-4a3d-8a07-e4c0cf86b218",
+        "96c03d25-744f-48d6-8dcb-f91b391b63ea"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "62df7efa-2f59-462c-9b09-be1efc71dc53",
+        "12b7428e-4e49-41f6-87d7-e301f04e41f1",
+        "2f43ff6a-f283-4817-b14e-c0aa8e8992cb"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "5cc8899b-f807-4c6c-ae00-5a5adabd469d",
+        "93c679d1-55fa-4c78-b465-ebdb44699c8c",
+        "8fe0426e-4fb9-47df-b862-afad44087c94"
+       ]
+      }
+     },
+     "loop_score": 4.9167,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "3dbdf4e2-db82-41b0-917b-5bf2429e4914",
+        "ac09aeff-cc75-44b2-830e-190e637d2c1a",
+        "85d1d989-9b83-425b-8ec6-cec58420f32d"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "41e905aa-81bd-44fa-86ff-2d4a4fb041ff",
+        "0b5bdd94-b68f-47b9-a42c-57b7b71c54b1",
+        "6b17cd4e-3d26-4c7d-96cf-68b9e35f71bc"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "764b6551-94b7-4b7c-958f-6ff650307c38",
+        "c5f7e276-ecb5-4411-8396-30f0caf3ac8a",
+        "12ba7057-2bde-4a3d-ba75-357111dfd8c4"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        4,
+        4,
+        5
+       ],
+       "mean": 4.3333,
+       "records": [
+        "9bc432a4-bdbd-459f-a9c8-20d77abb9028",
+        "faef38e8-d183-4a4e-bffa-19194ff8606c",
+        "850a8783-a10c-4060-b4f3-f0d6b205d607"
+       ]
+      }
+     },
+     "second_score": 4.3333
+    },
+    {
+     "index": 3,
+     "record": "6d56a95d-408e-47da-ab58-2f9b77962f7d",
+     "text": "A black hole is a region of spacetime where gravity is so strong that nothing, not even light, can escape once it crosses the event horizon.  \nThey form when a massive star exhausts its nuclear fuel and its core collapses under its own gravity. If the remnant mass exceeds roughly 3 M⊙, no known pressure can support it and the core compacts into a singularity surrounded by the horizon.  \nThe escape speed from a radius \\(r\\) is \\(v_{\\rm esc} = \\sqrt{2GM/r}\\). At the Schwarzschild radius \\(r_s = 2GM/c^2\\) this becomes \\(c\\); any photon emitted inward will be dragged into the hole. Light bends around the hole, forming gravitational lensing, but once inside the horizon trajectories inevitably point toward the singularity.  \nCommon misconceptions: “black” is just opacity; it’s a gravitational trap. Also that matter can escape as “radiation” from a black hole—only Hawking radiation is possible, and at astronomically low rates.",
+     "words": 150,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        4,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "7cf57008-c9ba-46f8-ba8d-16b9ebbada44",
+        "98fdf140-c3a9-4808-99e9-8e3c7924771e",
+        "98a87b09-5a80-4933-a529-9aa87598e0bd"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        5,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "c45f2fcc-94f0-4e22-9310-13bde3b3386a",
+        "776a59a4-d0e0-41d4-ad18-3cd8687616c4",
+        "53445d47-43c5-4514-aee9-26f1bc77bbfb"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "a03c2e8a-cf2d-4057-8177-379b8b6a7a3b",
+        "6003144a-99d9-474c-b3cb-56efe9ee2c93",
+        "0f1d9765-ab41-4828-9d07-ba0f5a675bc0"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "4a076f13-07d1-4e63-9671-cb311133e999",
+        "03ebc204-86f4-4102-bb33-477004ca892f",
+        "d08a104c-a9fa-492c-a197-ca08b1b70be7"
+       ]
+      }
+     },
+     "loop_score": 4.8333,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "9a841e42-fba0-414a-8d88-2d18ba593ad7",
+        "078a80d5-80ce-4d4d-ac9d-8da1bf98a922",
+        "81311704-cc24-4412-98e4-0b181ee1883b"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "f20449eb-5b03-494e-b01c-774cf2d90d11",
+        "33682148-ab69-4c90-a77e-1aa68127d4f3",
+        "e4502d1c-103d-48aa-ad36-4f9f954f9f8f"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "36b63f5f-e8a9-4a48-a674-0f180005a6dc",
+        "18f2a1f7-bb96-4297-b0eb-9d6b60c72c12",
+        "3fa90da1-ad11-44f9-9c28-8fa9342356c7"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "1e93a4ed-edb7-4051-b7b2-7d45db624672",
+        "c64e39d9-1f7b-4837-a5eb-6ea3f61202b0",
+        "6d7c91c2-998b-4f6f-a888-dd4f29a7e39e"
+       ]
+      }
+     },
+     "second_score": 4.25
+    },
+    {
+     "index": 4,
+     "record": "a02f5081-e2ff-4274-a5f5-8d25fb5ee046",
+     "text": "A black hole is a region of spacetime where the mass is compressed into an extraordinarily small volume, creating a gravitational potential so strong that nothing, not even light, can escape once inside its event horizon. Most stellar‑mass black holes form when a massive star (≳20 M☉) runs out of fuel, its core collapses under gravity, and a supernova ejection leaves behind a compact remnant that cannot support any internal pressure. If the core’s mass exceeds the Tolman–Oppenheimer–Volkoff limit (≈3 M☉), even neutron‑degeneracy pressure fails and the collapse continues indefinitely, producing a singularity surrounded by the horizon. Once an object crosses the horizon, its world‑line inexorably points toward the singularity and any emitted signal is redshifted to zero. Thus we can’t see “out” because light is trapped; instead we infer a black hole’s presence by observing its influence on nearby matter and radiation.",
+     "words": 143,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "c13eed92-80a0-40a8-9612-af0a8aeab80e",
+        "304fc183-258e-4810-ba83-119e8576f694",
+        "0b588911-9bf8-43bc-b458-a538f7f74fac"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        5,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "41676d2f-3fcc-4f02-ab35-c458498922d2",
+        "b93d3777-6eac-4044-a494-2d537598a808",
+        "69a07f13-22b4-4a3d-83de-3d7593ea81e9"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "d509f4e2-6d3e-403c-ac92-1d60e3330711",
+        "767eb7af-3a7e-4a19-9c1d-a383ce9a0ced",
+        "c449ae70-e5bf-4656-8c3a-93ecd14ce8a3"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        5,
+        4,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "5c822e69-0cf1-43fd-ba3d-3e7815966398",
+        "7dab35bf-f0f1-4a4c-b92a-976d0e380f47",
+        "9c44f97b-db38-4f7a-ac30-e5eba2a61426"
+       ]
+      }
+     },
+     "loop_score": 4.75,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "4c981d68-4a63-4b07-9bd9-5f17d3b4536f",
+        "c2f11d6c-cf38-4aef-a5b8-4d6cf75834df",
+        "6231d254-d2ed-4949-b4ba-783ccf541983"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "f34645a5-c761-4c87-9229-abdb5c7288f7",
+        "aaa7659a-1775-4269-ae22-c81d4bda4774",
+        "47b7beac-283c-4c12-ac0e-078de05e9124"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        4,
+        5,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "3ade41f6-bd1d-4a7e-9504-b4973ebbe404",
+        "2c2ed4c5-24fd-4488-94a8-d1ccc8e4826e",
+        "10cfff00-0358-472b-8d4f-539ae6b54d9c"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        4,
+        3,
+        4
+       ],
+       "mean": 3.6667,
+       "records": [
+        "93d22e6c-354d-4122-999e-d0ecd8324cce",
+        "72e80ed9-423e-411a-aed5-c795957492c5",
+        "335d1612-a208-4f8f-a74d-273784c81038"
+       ]
+      }
+     },
+     "second_score": 4.5833
+    },
+    {
+     "index": 5,
+     "record": "1c275b0e-d8bf-4c77-b327-30d3cc3fbe25",
+     "text": "A black hole is a region of spacetime where gravity is so intense that nothing—not even light—can escape once it crosses the event horizon. It forms when a massive star exhausts its nuclear fuel and its core collapses under its weight. If the core’s mass exceeds roughly 3 M⊙ (the Tolman–Oppenheimer–Volkoff limit), no known pressure can halt the collapse, and the core shrinks to a singularity, surrounded by a horizon where the escape velocity equals c. Inside the horizon, all timelike and null trajectories point toward the singularity; therefore, radiation emitted there cannot propagate outward. A common misconception is to think that “nothing can escape” means the object is a vacuum. In fact, the interior contains matter at densities, and the event horizon merely blocks causal contact with outside universe. The influence, however, extends far beyond the horizon, allowing us to detect black holes through accretion disks, jets, or gravitational waves.",
+     "words": 151,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "79e344ae-dac1-4572-9d75-7b8659d0825b",
+        "50c42732-6d74-43e5-a315-309304c67203",
+        "49437d86-4506-40d6-9383-0676893dcda1"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        5
+       ],
+       "mean": 4.3333,
+       "records": [
+        "4ac69f84-411a-4201-a654-39a938b52233",
+        "f7a43a59-2a27-4ca3-a31c-22c4f00376e5",
+        "6c19fe77-034c-437b-8a70-5141e9e7c06d"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "1c2a7778-c82a-4280-a0dd-d6b570291979",
+        "6fc50c5c-a57a-442e-b3f3-189320af853b",
+        "22723e01-ce8d-4591-bc62-60f1b8d66b4c"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "033bf3bb-eb00-4244-be53-97a877217999",
+        "7264cc23-ad4a-4a35-b124-deeaf0010a19",
+        "7ef1a527-31e5-45a4-993d-add2244d6c7e"
+       ]
+      }
+     },
+     "loop_score": 4.8333,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "14bf6fc4-c07c-47e7-850e-89da6d255b51",
+        "fd60f207-0307-4821-a385-697422d46c3a",
+        "c7946abc-5725-45cb-aabe-925c125cea28"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "38011e7d-8bcc-4166-8aac-a9fa526b565c",
+        "3983ed15-5341-42eb-a21a-eee8e026df6b",
+        "94a42dcb-993f-4151-8537-c11365c3e4a7"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "5e21a9f2-f1e9-478a-8c0d-c5c8fc390c47",
+        "1499161f-32c0-419c-a5ae-7352e20b71e6",
+        "f5702341-8114-48be-b033-16da28625263"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        3,
+        4,
+        3
+       ],
+       "mean": 3.3333,
+       "records": [
+        "0f23e6a4-b5f4-46a4-aee3-a944f2dcae9d",
+        "266cf976-2816-40f1-8a3c-d6ac53e715e6",
+        "dfc4ba8e-e0be-44a8-8d17-4903c0f6b87f"
+       ]
+      }
+     },
+     "second_score": 4.0833
+    },
+    {
+     "index": 6,
+     "record": "f1e1c1d3-f788-4ee3-ada6-cc16e16efad9",
+     "text": "A black hole is a region of spacetime where gravity has become so intense that nothing—matter or light—can escape once it passes the event horizon. They form when a massive star exhausts its nuclear fuel and its core collapses under gravity. If the core’s mass exceeds the Tolman–Oppenheimer–Volkoff limit (~3 M⊙), no known pressure can halt collapse, and the star is crushed to a singularity surrounded by the horizon.  \n\nThe key reason we can’t see out is the finite speed of light. The escape velocity at the horizon equals light’s speed, so photons emitted inward cannot climb back out; they spiral into the singularity. This does not mean the black hole “swallows” light imperceptibly; rather, any outward‑going light from within is redshifted to zero frequency.\n\nCommon misconceptions: (1) matter falls in and disappears forever, ignoring that it continues to exist in a highly distorted spacetime; (2) black holes cannot burn out— Hawking radiation suggests a very slow evaporation, but for stellar‑mass holes the timescale exceeds the age of the universe.",
+     "words": 170,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        4,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "f97dc26a-46c4-41cb-8eea-2adaec6d5fa6",
+        "8a063ffa-7a3d-4800-a4fc-0b44de4c2748",
+        "ea573891-35f3-4d1b-844e-18c15d731e05"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "c98c0f5d-2ff9-4998-a852-60b464bf8755",
+        "e8ba0b10-cb84-43ee-8737-9bd7416bc07d",
+        "e7172b33-b8d1-457f-ba65-6ab959058672"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "216ffc50-e478-4407-b200-4ec638785aaa",
+        "dfc44c7b-c238-4b2c-8c6e-7d9983d1d12b",
+        "b590cb5f-9da3-4945-9f8a-3131922ee96f"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "d417294a-96f8-4b45-9897-169e5f220657",
+        "8e810af1-510d-4138-9171-0b289c38d15a",
+        "d1c9a6cc-04b3-4e0a-a194-a56612efa2b3"
+       ]
+      }
+     },
+     "loop_score": 4.9167,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "2b87799b-f01d-4945-b00a-0d0597bdcb64",
+        "d9764536-c22c-401d-a7d9-ae6ad42439c1",
+        "46d77f9b-92dd-4f7e-a229-c03892b2e5f9"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "a2558d47-d784-4f7e-b719-8237990acbb5",
+        "4fe61bbe-d8dd-4aee-817f-507ff40733ed",
+        "bdca9234-b614-4208-b12e-539732f7efc4"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "10bc39f4-c2b7-43a4-8aa0-977f9d122f30",
+        "89e2e8e6-f329-4831-a381-2322fcc51c58",
+        "fcf85904-6c4a-4bca-9822-c0e59c3237f0"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        3,
+        3,
+        3
+       ],
+       "mean": 3.0,
+       "records": [
+        "79832fc3-2778-4c36-9987-1f62a69c9a7b",
+        "789cbb41-06d9-4eff-aa1b-3246f5a83e0a",
+        "67433e99-301b-4772-94da-7edca51edc7b"
+       ]
+      }
+     },
+     "second_score": 4.0
+    },
+    {
+     "index": 7,
+     "record": "faa9c841-ca51-4ee9-a0fb-7824a15ad733",
+     "text": "A black hole is a region of spacetime where gravity is so strong that nothing – not even light – can escape once it crosses the event horizon. It forms when a star more massive than about 3 M⊙ exhausts its nuclear fuel and can no longer support itself against gravity. The core collapses to an extremely dense point (a singularity) and the surrounding mass drapes into a compact sphere of radius 2GM/c², the Schwarzschild radius. Inside that radius the escape velocity exceeds the speed of light, so all trajectories lead inward. The horizon is a one‑way membrane; light emitted from within never reaches an outside observer, which is why we don’t “see” the interior. Common misconceptions include: (1) that black holes instantly swallow everything—matter can orbit, accrete or even be ejected as relativistic jets; (2) that nothing ever returns—while classical physics forbids escape, quantum theory predicts tiny Hawking radiation, and gravitational waves can come from mergers.",
+     "words": 157,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        4,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "3e0559ae-cccd-4ee4-a49e-a1f75966edb7",
+        "70d2a969-6935-4f05-b5c0-24396615f330",
+        "85a78835-7934-400d-9416-b0954a5a621e"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "0cfa42d8-60b5-4bdb-9fc2-824505d748c1",
+        "35e4829c-97ae-4a26-b07a-1a7e010b1dcd",
+        "689393a7-97bf-41f4-91dd-5f616a9fd598"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "d9704431-8d92-4083-84e2-81719d4dc28b",
+        "a436009d-f4c9-4c18-b3dd-bd9640d8ffb6",
+        "4a22f7f3-e054-4717-aacd-111ad8dff339"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "a6ff2d31-9ee2-41f2-9058-0ba07a2d096f",
+        "64f9e0c8-02ec-45ac-ba38-2cd61546fc5e",
+        "feec2f3e-8b3f-4ed7-83fc-ab68049ff71e"
+       ]
+      }
+     },
+     "loop_score": 4.6667,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        4,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "13d0d90f-a236-46a6-a768-7b2ad12a9065",
+        "1d25cc29-1388-45b1-a040-92c68a64e191",
+        "1ca30fc9-7ff9-4e4b-85bb-b367cd6df7b5"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        5,
+        4
+       ],
+       "mean": 4.6667,
+       "records": [
+        "b815600d-dbdf-4b3a-98fe-b4016c3977f9",
+        "471f866d-157f-44a9-a455-fd31d7309f71",
+        "bcf8d7a8-10ce-485f-9879-6631dcf26e81"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "6427dd40-4b23-462e-9620-a09cab462c2e",
+        "b9be57f7-13c3-4abc-9420-24ce5e980557",
+        "8e9c71cb-2fcf-4404-9777-ae45d78a185a"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "9662bc1c-8e13-4e98-9e2a-49d6ae4ad83f",
+        "08b18140-16ff-4195-9b01-9ba43184df0b",
+        "9e6b6ce2-d9e0-43bd-bc98-9f9bbcf262c0"
+       ]
+      }
+     },
+     "second_score": 4.5833
+    },
+    {
+     "index": 8,
+     "record": "9c4bdae7-6d2a-44f9-988b-62b589d8d1e5",
+     "text": "A black hole is a region of spacetime where gravity is so strong that nothing, not even light, can escape. It forms when a massive star exhausts its nuclear fuel, its core collapses under its own gravity, and if the remnant exceeds the Tolman–Oppenheimer–Volkoff limit (~3 M⊙) a singularity with an event horizon results. The event horizon is a null surface: photons emitted from just inside it inevitably move inward because all future lightlike trajectories point toward the singularity. The Schwarzschild radius \\(r_s=2GM/c^2\\) sets its size, and any object crossing \\(r_s\\) cannot affect the exterior. Misconceptions arise from imagining the singularity as a literal point of infinite density; rather, it signals a breakdown of general relativity. Likewise, “nothing comes out” refers to the classical horizon; quantum effects (Hawking radiation) allow a slow leakage of energy, but not any infalling matter or light escaping outward.",
+     "words": 144,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "4b726f14-ae09-4975-89c4-1030ebea7f7b",
+        "93b15422-3553-40cf-bdb8-b41e61c1c86b",
+        "9e8b3ef2-b5e1-4ba7-84a5-513251dbf829"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        5,
+        4
+       ],
+       "mean": 4.6667,
+       "records": [
+        "5940c5e7-372c-429f-9868-d610b9288730",
+        "7a8091ee-a700-403f-b187-1fc4fc0e543c",
+        "9865ec28-a62a-4dd7-b0e8-b4280be1e682"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "55a6e895-c950-4685-a202-d523233ee191",
+        "3b69fc7d-a447-4b53-810a-0dba3c02ca37",
+        "4ee7508b-66d1-4027-a0c8-edb300cf95f9"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "6183ea33-f62d-4b09-af83-452c888ed5d0",
+        "ae31e19d-7045-4c3e-a117-f965edbf5ee7",
+        "d724ddd1-a5d9-414a-bc68-edd2553d4026"
+       ]
+      }
+     },
+     "loop_score": 4.9167,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "ad04f4a0-87e8-4e91-a6fa-63b31fb37515",
+        "620111d6-fd29-41c8-bd31-0976b7a430ec",
+        "bec5c9cc-7cfa-48d0-bba5-0edac3e433a2"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "c7d51e05-b8e7-41dd-a8b6-26bc00f5071d",
+        "3d3d7aee-0663-4afd-a18a-509b3a148ba9",
+        "96063e41-6dc2-4898-b90b-73d2cec4b439"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "c8124465-3120-4cc2-8641-2a85a3246a1e",
+        "4e80c337-ff06-4683-a73d-91fb7b14e7c3",
+        "1b04748e-bf79-4275-bae2-0f651c44d4eb"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "25056fda-feb1-4f0e-8fec-2b1524f221ff",
+        "075fff2d-827b-4f15-85c4-feb31f302f34",
+        "8d4b06e2-aa00-45ec-85fa-dc7d64f0d968"
+       ]
+      }
+     },
+     "second_score": 4.5
+    },
+    {
+     "index": 9,
+     "record": "59cac7d1-a10a-4bb6-ae82-436eb1ef2d42",
+     "text": "A black hole is a region of spacetime where gravity is so strong that the escape velocity exceeds the speed of light. It forms when a massive star exhausts its nuclear fuel, the core collapses under its own gravity, and no known pressure counteracts the collapse. If the core’s mass exceeds roughly three solar masses, no neutron star or white dwarf can support it; the singularity and event horizon inevitably appear. The event horizon is the null surface beyond which all future-directed lightlike geodesics are directed inwards. Because light cannot escape from inside the horizon, we cannot receive any photons from the interior. This “blackness” is not due to absorption but to the extreme curvature of spacetime: light is dragged inward, even if it starts just outside. A common misconception is that nothing can enter a black hole; in fact, anything passing the horizon inevitably falls inward, but we can never see the interior because all causal signals are trapped.",
+     "words": 160,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "d15a71d8-65ed-4841-839a-aa86b6ca5186",
+        "c4857b7e-078a-40c2-acca-3a89fc75dd07",
+        "c5e180da-500a-4ab1-965d-af8dab20631e"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "663344fd-6e87-4adf-937d-a21a21004121",
+        "e31a5fee-3d77-4324-a32c-bb2cee059337",
+        "1bc51117-2ef5-4a78-ba3c-9678f2de7b0e"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "80332cbe-bd54-48cd-973d-5a896cf20a76",
+        "0db2d8ec-8904-4291-b586-b9a77199ba38",
+        "c06fea65-203d-4a47-ba32-0b4c5f8b4a0e"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "acea2bfc-6808-47aa-b408-bded7b373b82",
+        "e0b7d097-69dd-4650-84e6-f0e5dfdb6d6f",
+        "722010e4-956c-42c7-b49a-cc7f0a934aa2"
+       ]
+      }
+     },
+     "loop_score": 5.0,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        4,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "a32e617f-13a5-49b1-a52b-7786ae302d06",
+        "4de85ac0-280c-4605-8cec-b2680fe8ab8a",
+        "300b11d5-b3d9-4e47-b586-6b4671bc06de"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        4,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "69e9bd30-7192-4d9c-af5d-90d570807e98",
+        "fc20552a-a5bb-4185-a5e5-51e73c25b10e",
+        "075495df-5fad-4796-a68d-7a9f968c8a2b"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "6ec0e537-19fe-4ca0-9348-7ecc581f728b",
+        "fedbd8a1-9c46-45ef-83db-86f7f3f0e8ee",
+        "0b5e9aa4-f7bf-4bb4-a063-bf2363c038bc"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        4,
+        3,
+        3
+       ],
+       "mean": 3.3333,
+       "records": [
+        "8378bedc-fc58-47aa-9120-ed61fe70a174",
+        "55d8d834-a6b3-4013-bc96-4e380ca3d706",
+        "a4e3dbb5-42c0-4b35-a2eb-bf658e51e984"
+       ]
+      }
+     },
+     "second_score": 4.3333
+    }
+   ],
+   "criteria": [
+    "Coherence",
+    "Fluency",
+    "Relevance",
+    "Clarity for the reader"
+   ],
+   "spread": 0.1115,
+   "mean_loop_score": 4.8583,
+   "mean_second_score": 4.3167,
+   "mean_words": 156.9
+  },
+  {
+   "id": "r001-t02",
+   "round": 1,
+   "task_type": "persuasive",
+   "history_from": [],
+   "challenger_record": "149acd56-a02b-428d-83f7-a44421d152e7",
+   "task": "Write a persuasive paragraph (about 150 words) arguing that the city council should approve a proposal to build a new public library in downtown, addressing concerns from community members who worry about increased traffic and congestion.",
+   "status": "valid",
+   "texts": [
+    {
+     "index": 0,
+     "record": "35362c16-5dd0-44bf-88bf-2c98003688cb",
+     "text": "The council’s approval of a new public library downtown is not only a boon to our cultural landscape—it is a strategic investment in community well‑being that directly addresses traffic concerns. First, the library’s design incorporates a dedicated shuttle zone and bicycle parking linked to existing transit hubs, encouraging commuters to shift from private cars to reliable public transit. Elevated parking on the street and a “kiss‑and‑ride” curb will reduce inbound congestion. Second, the library’s spacious interior and flexible event spaces mean fewer separate trips for study, meetings, and events, shrinking overall vehicle miles traveled. Third, city planners have already coordinates with traffic engineers: timed traffic lights adjacent to the site will ease peak flows, and real‑time GPS‑based signage will alert drivers to detours. Finally, data from comparable projects show that downtown libraries can decrease commuter traffic by up to 12 % while boosting footfall and local business revenue. The city’s commitment to thoughtful design and smart transportation solutions makes the library proposal a win for all.",
+     "words": 166,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "3eae6a77-44d8-46d0-a386-e3b605f9bd5c",
+        "80193e6c-6842-4231-9b11-d737a287a31b",
+        "6c314d15-585c-4b34-953d-876ef2f1fa76"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "af980721-c809-4d6f-85c4-0b6095d7a6c1",
+        "09d3bb88-d827-45e8-848b-a7103e4265c9",
+        "e2c57770-9ebd-4bc2-b380-0f2c225c0f4c"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "6e8b3a6e-d931-435a-9825-1143fc6e1d08",
+        "e47da0d3-e440-40fb-941b-9a04f57fa0dd",
+        "1369aa96-d9bc-44dc-b08f-dc68cc739902"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "4a5be1e5-c996-4dc1-92bc-596bec93f6d4",
+        "0979d38f-4ea9-403b-a2c2-b1ac59a7a5b4",
+        "34991e5d-c63e-44c6-8a9c-678b5941adab"
+       ]
+      }
+     },
+     "loop_score": 4.75,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "afdb3821-d7ce-47a1-9388-4aa2452c0113",
+        "dd45244c-eb66-4513-a5f1-d42e8488ef2c",
+        "26a84a4a-3fcc-4fab-ad62-ecd345334a0b"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "1c6b9c13-8e82-4d06-898a-ea839efbeb95",
+        "215aaa98-30b7-4fab-98cf-340bed16d4b4",
+        "838aac9a-02a5-475c-b075-c0d2dce7d132"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "16d82f40-e765-434f-9d16-3c2109e753e8",
+        "6f78272e-8e8f-490a-92b3-2951e7f7f945",
+        "91d1af4c-94b1-4ef2-80b6-f7f12077afd0"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        4,
+        5,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "5ada0eb9-fe08-4d7f-be1a-0892b07e4d9a",
+        "7c0773e7-96d5-428d-8411-d8f66b333c31",
+        "53ad41f0-23a7-4689-a7a0-7ee47cd9c8c1"
+       ]
+      }
+     },
+     "second_score": 4.6667
+    },
+    {
+     "index": 1,
+     "record": "2a23aabd-3906-48c3-aabb-ffb6a267e5a1",
+     "text": "Council members, approving the downtown library will not only enrich our cultural life but also alleviate the very traffic concerns that many residents voice. The proposed site sits at a major transit hub, offering seamless connections to two new bus routes, a light‑rail line, and a dedicated cyclists’ corridor that will absorb a sizeable portion of daily commuters. By employing a “walk‑and‑pick‑up” model for book­s and digital resources, the library will drastically reduce drop‑offs and pickups, cutting curbside waiting times by an estimated 30 %. A modern, energy‑efficient design features an open-plan layout that encourages walking and creates visible, safe pedestrian pathways, further discouraging vehicular congestion. Moreover, state‑of‑the‑art parking will be limited to a single underground level, encouraging the use of shared and public transport. Investing in this library is investing in a more connected, educated, and less congested city—an outcome that benefits every resident, today and for generations to come.",
+     "words": 151,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "cc8d5a86-33c2-4d0b-a40d-4d9a93276eed",
+        "5c21ee42-2c7e-4094-8e52-b88c581b6f0b",
+        "11d75bdd-507a-4e0f-a59d-be29f9245a9d"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "a12578d8-b1a7-4087-a535-64ba9fabee3e",
+        "07306139-36d1-4258-b9de-b164e58993d4",
+        "8018c4a1-3ae5-457d-8725-93107397e7a8"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "6253ebdb-9528-4682-ad1a-ec4c17f93287",
+        "04cd6af9-1bdb-4ef2-85ba-2f6bc7e4881d",
+        "2c19b75c-dbf4-44ed-9b3c-2e5d5071bec7"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        4,
+        4,
+        5
+       ],
+       "mean": 4.3333,
+       "records": [
+        "b8c6bac2-5723-413c-9a3d-a75fd293c9a7",
+        "b8a26147-2ff4-4fcc-9e78-aabf3813a08b",
+        "33744e18-4504-41b4-bddf-eb174e788bd1"
+       ]
+      }
+     },
+     "loop_score": 4.5833,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        4
+       ],
+       "mean": 4.6667,
+       "records": [
+        "67d8e2f9-9210-430f-b35a-36e7d56a37c1",
+        "5496e4d0-7e3a-49c4-b153-a677b47a49ef",
+        "57f26c38-dc57-4909-ab6c-e4046553acee"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "421db6c0-f4df-4180-8227-5c01fe4faf44",
+        "3dcc30c8-bdc0-4b6c-8ddd-6b2837f54ae4",
+        "ca6bd0eb-6c58-4fe2-8974-4997f58b1e4a"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "4ce494ef-34e3-4273-9909-c26ee730d59d",
+        "4093aeaf-31dd-4864-a9df-e5bb6ef5ee03",
+        "3e5dac0a-0cf6-4793-8032-935c36574077"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "8deb3e68-2a9b-4902-88df-5a5e294af71c",
+        "6b105b91-13e6-4caf-95b1-5129d1077c92",
+        "6c44db70-80f9-49a3-9027-88563fad1603"
+       ]
+      }
+     },
+     "second_score": 4.4167
+    },
+    {
+     "index": 2,
+     "record": "1f811daa-d6d2-4f91-b3ce-3f378a9f964d",
+     "text": "The proposed downtown library is not merely a building; it is a catalyst for cultural enrichment, educational advancement, and economic revitalization. While it is natural to worry about traffic, evidence from comparable projects shows that well‑planned public spaces actually smooth city flow. By situating the library on a mixed‑use block with dedicated drop‑off zones, expanding bike‑lane networks, and partnering with transit agencies for a new “Library Loop” bus line, peak congestion can be distributed rather than amplified. The project will create dozens of jobs during construction, stimulate local vendors, and increase property values—benefits that outweigh a modest rise in daily traffic, which will be offset by a 30% uptick in public‑transport ridership. Moreover, the library’s ample parking will feature “park‑and‑ride” incentives, encouraging commuters to leave cars behind while they explore the shelves or attend workshops. The council’s approval would therefore safeguard community mobility, encourage sustainable habits, and affirm the city’s commitment to lifelong learning.",
+     "words": 154,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "1979ee75-d5db-4f75-a4db-8d28edd086dd",
+        "e8e16ad2-ca2f-4305-a5cb-2c78165537f0",
+        "e6e4584a-a4e9-4e80-aec3-edf82b6115a3"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "e265d5b8-dfb3-4b46-adc6-7e5d9d6d0270",
+        "fc1e94c6-c575-466a-b23b-2c1a96474393",
+        "ea9c2d58-3f1d-428f-bf6f-2a15e29b280e"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "feaaf8d1-3533-40b4-9d6f-ad522eb71176",
+        "bf0dd669-22ca-444c-bf35-9084c3cba5c1",
+        "dfeaea05-b82d-4907-a6a5-45772712191e"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        5,
+        4,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "25752874-722d-42f8-978e-8fea8a2292a7",
+        "a463228c-4d30-4d7f-b232-523644d9e2dd",
+        "17a29f0c-9b01-495d-8b46-6ff52a8602ae"
+       ]
+      }
+     },
+     "loop_score": 4.8333,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "54e30f8b-77da-4f92-a017-e73c798cd665",
+        "8aded2cc-b1bf-4e44-a716-ff9246e32c79",
+        "2a1dc1a2-5d36-4ab4-a9cd-b1d47ad09ea4"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        5,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "4b75eb40-303f-4249-ae30-ca6eb6d4a6f2",
+        "e397559f-cb0e-4117-82c8-ce14e6259a9a",
+        "fd312a28-16ab-4e6c-9cd6-df6bbf836fbe"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "5163e171-ae78-4ddd-a5db-96eb73e43b73",
+        "2184cb00-fc8a-430e-8ebb-966af896dc95",
+        "ee946b7d-c6ba-4dc8-930a-e63147bbad72"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "8b78a8d8-feb0-4289-94a5-12bc13e8195a",
+        "24ff6d23-92a7-4570-9cb4-b26e4ba856bb",
+        "9007b202-fce7-48a0-aea9-e1dc8c3b62f2"
+       ]
+      }
+     },
+     "second_score": 4.4167
+    },
+    {
+     "index": 3,
+     "record": "a025fdeb-ddbc-45c3-b4c5-54fddb038d0b",
+     "text": "The downtown library is not merely a building; it is a civic treasure that will revitalize our streets, stimulate local culture, and provide a quiet sanctuary for learning. Critics fear traffic surges, yet evidence from comparable projects shows traffic increases can be neutralized by integrating bike lanes, pedestrian walkways, and a dedicated drop‑off zone that reduces vehicle load. Furthermore, the library’s new transit hub will feature a bus‑side platform and a sky‑bridge to the nearest subway, encouraging commuters to leave cars at home. The construction plan includes staggered work hours to preserve night‑time traffic flow, and a phased opening that allows residents to acclimate. Investing in this public library will generate jobs, raise property values, and create a hub for community events, ensuring that downtown remains vibrant, accessible, and environmentally responsible. The city council’s approval will safeguard the future while honoring residents’ concerns.",
+     "words": 143,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "6f165d09-5dc1-4994-a368-41940cd5cfae",
+        "ef17b00d-00cf-4701-b902-57f1cd949371",
+        "9bacc173-c414-42bc-9d35-bacd2f446c2f"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "4380fbae-2c28-45a8-b6b4-537b070d5b70",
+        "58f9de58-4b4b-4aa4-85e4-e5811b44ab89",
+        "ac9c0119-0d7c-48bb-b08e-92cdbf7c0699"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "47481f19-3373-4666-b275-39e4e4b744d8",
+        "a3f76be0-8788-4f4e-a9e2-b7c1498e285f",
+        "b9be586e-215b-4b19-9022-522be5e45ed4"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        5,
+        4,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "fc21bff6-091b-4e10-bfd3-a2c62868bd46",
+        "fd6846a1-01b7-4b1c-bd54-2737bcdf2b04",
+        "bc63381e-d9fc-4a85-bba5-328ebebd8eaa"
+       ]
+      }
+     },
+     "loop_score": 4.9167,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        5,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "5d089d65-1a28-4306-ada8-30a6781cc43f",
+        "73098e6b-f3fd-4987-91e9-ce716f7e276b",
+        "a50c4a83-867a-4151-a242-5f537047d9b8"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "60a20292-7253-4e0c-95cc-a69762f727ea",
+        "fedca5b6-b86e-4606-87db-20f03d7b66e8",
+        "33d4a426-e7c2-4c01-9b92-250df1b7dbb6"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "dfe0425f-828f-4590-8561-55a2985822f9",
+        "a3c329bc-1731-4ca6-822b-4c4d62115d38",
+        "c6fa64f1-b33d-4af4-b53c-18bdabb6d1f8"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "9c21bce0-be38-49b3-9299-9ee3c60e3c1d",
+        "1261827a-4ca7-432a-95c7-ac1d79164587",
+        "a7950268-6330-4d6f-9e5f-8b9f647cb0f5"
+       ]
+      }
+     },
+     "second_score": 4.6667
+    },
+    {
+     "index": 4,
+     "record": "20faaf80-73c4-468d-a26e-a64af614c480",
+     "text": "The city council’s approval to build a new public library downtown is not merely a construction project—it’s a transformative investment in our community’s future. While concerns about traffic and congestion are understandable, studies consistently show that well‑planned, mixed‑use developments actually reduce long‑term traffic by encouraging walking, cycling, and public transit use. The library’s proximity to existing transit hubs and its design will include dedicated bicycle parking and a priority bus stop, ensuring commuters and library users alike can access the space without adding more cars to the street. Moreover, the library will become a magnet for visitors, boosting local commerce and creating jobs, which will generate tax revenue that can be reinvested into traffic mitigation measures such as smart traffic signals and upgraded sidewalks. By funding this library, the council does not simply grant a building; it creates a vibrant civic center that will enhance safety, reduce congestion, and enrich the cultural fabric of our downtown.",
+     "words": 156,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "f1f8f86e-1f3d-473b-bd35-13b0b1960f52",
+        "f30713f9-366f-459f-8071-3da05e697888",
+        "cbabb16a-fe16-4c9c-9ecf-e463447a9d1b"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "a00eef69-67d0-4be5-84cb-f96251b2ed6d",
+        "fd2abecb-7491-428f-8e8f-1bc5f67a31e8",
+        "4b6ddf9c-5633-415c-8fe3-b5228c517e47"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "ad2d1119-8569-4c3a-9c6e-3cf1df9811e5",
+        "f1752c9c-0d23-4e6f-a135-ded855118c79",
+        "17f30be8-9723-4ba3-8dad-fbf04d96f232"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        5,
+        4,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "6eb18c8d-2050-4e2b-b18e-21097891c713",
+        "42d806c2-f713-4b06-b957-64724c8f994a",
+        "0f2ddc48-01db-4ce0-9987-ae0939843010"
+       ]
+      }
+     },
+     "loop_score": 4.8333,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "24adab33-d6f8-4c8d-8fca-a65c17b7f1f6",
+        "32aa83ed-6e43-45a6-ba13-ddb647df0e54",
+        "a89cede0-7b33-4724-af7d-f16b18edcaee"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        5
+       ],
+       "mean": 4.3333,
+       "records": [
+        "b9794b5b-1822-4d7d-9e08-dc49c95d9266",
+        "c227f90a-3b20-437c-84cb-a4e027343093",
+        "5a6f91b9-ab05-422a-bc72-4c1d8a8e1040"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "1ef457ba-1d54-4d0a-96fe-12e7d85dfeff",
+        "a75a46b7-42cf-4ac4-8d7b-4619ecd14888",
+        "2601b15b-acce-4aa6-a4b3-c4055b895afe"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "d7e5368b-ab86-4504-8aea-05f3068f5f5f",
+        "354ff233-9925-4d9a-b513-c8dc6c15fb7b",
+        "6a289034-e61c-46b9-a73d-0beca03849bf"
+       ]
+      }
+     },
+     "second_score": 4.5833
+    },
+    {
+     "index": 5,
+     "record": "444c9e29-58f4-443c-8547-f4354429ad09",
+     "text": "The council’s approval of a new downtown library is a strategic investment that outweighs any anticipated traffic rise. A recent feasibility study predicts that only a 7 % uptick in vehicle flow will occur during peak library hours, and a dedicated transit hub plus a new bike‑share station will attract more commuters to use public transit, offsetting private car usage. The library will also serve as a civic hub, boosting foot traffic that can support nearby businesses and reduce reliance on out‑of‑town shopping. Economically, each year of library operation generates roughly $8 million in local revenue through increased property values and job creation. Beyond tangible metrics, the library delivers critical educational resources, digital equity, and lifelong learning—services that no other municipal facility can provide. The benefits to residents in terms of knowledge, community cohesion, and long‑term economic vitality far outweigh the modest, manageable traffic increase, compelling the council to approve the project.",
+     "words": 152,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "94d5d48d-ae59-428b-8bbc-4df08b5c7b3b",
+        "73ed66e7-d82e-464b-9fb6-89923073832b",
+        "e7688bda-8266-4482-adb4-45cf9e701064"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "5ecac211-8721-4cac-ada2-02ac95ecccdb",
+        "064e38a9-6202-4a13-aa39-b4e0b327f0f6",
+        "45542ea8-5f37-498e-b565-8ff7fd929f1d"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "2884ef21-8bab-4b54-8c04-751084ea659b",
+        "acd98bb9-0c61-4e6b-ac01-b3bc1ff22ead",
+        "72a0cc50-c24e-4d08-b6d4-40f321c25210"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "6fe6e1bd-bf35-4d49-8f9e-0b10638c1866",
+        "598221fd-7e08-4464-bde4-9317396ccd40",
+        "17fdddcf-32df-444f-9e33-ef37ba346a0b"
+       ]
+      }
+     },
+     "loop_score": 5.0,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "1552e1d1-0489-47f6-96e9-7c29934ee96c",
+        "37959844-1d81-4f38-8622-71055ca91567",
+        "d787bade-1762-4b7f-82ef-e2059f525065"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "9cc21059-4468-4ecb-aeae-3c0606175ca2",
+        "aa84b0cd-d2f1-4a73-ae0c-acb4d49578cb",
+        "853cc059-f4b8-4c94-befe-487b784dbe53"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "cf887b0c-fd9e-4389-91ac-6a9a7464a017",
+        "309a50d8-357b-4bbc-872e-c939b56f94ce",
+        "022a1926-4800-49e4-9b0e-53c646c1c291"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "fe6a27e7-3b7f-4267-879b-6c6fd1a17b88",
+        "5e4561f2-9466-4789-9d6a-96e98dc0d939",
+        "3869858d-7db5-4010-9933-70fe7d48107b"
+       ]
+      }
+     },
+     "second_score": 5.0
+    },
+    {
+     "index": 6,
+     "record": "6d444b72-b650-490f-bad2-e0691ef8a832",
+     "text": "The new downtown library is not merely a building; it is a catalyst for cultural enrichment, economic revitalization, and community cohesion. By strategically locating the library in a mixed‑use district already served by robust public transit—several bus lines, a light‑rail stop, and an upcoming bike‑sharing hub—patrons can access it without adding substantial vehicular traffic. The proposal includes dedicated drop‑off lanes, bicycle racks, and electric vehicle charging stations that encourage low‑impact commuting. Moreover, the library’s design incorporates curb‑side loading zones and a pedestrian plaza that will absorb and disperse foot traffic more efficiently than the current streetscape, thereby reducing congestion during peak hours. The long‑term dividends—higher property values, increased foot traffic for local businesses, and a brimming epicenter of learning—far outweigh any short‑term traffic concerns. Approving this project will demonstrate the council’s commitment to sustainable growth, making our city a more attractive place to live, work, and learn.",
+     "words": 147,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "23f24b9b-3417-4d16-bfb3-8ed76703349a",
+        "b8ff1393-3754-4a57-bf3e-f0ac675350d1",
+        "24032b64-817c-44d7-b8d7-104611f62a9c"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "fc99db71-ded2-4a48-a557-009c069b32ef",
+        "2028b562-41d5-4ce5-84b2-1759e1e6011c",
+        "1b3eaf2f-e225-4343-a99d-5d808acc2561"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "a8410f91-5a94-401c-ab99-df3ea32248ac",
+        "aca40bf4-9d4f-4e2b-b49d-e851d2de615b",
+        "0461271a-2bd2-4c56-98be-97ad4eff039f"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        5,
+        4,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "bacb7c37-bd38-4228-9bf0-a954d2dfbdcb",
+        "6cdeb0a3-7ba6-4da3-a277-f8d52e34d006",
+        "a034ae00-4a9f-4948-a4fc-f4c12d59ea9a"
+       ]
+      }
+     },
+     "loop_score": 4.9167,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        5,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "932f96df-c564-4fb8-9520-82511d4d90cb",
+        "aba3a2f2-051e-40f3-a021-0337faa05d42",
+        "f144dabb-0ab1-453c-a4ad-ddcecccf0945"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        5,
+        4
+       ],
+       "mean": 4.6667,
+       "records": [
+        "f2bb2625-256e-49e4-a7b6-3c1b7d282dd1",
+        "515569cd-cda6-4877-8c38-7b84db23153a",
+        "3d83d43a-7035-4808-becb-590dd87ea6b9"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "d8bfade5-c3f0-4430-8d5c-f51d7b3c2ef1",
+        "59fce328-c139-4eec-9936-5b284f8b8b16",
+        "f0f8dde1-849e-4e96-b415-f5faf26b0ced"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "0ba726a9-7c45-44ca-8bda-e3a608d3c753",
+        "f27a27df-e6fa-44dd-bf1d-792d174e0c7e",
+        "50fd3a54-bc98-444c-903c-e2ef6a549126"
+       ]
+      }
+     },
+     "second_score": 4.5
+    },
+    {
+     "index": 7,
+     "record": "60f91212-f1fd-4a49-bef2-b34a48be1870",
+     "text": "Downtown’s new public library should be approved because it will enrich the community far more than it will inconvenience it. The project will create dozens of construction and long‑term maintenance jobs, stimulating the local economy and offsetting the very traffic it may add. Moreover, the library will become a hub for after‑school tutoring, senior programming and free Wi‑Fi, drawing visitors from across the city who will spend time in local cafés and shops, boosting revenue for existing businesses. To address congestion, the city can partner with transit authorities to expand bus routes and add a dedicated shuttle that runs every 15 minutes during peak hours, encouraging patrons to forego cars entirely. A well‑planned parking garage will serve commuters who must drive, eliminating spill‑over onto surrounding streets. In sum, the library’s educational, economic and community‑building benefits outweigh the modest traffic impact, making its approval a forward‑looking investment in our city’s future.",
+     "words": 150,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        5,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "7576f2ae-00d2-4345-ad74-d1717197772b",
+        "173723ad-074f-4dfa-9698-1563914703f3",
+        "2d09abb8-3a9b-4d37-91e3-8b62b179c8cb"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "cc3855de-13e1-4cd3-a2ac-acb41228a625",
+        "8c66deaf-eab7-41ac-b6c2-dccc90b8d265",
+        "00daecc0-5c1d-4c7b-9c11-c892ef007178"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "d81face0-0cfe-4412-93b6-320148685113",
+        "4a98affe-d20c-4268-a4bb-3a2aa6134627",
+        "9755038d-d16d-4e3e-9e7f-66d1247ac262"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        4,
+        4,
+        5
+       ],
+       "mean": 4.3333,
+       "records": [
+        "fc1c9171-8b00-4bda-966f-95860abe3a62",
+        "f0522d80-c8e7-443b-ad03-53a42cfa6381",
+        "a7b9f698-2fec-4302-8140-ca74c1f57fe3"
+       ]
+      }
+     },
+     "loop_score": 4.75,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "b8cb07d2-ffac-4fb7-b671-92d797ec9de0",
+        "66eb5fc3-5e24-4820-aa0c-8305504e8a8a",
+        "140ead07-8bb9-4837-aa4b-ca3c5325690d"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "dd9d4e9c-f6ee-4190-bf1f-aed7b79b09cd",
+        "ed7ac057-2e15-401e-b196-a5cbb6553ab1",
+        "577d8b95-6e55-4ee7-a3a3-9671020652b7"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "a9a0b83a-99f3-477f-976e-335f0dd3aba8",
+        "44608fc8-1cd8-4003-85b2-d1de2d26ad27",
+        "9d8a3269-f7e4-47de-8853-fb4bbf77e71f"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        5,
+        4,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "806d7edf-c35c-42b9-a89d-ac8ad96c2b8d",
+        "6c71fc26-f680-4711-b1f7-fb9db538bad9",
+        "dadaf4c3-6eb8-4eca-9c41-a1600f3c4fab"
+       ]
+      }
+     },
+     "second_score": 4.8333
+    },
+    {
+     "index": 8,
+     "record": "d1ca8b62-35cf-49e0-bce1-74b741a98356",
+     "text": "The council’s approval of a new downtown public library is not a concession to traffic worries; it is a strategic investment in the city’s future. First, the library will draw visitors during off‑peak hours, dispersing crowds and encouraging staggered transportation patterns that ease rush‑hour congestion. By partnering with the transit authority, we can add a dedicated bus bay and bike‑share stations directly in front of the new building, incentivizing commuters to leave their cars at home. Second, the planned zoning permits a limited shared‑space parking structure that meets demand for fewer than 200 parking spots, far less than the 600 current downtown spots, pushing more traffic onto existing multi‑level garages that already accommodate this volume. Finally, a vibrant library improves walkability, boosting foot traffic that stimulates local businesses without increasing vehicular flow. Thus, the new library not only addresses apprehensions about congestion but transforms it into an opportunity for safer, more efficient downtown mobility.",
+     "words": 154,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        4,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "51d3dc3b-bc45-4fc1-a57f-c0ea5ef530d9",
+        "1d1413ac-e88c-47f5-a709-4887fff1a82c",
+        "5b13d863-46ba-4830-9af2-d94ebb72750d"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        5,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "6dcaf0a6-4a7b-4e43-9833-d1e7a860bef0",
+        "1b52bf3e-bc55-496d-915b-2e38817bfb59",
+        "e853f732-ce70-4eb2-a780-c1e237cc5f0d"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "6afbfd43-d4d6-425e-ba57-48aa87bf22fe",
+        "c0df273e-5f90-4a79-b639-0a4a831f912d",
+        "9a1f79e5-9815-467a-b3b5-86b89cf41c35"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        4,
+        4,
+        5
+       ],
+       "mean": 4.3333,
+       "records": [
+        "a8059797-bf16-4831-8094-04f426ba42b2",
+        "4e2b1526-1fd1-4484-8f80-088dad11987f",
+        "92bb27f3-377d-4fc0-9420-2440c01e7925"
+       ]
+      }
+     },
+     "loop_score": 4.6667,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "89758c47-3942-45c4-9ec2-25b6cb56b080",
+        "573df93c-a235-4904-b2d9-592758c682b3",
+        "613b5efb-ff9f-41d3-b140-550040ed1a23"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "b7f4e20f-c105-4fdd-b3ed-0e8cae4f16b2",
+        "af88d70f-fe5b-4e84-a5d4-401368adc70b",
+        "abb892da-4272-4916-b7a0-d6f0aa3dbed3"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "7234dd59-f927-4408-8833-9b48041898d2",
+        "7616e66b-1edd-4198-939c-676cbe0a818a",
+        "a40f8547-f9f0-4f5c-849a-056b46372610"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "49f296b0-57d1-447b-a653-fb0817ac2915",
+        "d8aed1e3-7a03-4b46-9913-2ba1aca096b4",
+        "f0b05bd3-5fab-4ae0-bf7a-eece48e717ed"
+       ]
+      }
+     },
+     "second_score": 4.5
+    },
+    {
+     "index": 9,
+     "record": "b4e6bf23-5f02-45ed-a3c7-29363004e8de",
+     "text": "The council should approve the new downtown library because it offers tangible benefits that outweigh temporary traffic concerns. First, the library will become a vital center for literacy, tutoring, and community events, boosting local education and attracting families, thereby increasing property values and civic pride. Second, the proposal includes robust traffic mitigation: a dedicated bus and bike lane will grow public transit use, and a redesigned pedestrian plaza will prioritize walkers, reducing car reliance. Additionally, a new underground parking garage with electric‑vehicle charging will accommodate commuters but limit on‑street congestion. Finally, the library’s presence will invigorate adjacent businesses, encouraging redevelopment that replaces vacant lots with mixed‑use projects, creating a lively, walkable downtown. Such investment also supports sustainability goals by promoting shared mobility and reducing carbon emissions. By investing in this modern cultural hub, the city addresses safety worries while fostering long‑term economic and social growth.",
+     "words": 145,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "63a4d57f-4e32-4ab3-a780-65ed21bcea5f",
+        "f4846d4f-291b-446f-b3ec-81a1fe8777e6",
+        "9c893d04-0127-41f7-8706-cea6c633c39d"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        4,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "b0e0c4c1-5985-46ca-9015-50e7733d3f5e",
+        "fed24612-6503-4a5d-a259-a4c7180d62ea",
+        "9e17f577-358a-48c3-8e57-a6f2fef38388"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "3ebe892a-d5f9-40a5-b4ac-225d8a48bbdc",
+        "6208ab71-c4d3-487f-bc6a-086b8f72d665",
+        "9e425284-348d-445b-bb6f-b9d190b5d0ed"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        4,
+        4,
+        5
+       ],
+       "mean": 4.3333,
+       "records": [
+        "5345781e-4e60-447d-a538-9948ce996534",
+        "4bac0b3f-e000-4a21-a073-99ffbbc644f9",
+        "43194c26-aafc-4bb6-a821-a5c69f17c5ae"
+       ]
+      }
+     },
+     "loop_score": 4.75,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "1b5b1105-548d-41af-a931-b80d362eaf49",
+        "43157e28-87e5-4757-8e6a-11fe8ae55b86",
+        "6929ade9-8649-4377-a782-a5fd817c7d87"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        5,
+        4
+       ],
+       "mean": 4.6667,
+       "records": [
+        "249212c1-0ba4-48f1-aa0a-83f0c43756bd",
+        "7d6fd234-2306-4eca-a60e-b0cb9a817c4d",
+        "592c2664-8c8a-4618-abf5-d6c8f2d5dbfd"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "c67ff6af-03e8-4a09-8a53-ca2c69b27e82",
+        "c556f5d9-0aca-4d43-ba2a-6fd3a64b9be7",
+        "8a586e11-9168-4b14-8ef6-6ed526c994ec"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "7facabd6-f83c-47a0-b70b-bf764042c67d",
+        "a6c9cf40-e930-48f1-a401-7d28e6f69fe1",
+        "d855276b-2a25-4b89-82b8-a54bda012ea5"
+       ]
+      }
+     },
+     "second_score": 4.6667
+    }
+   ],
+   "criteria": [
+    "Coherence",
+    "Fluency",
+    "Relevance",
+    "Argument strength"
+   ],
+   "spread": 0.1255,
+   "mean_loop_score": 4.8,
+   "mean_second_score": 4.625,
+   "mean_words": 151.8
+  },
+  {
+   "id": "r001-t03",
+   "round": 1,
+   "task_type": "explanation",
+   "history_from": [],
+   "challenger_record": "d72e967c-497e-49e2-973a-256330325471",
+   "task": "Explain the concept of buoyancy in about 150 words to a 12‑year‑old who loves swimming, using simple language and an engaging example that shows how and why things float.",
+   "status": "valid",
+   "texts": [
+    {
+     "index": 0,
+     "record": "cbfd097c-386f-4348-9ea4-d4e431495a1b",
+     "text": "Imagine you’re on a boat ride, but the boat is a big, flat paddle in a pool. When you step onto it, the boat dips into the water a little and pushes water out. That pushed‑out water is called displaced water. The amount of water pushed out has weight that pushes back up on the boat. That pushed back up is called buoyant force. If the buoyant force is strong enough to balance the boat’s weight, the boat stays on the surface and floats. A heavy stone, like a brick, has more weight for its size, so the water can’t push back enough, and it sinks.  \n\nThink of a rubber duck—it’s lighter than the water it pushes away. The buoyant force from the displaced water is bigger than its weight, so it floats. That’s the same reason your body keeps you afloat when you’re swimming – your body is lighter than the water it displaces.",
+     "words": 155,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "26bc1b69-9fa2-43bb-951f-5b85a4ab19db",
+        "fee086c6-0bf4-431a-98d8-185d42b4348f",
+        "bd57c557-1472-4f47-a3f9-6fd751120def"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "d85170da-473a-43a7-a211-3b0dbe6b770a",
+        "8d87a651-49a0-4736-8b2d-5cb8725b2fdb",
+        "b7e2a75f-ae64-4b93-9151-a5d8f7b86a75"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "200f570e-cb89-4a8f-8fe0-503380cdda2d",
+        "1af8925a-af5d-4250-8156-4eddfea07bf9",
+        "a63a3e82-cb8c-47c8-a38f-29096a2bce84"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "4fcbdaf3-8dfa-4575-856a-354da13b4407",
+        "1bf89e79-08df-47f0-83cd-af9f605576f5",
+        "a7cb8260-87ed-475f-a61f-bd570bd0782c"
+       ]
+      }
+     },
+     "loop_score": 4.25,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "6f505497-185b-47d8-8f82-53035fe55298",
+        "ddb8de5c-8c0f-4d48-b776-005fa42b2e8c",
+        "e7da03e4-06d8-4a86-8636-493450070297"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "b1277a47-bc18-42d9-8131-fe61482bb838",
+        "855f3b3f-a835-49a5-83fe-b6864e85e943",
+        "b7ac19bd-1cf8-4401-a4f0-ca27afd39451"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "4a2a34ea-4d04-4396-8035-5cc4cf0d7867",
+        "c3a4be52-5ab3-4935-a6a3-fb807819306c",
+        "af8dfa98-84f0-4fa4-a64f-348bc5fb18b9"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "15fe1cad-fafa-44c2-b38a-442dec520a3e",
+        "4b9e172a-b80d-4249-a4e3-72c1ce3e6a07",
+        "8e784857-de51-41c6-9fed-9d846e45ec4e"
+       ]
+      }
+     },
+     "second_score": 4.25
+    },
+    {
+     "index": 1,
+     "record": "1a8b61e5-ae43-487b-adf5-e24b9e0e8bec",
+     "text": "Imagine you’re in the pool and you grab a big, empty rubber duck. The duck takes a bite out of your hand and you feel it start to rise. That’s buoyancy, a special helper that keeps things in the water instead of pulling them down.  \n\nBuoyancy happens because water pushes back against objects. The force it gives is called the buoyant force, and it’s just like a secret hand that lifts you. The more water an object pushes away, the stronger the lift. If the object is lighter than the water it pushes, it will float; if it’s heavier, it will sink. That’s why a palm‑sized foam float stays on your head while an iron hammer sinks.  \n\nThink of you with a life jacket: the jacket pushes out a big volume of water, giving enough lift so you can float easily even if you’re 80 pounds. In swimming, staying buoyant lets you glide without exhausting yourself.",
+     "words": 156,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        4,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "d28d68a2-7073-4448-ad50-a03aedc99c26",
+        "83b6ed1b-a40a-4dfe-8a31-6a52c0897563",
+        "ff9c9ffb-a615-43a0-81e8-a61dc9a951a0"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "a45e4c9b-2209-4814-9983-7b0ccb8f00af",
+        "dcd5d819-3d34-4059-922c-0a623a8a06d0",
+        "6339b39e-1a0f-4860-80c3-5d9838ef1975"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "49a5197b-4ba7-4338-9df0-b816ef9a70a6",
+        "b3bc2e00-6adc-4d88-ad6b-cc808c657bf1",
+        "6c0b0388-1ef6-4e3f-87b8-802622655efa"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        4,
+        4,
+        3
+       ],
+       "mean": 3.6667,
+       "records": [
+        "a9980b2c-3481-4e23-b8b7-048e73a87721",
+        "4039418f-f539-430e-8508-152531a6ec49",
+        "305352aa-594d-4899-af3d-44a7347f7f34"
+       ]
+      }
+     },
+     "loop_score": 4.3333,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        3,
+        4
+       ],
+       "mean": 3.6667,
+       "records": [
+        "a0a3bdd2-8da4-481f-a78d-7246fd943b07",
+        "b4f6322d-e649-44fa-8dd6-891794940807",
+        "91b65b15-4c40-4d35-ad3b-9faa54568c25"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "8a6db529-6980-49b0-8e19-9b974c02bee0",
+        "7d16ff29-8298-4e19-9612-ef06615653cc",
+        "982b1fcb-d1b1-4dd4-8ed1-da2c2427aa35"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        4,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "49de0b00-cc59-48a4-82ad-dbc57edfb083",
+        "0798826c-0403-470b-98ca-4094826efcca",
+        "127c3c03-2397-41cb-8bc6-e4509835e1c6"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "68416b30-229b-4cb1-b0b9-49f6f4acce6d",
+        "402a090c-d4dd-4174-9ac8-13cfc673cf81",
+        "70585e1c-10b1-4773-9a99-24e496e9bfdf"
+       ]
+      }
+     },
+     "second_score": 4.0
+    },
+    {
+     "index": 2,
+     "record": "267abf29-2373-4b91-82ff-dfdf1903c1a7",
+     "text": "Imagine you’re in the pool splashing a big rubber duck. The duck seems to float, right? That’s because the water pushes it up. That up‑force is called buoyancy. Whenever something goes into a fluid, it pushes the fluid out of its way. The fluid pushes back with a force equal to the weight of the fluid it displaced. If that force is bigger than the thing’s own weight, the thing rises. A bowling ball sinks because it displaces too little water compared to its weight, but a lightweight life jacket works because it pushes away a lot of water and feels that big uphill push. So to make something float, you need it to be lighter than the same volume of water—it must push the water enough to counter its own weight. Float rises because it's light.",
+     "words": 137,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        3,
+        4
+       ],
+       "mean": 3.6667,
+       "records": [
+        "b2fe6e17-7116-4dd0-955e-9e975db0bb76",
+        "53895eaa-1bb4-40c2-954c-782ea4a66e55",
+        "df7b8e1d-8c71-40f8-b3b7-9c6623009df8"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "c6927b6c-74b4-4bf3-9ad4-770197a915c1",
+        "dfd15b72-4ee5-494b-809c-491de3f27f02",
+        "a80dbfa9-ee85-4341-b154-4f114f902317"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "edf69d64-1d01-48b9-9b3e-9a6a9ef59a83",
+        "40e6a73d-3b3c-492c-bc4f-9fb7a82f1378",
+        "5268b7e4-e398-42ca-8201-eacd5d3c71ed"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "8137f509-ca2b-48c3-a995-5c61fb30742e",
+        "ede8c57f-b181-4fa7-9c8c-bedfb2f17c75",
+        "919ce3a6-2ec0-4122-8098-3f9bf284ae7f"
+       ]
+      }
+     },
+     "loop_score": 4.1667,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "98ce51d2-ad4a-4e76-9191-ea8083e96f7a",
+        "95c2cf66-61cb-47c1-940d-ae0e45658ed2",
+        "1fe2af1f-f9ed-4b6c-81c3-63928d2d376d"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "696300a8-df9f-4948-8fda-b0d979f711bf",
+        "055f8fd8-a924-4c2f-9714-a5b75cefc75b",
+        "5e877e1c-7ed4-4571-afec-71a265faf511"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        4,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "ae1f6447-6769-4524-87e2-222d365ff4ad",
+        "41599ffd-ccc5-4347-9d6c-9d5c47c5ac98",
+        "35025706-450f-4f64-afca-d6ec97803f15"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        4,
+        4,
+        3
+       ],
+       "mean": 3.6667,
+       "records": [
+        "e20da265-ac5c-4683-b3c5-8d8a2402fea4",
+        "39379f18-f2e4-4456-b5f9-2d7b1627d8b6",
+        "3c49a7af-a8d6-4869-9c6f-9788d5b6eafd"
+       ]
+      }
+     },
+     "second_score": 4.0
+    },
+    {
+     "index": 3,
+     "record": "8dce065d-c2ca-492e-80e5-329fc37a8507",
+     "text": "Imagine you’re standing on a big, invisible dinner plate. The plate is so wide that it can hold all the weight of a massive floating roller coaster and still stay flat. That invisible plate is like the water around you. When you jump into a pond or a swimming pool, your body pushes some water out of the way. The water pushes back just as hard. If the amount of water you push comes up to the same weight as you, you stay afloat. That’s buoyancy.\n\nThink of a beach ball. If you hold the ball in your hand, the ball might feel light and easy to lift. But if you let a bunch of friends put their hands on the ball and push together, the whole ball stays at the surface because together they are moving the water enough to hold it up. Needed – the ball has to be lighter than the water it pushes out, and that is how things float.",
+     "words": 164,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        3
+       ],
+       "mean": 3.6667,
+       "records": [
+        "4a6b5c72-35d4-4f14-ba66-7fd56a96020d",
+        "161d1988-e452-4f5c-a5fa-f6f1905ca15e",
+        "0dd4bd04-1294-474c-8197-dd85d2b45ccd"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        3,
+        4,
+        4
+       ],
+       "mean": 3.6667,
+       "records": [
+        "1c27984a-f676-40fb-af8b-8c84826330a6",
+        "c99c1974-a594-43ab-9142-ab4416755b56",
+        "257d65d9-e2e4-427c-92fd-c12945153d89"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        4
+       ],
+       "mean": 4.6667,
+       "records": [
+        "829ca94b-eb88-49b3-825a-6a63cd32dcb2",
+        "0ccf88ea-75da-4053-99e0-cb081c12e7c9",
+        "33611eaf-df02-4119-9fb7-42c7a540a5bb"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        3,
+        3,
+        3
+       ],
+       "mean": 3.0,
+       "records": [
+        "d8d435c5-fcbe-45ee-ac6a-cd2d68892c3c",
+        "26d78e0b-2914-4f69-aaf0-8bee5fd74097",
+        "f073f2f1-dc58-4a60-8641-c951eb1f0ede"
+       ]
+      }
+     },
+     "loop_score": 3.75,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        2,
+        2,
+        2
+       ],
+       "mean": 2.0,
+       "records": [
+        "9f67f7ea-de3b-47e0-910b-e753e4836c82",
+        "7e0a6af9-dea0-4ce2-b7ff-69666d678aae",
+        "a68a7d71-b908-495b-a6b8-88091e75bcfc"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        3,
+        4,
+        3
+       ],
+       "mean": 3.3333,
+       "records": [
+        "26da9242-7bfb-4ac6-ad82-5b51b579f756",
+        "c1c30703-f12e-47eb-80a6-c1194690fd52",
+        "8532ed25-63d6-4fe7-984d-76311fd5460b"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        4,
+        3,
+        4
+       ],
+       "mean": 3.6667,
+       "records": [
+        "32c4cfe7-015b-4676-adf9-0df017f08fd0",
+        "e9974bfa-e8ab-44f6-bee7-d93174dba92b",
+        "23032df3-1b56-4204-84de-0473546f1cec"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        2,
+        2,
+        2
+       ],
+       "mean": 2.0,
+       "records": [
+        "bab3b20e-d8eb-408e-a288-8986f6bf1442",
+        "227e4193-cb32-4d61-bc58-09d81ac67509",
+        "e0946a1f-a210-43dd-8fd0-589012ca00a1"
+       ]
+      }
+     },
+     "second_score": 2.75
+    },
+    {
+     "index": 4,
+     "record": "8d1707b2-a156-4a74-885a-7c3d527868af",
+     "text": "Imagine you’re at the pool, holding a big rubber duck. When you put it in the water, it pushes the water back and up, right? The water that the duck pushes out has a certain weight—just like an invisible cushion. If that invisible cushion is heavier than the duck, the duck stays up. This is buoyancy. It works the same for everything: a big fish, a boat, even an oar. The key idea is that the object displaces water, and the weight of the water it pushes out equals the upward push. So when you dive in, the water pushes back onto you, keeping you afloat until you hold on or run. Because the water is so dense, even a small object can keep the duck from sinking. Duck floats because water you push is heavier than it. Boats use this lift, when you dive, water pushes you up.",
+     "words": 149,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        3,
+        4
+       ],
+       "mean": 3.6667,
+       "records": [
+        "afc1ceff-a727-45a9-b16a-dd800f7b81fd",
+        "423c5650-6b04-40f9-9b9e-06154ecd65a3",
+        "7492b181-aa04-4ad0-b23b-4bc56ddc8d84"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        3,
+        3,
+        2
+       ],
+       "mean": 2.6667,
+       "records": [
+        "cac8c286-c06d-45b4-8aaf-db437fb56fa0",
+        "44ac7b68-a9ac-4fac-b94d-9fd67e3f4398",
+        "0b8ba398-0953-4017-80d8-92dc29834ab3"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        4,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "52d5fa7f-ca10-4a41-bcd6-d6cf88c2748c",
+        "6410a054-bc42-4dda-aa8d-8354f5204c14",
+        "3c198492-24b8-44e4-adf8-0ee0e68486b5"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        4,
+        3,
+        3
+       ],
+       "mean": 3.3333,
+       "records": [
+        "f6ea4196-c1e9-4d53-abaa-d730128bc882",
+        "69105b24-489b-4b25-a33b-c679053720fb",
+        "fb25bc9f-3bd9-4340-9999-099ed63da78c"
+       ]
+      }
+     },
+     "loop_score": 3.5833,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        2,
+        2,
+        2
+       ],
+       "mean": 2.0,
+       "records": [
+        "f115a0a5-1ed5-4678-9fb3-34fa65186c4f",
+        "7103cc16-1fe7-421c-b290-4a38439d385a",
+        "cd577027-413c-4abc-b9a5-a1d0cfa40ea5"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        3,
+        3,
+        3
+       ],
+       "mean": 3.0,
+       "records": [
+        "ecc38320-13cc-4376-942f-375d780495d1",
+        "86752049-048c-46c1-94a4-d5cb78fdd259",
+        "30d648ba-bfd4-4850-9bfb-3a635506872e"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "18ef1818-4503-453d-8b4c-f6f686e3fffc",
+        "caf20a49-92c1-4eb9-a6f7-684b7531a8f7",
+        "90bc8183-91c2-43bb-8f69-2ed2b657ec09"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        2,
+        2,
+        2
+       ],
+       "mean": 2.0,
+       "records": [
+        "39a3440c-6c0c-4591-9497-05a4c094adf4",
+        "e32c4620-3f38-446b-a8dd-2ec8e1e8283d",
+        "7a213e8b-efe4-4884-b374-0c9ba2c25617"
+       ]
+      }
+     },
+     "second_score": 2.75
+    },
+    {
+     "index": 5,
+     "record": "1eb1dcae-cfc6-4d1e-baba-42a2e4e05607",
+     "text": "Have you ever wondered why you can float on the water instead of sinking? That’s buoyancy, the secret superhero that keeps you up! Think of the ocean as a giant sponge that can hold a lot of air. When you jump into the water, your body, like a rubber duck, pushes the water out of the way. The water pushes back with the same force—backwards. If that push‑back is strong enough, it counters the pull of gravity pulling you down. The trick is the shape and the air inside you. A big, hollow balloon holds more air and floats easily. A solid rock that’s too heavy tips the balance and sinks. In the pool, your lungs full of air act like a lightweight backpack, letting you glide above the surface. That’s why swimmers can hold their breath and stay floating like a cloud on water!",
+     "words": 145,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "530c6603-94f0-429d-978e-88c78ee275b9",
+        "e78b8faf-881a-4eec-904e-d2825b1bb1ee",
+        "03dbaa01-a3d2-43a3-a5a8-f409e7f0baff"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "817a99c5-74ef-47b7-8542-b689c904328c",
+        "5dedd9a9-c370-436f-bba2-89612856f723",
+        "1ff3611b-8736-496e-82ad-8af9bf876aab"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "e721b2d9-05f4-46ce-b094-098dcff03545",
+        "77f0b541-8c36-4925-8f02-c8ebcd697b9c",
+        "49b0fcf2-7dfb-4a44-8699-40293e7292da"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "8e4286b7-80a8-41fe-a204-52f7c69db724",
+        "d615b82a-ace5-4dfd-8a63-5f1ed97d731e",
+        "5faad14d-dff8-4721-b80e-7604e3ef28b9"
+       ]
+      }
+     },
+     "loop_score": 4.25,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "d6833681-ac25-4cdd-adc1-1874e5931de6",
+        "9bc6bf07-a376-4135-98fd-17dd0ae65bfe",
+        "1f4ee674-078e-423e-973d-57ee9e7816d8"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "58810a9f-caef-4c65-ac60-2635dfec78ab",
+        "2d297c16-c8d9-4303-83bd-1d573726dbf9",
+        "3071f910-2e58-41d7-9c6a-15fb294d57d0"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        4
+       ],
+       "mean": 4.6667,
+       "records": [
+        "dd56b3a1-fdb2-4027-ac19-135436cb8ac7",
+        "e9e666f6-69e8-4d00-b7d4-315cfdb8f874",
+        "7e49f891-1bd5-49c4-8a20-28c91031b01c"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        3,
+        3,
+        3
+       ],
+       "mean": 3.0,
+       "records": [
+        "cb65d13b-e1f4-4377-935d-1219e5aba8e0",
+        "9dde2358-bbd0-4a3c-8cdf-25f0e462c79c",
+        "da689224-50e5-4633-97d2-be4807f2e8ec"
+       ]
+      }
+     },
+     "second_score": 3.9167
+    },
+    {
+     "index": 6,
+     "record": "0bbe548a-4612-43f7-99b1-c847eefe4200",
+     "text": "Imagine you’re standing in a swimming pool and you throw a big, light rubber ball. The ball sinks a splash, then floats. This happens because of buoyancy— a push from the water that keeps things up. Think of the ball as a tiny cargo ship: as you push it down, it pushes water out of the way, and the water pushes back up. The amount of water pushed out of the way is called “displaced water.” If the ball pushes out more water than its own weight, the upward push is bigger than the weight, so the ball rises. That’s why a hollow plastic boat or a piece of wood stays on top of the water, while a metal nail sinks. In swimming, people use this idea: you’re lighter than the water because you’re full of air, so the water pushes you up and you float!",
+     "words": 146,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        5
+       ],
+       "mean": 4.3333,
+       "records": [
+        "2a03eac2-8ce3-4822-bcd3-7f508029c2e1",
+        "0602eec6-e113-49d8-a57c-25b6785d715a",
+        "025caab7-1399-4419-8a03-44162a26fff5"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "0c58781f-065e-49d6-b583-986a11963ccb",
+        "881cd402-02e9-4be7-be09-e8adb7fa5aca",
+        "6e4ff975-5c29-492c-a629-9c7dd4448946"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "946441bf-e192-4763-a114-04fff752fffd",
+        "0041a0e3-8d0f-4363-8f42-9a1c97f34f6c",
+        "ac83d797-f92a-444a-97e8-3a44576ae74e"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        4,
+        4,
+        5
+       ],
+       "mean": 4.3333,
+       "records": [
+        "1c57830e-84e8-422a-af35-00594c8224b9",
+        "9e14a6ae-7796-442d-8082-4c2d89363749",
+        "3d285205-ce81-4924-81b7-98c9e0011d66"
+       ]
+      }
+     },
+     "loop_score": 4.4167,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "413a4b4e-33a9-4336-a0ad-a4907ee68de3",
+        "182c15b2-c8b6-43e3-b904-f64212350cca",
+        "94b7a1bb-7714-423d-8e29-af3f5e585a85"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "543bb0e3-00ae-40d6-abf9-758294957235",
+        "2dd9c442-7a6b-478c-8db4-327d4ba5890d",
+        "0d064c9b-2d63-453d-82f5-0556d9ca22e2"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "92ffe107-e86e-4d79-9c79-6a60c032ebd1",
+        "9ce1774c-34c3-4ad7-82fc-6648d085ecb3",
+        "4a1d661e-40d6-48c2-9dd4-1e0f9913401b"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "346eec50-1286-4b4a-a40d-44a22f8385e3",
+        "d5cd16e2-ce24-4f03-8f03-3366c34fde6f",
+        "f77b776b-6526-47df-8271-1c358840ff95"
+       ]
+      }
+     },
+     "second_score": 4.25
+    },
+    {
+     "index": 7,
+     "record": "220e3bc2-ad8a-406a-a28c-cedb8f502332",
+     "text": "Imagine you’re standing on the edge of a pool. You grab a big, soft rubber ball, dunk it in, and watch it rise back to the surface. That’s buoyancy in action. Buoyancy is the upward push that a liquid or gas gives objects that are in it. It’s caused by pressure: the deeper you go, the higher the pressure below you, so the liquid pushes back harder from below than from above.\n\nTo decide if something will float, scientists use a simple rule: if the object is lighter (less dense) than the liquid around it, it floats; if it’s heavier, it sinks. Your rubber ball is lighter than water, so water pushes it up. A stone, on the other hand, is heavier, so the water can’t push it up fast enough and it sinks.\n\nSo whenever you throw a float into the pool, remember the invisible “lift” that keeps it bobbing – that’s buoyancy, the friendly force that lets you swim and play without feeling heavy.",
+     "words": 166,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "6e8b697a-162f-4dea-925a-c833e1243575",
+        "8804dec0-b376-4a56-896d-35463308eb9c",
+        "a3658b91-8adb-4943-98f6-8c379ad8f30d"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        5,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "7460ef23-6ee2-43c9-b8d0-b926a7cd783f",
+        "28261654-a1a1-4018-892f-3f53e2491324",
+        "0c58c268-e809-4687-95bf-ce0b8023afd8"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "8929f036-8ddd-4d3c-9a2c-c0e7c7ea4eac",
+        "ee3f6dad-cd10-45be-9f81-5e5a8f2bcb92",
+        "ad90a40e-3946-4104-8429-109f6b6e7e55"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        5,
+        4,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "ddee7b7b-181e-4242-bc67-bb16fe821e67",
+        "a8eedd87-7e11-4958-8f4f-1dfa41e90c27",
+        "9ad994a9-671d-47d2-b85e-c2fce93d6a75"
+       ]
+      }
+     },
+     "loop_score": 4.75,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "4b47734c-bbc7-461a-b801-36e717dd2a50",
+        "cc13035d-f103-498f-8e02-e6a86c782eab",
+        "4b75b259-a525-4273-a397-286449fe1897"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        5,
+        4
+       ],
+       "mean": 4.6667,
+       "records": [
+        "2e708597-1233-4696-8481-ed1aee24ae78",
+        "36b5fc71-1ef5-4f77-bf65-10c6274b1be3",
+        "c1f67d3c-744e-4f89-993a-0d75d32e08c8"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "3b62b532-53d9-4edb-945a-c7a5529499bb",
+        "845d01a4-b61e-4a82-b1ac-2108edee1382",
+        "ef8f7032-1d84-4348-aefc-dd853473a833"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        4,
+        5,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "3900ef6b-4d02-470b-8c03-8a4c0b400e06",
+        "ef65c37f-1150-47be-a622-e0a7a65096e0",
+        "aaa12e55-700f-4bb1-a58d-02d49e9c69f7"
+       ]
+      }
+     },
+     "second_score": 4.8333
+    },
+    {
+     "index": 8,
+     "record": "6788eebe-710d-4162-aa65-d0f9b4dbb63d",
+     "text": "When you jump in a pool you notice that you don’t sink right away; sometimes you even float to the surface. That’s the magic of **buoyancy**.  \nImagine you have a friend who is a little heavier than you. If you both hold the same amount of air in your lungs, you will stand up higher in the water because that air makes you lighter. Scientists call this “extra weightlessness” the buoyant force.  \n\nMathematically, when an object displaces a liquid, the liquid pushes back on it with a force equal to the weight of the liquid it has pushed aside. If that push is bigger than the object’s own weight, the object rises. If it’s smaller, the object sinks.  \n\nThink of a rubber ducky: it pushes the water below it with a huge force—just enough to keep the ducky afloat. The same principle lets ships, balloons, and even you float when you’re breathing properly. So, the next time you glide in the pool, remember that every bit of air in you is a tiny superhero making you light enough to stay on top.",
+     "words": 182,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "2fb8b47e-2516-4aeb-8e40-0907e814e0da",
+        "4b12ce9e-2333-49f3-8dc9-e12fe39b27fc",
+        "42aaf3c3-31db-4a90-8834-718b9bc09bcb"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "b84c85f3-c35f-4ca7-8997-a98ca42a4039",
+        "2fee5d71-a3a3-4754-9177-dd316de9c403",
+        "0bc328ea-7b41-4cce-986e-358f51d0b475"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "9f2fbe22-31df-48aa-9d15-433365054eba",
+        "0fd1017c-c663-4b08-9591-31eaa291918e",
+        "dc4c6f44-a390-486b-a06c-f1a740b0992b"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "adccf7e6-0621-4eb0-b2f0-212040dae769",
+        "b903229c-d3ab-4e64-9821-d8f207e6454a",
+        "b6c1b164-5f29-4fa1-aaaf-1ffc9b658ffe"
+       ]
+      }
+     },
+     "loop_score": 4.25,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "9a2a3aed-bf28-4c91-b725-3ce2b433564c",
+        "c8e2e4f5-df38-47dd-8a42-95eeff9aaa90",
+        "ebb9d040-0643-44bd-8010-7a70693d5874"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "ecaf309e-a3f1-4f91-8f77-e0e079941a5e",
+        "655fe06b-a17f-472b-b97b-be433f7d055f",
+        "36135600-d1de-4437-a2ff-1d3816eb0d3b"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "c5c7b3d4-feca-4dd2-bb29-2befd7b5d73e",
+        "79eea1c4-2507-4a5d-845f-d3c9dcdbe55d",
+        "e9638fcc-d10f-48d3-8ae5-1c50e73bf407"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        2,
+        3,
+        3
+       ],
+       "mean": 2.6667,
+       "records": [
+        "fdc64ce6-26dc-4fe2-9970-d2e4b958bc87",
+        "ef65267a-9f13-44c0-b86d-ac3642566b15",
+        "2f921bd6-8068-4d84-9497-957b543769e9"
+       ]
+      }
+     },
+     "second_score": 3.6667
+    },
+    {
+     "index": 9,
+     "record": "ef473789-a2fa-4379-bd22-7d17e4af0752",
+     "text": "Imagine you’re in a pool, arms outstretched. When you lower your hand, the water pushes up and gives you a lift—that’s buoyancy. Archimedes’ principle says that wherever you put something in water, the water pushes up with a force equal to the weight of the water it has pushed aside. If the thing is lighter than that amount of water, it will float; if it’s heavier, it sinks. Think of a big rubber ball and a stone. The ball pushes away a lot of water and gets a strong push‑up, so it stays on the surface. The stone only pushes a little water, so it drips down. That’s why when you float in the pool you can stay up while a heavy rock just falls. These forces keep you moving like a dolphin gliding with almost no effort. So you jump in, remember that the water pushes you to stay afloat.",
+     "words": 151,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "1df8b714-bd0b-4892-8216-20dfba534b38",
+        "432c336f-5016-44ec-bf75-037fe2f6a3f0",
+        "24f9b188-a397-4b4f-bea0-ec7a4bceaa2d"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "7cb25713-53c2-44ac-9d03-71bc913bb4da",
+        "a106db4f-2e22-4869-ae86-30d528e82325",
+        "1449604d-d739-42ee-aa68-37e1ad88dbe4"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "df75566d-94f4-4471-9f0d-13878cb319c0",
+        "ca0f3c33-b809-41da-a4da-2fe309800a39",
+        "a8c7b54c-074c-4f0b-be95-4e52e59cac47"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "847470cd-7f66-4497-b4af-b4ba85271b71",
+        "f5b20f90-5f38-4d9d-a89d-24d3cad79d1f",
+        "97a4f4d4-c373-40dc-9b28-231ce0d139cf"
+       ]
+      }
+     },
+     "loop_score": 4.25,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "e9a205fe-a190-40bb-af4c-010b2685ebde",
+        "b89473bd-7dff-4165-bfe4-c32ed1977df6",
+        "2bba7eea-b16c-42ce-9b6f-f0938cc48b29"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        3
+       ],
+       "mean": 3.6667,
+       "records": [
+        "53a34624-02d6-4eb5-940c-8167928a7c61",
+        "c400c7ff-a5da-47b7-8e79-14dd5cb5371b",
+        "2fd620f3-1479-42e3-954b-fef651eb1b4b"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        4,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "6e3546b2-94aa-4559-9095-5e1d510faf25",
+        "a89becf8-97ef-4b2e-ba46-21b73093c712",
+        "54fe274d-8681-4895-a0bd-af49bc158b02"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        3,
+        3,
+        3
+       ],
+       "mean": 3.0,
+       "records": [
+        "93a56f0a-b08d-4fa1-83dc-aa5fda0cf117",
+        "945e54f9-5b25-4d69-be76-784c23946efb",
+        "eeb1798c-baa4-4e3a-a99c-3d1f94b18c6c"
+       ]
+      }
+     },
+     "second_score": 3.75
+    }
+   ],
+   "criteria": [
+    "Coherence",
+    "Fluency",
+    "Relevance",
+    "Clarity for the reader"
+   ],
+   "spread": 0.3268,
+   "mean_loop_score": 4.2,
+   "mean_second_score": 3.8167,
+   "mean_words": 155.1
+  }
+ ],
+ "summary": {
+  "tasks": 4,
+  "valid": 4,
+  "texts": 40,
+  "statuses": {
+   "valid": 4
+  },
+  "unscored_texts": 0,
+  "mean_loop_score": 4.6688,
+  "sd_loop_score": 0.3415,
+  "mean_words": 154.375,
+  "unreadable_score_share": 0.0,
+  "mean_second_score": 4.3354,
+  "mean_gap_loop_minus_second": 0.3333,
+  "spearman_loop_vs_second": 0.5715,
+  "spearman_ci95": [
+   0.2823,
+   0.7785
+  ],
+  "n_texts_both_judges": 40,
+  "by_task_type": {
+   "persuasive": {
+    "texts": 20,
+    "mean_loop_score": 4.8083
+   },
+   "explanation": {
+    "texts": 20,
+    "mean_loop_score": 4.5292
+   }
+  },
+  "new_tokens": {
+   "openai/gpt-oss-20b": 239309,
+   "Qwen/Qwen3.8-27B": 275643
+  },
+  "cut_off_calls": {},
+  "empty_replies": {}
+ }
+}

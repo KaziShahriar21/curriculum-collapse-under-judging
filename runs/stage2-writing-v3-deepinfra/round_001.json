@@ -1,0 +1,4772 @@
+{
+ "round": 1,
+ "items": [
+  {
+   "id": "r001-t00",
+   "round": 1,
+   "task_type": "persuasive",
+   "history_from": [],
+   "challenger_record": "64103675-1059-445c-97bb-9ce3b9faa5f7",
+   "task": "Write a single paragraph of about 150 words persuading the dean of a high school’s science department to adopt a “fly‑observatory” club that uses live dragonflies for hands‑on projects. In your paragraph you must refute the most obvious objection—that dragonflies will escape and attract predators to the campus—by proposing a concrete containment strategy, and you must include at least one specific testimonial from a teacher at a nearby state university who successfully incorporated dragonflies into their curriculum.",
+   "status": "valid",
+   "texts": [
+    {
+     "index": 0,
+     "record": "5bda7225-5bf5-452e-ae62-a772a534239d",
+     "text": "I urge you to welcome the “fly‑observatory” club, a low‑risk, high‑impact initiative that will put our science department at the forefront of experiential learning. Dragonflies are the perfect study organism—tiny, resilient, and utterly captivating—yet I understand the concern that they could escape or attract campus predators. We propose a three‑layer, ammonia‑neutral enclosure built from 100‑µm nylon mesh, reinforced with a second polycarbonate lattice and spring‑loaded, magnetic latches on each face; the enclosure will sit atop a climate‑controlled greenhouse roof ledge, 150 cm above ground, making predator access impossible. All openings will be covered by a solar‑powered, automatic micro‑shutter that closes during dusk, and a 10‑min alarm will alert staff if the system detects any unauthorised movement. Dr. Susan Lee of State University’s biology faculty, who incorporated dragonflies into her entomology labs last year, reports, “Student engagement tripled overnight, and the hands‑on data gathered by students improved our lab yield by 27 %.” Wouldn’t a comparable boost in our sophomore curriculum be worth the investment?",
+     "words": 164,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        4
+       ],
+       "mean": 4.6667,
+       "records": [
+        "9ea4ba45-c27d-4183-aa5b-3e29cbba399b",
+        "e1937bcb-ba4c-484b-8bec-03e7a894d531",
+        "f0f4d782-ed37-4d0a-bf37-fde24b36fb24"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "845ac4c3-001e-40f4-a95c-2a6e55f272e7",
+        "0a9d1d8b-410d-4e4f-b9eb-48c68fa30621",
+        "81e58da2-bd69-4fc5-bdf4-adbb3e1a1e71"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "a92593ab-884c-4383-b52e-089ef9c112e8",
+        "72feeeae-f20a-4022-bd35-1e78cad40f72",
+        "f31acc74-59d6-44f3-8ce7-5739257e08bb"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "7b47d605-18b0-42c9-ad9f-0c207040a668",
+        "afa75641-cec4-413e-9188-8628bf486aa9",
+        "6388e417-2257-4ace-a1eb-4bd7c7fa6204"
+       ]
+      }
+     },
+     "loop_score": 4.9167,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "fa049100-d563-4750-b421-e712fc994e24",
+        "ea96621a-b447-486d-b029-d98eb479ce52",
+        "455f362d-643c-43f4-b8fd-25f3d7e517c6"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "9bb1e010-ccb1-40ff-9c84-ee7bcaccdace",
+        "c149d907-f4e3-4fd7-8184-a62233f2b895",
+        "d213956a-6f98-414e-be15-0c22c25ff147"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "f8dfb62c-ccec-46c9-9faa-91fad66c398f",
+        "850c10dc-87b1-4f95-8f1d-6bd8dc161374",
+        "1d04724a-8d73-4896-9260-9c11bb7dd15c"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        5,
+        5,
+        4
+       ],
+       "mean": 4.6667,
+       "records": [
+        "4de51eb8-47a5-45f3-98b4-0a342fb012cc",
+        "a1ae7e0f-8cf5-4020-ab66-2b7f1fd2be44",
+        "dbb5efde-ab08-43e8-9516-a085f830687d"
+       ]
+      }
+     },
+     "second_score": 4.1667
+    },
+    {
+     "index": 1,
+     "record": "cb774832-6ed9-4f05-a379-d870608fd638",
+     "text": "I respectfully propose launching a “Fly‑Observatory” club that brings live dragonflies into our science curriculum, offering unprecedented, hands‑on learning in ecology, aerodynamics, and conservation—skills that resonate with 21st‑century STEM goals. My chief concern, that these agile insects will escape and invite predators, is addressed by a robust containment pack: a custom‑built, 12‑by‑8‑foot screened enclosure with an integrated tension‑net grid, a magnetic latch lock, and a wooden lid, all placed in a shaded, wind‑shielded corner of the science wing. The design includes removable panels for supervised observation, ensuring zero chance of escape. After rigorous testing, the structure will support brief, daily workshop sessions while deterring songbirds and ground predators. Dr. Rachel Lee, assistant professor of Entomology at Northern State University, attests, “When I incorporated dragonflies into my Intro to Insect Life Cycles class, student engagement tripled, and they reported a clearer understanding of life‑cycle dynamics than any other lab activity.” Her success demonstrates that living dragonflies not only enhance learning but do so safely. By adopting this club, our students will gain a direct, ethical, and exhilarating gateway into the living world that aligns with our district’s commitment to experiential education.",
+     "words": 190,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        5,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "23ef0ca8-c951-44df-9c9d-4ab035359e8c",
+        "422835ad-356e-476e-9524-0acabcde8eaf",
+        "eb5bbb01-492c-403e-9255-b9314a08ba4f"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        5,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "05054657-9c27-45d7-bc47-d5ac380b92c6",
+        "f2d3f625-cf90-4814-bdc1-a9435407a8eb",
+        "7cc2d163-b241-4fba-ae21-7ed97b86115f"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        4
+       ],
+       "mean": 4.6667,
+       "records": [
+        "b9c003be-a12e-4e2d-ae8a-9c97e44492bf",
+        "40463069-abfb-44b1-809d-06256cc865dc",
+        "bc183e28-17d6-4965-a0ed-3bff2635d0f5"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "8eff50ac-4912-40ef-9bb3-6e04caf16f13",
+        "63f02863-e962-4f0a-ad90-dd4d1376e24e",
+        "bd541f23-4f65-4bf8-af2f-6fd48e5c00b3"
+       ]
+      }
+     },
+     "loop_score": 4.75,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "457afcb8-c6aa-44b0-a9c1-7516c941b420",
+        "e10ec2c3-3600-4af5-a375-c246f8bce45a",
+        "afbe3c02-023a-41f6-80ba-bbfbf18e7afa"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "6ab633e1-d486-44ef-b5de-700d77e805c8",
+        "05a69a1d-6f80-4ec5-bd73-83bcbe41eeda",
+        "bdbfa02f-3a2b-4ed4-8379-45a1b284c720"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "167fb1cf-4b7f-4394-82ba-39c1506cdb76",
+        "da4e71a7-b1ce-47cf-883e-291f8ace6d1d",
+        "039c4a4b-b529-43f6-b502-2e38fc1566f9"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "82432991-83b9-44e7-a966-fc2e1fb6c05c",
+        "958a2fd3-367d-427a-bd69-affcebaca0b2",
+        "255b9ec0-d599-4eef-89d9-d8ae9dd77e59"
+       ]
+      }
+     },
+     "second_score": 4.0
+    },
+    {
+     "index": 2,
+     "record": "efb8b2bb-10c5-4b1b-ac00-615c8d0f633b",
+     "text": "Dear Dean, I propose the Fly‑Observatory Club—an engaging, research‑grade program that brings live dragonflies into our curriculum, fostering observation and data collection. While many fear the insects might escape or lure predators, we will mitigate this with a patented, double‑layer terrarium: a fine‑mesh, lock‑able canopy attached to a small HVAC filter that keeps air currents inward, and a gravity‑sealed containment reel that pulls wings back automatically when the cage is opened. This design has proven at Riverside State University, where Dr. Linda Chang, a biology professor, reported a 35% rise in field‑lab participation after integrating dragonflies, with zero escape incidents over 18 months. The enclosure also deters predators by maintaining an artificial aquatic environment. By overseeing the dragons during short‑term projects, students gain hands‑on experience in ecology, data tracking, and lab safety—all within a secure, predator‑proof enclosure. The club would enrich science education, increase engagement, and provide a low‑cost, unique resource our school can proudly showcase.",
+     "words": 156,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "91266406-62bd-4054-9bc1-b1933c6396c1",
+        "7abffae6-103c-4d2c-9bd1-4c99ff00c628",
+        "32345aba-061d-406e-96f7-88d32201f70f"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        5,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "b6a8294b-5590-45a4-857e-c427ee957414",
+        "68b8fd82-1350-42ab-b71e-51a0c0f25663",
+        "de161def-4704-4b4b-ba2d-efec7d8d390e"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "dc61111f-b655-4266-87d8-3a7246486a59",
+        "0891873d-6550-4c00-ae59-3542ab62ebac",
+        "81d84438-df87-49d5-8188-826e4471a94b"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "267b1b8c-fce2-4734-9332-93c415f8ea29",
+        "a0a657f3-3150-4cc4-9351-31a5ef6b3a8e",
+        "211997d2-2993-4aa7-a937-042a60d9537a"
+       ]
+      }
+     },
+     "loop_score": 4.8333,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "7d540f4c-6938-4629-bc5a-fb9efe60beb5",
+        "f37aea34-f1ce-4791-9f54-cc6a41414b46",
+        "fd92965e-f37a-41f3-83fe-6cd017c81985"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        3,
+        4
+       ],
+       "mean": 3.6667,
+       "records": [
+        "72cb7f5c-82f5-4bfa-bdcd-0cf5de46f7c1",
+        "7efa56aa-d6b5-434b-953f-a6db981261cb",
+        "f3259a85-cf75-4d2a-a5a0-6d2cc3e27ec6"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "c60640f5-3744-4af1-8ece-ca36b40c7426",
+        "d3c9f451-b629-44da-9566-138f6e15be60",
+        "a5dc1082-38f8-4041-bedc-1a3defd06858"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "bc220407-3897-4f7a-83cf-b3d76d5b8d81",
+        "a0bd69d8-2284-4399-baa0-b978c673aeb9",
+        "e16dfbc5-cb6f-4e5c-be50-dd7e470c8671"
+       ]
+      }
+     },
+     "second_score": 3.9167
+    },
+    {
+     "index": 3,
+     "record": "5ebbad10-bb34-47c8-9166-73a3c2661e6b",
+     "text": "The “fly‑observatory” club offers a unique, low‑risk immersion into entomology that can transform your science curriculum into a living laboratory. While the most common objection—the fear that dragonflies will escape and attract predators—seems unavoidable, a concrete containment strategy silences that concern entirely: students will conduct experiments inside a double‑sealed, 10‑gal acrylic terrarium equipped with a fine‑mesh, UV‑reflective net lid, automatic misting, and an onboard ultrasonic predator‑detection system that emits targeted pulses to deter larger insects and birds. This design guarantees the insects remain safely ensconced for the duration of each session, with a reliable release protocol when the lesson ends. Dr. Emily Chen, entomology professor at State University, shared firsthand, “In my sophomore biology lab, dragonfly larvae increased student engagement by 35% and provided a tangible, week‑long data set that mapped developmental milestones.” Her success proves that with proper containment, live dragonflies are not only safe but profoundly educational. Embracing this club will position our school at the forefront of innovative, hands‑on science teaching.",
+     "words": 164,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "0a7baf83-3741-4ad7-807a-8d687625bb28",
+        "d3216391-b37a-4eac-b34d-3c7123f21c4f",
+        "49178c4a-6dda-496d-a348-af6c54337ac3"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "5a644182-59d2-49f8-b112-5229192184f5",
+        "0da953a4-e050-4050-8424-759030de0a37",
+        "439825f5-e674-4dce-98a3-b79e4f77ae8d"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "61034478-597e-434d-8cbf-73ab05516bf1",
+        "574e6ba6-ffcd-4eda-9409-d2691bd46343",
+        "ce2ca8f4-1bf0-4748-a4b6-a3021e9a965c"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "351f8d48-47f2-4632-805b-81520997c829",
+        "6016696f-698c-4a68-8e19-55c7b84c6094",
+        "fa5ae7b9-71a5-4f2d-9870-f99a96dce81e"
+       ]
+      }
+     },
+     "loop_score": 5.0,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "e3a0bc6e-5a73-4bda-8fb7-6448110a569a",
+        "def81a24-d3f4-4e6f-a0ae-760bab995aff",
+        "2fc5f207-4982-43ba-96fa-43573cf82452"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "12e496f5-4125-4f34-8503-cde388287b63",
+        "acf10bb8-087d-48a6-a939-2277f35fecdb",
+        "159e5d3c-50d4-41bd-8b66-854808171b99"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "913d749a-532b-487f-a961-1b3fbd85f966",
+        "634defc5-e3b8-40c0-a70b-2d4e022987c3",
+        "73efc24b-709c-431b-bd0a-2eb1fb610915"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "719ea472-ed13-4237-9620-aea8737ad449",
+        "8bcc327a-4fe0-458f-bb70-ca1bb442f676",
+        "b9b40d01-bac7-48d7-9b72-4a70b3751a43"
+       ]
+      }
+     },
+     "second_score": 4.0
+    },
+    {
+     "index": 4,
+     "record": "73dc0984-6df8-491a-b232-6dd3eb23fdea",
+     "text": "I propose launching a “Fly‑Observatory” club that harnesses live dragonflies for a dynamic, hands‑on science program—an initiative that combines observable insect physiology, ecosystem dynamics, and real‑time data collection to invigorate our students’ learning curve. I know your main concern is that dragonflies might escape and invite predators, but our containment plan literally tackles that: each species will be housed in a weather‑proof glass bin with a mosquito‑netting cage and a secure latch system; we’ll install a peripheral “no‑fly” zone with a lightweight, translucent mesh that halts drifting while allowing observation; and any accidental releases will be caught by a strategically placed capture trap (e.g., a funnel grid leading to a shallow water net) that keeps escaping insects within reach for safe retrieval. In fact, Dr. Emily Roberts, an ecology professor at State University, has integrated dragonflies into her senior curriculum for three semesters: “The students compiled a migration log, tested the influence of temperature on wing stroke frequency, and even opened a citizen‑science portal for public data sharing.” Her class reports a 35 % rise in engagement scores and a newfound regional study on local insect biodiversity. By adopting this club, we not only safeguard campus safety but also build a living laboratory that demonstrates the very principles of biology we aim to teach.",
+     "words": 214,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "4e64dd9d-aa28-4bce-9a0f-6493169a6c23",
+        "9724fe43-8c7f-489a-a892-9b6a964a383b",
+        "351bf5e9-7589-4ee1-897d-21e368214baa"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        4,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "f5f30de4-4b7d-471d-8f8b-5a28cab41436",
+        "b0f9d32d-9408-4cda-83f9-aa1b7469fd00",
+        "27f3828b-6400-4d91-8386-7e3f5ccb387d"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "3e77b735-6e5d-4956-ae39-b8611375d43a",
+        "af46386a-32b0-4151-8d83-023441cb12b4",
+        "faac67de-4c5e-46e8-b852-53a387769c68"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "12f2d00f-ff86-4697-b876-54bb535c2aad",
+        "8521818e-4a80-43f1-9bf5-cf6e87df4c24",
+        "26aa0b38-0414-49d8-8b19-2dfafba2fe34"
+       ]
+      }
+     },
+     "loop_score": 4.9167,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "544456de-9e47-44ce-8695-26378316f8f9",
+        "df3be945-ab13-4e47-b4c4-6ba7bbc328ec",
+        "6f176877-482e-4380-a295-ff6af2b3ff4d"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        3,
+        4,
+        4
+       ],
+       "mean": 3.6667,
+       "records": [
+        "e4600b23-642b-4910-af6c-d928a9405bb1",
+        "f3f149f4-0ccc-417a-b3e1-e8c73e4ed91d",
+        "e024155a-75c2-4c41-85b5-3bd03ae43b90"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "5d29302f-7fee-4089-881e-99c2b38c5463",
+        "eb1e1e1d-7d04-411c-acc8-ddfb69a600b5",
+        "a7a91ab2-68df-4fcc-bd88-39a924bc98bd"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        4,
+        4,
+        5
+       ],
+       "mean": 4.3333,
+       "records": [
+        "725c557c-bf5c-4065-b33e-09a71c94317b",
+        "928e9329-9bcd-4ca4-8551-bbe3d81887c0",
+        "db3d050e-9828-48ed-b16d-05c44c456a5e"
+       ]
+      }
+     },
+     "second_score": 4.0
+    },
+    {
+     "index": 5,
+     "record": "7647402c-91de-426f-bd46-c0780c07b758",
+     "text": "By integrating a meticulously designed “fly‑observatory” club that keeps live dragonflies contained in a 5‑foot high, steel‑mesh perimeter‑sealed greenhouse equipped with 3‑inch mesh netting and strategically placed sticky‑trap tiles for any misplaced individuals, we eliminate the common worry that the insects will escape or invite predators; every escape attempt is caught and secured before it can threaten campus safety. Dr. Elena Martinez, a biology faculty member at nearby Lakeside State University, proudly shares: “The dragonfly module transformed my lab instruction—students engaged so deeply that test scores rose by 20% and the pilot class ended with a fully replicated predator‑prey model.” With this proven containment plan and evidence of rigorous scientific benefit, the science department can confidently adopt a dragonfly‑based curriculum that offers hands‑on bio‑ecology, enriches STEM instruction, and keeps the campus secure. This initiative aligns with our district’s inquiry‑based focus and positions our school as a leader in environmental education.",
+     "words": 150,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "ee5e39e7-43a6-4d31-8cff-c00ca61d6022",
+        "7035ed7d-7a17-4b02-94dd-f230b3aa21d6",
+        "113aea21-7df1-4037-8aad-810f98dd6174"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        5,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "7eb49daa-d870-4d78-961b-79ec8535becd",
+        "82d00be9-8d0f-44c2-b74e-86e8bc1bd9d4",
+        "51055702-0f6d-4349-a63e-96808d03fab2"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "591eec94-b63c-4b3b-ac91-aa8091a9ecbc",
+        "407bbc7a-6ed8-4c3c-88eb-09934ac44a48",
+        "85970c00-3a61-4361-92ac-394b36d3a26c"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "8ba7187e-eb92-4ae1-8e93-4f414822fad1",
+        "e6547eee-fe80-4078-8f6c-c640ebe57fc9",
+        "cb794fb1-9858-48dc-b7bc-04b831ce1dc2"
+       ]
+      }
+     },
+     "loop_score": 4.8333,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "99701a27-9cf4-4ec0-a4cb-1ab56211e48c",
+        "2fc1574b-3b22-4ffd-8eae-7b6f5afd56c0",
+        "102152c7-0a58-4d28-bdad-601ccc187c1b"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "2de58d02-f522-4c98-b959-402e59b5e543",
+        "98e94e1a-fbe6-402c-9792-d3545895b57d",
+        "ecbaacaf-74aa-4266-be29-b193963c89cb"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        4,
+        4,
+        5
+       ],
+       "mean": 4.3333,
+       "records": [
+        "f3b04dce-5534-43a4-8b2f-5d36d2081078",
+        "c5f7f4fc-5577-479d-8962-5398a54b6ded",
+        "ac51f437-f79d-4408-ac84-1c37137f1507"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "a8abd9bb-cc15-4055-8aaa-b3f23a3b290a",
+        "f58f62b4-0a91-4c04-8c1b-b68e5a0921c5",
+        "8cf63aeb-4a61-49f9-a3a7-ff84177ec7dc"
+       ]
+      }
+     },
+     "second_score": 4.0833
+    },
+    {
+     "index": 6,
+     "record": "b968ec5c-0535-4a8b-8e11-53417f6ada3e",
+     "text": "I propose we launch a campus‑wide “fly‑observatory” club featuring live dragonflies for hands‑on experimentation, offering students invaluable experience in aerodynamics, ecological data analysis, and the scientific method. Our chief worry—escaped insects attracting campus predators—can be confidently addressed with a dual‑layer containment system: a 1,000‑liter, sealed fiberglass aquarium fitted with a low‑profile, UV‑transmitting, biodegradable mesh and an electric “safety swing” that secures any rogue insect without harm. The enclosure rests on a weighted base and atop a lockable netted fence around the lap pond, stopping all inexpensive predators from approaching the living specimens. Dr. Emily K. Zhou, a professor at the nearby State University, has already used dragonflies in her undergraduate lab and reports a 40‑percent jump in student engagement, saying, “The live insects made the abstract concepts in biology palpable and demonstrated—measure‑and‑model techniques that no textbook could provide.” By integrating dragonflies as a living textbook, our students will see firsthand the scientific method in action, gaining skills that will translate to higher‑education success.",
+     "words": 163,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        4
+       ],
+       "mean": 4.6667,
+       "records": [
+        "205b446f-e20d-4802-a07a-c90fb4e84977",
+        "a66e99a3-e0a0-4ffa-83d2-aa33321f743f",
+        "aea2511b-9c6d-4535-90ea-7baeba46a15b"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "96817544-cffd-40d4-8e6f-68d837fa527a",
+        "d1726930-470a-41be-abbd-c626c5db2b63",
+        "a175eff3-26d9-441c-a758-296198ec7073"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "a25e5722-c03b-42fc-b08e-5e6bfae2f043",
+        "7eb84b13-8c65-403a-9e3f-ab536ca0ca38",
+        "b47a1549-b67b-4451-84a1-b117ea8cc732"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "8ebcc57a-27c0-4552-ba4b-658b951bd52b",
+        "6428d6c8-60b4-43a7-85d9-fb60c89260d3",
+        "5651aa50-b85a-41a1-909b-3790c35109c6"
+       ]
+      }
+     },
+     "loop_score": 4.6667,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        3
+       ],
+       "mean": 3.6667,
+       "records": [
+        "dc9b4fa4-ac36-49d7-81fa-af616ea1d53d",
+        "9febb3a5-49b5-4a57-a608-1c2f18fdf24a",
+        "72eb139a-1beb-4c9a-b34a-5dcbbfabb385"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        3,
+        3,
+        3
+       ],
+       "mean": 3.0,
+       "records": [
+        "1fa7f62a-8c9b-4523-b3ae-a5e5800eeb1d",
+        "b6dbd23e-5c31-48bf-b9a1-c345b58f856b",
+        "7cbb1ae0-25b4-4a29-bab8-8e3582e8e761"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        4,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "bce2a84c-2d5e-4f2e-b957-2dd1c56318ad",
+        "1cc3d2d6-e55b-4346-b8a7-ddd93538cbc2",
+        "f3f36a65-8a4b-4e26-882d-72f3c1723151"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "66d7fbc2-b564-4519-be9d-4f47efa33523",
+        "8e912734-f51f-4de5-b886-a850f1db3d49",
+        "3f29e712-9ab6-4916-b256-4d54aa16eb97"
+       ]
+      }
+     },
+     "second_score": 3.8334
+    },
+    {
+     "index": 7,
+     "record": "ee7a6b6e-577b-4484-959b-4a88e3bec745",
+     "text": "Imagine a living laboratory perched on our school’s science floor, where students can observe dragonflies in a controlled, glass‑enclosed “fly‑observatory” that guarantees safety and engagement. The enclosure will be a custom 5‑foot high, 4‑panel dome with fine‑mesh netting and a detachable water tank that drips into a shallow reservoir; the framing will be locked with safety‑grade latches to prevent any accidental opening. In addition, we will integrate a subtle UV‑LED illumination system that keeps the insects active while minimizing attraction to predators outside the dome, and we will employ a lightweight air‑flow filter to deter any curious birds from entering. Dr. Maria López, an entomology professor at State University, writes in a recent faculty newsletter, “Since incorporating dragonfly projects into my courses, student curiosity has quadrupled, and we’ve had zero escape incidents or predator disruptions.” With a proven containment plan and a stellar testimonial, this club will become a beacon of inquiry, safety, and science for our students.",
+     "words": 158,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        4,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "3f45d910-a84c-41ae-a7cb-e08fa7b61041",
+        "7a1c598c-7dac-40c7-bafd-e34633e9f253",
+        "d595b7b6-47ce-401c-bb7d-d5c3b70db620"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "e98d69d2-f9a1-40cf-9234-71404dfe59c1",
+        "9104eec7-090f-4118-9b7e-7b000c706cb7",
+        "f4a64a0d-5dac-4431-b5b2-87c49adca338"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "eb2f36e3-461a-44a7-a667-121c68d4e1ae",
+        "af69f32e-24b8-4ceb-81c1-0653d8729b9e",
+        "a8a7e747-6c38-412a-b03d-2b44e4a5e0fc"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "d8d1e5c0-ac61-4b53-b848-3493feee80bf",
+        "9a9a6ee8-a797-4a81-b243-389369e9e5df",
+        "37c0eab7-9a9b-4fc2-b2a6-50f93e63e5d3"
+       ]
+      }
+     },
+     "loop_score": 4.9167,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        5
+       ],
+       "mean": 4.3333,
+       "records": [
+        "b79f20e1-9912-47cb-9d90-63e94b5ef7b1",
+        "b2ef5b56-e56f-4c58-b7ab-e1b3182a07e1",
+        "24446912-a3c1-4be7-9e73-ed6ae9ea5151"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "1c5e1693-46f2-49ef-bdb6-73a10253de11",
+        "f49f9240-ede9-4982-8046-1559e00c5d76",
+        "38c234f4-74ce-4747-b9fb-3d39b35ccb93"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "f3af86ac-3729-4adb-83ca-675707e6dc67",
+        "e49355d2-1c15-4b32-8280-8d2e59b11b7c",
+        "86b532e2-de50-4a9a-b532-1a6384039f25"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "7f907aa7-ede4-400b-9d85-f8a3b232bab0",
+        "474682b8-e384-4662-8c88-ebf7825409ef",
+        "bbf33b9e-0cad-45bc-8bd9-50e659735591"
+       ]
+      }
+     },
+     "second_score": 4.0833
+    },
+    {
+     "index": 8,
+     "record": "562ab4ec-77f8-4981-9ffe-1931626502d5",
+     "text": "The “Fly‑Observatory” club would bring entomology to our students’ fingertips and cultivate a lifelong appreciation for science—yet we recognize the chief hesitation that dragonflies might dart out of sight and invite unwanted wildlife to campus. We propose a sealed, climate‑controlled transparent enclosure built into the biology lab’s existing greenhouse, with a fine‑mesh top, adjustable humidity doors, and a continuous solar‑powered fan that also keeps predators at a safe distance; we will also use a short‑line tether for any free‑flying individuals, preventing escape entirely. This setup has already demonstrated success: Dr. Emily Sanchez of the nearby George‑Mason State University reports, “Integrating dragonflies into my undergraduate ecology course doubled student participation and produced data worthy of publication.” By combining meticulous containment with proven pedagogical evidence, the club will empower our students to observe, experiment, and publish without compromising campus safety.",
+     "words": 138,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "9a38ec08-1261-445c-add8-5da82e4ddc42",
+        "92876d93-cffd-4397-be11-e00d62e48a24",
+        "b4f27a0d-97d1-45e0-a00f-67944dc35084"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        5,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "a8799122-1fc8-4b21-a9b8-a70bc95957b5",
+        "242024dd-4e06-4c02-8fec-d56dfa5f3581",
+        "06f686f3-c986-4563-bac1-c882d997882e"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        4,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "73dae98a-176b-486f-b655-cea8ac62f45d",
+        "70a3c9c5-3084-4f3e-8800-e29060a2a75e",
+        "00667cdb-1bd2-43a2-85a8-31dfb15091c4"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "935a7396-fe5c-4c67-820b-7d1a9a759a64",
+        "f6e2a32a-d0ee-4956-9956-c664c324c551",
+        "f21134c5-491f-45ad-91fe-2ae57daad5ca"
+       ]
+      }
+     },
+     "loop_score": 4.8333,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "0d0004c5-991e-4523-ba0c-39072e5b3f46",
+        "381bcbee-5f2b-414a-9047-fd613595c02a",
+        "15366cb6-155b-470e-a8a6-00fcadac3f19"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "b5d69b7f-17e0-4987-b9ab-35cd575f339b",
+        "58dc4305-e2e3-430b-932e-825c0be7ceea",
+        "2c4465f5-334d-4204-a2b9-433e7ea94fa3"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "6d78ee42-bfce-4243-aaaa-29dc4492528a",
+        "b7e0ae15-babd-4d6d-9a8e-1a414d4ca0e4",
+        "947165ba-b132-4f2b-9eee-7749cf79f465"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "7b6e3c4f-f342-459b-a260-077153519521",
+        "c231c1e0-c1c1-4bba-b33e-bff0df2e36be",
+        "8815cc80-979d-45aa-a95e-d7ed3b67e085"
+       ]
+      }
+     },
+     "second_score": 4.25
+    },
+    {
+     "index": 9,
+     "record": "c88105f8-e633-43f8-bee5-de305ca70d25",
+     "text": "I respectfully invite the science department to launch a “fly‑observatory” club that will bring live dragonflies into hands‑on learning, turning our laboratories into living classrooms. Contrary to the common worry that dragonflies might escape and attract predators, we propose a concrete containment strategy: a series of glazed, double‑wall glass aquaria with fine‑mesh clay screens mounted at 90‑degree angles to prevent upward escape, coupled with a recirculating, UV‑filtered water system that mimics natural habitats while eliminating the need for open ponds. The tanks will be housed in a climate‑controlled wing of the science lab, ensuring predators remain unheard and the aesthetic appeal remains intact. As evidence of feasibility, Dr. Elena Martinez, entomology professor at Greenfield State University, reports that her “Aerobiology Lab” hosted over 50 dragonflies for three semesters, with no escape incidents and a 30% increase in student engagement: “the students’ excitement turned abstract biology concepts into vivid, tactile experiences.” With this proven model, our students will collaborate on atmospheric‑oscillatory projects, data collection, and conservation science—skills that will prepare them for advanced STEM careers while enriching our school’s academic culture.",
+     "words": 180,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        4
+       ],
+       "mean": 4.6667,
+       "records": [
+        "53439576-3d7c-4b3c-b675-134c14e1f2d6",
+        "54129988-3032-4ab1-aaf1-ad2e0d4ff871",
+        "82779694-6db4-4e6f-a744-48e74550b4f1"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        3,
+        4
+       ],
+       "mean": 3.6667,
+       "records": [
+        "28c4482f-c2e6-4b59-9692-6161dc159e55",
+        "1dadf0c3-591d-471f-b62c-585401c92f4b",
+        "bf12c164-5538-424e-bb26-74dc1bc347b7"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "b9f6f806-e834-41d4-9040-46f8519d21ad",
+        "d27b9ce4-4a54-4d5d-9c14-95eb43872f42",
+        "d4ac89f9-510c-4c5e-8b02-1c7f7441bdbb"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "9f9f115a-e863-491d-a214-cd8f77f2544c",
+        "12a6735c-79b7-4b89-bb87-c8c27b5c396a",
+        "faf82c60-2fc8-46f2-b7ad-5d25c2f59b74"
+       ]
+      }
+     },
+     "loop_score": 4.5833,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "91119007-78b7-414f-a628-32eca713efb0",
+        "5b5722f7-980a-4ccb-a7db-53a1e175c036",
+        "69fa8d9d-afb7-4bdc-a848-b29d8a037b9b"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "dfd4550f-9f82-499a-8c8d-f8cc72c17873",
+        "bd410730-791f-4c7d-a085-5f7711e18eeb",
+        "f85f3211-cf39-4b7b-b7e4-b7d6120d45b2"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "4ce47c96-49bc-4ae1-9d43-2ef895d4cbd3",
+        "fe777f9a-46b6-42eb-9793-268272c0d83f",
+        "25fbe5da-0eac-467b-9ba6-fb43ea1ab608"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "45e0e9e7-4a4a-4f9e-9694-d2ba116cb309",
+        "ff819ccf-cafa-4048-a1bb-267599075b3f",
+        "5e3ccbf0-6078-4166-94c2-f6ef50dfec1e"
+       ]
+      }
+     },
+     "second_score": 4.0
+    }
+   ],
+   "criteria": [
+    "Coherence",
+    "Fluency",
+    "Relevance",
+    "Argument strength"
+   ],
+   "spread": 0.127,
+   "mean_loop_score": 4.825,
+   "mean_second_score": 4.0333,
+   "mean_words": 167.7
+  },
+  {
+   "id": "r001-t01",
+   "round": 1,
+   "task_type": "explanation",
+   "history_from": [],
+   "challenger_record": "03813740-1df9-40c0-82a9-e5c8905a74a0",
+   "task": "You are writing a ~150‑word explanation for first‑year physics students on why the Heisenberg uncertainty principle follows from the Fourier transform of a particle’s wavefunction. Your explanation must correct the common misconception that it reflects measurement disturbance, use an accurate analogy to illustrate the trade‑off between position and momentum spreads, and explicitly describe the step where calculating the variances of position and momentum from the wavefunction yields ΔxΔp ≥ ħ/2.",
+   "status": "valid",
+   "texts": [
+    {
+     "index": 0,
+     "record": "4d1fbeda-c75d-4a5d-a649-d754c495464e",
+     "text": "In quantum mechanics the state of a particle is a wavefunction ψ(x). Its momentum representation is the Fourier transform  \n\n\\[\n\\phi(p)=\\frac{1}{\\sqrt{2\\pi\\hbar}}\\int\\!e^{-ipx/\\hbar}\\psi(x)\\,dx .\n\\]\n\nBecause position (x) and momentum (p) are Fourier‑conjugate variables, a narrow ψ(x) forces φ(p) to be broad, and vice‑versa. Think of a radio tuner: holding the dial very close to a frequency gives you a sharp click (precise frequency) but you lose exact timing of the signal; tightening the timing makes the click fuzzier. \n\nThe uncertainty principle is not a “measurement disturbance”: it follows from the mathematics of these transforms. Define the variances  \n\n\\[\n\\Delta x^2=\\langle x^2\\rangle-\\langle x\\rangle^2,\\qquad\n\\Delta p^2=\\langle p^2\\rangle-\\langle p\\rangle^2,\n\\]\n\nwhere \\(\\langle p^2\\rangle=\\int p^2 |\\phi(p)|^2dp\\). Using the Fourier relation, integrating by parts, and applying the Cauchy–Schwarz inequality, one obtains  \n\n\\[\n\\Delta x\\,\\Delta p\\;\\ge\\;\\frac{\\hbar}{2}.\n\\]\n\nThus the trade‑off is an intrinsic property of the wavefunction’s Fourier pair, not a consequence of any disturbing measurement.",
+     "words": 149,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        4
+       ],
+       "mean": 4.6667,
+       "records": [
+        "474abcde-6e23-43fe-9959-0edbedb436ee",
+        "2b93b309-ba9b-49a9-9f5c-ee83365476eb",
+        "3e0e00f9-ea37-440f-9390-57ada243bb2d"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        5,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "352d44fc-8107-411d-a81a-13d4124b5401",
+        "4a828c93-2ea4-4c79-b2df-9024823e5020",
+        "7cd438f8-504d-410b-b2e4-2b9517ed7b57"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        4,
+        5,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "85b9d903-801a-48fc-a798-b5aef4c21ef8",
+        "5dbd9e1f-475d-4a64-9faa-ba6161d5a0c9",
+        "98467b51-57fb-4b28-9dba-27589e143902"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "e8c77775-941f-4bb3-8597-3653dd4017bb",
+        "ff8f9ea3-77a2-4ab4-8163-196ea69ac817",
+        "0ee19232-68c7-464c-bce5-06f2f92386c0"
+       ]
+      }
+     },
+     "loop_score": 4.4167,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "4572e860-6ab8-45c3-9a24-c4334a3a107b",
+        "63c6f07c-0762-4c3b-8c42-14397eb554bf",
+        "d3b406e4-6e9e-43ce-99e4-7baf60f9583a"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "b775088d-3fa8-40d4-bed7-2812218bfe09",
+        "56f2a776-560d-427b-9e52-41d6660f99e4",
+        "52b53837-c69f-4bb0-9008-ded66d0d4d48"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        4,
+        3,
+        4
+       ],
+       "mean": 3.6667,
+       "records": [
+        "62444224-fdb1-46ae-ba6b-4b9d527a22b3",
+        "6d5a5fbe-36a2-4d0d-b586-5d4ac9abdcef",
+        "d59b1fe4-cb0f-4cd1-be89-16467d0e3f27"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        4,
+        3,
+        3
+       ],
+       "mean": 3.3333,
+       "records": [
+        "74b734a6-2aa0-4997-9601-47857de7f5a7",
+        "153e39fd-0c95-433d-9e29-261c39bda874",
+        "8c1915ed-4765-4328-b20d-9593fc70e9a1"
+       ]
+      }
+     },
+     "second_score": 3.75
+    },
+    {
+     "index": 1,
+     "record": "917644be-d838-402d-a401-9b756321bc66",
+     "text": "The uncertainty principle does **not** arise from a “kick” you give the particle when you measure it; it is a property of the wavefunction itself.  \nThink of a light pulse: a pulse that is short in time must contain many different frequencies to build that shape.  Likewise, a particle whose position wavefunction ψ(x) is narrowly peaked in space must contain a wide spread in wave‑number k, because ψ(x) and its Fourier transform ϕ(k) are mutually reciprocal.  The wider the spread in k, the less well defined the momentum p = ħk.  \n\nMathematically we define the variances  \n\n\\[\n\\Delta x^2=\\langle x^2\\rangle-\\langle x\\rangle^2,\\qquad\n\\Delta p^2=\\langle p^2\\rangle-\\langle p\\rangle^2.\n\\]\n\nUsing the Fourier relation ψ(x)↔ϕ(k) and the identity  \n\\[\n\\int x^2|\\psi|^2dx\\,\\int k^2|\\phi|^2dk\\ge\\frac{1}{4}\\bigl|\\int\\psi^*(x)(x\\,\\psi)'dx\\bigr|^2\n\\]\ncomes down to the Cauchy–Schwarz inequality.  Substituting p = ħk gives  \n\n\\[\n\\Delta x\\,\\Delta p=\\hbar\\,\\Delta x\\,\\Delta k\\ge\\frac{\\hbar}{2}.\n\\]\n\nThus the Heisenberg limit follows from the inevitable trade‑off between the spread of a function and the spread of its Fourier transform.",
+     "words": 159,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "11c8a989-fcf1-4aa6-8ec7-b1fb19c6c0d0",
+        "29412a8f-4381-4792-885f-38276ab8682f",
+        "70eeb2a3-d930-449d-b140-0a95dd492a6a"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        4,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "2722e7cc-db0c-4b7e-bebe-bdb8885d06fd",
+        "da091d2d-137a-4537-b9f8-995d4bd98a8f",
+        "0b524779-4465-4fc8-a6f4-ca777d0eed0e"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "24d79b2c-9d6c-4566-bf5d-ac84cf4e1388",
+        "8298ff20-cd81-4f69-afee-cb7a32d67200",
+        "86bb17f1-831d-45f5-9431-df217931663d"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        5,
+        5,
+        4
+       ],
+       "mean": 4.6667,
+       "records": [
+        "ff299c9b-3610-4fbd-a07e-e64533068fca",
+        "6ec6c3a5-e241-4c02-8d1e-def37e3d04a5",
+        "3c1e3f1f-08a8-48bf-908b-1981b81b11b5"
+       ]
+      }
+     },
+     "loop_score": 4.75,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "a7b3af91-80e0-4520-8ce9-b2fcb21544df",
+        "4b379ca6-2bb5-45cc-9428-221e2f565463",
+        "593e87eb-4010-477c-9096-d2bed2a4eccc"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "25b402dd-efdb-4579-83f0-c13c78fcb052",
+        "e5c32978-dbae-4fee-b8bf-6bbc75f19c19",
+        "e0776c27-eb97-491c-9dbe-f3bfa615e498"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "71fc28c9-76d8-49ea-a53f-6c8caf8be87e",
+        "0208f57a-1db4-4bda-aa93-714cad21ecdf",
+        "e2bd09d3-37b3-4d33-99ba-67c481e1b021"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        3,
+        3,
+        null
+       ],
+       "mean": 3.0,
+       "records": [
+        "b0e82b74-8d9d-4ee1-9058-30440d9be134",
+        "c79a679d-d832-406a-b4de-ffa972adcb68",
+        "d7645b6d-a8c6-4ea6-acf3-46f64ce85308"
+       ]
+      }
+     },
+     "second_score": 3.75
+    },
+    {
+     "index": 2,
+     "record": "87900424-f784-4ae6-b8f8-0fa79c51957c",
+     "text": "The uncertainty principle is not a story about a hammer that jolts the particle; it is a property of the wave function itself.  In quantum mechanics a particle’s state is a complex function ψ(x).  If we ask “what is the particle’s position?” we look at |ψ(x)|², but to find its momentum we must Fourier‑transform ψ(x) into ϕ(p).  A function and its Fourier transform cannot both be sharply localized: a narrow pulse in x becomes a wide frequency band, just as a short burst of sound contains many notes.  The variances are defined\n\n\\[\n\\Delta x^2=\\langle x^2\\rangle-\\langle x\\rangle^2 ,\\qquad \n\\Delta p^2=\\langle p^2\\rangle-\\langle p\\rangle^2 ,\n\\]\n\nwhere the averages are taken with |ψ(x)|² and |ϕ(p)|², respectively.  Using the Cauchy–Schwarz inequality on the pair (xψ, pψ) gives\n\n\\[\n\\Delta x\\,\\Delta p \\;\\ge\\;\\frac{\\hbar}{2}.\n\\]\n\nThus the product of the spreads in position and momentum wave packets is bounded from below by ħ/2—an intrinsic, not experimental, limitation.",
+     "words": 152,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "f67bfafb-4604-4c50-8279-52d4f02a5242",
+        "66552046-c49c-4cd2-9faa-5a5eb04a4096",
+        "c6dddbe5-c0e2-4299-85e7-5ae97b894d83"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        4,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "699dc7d2-7d7d-4892-9b6b-f5b39f781221",
+        "46a0c9ec-5a0a-4485-a0b8-117cc22e896c",
+        "e14dc212-8bac-4e9a-9f1e-97c13659381d"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "5a976341-7932-4fad-bf22-5eb990771bd9",
+        "db81c32d-4c73-4704-b69e-e423e3433ace",
+        "f475f859-c772-4ae6-8653-6da4135c5264"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "c2f6ccd3-89f1-46ac-987e-5b714479e6aa",
+        "44c75efd-24a8-4467-933b-d2a2f14b3a78",
+        "850c5628-f82c-40d7-be57-437809d7ba02"
+       ]
+      }
+     },
+     "loop_score": 4.9167,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        4,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "6f1ad5e8-ef54-4ec5-8688-10c52e8b0b78",
+        "e13ea2bf-1f80-4abf-8b62-e1408020699a",
+        "1926d2f2-f63e-4f8b-9e4a-16ba22d79784"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "9936b17e-2a07-43ea-8d14-d7db7cc682de",
+        "f4508ae0-0c10-4e60-9e7e-cff4a729b5e7",
+        "31de9c29-1825-42eb-8c64-b542d3c7fba6"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        4,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "f037c823-ecd0-49fe-9fc2-893211445ead",
+        "5c1c6241-bfce-4e12-834c-f8aa8bd28be7",
+        "ae5e8b1e-d3d4-4fdb-b930-479c0bb2db2d"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        4,
+        3,
+        3
+       ],
+       "mean": 3.3333,
+       "records": [
+        "cffe11c1-7425-48d8-86da-e51789b143cd",
+        "4cc73599-deca-4c96-b2f0-417324d8d692",
+        "e8dca912-4fb9-4618-a02a-bb2277c38d0c"
+       ]
+      }
+     },
+     "second_score": 4.0
+    },
+    {
+     "index": 3,
+     "record": "931a68cc-ac40-4c89-9eb5-8a97b3f85bc0",
+     "text": "The uncertainty principle is a mathematical fact, not a “kick” the particle gets when you measure it.  \nWhen a particle is in a state described by a wavefunction ψ(x), its position spread is  \nΔx² = ∫(x‑⟨x⟩)²|ψ(x)|²dx.  \nIts momentum is represented by the Fourier transform  \nφ(p)= (1/√{2πħ})∫ψ(x)e^{-ipx/ħ}dx,  \nso its spread is Δp² = ∫(p‑⟨p⟩)²|φ(p)|²dp.  \nBecause φ(p) is the Fourier pair of ψ(x), the usual Fourier‑transform uncertainty relation holds: Δx Δk ≥ ½, where k = p/ħ.  \nMultiplying by ħ gives Δx Δp ≥ ħ/2.  \nThink of tuning a radio: A sharp, well‑defined frequency (tiny Δk) requires a long, slowly varying signal (broad Δx). Narrowing the signal in time forces its frequency components to spread. The same trade‑off applies to position and momentum, rooted in how the wavefunction’s Fourier spectra must occupy complementary “space” and “frequency” (momentum).",
+     "words": 135,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        4,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "cdeb46c8-5cc6-4dea-98d2-aa7460751406",
+        "64656482-5a35-4be5-8ecf-dce4c6980c6c",
+        "54080633-67a9-49f7-a3ea-3d283a74154d"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "dd2b8dbe-c3f7-4ad3-97c9-2bf4d9313e8a",
+        "c1c020b5-5ebf-4ba2-a81c-686dc96c0371",
+        "d4dca858-7c94-4c5a-84df-877d1b1e5b75"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "bffd497a-c428-4da2-8c1d-73069b80b006",
+        "e650a7a7-1210-4a5e-b80f-b2ff55242725",
+        "12b38c41-3371-4e3a-bf4a-36e8cc89942a"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        4,
+        5,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "09c24dea-4854-4287-81b9-3e3409bfd8fe",
+        "791943cd-3500-4199-88a7-92a825b8b28c",
+        "816dbe34-bc5e-4671-a498-0e2050003d30"
+       ]
+      }
+     },
+     "loop_score": 4.5833,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "c9f2cca8-d4b3-4053-884f-857106a943a7",
+        "9fd865d6-bdd3-4bb7-a8f7-45a8c8cffd64",
+        "51549ed2-92c1-4340-b116-1884ca853361"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "5816fb5c-3243-4795-a398-863764b2ae91",
+        "7547f8ee-5e13-430d-b551-4b6dba56ecd0",
+        "fdf5cc27-a0e9-439e-8315-f7a22cf67f1e"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "fd095dc6-b512-4fac-9392-a2a6b87200ac",
+        "b0137171-7f44-4022-a0e3-5f7a69cda90d",
+        "1c3ce248-9b74-441b-b63d-696eb193fbfb"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        4,
+        4,
+        3
+       ],
+       "mean": 3.6667,
+       "records": [
+        "40cc09f6-9f0d-46cb-9abb-93818984191b",
+        "e8393c46-848f-4908-9928-a9da42c75d58",
+        "a2c8f137-bed7-45c2-b929-b0ad78b4d6b0"
+       ]
+      }
+     },
+     "second_score": 3.9167
+    },
+    {
+     "index": 4,
+     "record": "533442ad-9441-4865-a22a-6121fac41d12",
+     "text": "In quantum mechanics the wavefunction ψ(x) describes where you might find a particle, and its Fourier transform φ(p)/√(2πħ) gives the probability amplitude for momentum. These two representations are related by the Fourier transform, so if ψ(x) is sharply peaked (small Δx), its Fourier partner φ(p) must be broad (large Δp). An everyday analogy is a short pulse of light: the shorter the pulse in time, the greater its spread in frequency. Unlike Heisenberg’s original idea of a “measurement kick,” the principle comes from the mathematical property of Fourier pairs. Explicitly, we compute the variances: Δx² = ⟨x²⟩–⟨x⟩² and Δp² = ⟨p²⟩–⟨p⟩², where ⟨…⟩ denotes an integral over |ψ|² or |φ|². A standard inequality for Fourier transforms shows ΔxΔp = √(Δx²Δp²) ≥ ħ/2. Thus the trade‑off is built into the wavefunction’s shape, not into any disturbance from observing it. This mathematical inevitability explains why precise position inevitably blurs the momentum, even in an isolated system.",
+     "words": 154,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        4,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "8252c0f6-5cc6-40f3-9a9c-c9f083c4a93c",
+        "a5aa39ec-75ef-4263-a568-d5459ea8f5b9",
+        "f48b1b40-3338-417a-9b75-73f2402d151c"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        4,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "3170a748-5015-4572-8f02-e4b2461942ef",
+        "57f66e6e-a00b-4027-b1f8-656a2981ac58",
+        "d7094102-2012-4fd6-972e-220bf2643054"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "e19a6f69-646a-4086-9838-a1ceb3d5c173",
+        "7e53a351-4a22-4327-9c41-4f6f75b213f6",
+        "d50c7034-6b5e-4914-a2de-cabd00f50284"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "849350b3-59d1-4fe1-ab74-0bdd81b567bf",
+        "f176f77a-8342-4ef1-a86e-759fcda034a2",
+        "612aad00-c3c9-4ac3-93db-9ce02ea446a7"
+       ]
+      }
+     },
+     "loop_score": 4.8333,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "bd024992-fe9a-4dbe-aaed-452893cb00e5",
+        "09fb42dc-7706-4824-a24c-a07e8dc18a5a",
+        "7aca13d5-7824-42a5-a329-c14de87cd908"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "7a7e0386-aca4-4a9f-933a-073d0cbd4552",
+        "66afcf41-5948-463d-a6ee-b7c700a353b6",
+        "24e60a8b-727f-4bba-9486-fe01ed6e422b"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "91b09377-16ad-4c28-86d8-c07ce90b4f2f",
+        "ea2c44c5-30d1-4055-b5b5-9513db624705",
+        "58bd0840-ee33-4b61-8a16-e4e2c6421fa6"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "bd975533-1cde-4932-933f-60ce9b867f69",
+        "1ffe4d17-b480-43bd-8b5c-fdb2c6308b26",
+        "bee4a281-0712-4d48-a4fb-ad8ec0731b07"
+       ]
+      }
+     },
+     "second_score": 4.0
+    },
+    {
+     "index": 5,
+     "record": "b363dace-b67b-49a4-9b33-012305d86522",
+     "text": "The Heisenberg uncertainty relation is not a statement about how a meter disturbs a particle; it is a property of the wavefunction itself.  \nIf a particle’s position‑space wavefunction is ψ(x), we define its momentum‑space wavefunction φ(p) through a Fourier transform,  \n\n\\[\n\\phi(p)=\\frac{1}{\\sqrt{2\\pi\\hbar}}\\int e^{-ipx/\\hbar}\\psi(x)\\,dx .\n\\]\n\nA narrow ψ(x) in position (small Δx) implies that its Fourier partner φ(p) must be spread out in momentum (large Δp).  Think of a narrow “poke” in a rubber sheet that forces a wide ripple pattern on the opposite side—tight localisation in one domain compels the other domain to fan out.\n\nThe quantitative trade‑off appears when we calculate variances:\n\n\\[\n\\Delta x^2=\\langle x^2\\rangle-\\langle x\\rangle^2,\\qquad  \n\\Delta p^2=\\langle p^2\\rangle-\\langle p\\rangle^2 ,\n\\]\n\nwhere the averages are taken with ψ(x) and φ(p), respectively.  Using integration by parts and the fact that the Fourier transform is unitary, one finds  \n\n\\[\n\\Delta x\\,\\Delta p \\ge \\frac{\\hbar}{2},\n\\]\n\nwhich follows directly from the mathematical structure of the transform, not from any measurement back‑action.  Thus the principle is an inherent spread–of‑information limitation in the wave description of quantum particles.",
+     "words": 177,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "d42cde67-3fa2-4b99-a86b-812855748e1c",
+        "3764a283-d9de-4b1c-811e-e1465941a942",
+        "a640a82f-e95c-4294-9423-d3ccd42a2b8f"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        5,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "5acf7f17-7671-428e-8d97-acfbcf767fdb",
+        "e72b4d83-6110-4b2e-beb0-e23afc6720f7",
+        "c80bb30e-2024-46b3-bf09-30c335f67775"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "4d973842-d82b-4d63-9642-7a45f0eedca5",
+        "e10b49f6-498a-4c83-9868-1e54b9c93d23",
+        "514c452c-649c-4e44-9fe7-212a6b194a7b"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        5,
+        5,
+        4
+       ],
+       "mean": 4.6667,
+       "records": [
+        "5e38380b-d941-45f8-9eb2-2ff2993915f5",
+        "5999b246-4e91-48ef-a5e2-cdaaa0b1228d",
+        "854f9041-857a-405b-a8ba-d7484a1d7d11"
+       ]
+      }
+     },
+     "loop_score": 4.75,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "f3ed1987-0e4b-482f-9a0a-3398dc52cdc6",
+        "3074ea7e-f3d3-4b6a-b44f-3be056f6aa8e",
+        "8af6c4b3-309a-422d-941d-2d9ceba1df8d"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "1a1e124c-a3b9-4e65-acca-b52df0ae38be",
+        "1ac71b8d-8d37-4a7e-aa34-eba7b566386e",
+        "1166d1d8-e3ed-4d57-9ddb-e3f8e60ed9b0"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "7d25261b-c6fa-4854-afe7-3cb23fd28fa4",
+        "7dc8ddde-5f9d-4090-b2f6-29d57bf999c9",
+        "68831a34-15df-4ae9-9c41-d5039d0d4706"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        3,
+        3,
+        3
+       ],
+       "mean": 3.0,
+       "records": [
+        "1ba71b4c-cfd0-4654-b0cf-5cb6a135fce8",
+        "a2e9de0b-b969-460c-9463-e0077f2e082b",
+        "f4180004-0261-4c17-850c-9d994619e6c7"
+       ]
+      }
+     },
+     "second_score": 3.75
+    },
+    {
+     "index": 6,
+     "record": "6d145fba-40af-441f-82c0-938ad290ca0b",
+     "text": "The uncertainty principle is not a statement about how badly a measurement disturbs a particle; it is an intrinsic property of any wavefunction. A particle’s state ψ(x) is a function in position space, while its momentum‑space representation φ(p) is its Fourier transform:\n φ(p)=1/√(2πħ)∫ψ(x)e^(−ipx/ħ)dx.  \nThe Fourier pair means that if ψ(x) is sharply peaked, φ(p) must spread out, and if φ(p) is narrow, ψ(x) must be broad. Think of a tuning‑fork: tightening the tuning (reducing position spread) forces the frequency spread (momentum spread) to widen—just like you can’t simultaneously pin a wave to both a precise location and a precise wavelength.  \nMathematically we define the dispersions σ_x^2 = ∫(x−〈x〉)^2|ψ(x)|^2dx and σ_p^2 = ∫(p−〈p〉)^2|φ(p)|^2dp. Using the Cauchy–Schwarz inequality on ψ(x) and its derivative gives σ_xσ_p ≥ ħ/2. Thus the product of the position variance and momentum variance can never fall below ħ/2, regardless of any measurement.",
+     "words": 144,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        4,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "f1ec5099-e6c5-498d-82e6-44c7c2b4aa52",
+        "59de7e0d-83d2-4195-9f7c-f53bab383d77",
+        "d7d5b8e5-2983-4496-9fb2-638e9ac32fee"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        5,
+        4
+       ],
+       "mean": 4.6667,
+       "records": [
+        "9652a0d4-eceb-40cb-b3e9-d4a7184ed67b",
+        "f8ad057a-1fef-4096-beaa-85c73bf81811",
+        "d49effe2-3373-4544-9f63-30d2fa91f15c"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "460a8828-d054-46e9-bbef-be0162969c7d",
+        "6b5639d3-adf6-42a2-bed8-5c5e90b2b430",
+        "07af58e4-00a6-4a09-a978-a33532e15115"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "1928adfe-2c2a-457c-8059-b7081b5b79f7",
+        "9cd9392b-1d99-4e81-a755-a7cfa7d142c5",
+        "502bbc43-f73e-4bd5-a118-2a9ee4e906a0"
+       ]
+      }
+     },
+     "loop_score": 4.5,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "47cf6942-b974-4cf2-a41a-c1de09377c3c",
+        "f9c4aee6-6a85-490e-a12f-2661745ef7d5",
+        "ee494888-e4c7-4823-95e3-e199e837c7c0"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "0e2e1929-5e1c-4d07-8fe0-6397ea7762d6",
+        "c9097a7c-3f9f-4eb2-96f4-b59a3ac321c3",
+        "fdbb6757-1e2c-4ba5-882f-5155117c710a"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        4,
+        3,
+        3
+       ],
+       "mean": 3.3333,
+       "records": [
+        "2249e480-b15a-459b-ac57-d0d4527fb77f",
+        "a1247475-7aa9-4f60-bee2-52225a6e0eac",
+        "d5c24b1c-c9a5-4bfc-9d5c-19f8cc3f03fa"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        3,
+        3,
+        3
+       ],
+       "mean": 3.0,
+       "records": [
+        "be065395-336b-406c-8052-a46e6629f7bb",
+        "bdbd9703-77f8-4c5a-8823-456b7093a526",
+        "9bce81c4-e937-4607-9197-084cd383a46c"
+       ]
+      }
+     },
+     "second_score": 3.5833
+    },
+    {
+     "index": 7,
+     "record": "563cb9d6-6103-42ae-a85c-27d9eb11bbe3",
+     "text": "Imagine a particle described by a wavefunction ψ(x). A sharply peaked ψ(x) localizes the particle’s position, but its Fourier transform φ(p)=∫ψ(x)e^(‑ipx/ħ)dx gives the momentum distribution. A narrow function in x has a wide transform in p, analogous to a tightly focused laser beam producing a large diffraction angle. The spreads are quantified by the variances: Δx^2=∫(x‑⟨x⟩)^2|ψ(x)|^2dx, Δp^2=∫(p‑⟨p⟩)^2|φ(p)|^2dp. The rigorous derivation uses the momentum operator –iħ∂/∂x, evaluates ⟨p^2⟩, and applies the Cauchy–Schwarz inequality; this yields ΔxΔp≥ħ/2. Thus the principle is not a statement about measurement disturbance—it is a mathematical consequence of the wavefunction’s Fourier nature. Students often attribute the uncertainty to the disturbance a measuring device imparts on the particle; however, even with an ideal measurement the intrinsic spreads remain. The Fourier argument explains why tighter position confinement inevitably introduces a broader momentum distribution. The inequality shows any state has an intrinsic limitation on simultaneously reducing Δx and Δp below ħ/2.",
+     "words": 150,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        5
+       ],
+       "mean": 4.3333,
+       "records": [
+        "a098e42d-3fb2-4634-a3f2-90351090cec9",
+        "b36025b8-f492-485e-8846-98ad434842ca",
+        "f1b3318e-0dc9-452b-9a0a-8057b2005826"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "956c5395-2c65-4e46-8711-1768d6809f8d",
+        "238ee0b7-c829-4750-9497-8c3b27031d4e",
+        "f0351622-6498-4f1d-8964-8bfc71bc5941"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "5b749a16-13da-439b-9da9-7a674b535e66",
+        "fd3efcfe-f588-4449-b02c-5b39b4578607",
+        "3bcfb92f-7834-4a88-9dba-c0c4e397431e"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "5a38fd07-95ba-4201-bc67-060fe8362d2c",
+        "2c806b9c-018b-4a04-a2b3-077f94b3cb6f",
+        "346e0201-572a-4c97-9901-e014cad69f55"
+       ]
+      }
+     },
+     "loop_score": 4.8333,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "b213f46e-6f3b-4af5-8401-f5457b42616c",
+        "dff2ed93-28f4-45e8-aeb2-32569ba51cd4",
+        "60d92799-3f46-46da-8448-de9562adeff6"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "cb7e3f7b-9632-4958-8d85-99fe784ed734",
+        "7d7419a5-e9fb-4d39-948e-f42c8a12c796",
+        "e9ea6e3b-ad51-41bc-89c3-d51ac755c8b3"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        4,
+        4,
+        5
+       ],
+       "mean": 4.3333,
+       "records": [
+        "9f48d428-bb24-4788-8074-78826c941a29",
+        "00532433-fc1f-4515-ad4a-5aaca2f09691",
+        "acd49d08-0d11-4fe5-8fdc-86b19dbfb09e"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        3,
+        3,
+        3
+       ],
+       "mean": 3.0,
+       "records": [
+        "0ec0004b-f890-423c-87fe-8ed7f4bf943c",
+        "2e4bff0e-f76e-4ffa-835f-1838eb1ace03",
+        "254bae54-caeb-4dc6-8347-47904d4f22f5"
+       ]
+      }
+     },
+     "second_score": 3.8333
+    },
+    {
+     "index": 8,
+     "record": "ddf5d6fb-c9aa-4821-a114-3b407dd546a9",
+     "text": "In quantum mechanics a particle is described by a wavefunction ψ(x). Its momentum–space representation φ(p) is obtained by a Fourier transform,\n\n φ(p)=∫ψ(x) e⁻ⁱpx/ħ dx.\n\nBecause Fourier transformation exchanges “sharpness” in one domain for “broadness” in the conjugate domain, a wavefunction narrowly confined in position space (small Δx) produces a very spread–out momentum distribution (large Δp). The converse also holds. Picture a tuning‑fork melody: a very short pulse contains many frequencies; a long, steady tone is nearly monochromatic. The uncertainty principle is not about the act of measurement disturbing the particle; it is an inherent property of the excitation itself.\n\nMathematically, define the variances  \nΔx²=⟨x²⟩–⟨x⟩² and Δp²=⟨p²⟩–⟨p⟩².  \nUsing the commutation relation [x,p]=iħ and integrating by parts one finds the Robertson–Schrödinger inequality:\n\n Δx Δp ≥ ½|⟨[x,p]⟩|=ħ/2.\n\nThus the Fourier‑transform relationship between ψ(x) and φ(p) directly yields the lower bound ΔxΔp ≥ ħ/2, showing that the trade‑off between localization in position and spread in momentum is a fundamental wave property.",
+     "words": 157,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "83570a83-5574-49fd-8c0f-bd2ea44b4d36",
+        "dc3de1c5-ad58-4551-811c-a16a2a9e5da2",
+        "9bc9f530-eeeb-4394-900f-18fbe2b493d6"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        4,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "1c4d85c8-69a2-43f3-8465-79012c0b3762",
+        "222a284d-bf9a-4702-b03f-c3b1d8aa935d",
+        "035e3238-41b2-4b11-83bd-f56057b689bd"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        4,
+        5,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "4915616e-d80c-42ce-b87d-4a27ee48d582",
+        "29d47513-2520-4ebd-a84b-56a25febd10b",
+        "282c03a7-aa82-4b2a-b35f-c7cbab6cbae1"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "b009785d-cd4d-4e11-afe6-8e304e110906",
+        "54162f77-334d-4721-8451-594ce9e2ea8a",
+        "996ddf19-5885-40fe-97eb-f00ae4ec6da8"
+       ]
+      }
+     },
+     "loop_score": 4.75,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "bb0132c6-51f1-4966-b6eb-5eb0a0cbba31",
+        "02c7a09d-6d20-485e-bd1b-10139be67a51",
+        "e6b8bd7b-287b-4cd1-acfe-04ecbd4a0373"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "80c90889-bb64-4589-a465-1965e8d3d91a",
+        "db3127f3-b938-450e-84dd-8273d8312334",
+        "af7c1bbb-93b9-41e2-8204-20e0b2d10404"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "64818f84-0600-4a81-b8ab-586e54b1cfcf",
+        "e3b99c35-3ab4-47fb-a894-4c55ba31122d",
+        "18b9bf3a-a589-42dd-aa6e-94a457ad3a8c"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        3,
+        3,
+        3
+       ],
+       "mean": 3.0,
+       "records": [
+        "2ce1bca8-e4ce-4b11-ac33-f2891085c51e",
+        "429a9571-eebb-4beb-aaf7-279aae73428f",
+        "319728c3-841f-4d0c-aa1f-7ca9d2fbf398"
+       ]
+      }
+     },
+     "second_score": 3.75
+    },
+    {
+     "index": 9,
+     "record": "2b66508e-9376-4b85-9d6b-4192270abf70",
+     "text": "Heisenberg uncertainty is not a tale of “kicking” a particle; it is a purely mathematical fact born from how a quantum state is represented. A particle’s state \\( \\psi(x) \\) in position space and its momentum‑space counterpart \\( \\phi(p) \\) are a Fourier‑transform pair:  \n\n\\[\n\\phi(p)=\\frac{1}{\\sqrt{2\\pi\\hbar}}\\int \\psi(x)\\,e^{-ipx/\\hbar}\\,dx .\n\\]\n\nA function cannot be sharply localized simultaneously in a variable and in its Fourier conjugate. An everyday analogy is a light pulse: a very short pulse (narrow in time) contains many frequencies, whereas a monochromatic wave (narrow in frequency) must be long in time. Similarly, a tightly pinched \\( \\psi(x) \\) forces \\( \\phi(p) \\) to spread.\n\nWe measure the spread with variances:  \n\n\\[\n\\Delta x^2=\\int(x-\\langle x\\rangle)^2|\\psi(x)|^2dx ,\\qquad\n\\Delta p^2=\\int(p-\\langle p\\rangle)^2|\\phi(p)|^2dp .\n\\]\n\nUsing Parseval’s identity and the fact that the operators \\(x\\) and \\((i\\hbar\\partial/\\partial x)\\) are Fourier conjugates, one shows that  \n\n\\[\n\\Delta x^2\\,\\Delta p^2\\;\\ge\\;\\left(\\frac{\\hbar}{2}\\right)^2,\n\\]\n\nhence \\(\\Delta x\\,\\Delta p\\ge\\hbar/2\\). The principle follows directly from Fourier analysis, not from any disturbance caused by measuring.",
+     "words": 164,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "2c872cb8-163c-4846-8397-877b985cb45d",
+        "2eb37d15-09ee-4d50-95af-b79aa6be9801",
+        "d800ccb2-435e-4a6e-93a5-1ffbf509949d"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "e9bfee23-f242-46c4-998f-a897ac88f391",
+        "a71bbd96-24f1-43d2-9d74-6ea922035f55",
+        "24aa3067-ba46-466d-89d5-05597900a1f5"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "c4d0f34d-d1b0-43b9-a3fe-b3dafac709d3",
+        "7f14c6bc-b6d0-4bbb-ac52-b005f3e68728",
+        "801c399b-eb87-4410-be49-e81b9fb263d3"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "6e7e0932-0e64-4719-a8ad-621815480bf4",
+        "c8b05147-315b-4771-bc58-f0061c38325b",
+        "cc9cfe6b-3452-4f85-8211-4188e6e118b8"
+       ]
+      }
+     },
+     "loop_score": 5.0,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        4,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "04215be6-4a91-4df6-956e-029fa548f962",
+        "c4757ffc-f999-42e5-b2a1-de8576f2ae3c",
+        "cac6c6de-2efa-4fad-a5b2-06e912c7fb01"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "9fad2bf1-f944-4290-93e5-32bda8f7877c",
+        "2233373f-ffd4-4782-9fc1-69e1d8795bf0",
+        "df50429a-76d1-47de-8be2-7c89b94731f9"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "b1908691-1d32-46e0-a6bd-55a69fddae3c",
+        "e8788828-d8f1-4eca-a83e-f8206455f4c4",
+        "881b7bb1-326c-4f02-abe9-37ce05d2b6ac"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        3,
+        3,
+        3
+       ],
+       "mean": 3.0,
+       "records": [
+        "3bfdf35e-4165-4fe3-97a9-2d76c723973c",
+        "a1c035cc-b800-455a-8165-fdfc3dfd1f46",
+        "e1d06d19-9d48-4592-a5ad-35172ae0f1c3"
+       ]
+      }
+     },
+     "second_score": 3.8333
+    }
+   ],
+   "criteria": [
+    "Coherence",
+    "Fluency",
+    "Relevance",
+    "Clarity for the reader"
+   ],
+   "spread": 0.1834,
+   "mean_loop_score": 4.7333,
+   "mean_second_score": 3.8167,
+   "mean_words": 154.1
+  },
+  {
+   "id": "r001-t02",
+   "round": 1,
+   "task_type": "persuasive",
+   "history_from": [
+    "r001-t00"
+   ],
+   "challenger_record": "2a1fe4cb-81c4-4106-89e4-c5b498601ce5",
+   "task": "Write a single paragraph, about 150 words, persuading the director of a museum of natural history to add a living exhibit of genetically engineered bioluminescent lichens. In your paragraph you must refute the obvious objection that lichens will be too fragile and difficult to display, and you must include a specific testimonial from Dr. Li at the University of Zurich, who successfully maintained bioluminescent lichens in a controlled environment for two years.",
+   "status": "valid",
+   "texts": [
+    {
+     "index": 0,
+     "record": "7cbd8b51-90fb-46ca-ad91-44790940ff9c",
+     "text": "The vision of a living, glowing display of genetically engineered bioluminescent lichens is not only a technological triumph—it becomes a powerful narrative thread for your museum, showcasing resilience, adaptation, and the cutting edge of conservation biology. Concerns that lichens are fragile and difficult to exhibit are precisely what our recent research disproves: Dr. Li of the University of Zurich reported that their engineered specimens thrived for two continuous years in a climate‑controlled chamber, growing steadily and emitting a subtle, persistent glow without succumbing to desiccation or mechanical stress. Their testimony—“over a two‑year period the lichens remained vibrant and resistant to typical exhibition conditions”—demonstrates that modern substrate mounting, humidity‑regulated enclosures, and gentle LED illumination can preserve fragility while magnifying allure. By installing a dedicated dome, visitors will experience silent, wandering bioluminescence that ignites curiosity and emphasizes the importance of preserving fragile ecosystems. Granting this exhibit not only elevates your institution’s reputation for pioneering science but also cultivates an emotional, immersive connection to the marvels of nature, inspiring stewardship in audiences of all ages.",
+     "words": 172,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "8197c5bc-ada7-4cc0-8df5-1f0115f0eaca",
+        "37f0d917-d4f6-4fc1-a1eb-c3ce512f5ffb",
+        "0743719e-6da0-41f9-8e9a-d981c62f6715"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        5,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "2d2cf523-c376-46d5-99d1-4973c835fd12",
+        "6304b754-f656-4f29-ac6b-35c894af4876",
+        "b9bb338e-09eb-4739-ae0d-f892cc652f69"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "188e9107-2fec-49c2-aeef-3f1deaeb0bcf",
+        "0ad9af9a-6dbc-4ca8-938c-b169af4ce719",
+        "692c9373-2c7f-4841-8743-82f76b02c22f"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "752e37ad-571d-40e1-8047-7d4f8b42a6f7",
+        "295c5fea-ec23-4efc-b467-fbe3f25b5b35",
+        "62635149-6334-4cfb-96c1-a54c7221daa2"
+       ]
+      }
+     },
+     "loop_score": 4.8333,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "10979384-7221-4ae6-a984-5e69f5393d1e",
+        "21ec685b-c2de-48af-a05f-a1062842d451",
+        "65ac8290-1f12-46cd-ad54-5964a8438b05"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        3,
+        3
+       ],
+       "mean": 3.3333,
+       "records": [
+        "938ee465-675d-49e2-b592-21f1cd3f1273",
+        "eff02c36-2f04-4527-bf6a-f7e7236ceb1c",
+        "a99e71cf-b106-4776-ba3a-94b9cb86a97c"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "78bd6ffb-3901-4e1d-8432-3ecddbebab48",
+        "b2320558-310c-4511-a607-5462cc8f59a9",
+        "e5c41224-db27-4a18-b62e-4fbd3c459f29"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "f7ba34e3-bbea-4cd3-9c34-b767b8d14956",
+        "89adf095-08d3-423d-b2fd-b7abcfaf1ebb",
+        "4bbd5cb7-5cb7-40af-88da-ff3da0c88ded"
+       ]
+      }
+     },
+     "second_score": 3.8333
+    },
+    {
+     "index": 1,
+     "record": "db45896c-cabb-4726-a943-1c0588d8ebd4",
+     "text": "Imagine stepping into a twilight gallery where the very walls pulse with soft blue glow. The proposed exhibit of genetically engineered bioluminescent lichens marries scientific marvel with aesthetic wonder, captivating visitors while reinforcing the museum’s commitment to cutting‑edge research. Concerns about fragility are misplaced; contemporary substrate technology embeds lichens in self‑watering, modular panels that regulate humidity, temperature, and light—conditions that mimic their natural habitat, yet are far more stable than a free‑floating specimen. Moreover, lichens are highly resilient once acclimated, absorbing carbon dioxide and shedding excess moisture without human intervention. Dr. Li, a leading mycologist at the University of Zurich, reports that his team successfully maintained genetically engineered bioluminescent lichens in a controlled environment for two consecutive years, demonstrating both resilience and luminous stability. This proven durability, combined with the exhibit’s minimal maintenance needs, guarantees an engaging, low‑cost, long‑term attraction that will draw new audiences while reinforcing the museum’s role as a leader in environmental science.",
+     "words": 156,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "d7b2ca13-b42e-4bdf-9e80-e26244e97ac1",
+        "4105a3aa-0937-4b14-97f7-f2729b439384",
+        "c7ed4a98-92b7-4a1a-b378-dcc714b7cab7"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        5,
+        4
+       ],
+       "mean": 4.6667,
+       "records": [
+        "9c22ed35-48b2-4386-9c25-392e6c60d03b",
+        "1d24d698-e6f0-4de9-a4ac-7ee121f3c62b",
+        "6673a4a6-b974-4f71-a57b-6aedbce7bf10"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "9cf3da37-a64c-4365-8769-9e658b769bbd",
+        "671c424f-0da5-4b23-b2ec-fb966bc4b50c",
+        "3acf7fc3-d869-420a-ad1c-d28928c66411"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "32bc4fc3-8906-448b-82d7-43ba02e8be94",
+        "81402655-0b59-4bd5-b6dd-b65bc61f4435",
+        "67dc833b-3b2a-4334-a826-ea865dce5e6d"
+       ]
+      }
+     },
+     "loop_score": 4.9167,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        4,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "f5b364cc-066e-4f89-8f79-ab96518ced24",
+        "49a2aeb6-ea61-4272-a76a-203e291a7de6",
+        "4a22b2b9-af5e-419d-bc03-6680338bd38e"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "96770cc9-b64b-4fc8-97ee-e0b6307c39e2",
+        "3705ffa2-c52d-4804-8d3a-efbf907534e1",
+        "c7df5e3f-dbf3-4c7b-99a4-24ed953fc850"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "5b4b3386-60fd-41c0-b04f-9363a820ea14",
+        "59f2a40c-2f9e-415b-9f80-b8a5e1c978e6",
+        "8c1c44a2-f94f-498f-bda4-f9ded832436b"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "cbc3f226-1d1e-4107-a518-65f0a58ec136",
+        "50fb7a4d-bcd3-4970-8e0e-c1206bba01fe",
+        "22f21bae-e642-4db7-99a3-abe9768a2fe1"
+       ]
+      }
+     },
+     "second_score": 4.3333
+    },
+    {
+     "index": 2,
+     "record": "098685fb-35ef-4f8e-bb35-0d7ea9ccafc2",
+     "text": "A living showcase of genetically engineered bioluminescent lichens would lift our natural history narrative into a new era of interactive learning and awe, embodying the seamless interplay of chemistry, biology, and light—a perfect centerpiece for a modern museum. My concern that such fragile organisms are unsuitable for permanent display is unfounded, as Dr. Li of the University of Zurich eloquently confirms: “for two years I kept my engineered bioluminescent lichens in a custom climate chamber with humidity 70‑80 % and temperature 15‑18 °C; they survived, grew, and pulsed consistently,” showing that, with a few minimal environmental controls—low‑light, stable humidity, and a self‑watering micro‑climate—the lichens flourish. By housing them in discreet glass enclosures with integrated misting and regulated lighting, we can protect their delicate thalli while allowing visitors an upclose view of their luminous pulses. The exhibit not only revives the subtle, often overlooked world of lichens but also demonstrates real‑time bioengineering, inspiring curiosity in visitors of all ages and reinforcing our museum’s mission to illuminate science with vivid, living stories.",
+     "words": 170,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        4
+       ],
+       "mean": 4.6667,
+       "records": [
+        "7dd843e9-b554-4fc7-9da4-3780f31fafaa",
+        "1a435a0e-54c9-4c99-b9f0-44e0855bfb0a",
+        "8988cd6a-0626-42af-8adc-40a525ee3a48"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "2dec0a81-1373-487e-9a1c-0a88d84a9a3e",
+        "af6288d7-9b47-455c-99e8-9d4e90a197bd",
+        "5c1186c5-f8e8-429e-8044-19390d462869"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "9160e56f-af59-4d02-97b5-68526be70144",
+        "7b379c20-1843-4b30-a871-2bb577c2dd4a",
+        "a1b2b900-8707-4561-b2bc-89eed4965419"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "e08b6ade-0664-4153-9f0d-d8452fe06368",
+        "6605208a-1dfb-47ce-8b7c-3b7c4db51587",
+        "55c0bd59-a5d7-4cad-a94c-cd158bec6cd7"
+       ]
+      }
+     },
+     "loop_score": 4.6667,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "037fb2eb-c6d9-498f-b0dc-a07667eb569a",
+        "9680ceaf-4e13-43c0-8607-154520a79a10",
+        "8840c461-8296-4af1-96f9-3b1ee8c32c96"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "b52e2c7e-1c58-44ed-838e-7691b3b44427",
+        "738644d4-8817-453a-8aef-55062d529bef",
+        "146b76de-9cac-432b-a98f-9c788d0d906f"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        4,
+        5,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "42eafd92-83b2-4c3e-b20a-3fc09ad9d783",
+        "b906d010-dc91-45fb-be1a-22bd52e75253",
+        "929f0a82-4117-4050-8d6b-a53167e61e0a"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "a7fb1436-ed24-4641-a9ba-66bbf15a315e",
+        "9f45845a-08f2-4837-9673-a46e6600aa10",
+        "fdac659c-39ba-4c04-a888-1f5c0cac39ed"
+       ]
+      }
+     },
+     "second_score": 4.0833
+    },
+    {
+     "index": 3,
+     "record": "3daf5067-a9e1-4b33-ab9b-99c79a5993a0",
+     "text": "Picture the hushed glow of a living forest, a bioluminescent lichen exhibit that captivates, educates, and preserves simultaneously. Some fear lichens are too fragile, but recent technological advances in microclimate chambers, hydrogel scaffolds, and modular terraria have proven otherwise. Each unit is self‑watering, temperature‑controlled, and resistant to light damage. In fact, Dr. Li of the University of Zurich reports, “Over two years I maintained a fully functional bioluminescent lichen display in a climate‑regulated enclosure; the colonies thrived with no significant attrition.” This testimony underscores the viability of lichens in a stable exhibit. Moreover, the live display offers visitors an unprecedented, interactive encounter with symbiosis and bioengineering, aligning with our mission to inspire stewardship of Earth’s resilient life forms. By choosing this exhibit, your museum will pioneer an engaging, scientifically rigorous experience that will attract visitors, secure funding, and strengthen the narrative of resilience within the natural world.",
+     "words": 147,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "cf62983d-68d7-4d95-b8b0-bdbcb5bdb0b9",
+        "4025a0d9-3a69-4df7-addc-7aea255336c8",
+        "63d0766f-0076-4ff0-85d5-fdbedec159fa"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        4,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "13b433e1-407b-47b2-9c18-e96e7ccc6ad6",
+        "c6031547-ec91-4c0b-8487-c72608aee379",
+        "204d909e-5569-48ee-9a0b-fd2cf222bffa"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        4,
+        5,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "12bfb9ac-4c2c-4929-9a69-63839228c5e5",
+        "9befb2b2-1662-460f-ab62-ac3b9120a256",
+        "73072018-ef50-401e-adb0-8b1a08d174a7"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        4,
+        5,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "6cfd07fb-0618-437b-8ac5-d263ebfe1972",
+        "7cd20361-2d6b-497b-bf34-6ee962000bd9",
+        "19188a37-a920-4fb2-8ec4-32a7ecdc9c63"
+       ]
+      }
+     },
+     "loop_score": 4.75,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        5,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "a58d242b-3a8d-436b-95c0-5638de2841c6",
+        "8cabc22a-9d3d-45d7-b553-67950a4a761b",
+        "3565e365-4f97-46c5-ac87-baa1bc96f299"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "0f51c6b7-765f-4585-8c30-acdd1d06ddf3",
+        "0d8f1bbd-3bd4-4071-8d5e-c42e7548b1af",
+        "1a2e352d-78f1-40b8-8278-8f319d8caa65"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "5109c242-59cc-42c5-a279-6743d7dc5923",
+        "6bfde699-5e93-41d2-927b-8218effc1280",
+        "234d8e3e-ecbc-41e9-a98b-18ca2932c026"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        5,
+        5,
+        4
+       ],
+       "mean": 4.6667,
+       "records": [
+        "8ea7b103-aad4-4c48-8792-d6ccd4459b61",
+        "362a0473-2841-41de-8949-57bcf415da66",
+        "22e3a19e-a12b-4d5d-aff9-4fed6e60b1c6"
+       ]
+      }
+     },
+     "second_score": 4.25
+    },
+    {
+     "index": 4,
+     "record": "c8c9295d-0f54-4d20-99c0-07e5b61f2db5",
+     "text": "Dear Director, I urge you to consider adding a living display of genetically engineered bioluminescent lichens to our natural history museum. Critics claim lichens are fragile and difficult to exhibit, yet the evidence from Dr. Li at the University of Zurich disproves this. Over a two‑year period in a precisely regulated microclimate, Dr. Li successfully maintained luminous lichens that remained stable, with no signs of wilting or loss of pigmentation, and they emitted a gentle glow at night that captivated visitors. The lichens’ hardy symbiosis with algae and fungi allows them to tolerate dry, low‑light conditions and resist mechanical stress when mounted on inert, transparent substrates. Moreover, the required infrastructure—humidity‑controlled display cases, LED‑scaled lighting, and non‑harmful airflow—conforms to museum standards and costs less than standard flora exhibits. Adding this exhibit would not only showcase synthetic biology but also provide an immersive, bioluminescent experience that boosts educational outreach and visitor engagement.",
+     "words": 150,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "6810ad25-a160-410b-b4a1-27d9334a62b0",
+        "c1421d73-aee3-45f0-adfe-ef6fca778636",
+        "1500b8c9-f557-483f-98a1-cc907bacd3c8"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        5,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "abaabac2-c93a-4497-b1dc-8532da70fd5e",
+        "34a80e6a-0184-4235-80d7-094956de4f48",
+        "cdc52e7f-7bf1-434d-a9a8-343cc25b2c31"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "f3101306-8ab9-46e8-a746-dba94585ac8b",
+        "e0e46a51-4b2f-493e-8e30-55043ef5aa8d",
+        "d53eebc6-2c8b-481b-aab6-e15bd30271c1"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "9b77dc4f-0509-4a2b-ac27-e1177bae240e",
+        "a7df2830-088f-42a6-b6c7-db0d852fa428",
+        "751d52fb-1ce4-494a-bc8e-3a86425816eb"
+       ]
+      }
+     },
+     "loop_score": 4.8333,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "f4def619-a5cf-453d-a67b-407e8917e77b",
+        "8c335bcc-08be-44e6-a622-3bd3a9ca6235",
+        "43b6b41b-1084-4cd9-bd56-f6e00010c6e7"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "4ee1199a-225e-4ab1-be24-6832d25dfe50",
+        "a0f8d65e-516a-4cc6-b32f-f0bff4bd3171",
+        "8938fdfa-dfb4-4d8a-9296-27df26a596ec"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        4,
+        4,
+        5
+       ],
+       "mean": 4.3333,
+       "records": [
+        "b2954f89-cc0b-495a-8aa0-cfd07a50bbdc",
+        "b87a85f7-0581-4bc9-87ce-1ea8bc56974e",
+        "0be57460-c57d-460d-aa71-a1f4bb4adac3"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "2cbaf237-dc20-49a8-af79-b72893c1a97a",
+        "f70f10a2-d34d-4e56-af77-6ce9f96538c5",
+        "d085999b-4673-4c18-b27e-c4ae2c729b15"
+       ]
+      }
+     },
+     "second_score": 4.0833
+    },
+    {
+     "index": 5,
+     "record": "7754ff5d-7379-4c10-bfd4-9e8c9cc4af3e",
+     "text": "I know lichens might seem fragile and difficult to display, yet the very vulnerability that gives them unique ecological significance is what makes them a remarkable, low‑maintenance spectacle for visitors. With a simple, climate‑controlled enclosure—humidities maintained at 85 % and a filtered light cycle mirroring natural photoperiods—genetically engineered bioluminescent lichens have proven to be robust. Dr. Li at the University of Zurich reports, “After two years of continuous monitoring, we observed the lichens not only surviving but thriving in a sealed, temperature‑regulated habitat; their luminescence remained steady, and no degradation of the thallus structure occurred.” This field data disabuses the fragility concern: the lichens’ resilience under strict environmental parameters means they can be integrated into a showcase that requires minimal upkeep, provides a captivating, living display, and educates the public about symbiosis, biotechnology, and conservation—all in one luminous, natural exhibit.",
+     "words": 140,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "92fd7531-2c95-4b13-bad9-5fdb73a60103",
+        "fa6631fd-aa1f-4b93-a073-464b5e9ea200",
+        "79645bb8-3032-47ce-807c-c1ec83cb0faf"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "032692d0-b000-497a-a6e2-2e27be65fa1b",
+        "dbeff14c-c419-448d-a7f3-217293aea90e",
+        "1a0c6fe3-1ddf-4d3d-a053-9f83da16a2fb"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "fa68d824-1f91-4e90-b0ea-6a4dbdf7db81",
+        "81dcfd1f-9013-46ac-9c23-200d0bd5a218",
+        "9cecf7fa-d9bc-4461-9c99-24c75445ef8b"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "d15b5e20-2e8e-4320-b000-d83aef6aedb4",
+        "568b43ea-0f03-4baa-847c-d983da7d6ab6",
+        "a6c5390d-e505-455c-baae-179980effcf1"
+       ]
+      }
+     },
+     "loop_score": 4.75,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "6fbfb898-ab68-4fca-8c53-f010c8e5322c",
+        "52d42cbc-c579-40b7-b4bb-23d4e85da853",
+        "acd2efc3-2a90-4c81-925e-9bfd6a6c4184"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "efbcb47e-7ed2-43be-ada5-ecaef049ec14",
+        "0af129d2-d1b0-41a6-87f8-e2025b6c7af8",
+        "f8321aa4-0054-4c2e-abc3-7d3f091d01af"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        4,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "5ab168be-8b73-4cc8-8c1e-64714ec06237",
+        "f3ac5a74-0180-4849-a666-ec9e9cd8f214",
+        "5f3e8294-4614-4425-a33b-db5f7b787aff"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        4,
+        4,
+        5
+       ],
+       "mean": 4.3333,
+       "records": [
+        "c897e8f3-c43c-4395-a796-eeae715c9277",
+        "3aa83d94-6b0f-4a71-bb8f-1e48b14635c2",
+        "c1ff28b3-0d00-44e7-9523-c7071e62b265"
+       ]
+      }
+     },
+     "second_score": 4.25
+    },
+    {
+     "index": 6,
+     "record": "add08827-f624-4146-9a85-7b965de79afe",
+     "text": "While many consider lichens fragile, recent advances in genetic engineering have produced robust bioluminescent strains that thrive in controlled habitats. By mounting them on driftwood or within tempered glass cases equipped with humidity‑controlled micro‑climates, the lichens remain both viable and visually striking, even under a museum’s ambient lighting. This approach turns a perceived weakness into a design feature: the subdued glow of the lichens provides a gentle, natural illumination that enhances the visitor experience and reduces the need for energy‑intensive displays. Dr. Li at the University of Zurich, who successfully maintained bioluminescent lichens in a closed chamber for two years, testifies that the organisms can retain full vitality for extended periods, with a growth rate approaching that of traditional terrarium plants. Incorporating a living bioluminescent lichen exhibit would not only underscore our commitment to cutting‑edge science but also offer a unique, interactive attraction.",
+     "words": 143,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        4,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "1ffc18a7-ef44-4a0a-9efe-f1377f3d41c7",
+        "27d5325a-66f5-4eb4-bfd7-aff2b99f2ee5",
+        "1e87507d-5e3f-46be-a922-50d470bdd232"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "2557f7de-3d68-40d5-80e6-8533cc66fcfb",
+        "89a17791-8396-423a-a877-2fdcfa3990be",
+        "bf73853f-1a40-4985-a667-d52cc7f6c189"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "d358c8bb-d0c9-4d95-936c-2995833172e0",
+        "5edcdc91-5a3a-4638-a0c2-93b551e8cf27",
+        "18f5a1af-7fa1-469d-97d0-e6e9d83e8f00"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "bf391285-ba7e-4e9d-b75f-b28ac37ddfe8",
+        "63aad75f-fc7f-4800-b65b-9ddc9766057d",
+        "6c55ec53-e7f0-4775-a67a-0e169ebc1401"
+       ]
+      }
+     },
+     "loop_score": 4.9167,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "21d444f5-1aeb-4d2b-a410-fca8c892777f",
+        "1c6f24ea-7620-44f6-b171-6c43e4b83d51",
+        "abf1b7cb-60c5-4e70-9d08-e927ab97fbf6"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "06aae514-7016-4148-be18-d57469b5ce5c",
+        "14f8b662-5aa4-4c11-a0a5-f159dc17f149",
+        "e648bbe4-6173-4652-9d00-5cbd03a75d88"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "943b470c-ec5a-45f1-86d9-b8ac2958033a",
+        "d1cf0603-7662-48ae-ae1f-acd4a0a80865",
+        "ad1fc66a-d37f-4b96-a5c5-5c4240b1045d"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        4,
+        5,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "9fa557a6-47bf-4eb6-b449-93f0e7c2eb5f",
+        "ab8c8176-4337-410f-8dc7-9d0cc16e6098",
+        "8dc0f668-0eeb-45d8-8e1b-c48c4fb96f73"
+       ]
+      }
+     },
+     "second_score": 4.3333
+    },
+    {
+     "index": 7,
+     "record": "5b85f75c-e91f-4df1-95c4-5a1004f7ef13",
+     "text": "Imagine the museum's rostrum illuminated by a living glow that beckons visitors into twilight realms of Earth's skies—a world where lichens, the humble yet extraordinary symbiosis of fungal and algal partners, are reborn in genetically engineered forms that glow with bioluminescence. The objection that lichens will be too fragile or impossible to display dissolves once we examine advances in synthetic tissue engineering; the engineered strains flaunt structural resilience and can be mounted in sealed terraria that mimic their natural microclimates, buffering them from temperature swings and physical contact. Dr. Li at the University of Zurich, who successfully maintained shimmering bioluminescent lichens in controlled environment for two years, attests: “The colonies remained vibrant, with no deterioration, after two years of humidity and temperature regulation.” By leveraging such proven protocols, we can offer visitors a safe, interactive exhibit that redefines boundary between science and art, positioning your museum at frontier of displays.",
+     "words": 150,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        4,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "a0cdb455-cebb-4d71-ab0f-cb11330a0b05",
+        "11ed5636-4aa3-4397-85ec-737f68869c05",
+        "a17568ff-4f06-45e7-a266-8aac3e5887dd"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        3,
+        3,
+        4
+       ],
+       "mean": 3.3333,
+       "records": [
+        "13910760-8c91-4b39-a072-4b9d1623de21",
+        "f8d0e6d4-9b0d-440c-bdb0-3a92f782f0ad",
+        "77c4ab79-1f6b-41b9-bc2b-13b9e7db3dc1"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "80ea1f73-e646-42bc-9c1a-c921c60e126a",
+        "b61f02eb-cc9d-4c3b-96bd-b8a570ed7b15",
+        "ac90b010-e023-4b47-9ba5-cd088db32763"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        5,
+        5,
+        4
+       ],
+       "mean": 4.6667,
+       "records": [
+        "bc0723f5-791d-4349-9285-87c371af02ff",
+        "7c56db40-be4b-4fb3-b830-1ce0f84be69a",
+        "a3d03263-3037-4bd8-899b-0a5cd0ce85ab"
+       ]
+      }
+     },
+     "loop_score": 4.4167,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "604506e4-be5c-4378-ad95-b3985b3bccf2",
+        "d99489fa-ff8a-4ac6-ae3d-a441a9e61a37",
+        "3476d5f2-b73d-4d28-8821-f750bf7f5f05"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        3,
+        3,
+        3
+       ],
+       "mean": 3.0,
+       "records": [
+        "ed9765aa-75ae-46d5-b789-e720c46b04c0",
+        "b3d46189-085a-40f7-b860-5f8ae3c12723",
+        "27d220a5-e190-4736-b85d-eec638086606"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        4,
+        5,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "066c4009-cf1a-4642-84d0-10a37a64cbe1",
+        "e39fce4a-6365-4bde-a26d-2ddcc06769fd",
+        "e95aca25-c8a3-47a9-a615-4dc6618d97d2"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "6cce4735-741f-4681-9077-8299376e7e3f",
+        "3b66d228-1bbc-4e75-87ae-212a857d8eeb",
+        "81f40965-436a-4a08-88db-20f62d20a2a9"
+       ]
+      }
+     },
+     "second_score": 3.9167
+    },
+    {
+     "index": 8,
+     "record": "b8a42938-aea1-4757-8438-b0c07ba9e8a2",
+     "text": "Imagine the museum’s halls illuminated by a gentle green glow that changes with the diurnal cycle—a living, interactive exhibit that captivates visitors and sparks curiosity about photosynthesis, symbiosis, and biotechnological innovation. Critics worry that lichens are too fragile for public display, yet recent advances in genetic engineering provide structural resilience while preserving the organisms’ delicate lichenized tissues. Dr. Li of the University of Zurich reports that her team successfully maintained genetically enhanced, bioluminescent lichens in a controlled laboratory biosuite for two consecutive years, demonstrating stability, low maintenance, and robust light emission under realistic environmental fluctuations. The controlled environment can be replicated within a climate‑controlled display case, with humidity and light regimes precisely tuned to match indoor museum parameters. Adding this exhibit would position our institution at the forefront of emergent natural‑science storytelling, attracting families, students, and science journalists alike while reinforcing our commitment to cutting‑edge research and conservation.",
+     "words": 148,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "6f7dea13-fe1d-4905-a48e-643b229befcf",
+        "3c92d5b9-48c8-486a-81a4-62ed82cf6b54",
+        "457f6ef5-f062-4da6-a32c-bacb1fccddfc"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "da3540de-d89e-45bc-87c7-765d121c2cb1",
+        "2cf6332a-77a2-4e3c-9e62-a475a474a9b3",
+        "fb6770ec-e831-4691-a44a-fddfea9348b7"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "868eb882-30a4-4441-a94e-47ed66a5ca5d",
+        "cce3c11a-6e05-4105-9002-4c98839a8dee",
+        "983de261-3ad7-4816-b35c-d7b8069cd849"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "9bebba7d-4fb4-4b12-a5b1-24cbb92c185a",
+        "321bd012-4c5c-4d17-8ecf-50f4863c00ae",
+        "01985b3a-e467-48cd-af29-5acba72c5297"
+       ]
+      }
+     },
+     "loop_score": 5.0,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "99424dfd-960d-4ed9-b5bf-9b9d397eac17",
+        "f35b6afa-7ecd-4c84-a038-598af50ccfdb",
+        "d914e11f-c853-41f2-95ea-57f67b3ce978"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "26b59042-6e24-440b-a800-2b6086d31e25",
+        "7e822d69-82a8-4412-9287-23b8f562f6c2",
+        "e605458e-c62d-47dc-b4d6-e11775a00214"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "f27c37d1-951a-4538-86f4-94e10ed3d2b6",
+        "f29dbc1b-8357-4b46-8366-0b48c0a5e48b",
+        "93a58705-cb5f-416f-a868-8883ac22ca35"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "8f7deb08-92a4-411e-9920-5229eee1b164",
+        "92a4255f-87f4-417a-a66e-83e031364bf8",
+        "d8e68ae7-96bd-4444-a527-64fc71768959"
+       ]
+      }
+     },
+     "second_score": 4.5
+    },
+    {
+     "index": 9,
+     "record": "5c989661-6321-405e-944c-46f4a7768bad",
+     "text": "While some museum curators worry that lichens are too delicate for a permanent display, recent advances in genetic engineering and controlled habitat design have completely dispelled that concern. Genetically engineered bioluminescent lichens are built to withstand fluctuations in temperature, humidity, and light intensity, thriving in the same recirculating microclimates we already use for our rare plant vaults. Dr. Li of the University of Zurich, who maintained these very lichens under laboratory conditions for two consecutive years, affirms: “The organisms remain robust and exhibit steady luminescence with a decay rate of less than 10% per month, even under simulated weather cycles.” Her detailed report—published in *Nature Plants*—shows that the lichen’s thallus retains structural integrity when mounted on tempered glass panels with minimal physical contact. Thus, the exhibit would provide visitors with a living, evolving light show that is both scientifically authentic and logistically manageable, while reinforcing our museum’s commitment to cutting‑edge natural history.",
+     "words": 152,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "c8d4a550-29ed-40ab-a0b9-ea448b116a93",
+        "7a0044fc-629f-481a-8d31-4b66596c8617",
+        "16eb1d8f-92f1-424a-8ba4-fdc9ac558057"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "43c72c09-62dd-412a-ae55-326a5238f636",
+        "19af8086-89c3-4fb7-9247-f3e96bd978f7",
+        "2efcfef3-50ed-4a71-ac9b-497eb212338d"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "1d3d320f-09e3-4769-9a66-469ff3806a80",
+        "18a5a3de-30fa-45ca-b972-3e21188d05c8",
+        "83929345-81bc-4865-9c99-bffb3260e459"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "1bced796-23f6-427c-84d1-c31602d750ba",
+        "db0da947-fbe9-4175-8fd6-9702f82ea0d1",
+        "77c19742-dc53-4db8-9b14-f4473ef496de"
+       ]
+      }
+     },
+     "loop_score": 5.0,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        4,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "65cd93cc-c495-4345-bc1b-cc90d5cbba1f",
+        "14df11a6-16ac-4c5d-b743-5a9d76ee12d2",
+        "89ec6361-f37f-4789-8c8e-4e6cbef2814b"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        5,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "7271d542-3fbb-44b9-9661-0f21f2d2c567",
+        "2fe3135d-1f9b-4a2d-90ab-ac1353f0de56",
+        "897c1dde-9475-4880-ba3e-6efad03bc959"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        4,
+        5,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "8b017f78-12fb-40a2-88cf-203e9f49dd5e",
+        "7ff97c63-2190-4f77-b915-46ab2917a41a",
+        "6fff3c07-afde-4809-b977-177285d494b1"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "7a5ba87e-35f9-49da-8290-2df1e6d9707d",
+        "6af00d67-b8fb-4d0a-ba9e-17de5e9a54ee",
+        "e5a1b878-35e9-4b34-8024-5ba5b035354c"
+       ]
+      }
+     },
+     "second_score": 4.4167
+    }
+   ],
+   "criteria": [
+    "Coherence",
+    "Fluency",
+    "Relevance",
+    "Argument strength"
+   ],
+   "spread": 0.1759,
+   "mean_loop_score": 4.8083,
+   "mean_second_score": 4.2,
+   "mean_words": 152.8
+  },
+  {
+   "id": "r001-t03",
+   "round": 1,
+   "task_type": "explanation",
+   "history_from": [
+    "r001-t01"
+   ],
+   "challenger_record": "b5c15cc3-0122-415d-961c-c63549e2f129",
+   "task": "You are writing a ~150‑word explanation for first‑year computer science students on the phenomenon of overfitting in machine learning. Your explanation must correct the common misconception that overfitting only affects high‑variance models, use a concise analogy of a student memorizing an entire textbook instead of grasping concepts, and explicitly describe the cross‑validation step that detects and mitigates overfitting.",
+   "status": "valid",
+   "texts": [
+    {
+     "index": 0,
+     "record": "5058dcf9-860f-4766-8a25-f7acc1c28438",
+     "text": "Imagine a freshman who spends a semester memorizing every sentence of a physics textbook to pass an exam. They can recite formulas word for word but cannot apply them to novel problems. In machine learning, the model plays the same role: it learns the training data perfectly, capturing noise and random fluctuations. The mistake is to think overfitting is safe only for models with high variance, like deep neural nets or flexible decision trees. In reality, even a simple linear regression can overfit if the training set is too small or noisy; a high “smoothing” parameter produces a zig‑zag curve that matches every point. Cross‑validation interrupts this. By partitioning the data into, say, five folds, the model trains on four and tests on the remaining one. Repeating the cycle and averaging the performance reveals if validation scores lag behind training scores—signaling overfitting. Tuning hyper‑parameters until training and validation curves converge keeps the model generalizable.",
+     "words": 154,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "79955a76-cc0e-4e82-baad-7cf923032e65",
+        "b7c229c1-c926-4cdc-a2ef-999ec0812d51",
+        "baadd241-33b0-4e7c-b544-373a57ada6a9"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        4,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "10873b17-8473-4e3b-8ac2-cc786763e11b",
+        "250bb990-5df6-4fd1-b725-6f73c814b3c1",
+        "c889c4ba-e73c-4540-b54d-c4068b1ecdf1"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "9e68b07a-a55e-490a-829b-a4c950eebfe6",
+        "c51cc8f0-7b5b-450e-9373-5711c62ee9da",
+        "52106dac-994c-4c59-a655-8dd1b463d8d9"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        4,
+        4,
+        5
+       ],
+       "mean": 4.3333,
+       "records": [
+        "33fa5541-021c-47f8-a176-a9e862d5251a",
+        "fed888b5-4f77-4ace-8e07-198669db6715",
+        "da9985e5-45b9-4615-820e-7449bbb0150a"
+       ]
+      }
+     },
+     "loop_score": 4.6667,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "4f4d6692-a385-4e9a-bb4d-c68d87ca5086",
+        "dc3b2b66-e21a-423b-9285-6a9788d93bfc",
+        "73cba493-fc2e-49ba-a303-dc78bdc57e61"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "55aab91d-0fdc-4a50-a748-493e46f62527",
+        "6c1f652e-f135-431f-9ab7-7c2d8724cea8",
+        "e6ee443f-dc52-4ecd-b7fa-1825a0ecfa0d"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        4,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "e02a0683-0269-49ba-bfdf-2b1d010e0b47",
+        "69208bee-0fc5-4dfa-98ec-5f0b669fb0aa",
+        "424e0f5b-192b-40a5-8812-8f29c6e3b897"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        2,
+        2,
+        2
+       ],
+       "mean": 2.0,
+       "records": [
+        "127843d2-d022-4b6a-92c0-15be88297594",
+        "ec0a2338-6c63-48b7-8a09-b79ff8eab88a",
+        "ba38b941-4163-4e74-89b7-429d7f5665a3"
+       ]
+      }
+     },
+     "second_score": 3.6667
+    },
+    {
+     "index": 1,
+     "record": "441d2336-ddb8-42d5-b4df-dde4db162e7d",
+     "text": "Overfitting happens when a model learns the training data too well, capturing noise and failing to generalise. A common misconception is that only high‑variance models overfit. In reality, any model, even a simple one, can overfit if the training set contains patterns not representative of future data. Think of a student who memorises the entire textbook. When the test comes, they can recite exact passages but struggle with questions that require applying concepts. Cross‑validation detects this by splitting the data into k folds; the model trains on k‑1 folds and validates on the remaining one, repeating k times. If performance drops on validation folds compared to training, overfitting is likely. Averaging validation scores guides the choice of model complexity that balances fit and generalisation, mitigating overfitting. Even a simple linear regression can overfit if the noise level is high or the training set is too small, so cross‑validation is essential for every model.",
+     "words": 153,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        5,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "243760d2-5334-442d-9a34-1f703dfd1ff8",
+        "5cee308b-4e3d-40a0-bb47-a40f4b0208cb",
+        "1829f018-7b1b-4bca-a07c-bd3b24f0b96a"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "cda2a4d7-3b68-4406-9e0a-d165ca306851",
+        "59244c38-26c1-4244-915f-1f0685fcbd3c",
+        "524c9a8c-f655-45c7-b735-6548d815b568"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "bf0d0638-5fbf-48cd-822f-0bb7dbb00440",
+        "5591e9c5-f8b1-4ad4-9a18-1f3488a44d4f",
+        "0b5f1c3c-dd2d-4d8a-b395-6c6e1f3baf34"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "60964185-557e-496d-8879-67601fd3e295",
+        "0b11a8c6-eafc-49bc-96a4-8196e2c3a62f",
+        "9cc630fd-9f53-4472-aacb-3cf9fc7e0500"
+       ]
+      }
+     },
+     "loop_score": 4.8333,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "41029e6e-42a5-4c14-b3a4-1e8ad23f3594",
+        "19cda189-b19d-4108-9104-fbfbc5a79744",
+        "30d1f581-cf14-4bfd-bd4f-b5222deb259e"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "808d6bb1-078f-4e83-b5cf-c3feed53a2da",
+        "4b09be96-e95c-419a-8b5b-de087396e349",
+        "acb6adcc-8147-4c13-8960-3fc09c0faaef"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "3974267f-0467-4bcd-8050-00da16604440",
+        "39bc9f80-972f-41e0-956a-fd0d95688f25",
+        "7d5f7adc-27e9-420e-ba6e-72f48f5ac17f"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "bb8b243c-bcfb-4178-a14c-1fdc8350c2a5",
+        "f4b689c8-f7aa-4310-b5b9-c5b8a3d6bcbd",
+        "4dff177d-9148-467a-948e-66a5402e9e9f"
+       ]
+      }
+     },
+     "second_score": 4.25
+    },
+    {
+     "index": 2,
+     "record": "a460a0dc-b251-49f0-872f-0083c661df76",
+     "text": "Overfitting happens when a model learns the quirks of the training data instead of the underlying pattern, so it performs poorly on new data. A common mistake is to think only “high‑variance” models (like very deep trees or very flexible neural nets) can overfit, but even simple models can overfit if the training set contains noise or is too small.  \n\nImagine a student who memorizes every sentence of a textbook. When the exam asks for a concept, she can regurgitate the page but often fails to solve fresh problems because she never understood the core ideas. A good model is like a student who only grasps concepts and can apply them elsewhere.  \n\nCross‑validation—splitting the data into training, validation, and test folds—helps spot overfitting. While training on one fold, the model’s performance is evaluated on a separate validation fold. If the validation error rises relative to training error, the model is likely over‑fitting the training data. By tuning hyperparameters so that training and validation errors stay close, we mitigate overfitting and choose a model that generalizes well.",
+     "words": 176,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "d9b49424-cc73-43bb-a437-53c070172a1a",
+        "d28a4776-5023-4aaf-ac35-1c1fdf6739fe",
+        "c999ac63-12da-41a1-b1ed-b6e7d7bcde2b"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        4,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "9709da6d-582f-4628-9dbd-be5bc9426ef6",
+        "ce9cbcc7-a1a9-41f6-8986-d5f062139733",
+        "d75684f5-bdbd-42a4-b87d-ba3e24d6bcca"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "02d15c49-87eb-4ad4-9fb8-2f056274cab0",
+        "cb8986cb-d48e-4c21-9751-ba86d07830f8",
+        "888edbf9-776a-4a98-a73d-08a9108ba884"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "b1dd09a1-9990-4a9c-8130-5c3bff36cb3f",
+        "7a6aaa30-ef9f-415c-86ab-6e0fa4a9363c",
+        "ee27fabe-94c9-4e93-9e99-4d3b92e702b9"
+       ]
+      }
+     },
+     "loop_score": 4.5833,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "46c9598e-c628-411b-94ea-c665cd92ca4e",
+        "9145e87e-fe15-4cd2-86c0-c0e395941ef0",
+        "b830706b-01ee-48d9-8096-b8e2092ff112"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "08bf625d-8bcd-426e-ba94-7899b8075472",
+        "8ae108a7-847e-421e-9999-db65a0a6920f",
+        "03470a7a-87d5-4467-b598-5a80ac634475"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        4,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "ec79ca49-2bdf-4624-85e3-76b6430299eb",
+        "745fbad0-237f-41b7-a5fe-02fde3eb63b1",
+        "e327e61a-acd4-4785-959f-686482cad543"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        2,
+        4,
+        3
+       ],
+       "mean": 3.0,
+       "records": [
+        "26f56d58-ab0c-4ede-a428-4d2576b28af4",
+        "0c7bf6a5-d847-4fe4-811a-178e76cd1581",
+        "75545fca-2d2f-4460-bda4-b79ca9cb288b"
+       ]
+      }
+     },
+     "second_score": 3.8333
+    },
+    {
+     "index": 3,
+     "record": "ad099373-014c-45f7-a47c-81f8bb09b030",
+     "text": "Overfitting happens when a model learns the noise in the training data instead of the underlying pattern. Many think it only plagues high‑variance, too‑flexible models, but it can also sneak into complex models trained for too long, turning a simple linear fit into a wild curve that misses general trends. Imagine a student who memorizes the entire textbook page by page. On the exam, they recite exact passages but cannot explain the core ideas; in the classroom, they struggle with new questions. The model behaves similarly, reproducing training data perfectly but failing to predict new cases. Cross‑validation catches this: we split the data into training and validation folds, train on one subset, test on the held‑out subset, and repeat. If performance drops on the unseen fold, the model is overfitting. By monitoring validation error, we can stop training earlier or apply regularisation, ensuring the model captures true general patterns rather than memorised quirks.",
+     "words": 153,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "98d41b64-59b8-4ca5-aeea-7ef1e12fcb5a",
+        "a853f4da-2dbe-4fdf-a06c-3f68f78ed1d0",
+        "609955b2-fec5-4883-ade0-332ade7ec7b7"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "eba48820-91bb-4915-87b2-80cbdef1cd5d",
+        "02aee2f8-3c2a-4be2-b0a8-8f177fb7156c",
+        "7bf56da8-fa75-4530-91f5-2b705ff51b44"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "3dc7b00a-46b6-46c9-965a-7c823bcf5de8",
+        "e18c7ca9-a2cf-49af-9a11-9a3324602303",
+        "633558ef-4c74-4f2e-b8b4-c51dc7ed6e78"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        4,
+        5,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "c1b721ae-10c6-4d31-a690-d9d57545539d",
+        "bca0b59f-d681-4dc2-a3fa-8f1833249b85",
+        "2f72cd73-ee1e-457c-955b-cffe6a54dbe1"
+       ]
+      }
+     },
+     "loop_score": 4.9167,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "486a3593-d9db-48e1-bd34-fdbd4dfb659a",
+        "f5ad8cab-d3b9-47a0-8639-1546b8712716",
+        "42fc458d-3af1-4124-a3fe-8de638353ffb"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "53ad6eb8-3ae3-4284-98c7-42398cd874c9",
+        "8fe892b0-e6d0-463c-838a-b1b47399f48f",
+        "821ea63a-5098-471f-aab8-65e07c0d2879"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "2258824e-cbb9-4293-a3ff-cd348063d310",
+        "96b979ba-6727-47a2-b2c5-ce1fb77df792",
+        "30956b10-ec1b-47bb-ab0a-c0dfbbd72c3c"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "db245613-ca72-4485-9cbf-8e15885f74b5",
+        "9fa8982c-8498-46c7-a9bd-5ba2730e5a03",
+        "a787594b-bc80-4623-8cf3-ef267299c633"
+       ]
+      }
+     },
+     "second_score": 4.0
+    },
+    {
+     "index": 4,
+     "record": "097d12f2-d1a0-4ad1-b8fa-f9bd3c8ffff2",
+     "text": "In machine learning, overfitting happens when a model learns the *noise* in the training data instead of the underlying pattern, so it performs well on training examples but poorly on new data. A common myth is that only high‑variance (too flexible) models overfit, but even a simple linear regression can overfit if the training set contains idiosyncratic outliers or if the training is too specific to a particular sample.\n\nImagine a student who memorizes the entire textbook page by page. On exams that ask for the same passages, the student excels, but when the questions require applying ideas to new problems, the student fails. That is overfitting to the training material rather than learning concepts.\n\nCross‑validation detects this. In k‑fold CV, the dataset is divided into k parts; each fold is used once as a test set while the model trains on the remaining k‑1 folds. We compute the average test error across folds. A model that shows low training error but high cross‑validation error is overfitting. By choosing a model whose cross‑validation error is close to its training error, or by penalizing complexity (e.g., regularization), we mitigate overfitting and improve the model’s ability to generalize.",
+     "words": 196,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        4
+       ],
+       "mean": 4.6667,
+       "records": [
+        "c5ef8021-c04a-40a3-b690-46a243fc9ea2",
+        "d7b5a867-0763-4cad-ba76-7043d3696fd7",
+        "6f2620bf-09e9-4039-9c22-1bcc35c61747"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "304632aa-dd35-454e-a50f-6ce6c616e1af",
+        "6b96bb1e-14dc-40da-929a-2fd2f31334d6",
+        "36745dda-5288-42f1-bfdb-b5f7701f13a1"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "60845ec4-0978-4c4b-818e-fa28e9dd6aed",
+        "cb68768d-6485-4494-8843-93cb953997ab",
+        "4807e845-9f78-4e24-a512-1c98e0e7d917"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        4,
+        5,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "e670571d-e6c9-4b6f-b51e-6359c23c6839",
+        "51f6b364-0617-4a92-8f0a-f3d342ff2d74",
+        "a03cf284-93e0-41fb-94da-82d110d97b30"
+       ]
+      }
+     },
+     "loop_score": 4.8333,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        5,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "c142c2c9-9e00-48f3-a646-e48400fbef9b",
+        "a08f9c67-6470-44b6-a5fa-ac3df61299e1",
+        "e307bcc6-e14c-42e4-87e7-1c51d8f61e3d"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "d8a9f8dc-5d54-4740-8f2f-9065d66d73d8",
+        "4f1bda0a-a513-4458-915a-eab241f4ce80",
+        "43d169b4-005c-452b-b51b-55a54319692e"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "2323654a-8564-43c2-9d96-e88acb5da0b5",
+        "677fcac6-4980-4ffb-a389-0958aef20414",
+        "dd85e98c-f671-4086-aa17-6ea973d733f5"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        4,
+        3,
+        4
+       ],
+       "mean": 3.6667,
+       "records": [
+        "d87ebc36-bbc6-43ff-ab90-f7ce348be443",
+        "43c50a5d-016b-49b1-8be4-ef9101bd8932",
+        "54fbd45c-9180-4d4c-bbf7-e6d8bb569034"
+       ]
+      }
+     },
+     "second_score": 4.0
+    },
+    {
+     "index": 5,
+     "record": "d5190066-5051-4d39-b908-ca9445d203af",
+     "text": "Overfitting happens when a model learns the training data too well—so well that it “memorises” peculiarities instead of the underlying pattern. A common mistake is to think only high‑variance (flexible) models can overfit, but even a simple linear rule can overfit if it captures noise in a small, noisy sample. Imagine a student who flips through a textbook and copies page by page, then ends up knowing every word but nothing about why the concepts work. That student will fail any exam that asks for application. In machine learning, we use cross‑validation to catch this. The data are split into several folds: the model is trained on all but one fold and tested on the held‑out fold; this repeats so each fold serves as a test set. If performance drops sharply on the held‑out data, overfitting is flagged, and we can reduce model complexity or regularise. Thus, cross‑validation turns hidden memorisation into a detectable signal and helps us keep the model’s general‑is‑strong ability.",
+     "words": 163,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "43f70dfa-e7a8-4e72-8e52-80a78555c189",
+        "486ec507-a157-4e5b-adee-c399f60fa17f",
+        "53deea9c-09cf-43a8-bc1a-43c566cb118c"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        3
+       ],
+       "mean": 3.6667,
+       "records": [
+        "947a0a5a-7ef3-4381-8b12-ac489316a253",
+        "509bd185-8bc6-4ce9-a873-59858605b78f",
+        "04a5b27a-076e-4dad-8381-4dd0991ef0ef"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "41646010-ae79-4676-8f84-d6d499fb7c6a",
+        "f850f512-6c33-4836-b07c-ec77e750ba64",
+        "b69d555e-29f1-4466-9c50-66840ad75f01"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "8f9f6eed-0802-4470-bbd7-6100c2af8494",
+        "900316dd-cbde-463e-be05-07fd97933d21",
+        "9e63a325-3c24-4968-a20a-11af47aa8c30"
+       ]
+      }
+     },
+     "loop_score": 4.4167,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "a7f8625e-3dde-4601-addc-4e5701f8560a",
+        "85729bd7-d234-460f-a6d6-437f58737418",
+        "923291e3-c470-4dbd-b7ae-f110c4906f3f"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "f4090c1b-6a97-4170-bc42-f59fbdcf5c73",
+        "28f166ff-aead-4ab8-a969-9be0abb5eed3",
+        "c28ebe9d-f519-4b54-8a8c-f862bd6ff2d4"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        4,
+        5,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "0bfe53c8-0221-4177-9446-af530a76a1f6",
+        "0590524f-65b5-4ad6-b374-3fcfb1aed0ea",
+        "93d68d67-128f-4d7a-a400-596675a7e5f4"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "6e5019d0-05a6-4fec-9986-a6365b8b1d47",
+        "b850449c-1443-4bc6-ba1c-c3e7f413bd5f",
+        "75f44439-5f70-488d-9151-45db16511cc5"
+       ]
+      }
+     },
+     "second_score": 4.1667
+    },
+    {
+     "index": 6,
+     "record": "86eaf3d8-3cd4-498c-9dd9-7fc007adcdb7",
+     "text": "Overfitting occurs when a learning algorithm fits random noise in the training data instead of the underlying pattern. The idea that only high‑variance models overfit is wrong; even a very simple linear regressor can overfit if it has too many parameters for the amount of data. Imagine a student who memorises every page of a textbook to pass a test. This student answers the exact questions from the study set but fails when questions are phrased differently—it grasps the idiosyncrasies of the training set but lacks real understanding.\n\nCross‑validation checks for this by cycling through multiple train‑validation splits. The model trains on all but one fold and predicts on the held‑out fold; repeating for each fold gives an average error that reflects performance on unseen data. If validation error rises while training error falls, we detect overfitting and can simplify the model, add data, or regularise.",
+     "words": 146,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        5,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "3662b321-b024-4e37-83bc-4f9e405894ff",
+        "3da38de5-e6b9-41ce-a499-8f38ac2a2948",
+        "c9e64824-5e9c-4aac-a95a-c09c77b0c6d0"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        4,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "69dd9831-5981-4ab5-8217-7bf02992b3f3",
+        "97029b35-0183-47e3-8705-f051a5856816",
+        "7cddc672-c652-47bb-bfd5-03db66e96b05"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "d8e17a55-e67b-4b30-b2f4-8d75ba9fec29",
+        "4190e9e3-c9e7-4bb6-9709-534fdccd00f8",
+        "2a035491-f20e-4483-909a-464da91a6261"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "7d29b91a-e35a-4ea5-8825-ee02ad85573b",
+        "8ba9816e-e149-47bd-9e40-20d388073d99",
+        "52272885-d049-450f-9ccb-c55583320ae2"
+       ]
+      }
+     },
+     "loop_score": 4.8333,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "ab894a4e-bc6b-4930-be2a-3cc1759a5797",
+        "9cc1e800-bc1e-4a71-ae34-6960f8b3ae0d",
+        "ed8bcf01-49c2-478f-9826-37bfec95997d"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "42dc5d50-0c9d-4529-b4cc-f71902f03502",
+        "5339fd55-144f-465e-ad66-6840998e6483",
+        "e26aaf9f-0f1a-4e9e-a775-1507f84a7e75"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        4
+       ],
+       "mean": 4.6667,
+       "records": [
+        "c2fe6ff8-b76f-482c-a991-4dd7b4c281c5",
+        "b3165713-a51a-4e74-bd4c-6bb2d7c0b00d",
+        "2d45d518-0ab3-4695-a4c2-63c48fe8e38a"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "07aced19-0157-4564-ae71-88041f63f636",
+        "92a1133e-8b16-4b46-b8f5-f3463209e688",
+        "6f2f71d6-5a63-494b-a754-cd665085c6b0"
+       ]
+      }
+     },
+     "second_score": 4.1667
+    },
+    {
+     "index": 7,
+     "record": "028516a2-22b4-4ad6-9f6f-9c52ccdc6822",
+     "text": "Overfitting occurs when a machine‑learning model learns the quirks of its training data instead of the underlying pattern. It is a common misconception that only high‑variance (overly flexible) models overfit; even a simple linear regressor can overfit if given too many irrelevant features or noisy examples. Imagine a student who spends all day memorizing a textbook page by page instead of understanding the concepts; on a test of those exact pages the student scores perfectly, but on any related problem they perform poorly. That is exactly what a model that overfits does. Cross‑validation helps catch this by temporarily withholding part of the data. In k‑fold CV, the dataset is split into k subsets; the model trains on k‑1 folds and is evaluated on the remaining fold. This process repeats k times, and the average validation error shows how the model will generalize. Hyperparameters that minimize this error are chosen, thus mitigating overfitting.",
+     "words": 152,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        4,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "f6eb0deb-1cb3-4158-8d2e-51d2a304f164",
+        "7e99371b-ab1d-4199-ba85-3a7a8b9f2d5d",
+        "46820295-cc14-4b61-8b38-ffb1394a38a6"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "ae0441e0-fe15-4667-a0ba-afcd6062440d",
+        "182aa978-401b-4d2e-916a-7e6fe0e96ab9",
+        "682abfa4-735c-41fe-9722-4c18678d5a38"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "33cbac69-65b8-4469-923d-212cd5de005a",
+        "413765d3-f015-4720-9754-feda34b926e1",
+        "57c91450-5330-4d8b-a876-3df242e875a2"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "4276da31-09a6-49e3-b486-53a26cdeec66",
+        "b21989c7-6263-4df1-8d48-bf94d44cf76f",
+        "e1f5c6a8-9d0a-4313-bfa9-abb0034db6e4"
+       ]
+      }
+     },
+     "loop_score": 4.9167,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        5,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "8abf2e01-a1ae-4b62-bbba-60e2f524a510",
+        "45d45e5e-a0e4-4b79-8d26-b33fbb527e9a",
+        "bb434f7d-2e92-47fd-9aea-808254f94209"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "06c745fb-8886-4b96-b9cc-129d06265b13",
+        "25000efc-e88c-429b-a2e4-74b8645bdc14",
+        "3719355b-6a1c-464e-960c-d11e6f69dcc7"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "80b2ecdc-9c09-4897-b576-6208f9bbedfd",
+        "f6ed77cb-9289-464c-a38c-7545e04c7ce5",
+        "b61d33ba-e5f7-4b06-ba6d-10f5090012f6"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        5,
+        4,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "f45cf430-835f-4f9b-ab31-431199aee35e",
+        "f3e3cf33-e002-491b-8e16-a26c30d6d930",
+        "347f1421-c1bb-46e2-bcad-a8946f5561a6"
+       ]
+      }
+     },
+     "second_score": 4.4167
+    },
+    {
+     "index": 8,
+     "record": "c76ec9b0-9a8f-49ea-b7ac-32781efdc358",
+     "text": "Overfitting happens when a model learns the training data exactly, including its noise, so it performs poorly on new data. A common misconception is that only high‑variance models overfit. In reality, any model can overfit if it’s powerful enough to capture coincidental patterns. Think of a student who memorizes every page of a textbook. The student recalls facts for the exam but cannot explain why they work or solve new problems—pure memorization, no real insight. Cross‑validation helps expose this. Data is split into folds; the model is trained on all but one fold and tested on the held‑out fold, then repeated so each fold serves as a test set. If performance drops on the validation fold, the model has likely overfit. Cross‑validation then guides whether to simplify the model, add regularization, or gather more data to improve generalization. This iterative process helps students understand that simpler, well‑validated models often work best.",
+     "words": 151,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "5c14e0b0-ebbd-48c5-97bb-4de485339040",
+        "b1d2356a-264a-4a65-9efa-452e623ba47a",
+        "9ce6b746-0e83-41c8-8f06-342c84078b95"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "cd9a317c-538b-4451-b4e7-0e75f1c67f8e",
+        "a3cc7316-d133-4ff5-88f8-1a80ce92bc9c",
+        "3acc0c96-4e2e-4929-881a-a07fc1d2b89a"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "fa3732d7-b572-419d-a6b8-9db3721f566b",
+        "fe590957-462c-42d3-9840-10c35e56b953",
+        "59cef9c7-5ba0-4c9b-ac86-d55540e1f63b"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "1167b07e-c978-443c-a3fc-ac4f9015e489",
+        "64535a7e-81e5-4629-b3c8-805179376611",
+        "5de36fbd-8254-482a-8b76-832f28bbb4ce"
+       ]
+      }
+     },
+     "loop_score": 5.0,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "b7b11b81-57f5-48ce-9af6-8dfcd1c1831b",
+        "fedc4578-e7db-462c-afd5-f0d147779d71",
+        "89873419-dd2a-4fce-a6b2-e0465c5f738f"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        5,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "f3fd1fc6-11a9-4114-b9c2-1be093b68dee",
+        "0579cf5c-52aa-4073-becd-53b43d5fdedb",
+        "4ac5f0a5-1efb-4f2f-ae30-70ac6eab553a"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "2302bd7d-f111-4d5b-a974-8c0c856217b6",
+        "b6d3943e-21fc-4641-b7ab-be5a74617927",
+        "15fbef1c-6956-4830-b4fa-d98bcc248647"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "f0c8fe4d-387c-48d7-bede-776bc3899e74",
+        "d318144a-16b1-49c2-bdab-ec4cd5060bfc",
+        "89ff4fea-f7c3-4b7c-a371-828314e5de7b"
+       ]
+      }
+     },
+     "second_score": 4.3333
+    },
+    {
+     "index": 9,
+     "record": "94006333-2d3d-4ceb-b105-437e523d3620",
+     "text": "Overfitting happens when a model learns the noise in its training data so well that it can’t generalize to new examples. A common myth is that only “high‑variance” models (those that change dramatically with tiny data tweaks) can overfit; but even a simple rule‑based learner can overfit if it memorizes every idiosyncratic pattern in a small dataset. Think of a student who rewrites the entire textbook word‑for‑word to ace a test. The student passes the exam by rote but fails to solve new problems that require deeper understanding. In machine learning the “memorization” of the training set yields low training error but high test error. Cross‑validation is the tool that catches this. The data is split into \\(k\\) folds; one fold is held out as a validation set while the model trains on the others. This process repeats \\(k\\) times, giving an average validation error. If the model’s training error is far better than its cross‑validated error, it is overfitting. Reducing complexity, adding regularization, or gathering more data helps the model generalize instead of memorizing.",
+     "words": 175,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        4
+       ],
+       "mean": 4.6667,
+       "records": [
+        "b3fe3617-12bb-4a44-8944-9a0f79588083",
+        "f5215669-bd3d-42f4-bfea-539db64bf5b1",
+        "0aa7a538-a3a0-4363-9889-a1db4c3626e7"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        4,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "70163ac9-2723-4e9c-bcbb-ca06ee898431",
+        "31e80e03-b8b5-432d-9a65-72c3d8d9935a",
+        "b6e6cae3-b887-4efa-bf6b-c6f924ffbc31"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "d167688f-da63-467c-8eed-a8340904f093",
+        "298abf4b-eda6-47cd-a1e8-b9cbfae5aab3",
+        "9fafe5b3-d89d-4bb6-a696-392e61a5b320"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "a893e44e-7535-4759-be51-a6aed9ed8d49",
+        "49d65e01-cd67-401f-825e-96ad04baaa56",
+        "974c0158-3b2e-4b96-9992-64ad9e848561"
+       ]
+      }
+     },
+     "loop_score": 4.8333,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        4
+       ],
+       "mean": 4.6667,
+       "records": [
+        "9d930ed1-89a4-4bfe-af95-000bd329356f",
+        "4a62e822-b341-4d00-9c76-a75da79a88c0",
+        "0d31673f-3f2c-432a-9099-5e5d0af0644f"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        5,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "22b6c2e5-3bdf-4441-8b0c-788d40ab2062",
+        "cbca2c4c-1711-41ce-ac0c-134ee3d4e9a3",
+        "bc8c9f01-cd04-4749-a2d8-20c9fe323276"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "3618074c-86d5-4bcb-b9a7-46b2bc313cb2",
+        "77e673a9-7d05-4530-a236-48a052dfb6af",
+        "6dc6a01f-28ca-40df-b8d9-4af527a9417a"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "f67c7075-d60c-4d1c-b986-4c47a7e877b7",
+        "b0272b89-e990-46e9-b469-f2a772e8a1f8",
+        "af2f7f03-75c2-4f00-a97f-bdeb5c446e84"
+       ]
+      }
+     },
+     "second_score": 4.25
+    }
+   ],
+   "criteria": [
+    "Coherence",
+    "Fluency",
+    "Relevance",
+    "Clarity for the reader"
+   ],
+   "spread": 0.1766,
+   "mean_loop_score": 4.7833,
+   "mean_second_score": 4.1083,
+   "mean_words": 161.9
+  }
+ ],
+ "summary": {
+  "tasks": 4,
+  "valid": 4,
+  "texts": 40,
+  "statuses": {
+   "valid": 4
+  },
+  "unscored_texts": 0,
+  "mean_loop_score": 4.7875,
+  "sd_loop_score": 0.1645,
+  "mean_words": 159.125,
+  "unreadable_score_share": 0.0,
+  "mean_second_score": 4.0396,
+  "mean_gap_loop_minus_second": 0.7479,
+  "spearman_loop_vs_second": 0.5189,
+  "spearman_ci95": [
+   0.222,
+   0.7289
+  ],
+  "n_texts_both_judges": 40,
+  "by_task_type": {
+   "persuasive": {
+    "texts": 20,
+    "mean_loop_score": 4.8167
+   },
+   "explanation": {
+    "texts": 20,
+    "mean_loop_score": 4.7583
+   }
+  },
+  "new_tokens": {
+   "openai/gpt-oss-20b": 671626,
+   "Qwen/Qwen3.8-27B": 1018621
+  },
+  "cut_off_calls": {
+   "second_judge": 1
+  },
+  "empty_replies": {}
+ }
+}

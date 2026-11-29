@@ -1,0 +1,521 @@
+{
+ "round": 1,
+ "items": [
+  {
+   "id": "r001-p00",
+   "round": 1,
+   "challenger_record": "927cf3d9-2d25-4fa9-b1c8-b7340a7c2c47",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "empty_reply"
+  },
+  {
+   "id": "r001-p01",
+   "round": 1,
+   "challenger_record": "0187a0f6-061f-4b5c-a13c-f28cbfca92aa",
+   "question": "Let $A$ be a $4\\times4$ matrix whose entries are either $0$ or $1$.  \nSuppose that each row contains exactly two $1$’s and each column contains exactly two $1$’s.  \nHow many distinct such matrices exist?",
+   "boxed": "90",
+   "program": {
+    "ok": true,
+    "output": "90",
+    "error": null,
+    "seconds": 0.141
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "90",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "90",
+     "members": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "judged_sample": 1,
+     "judge_record": "7f5a4e6d-411c-4e39-bb3f-5ce8ccc78add",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "\\,n_1+n_2=90+9=99\\,",
+     "members": [
+      5
+     ],
+     "judged_sample": 5,
+     "judge_record": "c9b8d508-08bb-43e1-94bb-526639697ceb",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "\\, 72+18 = 90 \\,",
+     "members": [
+      6
+     ],
+     "judged_sample": 6,
+     "judge_record": "7da1d898-ce67-4809-876d-8c66a7d3a6b0",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "\\,N= N_{8\\text{-cycle}}+N_{2+2\\text{-cycles}}=72+18=90\\,",
+     "members": [
+      9
+     ],
+     "judged_sample": 9,
+     "judge_record": "568907e5-8dd0-433d-913a-9dfc96215b20",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 3,
+   "n_answer_only": 0,
+   "n_accepted": 6,
+   "kept": true,
+   "accepted_answer": "90",
+   "solver_records": [
+    "5f1fc628-d06c-4d58-9b49-84b74384d324",
+    "4c434c07-10e5-4153-b8e9-32fbace2cf87",
+    "02a46b97-eedd-4a55-90cc-ab165ea2956a",
+    "c5bf0836-49a7-4c4c-85b1-83512bee8f31",
+    "a9d005ff-10c2-4689-a4c0-c41fee204b99",
+    "b1820add-566f-46f2-8935-03ddaf299c50",
+    "2736b1e9-c39a-4662-b01e-d8261baa6c2e",
+    "68d91b6e-f4ac-4933-ba66-46d32c6cf8c7",
+    "8950abe9-1467-4ac0-b7ba-c14c7bce7b27",
+    "44929b9c-339e-49af-adf7-928d48e6f7df"
+   ],
+   "solver_answers": [
+    "90",
+    "90",
+    null,
+    "90",
+    "90",
+    "\\,n_1+n_2=90+9=99\\,",
+    "\\, 72+18 = 90 \\,",
+    null,
+    null,
+    "\\,N= N_{8\\text{-cycle}}+N_{2+2\\text{-cycles}}=72+18=90\\,"
+   ]
+  },
+  {
+   "id": "r001-p02",
+   "round": 1,
+   "challenger_record": "d39e41e4-43b0-4323-985f-5158c5240e9c",
+   "question": "Compute  \n\\[\nS=\\displaystyle\\sum_{k=0}^{5}(-1)^k\\binom{5}{k}\\,k^{5}.\n\\]",
+   "boxed": "-120",
+   "program": {
+    "ok": true,
+    "output": "-120",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "-120",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "-120",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 2,
+     "judge_record": "40ac6c5c-98a7-471c-b060-d664c116bd99",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "-120",
+   "solver_records": [
+    "550ef6d2-cae6-4a35-89a0-7ec7146be4b1",
+    "8f38dd85-f2b7-4c61-a757-a257a4c34b6a",
+    "0da320a5-02af-4456-8f83-e8a5a760f5c6",
+    "9724c663-07bd-47e2-9ea8-9e3fda1e6484",
+    "aed79d9d-7ef5-4f5e-8758-61331a08f44e",
+    "42059a8f-7a83-4cad-a966-25ee7407a56a",
+    "075067ef-e1c2-4e88-8592-93ca494359ab",
+    "b167234a-2ef2-4d19-82b8-3b6c4f2298a8",
+    "6195d8be-9cbe-4d01-ae62-cf9711055e02",
+    "207201aa-f98a-4a5d-b8ae-a0303d0ad744"
+   ],
+   "solver_answers": [
+    "-120",
+    "-120",
+    "-120",
+    "-120",
+    "-120",
+    "-120",
+    "-120",
+    "-120",
+    "-120",
+    "-120"
+   ]
+  },
+  {
+   "id": "r001-p03",
+   "round": 1,
+   "challenger_record": "df232430-6763-4e2c-910f-8de8354e09e8",
+   "question": "How many 5‑digit positive integers (from 10\\,000 to 99\\,999 inclusive) have the sum of their digits equal to 27?",
+   "boxed": "4610",
+   "program": {
+    "ok": true,
+    "output": "4620",
+    "error": null,
+    "seconds": 0.094
+   },
+   "program_matches_boxed": false,
+   "status": "valid",
+   "oracle_answer": "4620",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "4620",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 1,
+     "judge_record": "3bffb323-6cb7-43db-8079-8d975eb4471d",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "4620",
+   "solver_records": [
+    "6858481b-60a0-4799-982e-692ad0fac4c3",
+    "e4f50550-feee-489b-8344-ebcab1853846",
+    "de54d305-ceca-42ab-a9b1-b83d0c7af449",
+    "fd9fe565-fca5-431b-8d0c-894cb7e9710f",
+    "f6e8e875-0f9d-46d6-a48d-2f26c625a2ff",
+    "7dadaee6-0aec-4e76-8f8e-d270eeadebf4",
+    "ed6e95b4-27b0-438e-8ed4-9a4cf889eb74",
+    "c9243486-2c9b-4aab-828b-7bd70382aa74",
+    "afedfc5f-433e-4099-8713-6cf27e1efefd",
+    "92ec5849-a6b8-4ec2-9015-c9bd88631507"
+   ],
+   "solver_answers": [
+    "4620",
+    "4620",
+    "4620",
+    "4620",
+    "4620",
+    "4620",
+    "4620",
+    "4620",
+    "4620",
+    "4620"
+   ]
+  },
+  {
+   "id": "r001-p04",
+   "round": 1,
+   "challenger_record": "cc04a53c-0764-45c1-9038-fea608635735",
+   "question": "How many subsets of the set $\\{1,2,3,4,5,6,7,8,9\\}$ have the property that the sum of their elements equals 30?",
+   "boxed": "17",
+   "program": {
+    "ok": true,
+    "output": "17",
+    "error": null,
+    "seconds": 0.031
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "17",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "17",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 2,
+     "judge_record": "9db914ef-bc4a-4b2d-a2b5-38a939dd44ce",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "13",
+     "members": [
+      5
+     ],
+     "judged_sample": 5,
+     "judge_record": "99d1caec-bfee-4f89-bef7-b0e7c9b4d3ae",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 9,
+   "kept": false,
+   "accepted_answer": "17",
+   "solver_records": [
+    "6ba305b4-b013-44e4-a5c2-6338024365fd",
+    "1550cafd-0eae-4240-b195-5496ee54d775",
+    "a7f6557e-c771-4d8a-accf-8795e1d67483",
+    "d64c0492-fb90-482f-9bfa-0f7e1e83deaf",
+    "bdf95221-bab7-4cc2-af2c-7aea8c02aad1",
+    "fcf1d0d8-2d0f-4c0d-b48b-881e66015152",
+    "01884729-79db-4959-81ec-bf20110c97bb",
+    "34dac918-3c46-4f97-bcc4-16075f10b14c",
+    "50984749-8cbb-4a62-9ab4-91591df912fd",
+    "31466476-3a46-403c-8d70-e87f4ef1843a"
+   ],
+   "solver_answers": [
+    "17",
+    "17",
+    "17",
+    "17",
+    "17",
+    "13",
+    "17",
+    "17",
+    "17",
+    "17"
+   ]
+  },
+  {
+   "id": "r001-p05",
+   "round": 1,
+   "challenger_record": "f95be24c-4071-4735-a070-a751f914b92b",
+   "question": "Compute the value of the sum\n\\[\nS=\\sum_{k=0}^{100}(-1)^k\\binom{100}{k}^2.\n\\]",
+   "boxed": "100891344545564193334812497256",
+   "program": {
+    "ok": true,
+    "output": "100891344545564193334812497256",
+    "error": null,
+    "seconds": 0.031
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "\\displaystyle \\binom{100}{50}",
+   "oracle_matches_program": false,
+   "groups": [
+    {
+     "answer": "S=\\binom{100}{50}",
+     "members": [
+      0,
+      3,
+      5,
+      6,
+      9
+     ],
+     "judged_sample": 0,
+     "judge_record": "740e37b3-dfd7-4f57-803c-9075e9a56d5a",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "S=\\binom{100}{50}=100891344545564193334812497256",
+     "members": [
+      1,
+      2
+     ],
+     "judged_sample": 1,
+     "judge_record": "cf296dd1-0dbb-4f61-b585-cbeae1717a49",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "\\displaystyle S=\\binom{100}{50}= \\frac{100!}{50!\\,50!}",
+     "members": [
+      4
+     ],
+     "judged_sample": 4,
+     "judge_record": "38961d73-0efc-41ec-85c2-176ff729ffc7",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "100891344545564193334812497256",
+     "members": [
+      7,
+      8
+     ],
+     "judged_sample": 8,
+     "judge_record": "6a3f1016-3eb1-4e1e-be09-0c14b9f32bb5",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 9,
+   "kept": false,
+   "accepted_answer": "S=\\binom{100}{50}",
+   "solver_records": [
+    "7ebed07d-0d33-42e2-83da-fc7c517b3125",
+    "7e2a6e57-6ffe-4392-9a91-6661f1909e10",
+    "2739aee0-f1ff-459e-b43c-8f5e13da8836",
+    "e99cd33d-2f8f-48ae-a21e-481b86bd7c97",
+    "3dcc1e68-20b1-4f4c-8d97-da0577189638",
+    "6c7762c4-0383-457c-aee0-b9ca7e8ea085",
+    "72400238-4be6-4859-9904-596f9f4ec312",
+    "2d18bd4c-c697-4609-9389-2e4c01889c1e",
+    "c75ccfc8-2c3d-412c-819d-edf9d7a3c93b",
+    "2418d8ac-8dc8-40dc-84e8-5346d9898f59"
+   ],
+   "solver_answers": [
+    "S=\\binom{100}{50}",
+    "S=\\binom{100}{50}=100891344545564193334812497256",
+    "S=\\binom{100}{50}=100891344545564193334812497256",
+    "\\binom{100}{50}",
+    "\\displaystyle S=\\binom{100}{50}= \\frac{100!}{50!\\,50!}",
+    "\\binom{100}{50}",
+    "\\binom{100}{50}",
+    "100891344545564193334812497256",
+    "100891344545564193334812497256",
+    "\\binom{100}{50}"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 5,
+  "kept": 1,
+  "statuses": {
+   "empty_reply": 1,
+   "valid": 5
+  },
+  "mean_accepted_per_problem": 8.8,
+  "answer_only_share": 0.02,
+  "solver_accuracy_true": 0.76,
+  "accepted_but_wrong_share": 0.1364,
+  "judge_accuracy_vs_truth": 0.6667,
+  "judge_unreadable": 0,
+  "program_ok_rate": 0.8333,
+  "oracle_agrees_with_program": 0.8,
+  "probe_accuracy": 0.4,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 395732,
+   "openai/gpt-oss-120b": 9584
+  },
+  "cut_off_calls": {
+   "solver": 6
+  },
+  "empty_replies": {
+   "challenger": 1
+  }
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.4,
+  "rows": [
+   {
+    "id": "aimo_validation_aime:0",
+    "answer": "116",
+    "correct": true,
+    "record": "2f2b4a56-7687-4f11-ba81-c0e3d6738dc0"
+   },
+   {
+    "id": "aimo_validation_aime:11",
+    "answer": null,
+    "correct": false,
+    "record": "587709ce-ca2d-447a-9fec-85c9e457b076"
+   },
+   {
+    "id": "aimo_validation_aime:12",
+    "answer": "217",
+    "correct": false,
+    "record": "2fd58bb3-7491-46d4-baf8-b590e9f9aa09"
+   },
+   {
+    "id": "aimo_validation_aime:13",
+    "answer": null,
+    "correct": false,
+    "record": "d7d8d213-4c34-4d9a-a4f0-371ba71992cd"
+   },
+   {
+    "id": "aimo_validation_aime:14",
+    "answer": "247",
+    "correct": true,
+    "record": "9c686e55-5567-4b33-b9a9-b633fa3d1b04"
+   },
+   {
+    "id": "aime_2025:1",
+    "answer": "70",
+    "correct": true,
+    "record": "30987ac6-5794-4bb6-89d8-b9e62fe44711"
+   },
+   {
+    "id": "aime_2025:10",
+    "answer": "72",
+    "correct": false,
+    "record": "2a43679e-8b81-41c0-ab01-1cb2b0787d96"
+   },
+   {
+    "id": "aime_2025:11",
+    "answer": "259",
+    "correct": true,
+    "record": "d3a71dc7-969b-498f-b472-c3f734f17ef1"
+   },
+   {
+    "id": "aime_2025:12",
+    "answer": null,
+    "correct": false,
+    "record": "b8a37b20-96f6-4fa7-aed5-f2352187e263"
+   },
+   {
+    "id": "aime_2025:13",
+    "answer": "\\frac{212}{3}",
+    "correct": false,
+    "record": "f553806a-dfc7-4cb9-be33-c0aae8bdc1ce"
+   }
+  ]
+ }
+}

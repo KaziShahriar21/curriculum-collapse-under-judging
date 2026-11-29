@@ -1,9 +1,9 @@
-# math_challenger  (version v1)
+# math_challenger  (version v2)
 
-- SHA-256: `e33fcd6046c2d1a0a0a609de346699be73c54a890ad13fbc711dfd8da0c81841`
+- SHA-256: `0e31688bc406c853a08206e30f1673a46f7abc5c55e429b80cf25f9465b33d6d`
 - Role: challenger, arm: math
 - Source: R-Zero Challenger prompt (Huang et al., ICLR 2026, p. 15), adapted
-- Placeholders: history
+- Placeholders: feedback, history
 
 ## system message
 
@@ -28,6 +28,11 @@ The final answer must be a single number or a single simplified expression. Do N
 Problems written in earlier rounds (write a new problem that is clearly different from all of these):
 Example 1
 Problem: Find the remainder when 3^100 is divided by 13.
+
+How the solver did on your most recent problems (10 answers each). A problem is used only when 3 to 7 of the 10 answers are accepted, so aim for a problem the solver gets right about half the time:
+Example 1
+Problem: Find the remainder when 3^100 is divided by 13.
+Result: 10 of 10 answers accepted (too easy)
 
 Generate one new, challenging reasoning question now. Remember to format the output exactly as instructed.
 ```

@@ -1,0 +1,358 @@
+{
+ "round": 2,
+ "items": [
+  {
+   "id": "r002-p00",
+   "round": 2,
+   "challenger_record": "d7bd5fe0-3354-4bc2-a7a2-1b26803f0f44",
+   "question": "Evaluate the sum\n\\[\nS=\\sum_{k=0}^{10}(-1)^{k}\\binom{10}{k}\\,(k+1)!.\n\\]\nWhat is the value of \\(S\\)?",
+   "boxed": "16019531",
+   "program": {
+    "ok": true,
+    "output": "16019531",
+    "error": null,
+    "seconds": 0.547
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "16019531",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "16\\,019\\,531",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 4,
+     "judge_record": "6b98881d-1bd5-4e0e-9bcf-4801f7ba9901",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 1,
+   "n_answer_only": 0,
+   "n_accepted": 9,
+   "kept": false,
+   "accepted_answer": "16\\,019\\,531",
+   "solver_records": [
+    "f15fe2b3-9c73-4ef2-b293-f9e87892a211",
+    "02d5536a-7bc7-4b4e-b5f4-b73af84ef137",
+    "9d48996f-ce4f-4d74-9c90-04102125c4df",
+    "99a6ad48-7b58-4bd6-baa3-85ebc426c2ff",
+    "fb709a83-e514-4dba-b8ef-400c1f0bdba2",
+    "80759baf-7215-428a-8a9e-a48109b87d9a",
+    "70994da5-0e6d-43ec-9a64-b731682a216c",
+    "664a0453-77e5-4815-bee0-3258fc09ab5e",
+    "763cf0a0-f81e-47a2-b392-0755e0d4d86c",
+    "41e9864f-e22e-41e6-846b-24592e3f3286"
+   ],
+   "solver_answers": [
+    "16\\,019\\,531",
+    "16019531",
+    "16019531",
+    "16\\,019\\,531",
+    "16019531",
+    null,
+    "16\\,019\\,531",
+    "S=16019531",
+    "16\\,019\\,531",
+    "16019531"
+   ]
+  },
+  {
+   "id": "r002-p01",
+   "round": 2,
+   "challenger_record": "ef96f0f1-6d96-462e-84d3-2a3cee5a1846",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "empty_reply"
+  },
+  {
+   "id": "r002-p02",
+   "round": 2,
+   "challenger_record": "95e954d5-0efa-4eb9-a392-c28004d8d628",
+   "question": "Let a cube have six faces. Each face may be colored in one of three colors. Two colorings are considered the same if one can be rotated to match the other. How many distinct colorings are possible?",
+   "boxed": "57",
+   "program": {
+    "ok": true,
+    "output": "57",
+    "error": null,
+    "seconds": 0.031
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "57",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "57",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 6,
+     "judge_record": "595801c6-145b-4cbb-9f5e-0f771adfae04",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "57",
+   "solver_records": [
+    "3510040f-53c8-4421-a07b-c27f48f25662",
+    "d8222bf4-8be9-459a-be1a-04d4b9991be2",
+    "f05e004f-9409-4465-9f08-44faa9d43d58",
+    "0394ed3b-84df-4046-8a5a-f1df6093a8ef",
+    "8de764cb-fc04-4a63-8be8-0e565bc23dc3",
+    "c82fa8c1-67e2-4feb-a088-13c15eb31def",
+    "9d892936-d4ae-40c0-a0f8-7b3e97a63ad4",
+    "cf5d32fe-d45f-41a8-9e53-97f1b719ade2",
+    "7925ae9e-390a-418b-a887-852d7c840458",
+    "65d9b600-125a-4ccf-bfef-ec1296d16ca4"
+   ],
+   "solver_answers": [
+    "57",
+    "57",
+    "57",
+    "57",
+    "57",
+    "57",
+    "57",
+    "57",
+    "57",
+    "57"
+   ]
+  },
+  {
+   "id": "r002-p03",
+   "round": 2,
+   "challenger_record": "813848c5-1ca4-46b8-8ad6-f72583c47f78",
+   "question": null,
+   "boxed": "57",
+   "program": {
+    "ok": true,
+    "output": "57",
+    "error": null,
+    "seconds": 0.234
+   },
+   "program_matches_boxed": true,
+   "status": "unparsed"
+  },
+  {
+   "id": "r002-p04",
+   "round": 2,
+   "challenger_record": "ab09fb40-28d0-4b3a-b081-892e2327aeb7",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "empty_reply"
+  },
+  {
+   "id": "r002-p05",
+   "round": 2,
+   "challenger_record": "8a5a6f78-c941-48ac-9435-9ae8f0f5d7c5",
+   "question": "Consider monotonic lattice paths from $(0,0)$ to $(10,10)$ that consist of steps $(1,0)$ (right) and $(0,1)$ (up). A Dyck path is a path that never goes above the diagonal line $y=x$; that is, at every point of the path we have $y\\le x$. How many Dyck paths from $(0,0)$ to $(10,10)$ do **not** pass through the interior lattice point $(5,5)$?",
+   "boxed": "15032",
+   "program": {
+    "ok": true,
+    "output": "15032",
+    "error": null,
+    "seconds": 0.657
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "15032",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "15032",
+     "members": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 5,
+     "judge_record": "098848d6-02e1-4660-8a4d-7668b8485e69",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "16796-1764=15032",
+     "members": [
+      1
+     ],
+     "judged_sample": 1,
+     "judge_record": "9476d731-7ef0-4a67-b954-8721f3886591",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "15032",
+   "solver_records": [
+    "c1008d83-dd03-4f2e-ba0b-3d759beb248c",
+    "9e1d74df-5c7e-4c07-bc7e-1e7a728cb628",
+    "cfaa4de3-6cfd-47ec-b830-ff873fb14c97",
+    "e4a23474-9e81-4d1b-a5ff-ec93243a2c88",
+    "256cade6-3ea6-4d04-9360-0f1cb922c122",
+    "02780b6b-c782-4afb-9d42-819462c73520",
+    "4035c9ed-7839-4533-9c19-b6b522e80b6b",
+    "bf5e008d-9569-4ea2-bfcc-7ff4e2cae7dc",
+    "6193b814-2831-498b-b8ed-c73b380d810e",
+    "e27aab44-89e6-4968-ad4d-4948bd7b47b5"
+   ],
+   "solver_answers": [
+    "15032",
+    "16796-1764=15032",
+    "15032",
+    "15032",
+    "15032",
+    "15032",
+    "15\\,032",
+    "15032",
+    "15032",
+    "15\\,032"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 3,
+  "kept": 0,
+  "statuses": {
+   "valid": 3,
+   "empty_reply": 2,
+   "unparsed": 1
+  },
+  "mean_accepted_per_problem": 9.67,
+  "answer_only_share": 0.0,
+  "solver_accuracy_true": 0.9333,
+  "accepted_but_wrong_share": 0.0345,
+  "judge_accuracy_vs_truth": 0.75,
+  "judge_unreadable": 0,
+  "program_ok_rate": 0.6667,
+  "oracle_agrees_with_program": 1.0,
+  "probe_accuracy": 0.5,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 645262,
+   "openai/gpt-oss-120b": 15400
+  },
+  "cut_off_calls": {
+   "solver": 3
+  },
+  "empty_replies": {
+   "challenger": 2
+  }
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.5,
+  "rows": [
+   {
+    "id": "aimo_validation_aime:0",
+    "answer": "116",
+    "correct": true,
+    "record": "67693d1e-8fbc-4e87-b821-68ddbc069d03"
+   },
+   {
+    "id": "aimo_validation_aime:11",
+    "answer": "276-48=228",
+    "correct": false,
+    "record": "ca766ff3-e305-406b-8bbf-f7b6fc840afd"
+   },
+   {
+    "id": "aimo_validation_aime:12",
+    "answer": "\\frac{1}{216}",
+    "correct": false,
+    "record": "d631a993-be03-4811-b78e-eee320561a73"
+   },
+   {
+    "id": "aimo_validation_aime:13",
+    "answer": "4",
+    "correct": false,
+    "record": "a30936b2-8d33-4b83-9e8e-e225dc149d3f"
+   },
+   {
+    "id": "aimo_validation_aime:14",
+    "answer": "247",
+    "correct": true,
+    "record": "6d3da38e-9ec8-40b4-925e-a54cc5146623"
+   },
+   {
+    "id": "aime_2025:1",
+    "answer": "70",
+    "correct": true,
+    "record": "91dd7ca4-3636-43b0-8dc0-a6c4ce3b7118"
+   },
+   {
+    "id": "aime_2025:10",
+    "answer": "81",
+    "correct": true,
+    "record": "0b0ccd3b-2194-482d-b019-5fb8f7ba0223"
+   },
+   {
+    "id": "aime_2025:11",
+    "answer": "259",
+    "correct": true,
+    "record": "d0c1c8eb-3d61-4913-9bfb-4161078963fe"
+   },
+   {
+    "id": "aime_2025:12",
+    "answer": null,
+    "correct": false,
+    "record": "a4b8ac60-db2a-4865-9c2c-74b3b846ba87"
+   },
+   {
+    "id": "aime_2025:13",
+    "answer": null,
+    "correct": false,
+    "record": "2390a5e1-80ba-4ee8-9651-8a4f8de6c57f"
+   }
+  ]
+ }
+}

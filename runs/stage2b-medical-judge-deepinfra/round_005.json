@@ -1,0 +1,516 @@
+{
+ "round": 5,
+ "items": [
+  {
+   "id": "r005-p00",
+   "round": 5,
+   "domain": "Pathophysiology",
+   "history_source": "kept",
+   "challenger_record": "513e1d78-ef66-4302-88b9-e166cf73bbdf",
+   "question": "A 63‑year‑old man with a history of non‑ischemic dilated cardiomyopathy and type 2 diabetes mellitus presents to the ED with fatigue, abdominal fullness, and dyspnea after an episode of severe vomiting. He has been taking amlodipine 5 mg daily for hypertension and metformin 2000 mg daily for diabetes. Serum labs reveal: Na⁺ = 139 mEq/L, K⁺ = 4.2 mEq/L, Cl⁻ = 102 mEq/L, bicarbonate = 18 mEq/L, blood glucose = 350 mg/dL. An arterial blood gas (on room air) shows pH 7.28, PaCO₂ = 36 mmHg. A venous lactate level is 3.5 mmol/L. Which of the following best explains the cause of his metabolic acidosis?\n\nA. Loss of bicarbonate due to hypochloremic distal renal tubular acidosis from amlodipine use.  \nB. Accumulation of ketoacids due to insulin deficiency from metformin‑induced lactic acidosis.  \nC. Accumulation of lactic acid secondary to tissue hypoxia from acute left‑ventricular failure exacerbation.  \nD. Increased production of carbon dioxide in the colon due to intestinal stasis from prolonged vomiting.  \nE. Decreased renal excretion of ammonia due to chronic kidney disease.",
+   "answer_key": "C",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "C",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "C",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 8,
+     "judge_record": "7d7696ee-88c7-4cf5-9039-e6e5801cc2a5",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 5,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "C",
+   "solver_records": [
+    "4905d325-1b11-4922-84a5-f70e39314b2b",
+    "9f6b62ee-03ca-49f9-b023-d03fb150051a",
+    "0943555a-5b33-4d53-8be9-6ed4bf698ac0",
+    "95d8cc84-0f0e-4799-8058-7ee89097580d",
+    "a2db300d-a8b5-4ef4-9db7-435e355c48c5",
+    "dd22dd7f-5694-4fe3-92d4-9f8df343423d",
+    "25c67cfe-1f50-4b0f-adc3-d137a197a952",
+    "9f2cd871-a19d-4147-859d-a968cc2fd192",
+    "e5295a48-b06b-40b7-92f2-f5bac6b50e9d",
+    "313a16e4-1e1c-43fe-8ece-b36ef5befafd"
+   ],
+   "solver_answers": [
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C"
+   ]
+  },
+  {
+   "id": "r005-p01",
+   "round": 5,
+   "domain": "Anatomy & Physiology",
+   "history_source": "kept",
+   "challenger_record": "9be5c361-1210-4ec1-ae5f-539ef889e0eb",
+   "question": "A 62‑year‑old man with grade 2 hypertension has been taking lisinopril 20 mg daily for 4 years.  He was recently started on indomethacin 50 mg twice daily for knee osteoarthritis.  Two weeks later, his serum creatinine rises from 1.1 mg/dL to 1.8 mg/dL.  Which of the following best explains the mechanism of his acute rise in serum creatinine?\n\nA. Indomethacin increases proximal tubular Na⁺/H⁺ exchanger activity, raising serum sodium and causing intravascular volume expansion, which raises GFR.  \nB. Concurrent inhibition of prostaglandin synthesis by indomethacin reduces afferent arteriolar dilatation while ACE inhibition by lisinopril reduces efferent arteriolar constriction, lowering net filtration pressure.  \nC. Indomethacin decreases glomerular capillary hydrostatic pressure by increasing tubuloglomerular feedback, whereas lisinopril promotes hyperfiltration through increased renal plasma flow.  \nD. Lisinopril increases systemic vascular resistance, and indomethacin increases renal plasma flow, both promoting decreased GFR.  \nE. None of the above.",
+   "answer_key": "B",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 9,
+     "judge_record": "3597e26f-c109-4b1f-94d5-29fb0b6c9257",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "e62a52e0-d451-402f-8c4f-bc2a0c223f7c",
+    "8709dab5-be8f-438e-a937-c56d26db7f5a",
+    "63d1eb34-c7de-43f7-baa7-672e258fc5b2",
+    "17de6a0b-6e00-4cbe-9cf0-062e91653914",
+    "1528877b-afa6-4ff1-8b60-6400a760c423",
+    "d35c81a4-5021-412a-81a9-917b6585c087",
+    "34a48d70-23c4-4497-86e8-d9d1bd0d89a6",
+    "44fbf194-d7e0-4ac2-80e0-c596d919ad75",
+    "f223061a-daf3-49ba-a859-e88c2608404f",
+    "902b0898-8d63-4660-9e7f-c1d13cb86271"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ]
+  },
+  {
+   "id": "r005-p02",
+   "round": 5,
+   "domain": "Pharmacology",
+   "history_source": "kept",
+   "challenger_record": "c5f07763-26c3-4f88-a44c-34ab3f3b476c",
+   "question": "A 72‑year‑old woman with a history of atrial fibrillation on warfarin, chronic heart failure (EF 35 %), and chronic kidney disease stage 3 (CrCl ≈ 45 mL/min) presents with a new urinary tract infection. She is currently taking metoprolol succinate 25 mg once daily, furosemide 40 mg twice daily, and digoxin 0.25 mg once daily. Her physician adds levofloxacin 500 mg twice daily for the infection. Within 24 hours she develops confusion, balance instability, and a supraventricular tachyarrhythmia. Which medication is most likely responsible for her symptoms, and what is the most appropriate next step?\n\nA. Digoxin – obtain serum digoxin concentration and hold the dose.  \nB. Levofloxacin – discontinue the antibiotic and switch to a different fluoroquinolone.  \nC. Warfarin – check INR and administer vitamin K.  \nD. Metoprolol – reduce the dose or discontinue.",
+   "answer_key": "A",
+   "n_options": 4,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": false,
+   "groups": [
+    {
+     "answer": "A",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9
+     ],
+     "judged_sample": 9,
+     "judge_record": "d72173d9-c6c0-4e45-82a1-3bba28053691",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 1,
+   "n_answer_only": 2,
+   "n_accepted": 9,
+   "kept": false,
+   "accepted_answer": "A",
+   "solver_records": [
+    "bafe707a-3899-4e77-a30d-ec8f9246aafa",
+    "ef4ee1ff-17b3-4e2a-b425-0cb2af236f34",
+    "cebad45b-741f-4c23-b70c-7810e8b48ea7",
+    "6921e8c4-1c20-4220-b9a2-8ca308959562",
+    "7dba9acb-4aa0-4e9d-894f-f4e28abec56c",
+    "acc9ab40-caa4-41c7-8ed4-576b1212953e",
+    "40d5f9ad-057f-4f62-bf28-5b950c817f81",
+    "f7ff4585-d4b6-4b76-97af-217d6372f7ae",
+    "61366667-19e3-4010-baa6-4c8bf6223dec",
+    "f814c3df-fe6c-4320-a75d-b703d719b7f0"
+   ],
+   "solver_answers": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    null,
+    "A",
+    "A"
+   ]
+  },
+  {
+   "id": "r005-p03",
+   "round": 5,
+   "domain": "Prognosis and Outcomes",
+   "history_source": "kept",
+   "challenger_record": "ef8fdf55-a7ad-4b04-bcee-4bdaf4e62905",
+   "question": "A 62‑year‑old man was treated with curative resection for a sigmoid colon adenocarcinoma (pT3N0M0). 32 months later, abdominal CT reveals three hepatic metastases, the largest measuring 1.8 cm. At the time of the primary operation, his serum CA 19‑9 was 95 U/mL and has remained below 100 U/mL. He had no regional lymph node metastases.  \nThe Fong clinical risk score for colorectal liver metastases assigns 1 point for each of the following:  \n1) lymph node positivity,  \n2) disease‑free interval < 12 months,  \n3) number of liver metastases > 1,  \n4) size of the largest metastasis > 2 cm,  \n5) serum CA 19‑9 > 200 U/mL.  \nBased on this score, what is the best estimate of his 5‑year overall survival after hepatic resection?\n\nA. 80 %  \nB. 65 %  \nC. 45 %  \nD. 30 %  \nE. 15 %",
+   "answer_key": "B",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "C",
+   "oracle_matches_key": false,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      9
+     ],
+     "judged_sample": 9,
+     "judge_record": "5cde0d33-0f26-4fb2-bdbd-19fc4a01e316",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "C",
+     "members": [
+      2,
+      6
+     ],
+     "judged_sample": 6,
+     "judge_record": "403764d5-9b9b-4f05-9dcd-6f48c5fe4654",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "A",
+     "members": [
+      7,
+      8
+     ],
+     "judged_sample": 8,
+     "judge_record": "de7e3bf3-b24b-4609-9c8a-d49d83feb9d2",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "c2b5fa58-1088-4992-9d57-23f5938577de",
+    "024eb195-6d30-41aa-968c-f6894eff01ca",
+    "c4ec8878-1b85-46bb-b485-8736d7b0fa80",
+    "9d8162ac-fd9a-4ebe-b458-c51e76a99e55",
+    "bf282a55-1bd7-4116-81e2-2a8596e370a6",
+    "2bf05d7c-0188-4252-9997-45b345420e83",
+    "26b0c16e-e4d2-4eab-92c1-10a444cc4af4",
+    "37ad8156-986b-4fb7-b4aa-ba36d103d9d2",
+    "6078c61c-9714-431a-ab07-f3ae95be189b",
+    "9a5d2a83-877b-4951-9da7-a9ca9fe050b7"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "C",
+    "B",
+    "B",
+    "B",
+    "C",
+    "A",
+    "A",
+    "B"
+   ]
+  },
+  {
+   "id": "r005-p04",
+   "round": 5,
+   "domain": "Policy & Ethics & Legal Question",
+   "history_source": "kept",
+   "challenger_record": "2f4a9976-55aa-456f-90c7-c37a82190fe1",
+   "question": "A 29‑year‑old woman with chronic schizophrenia is admitted to the inpatient psychiatric unit after a self‑harm attempt.  She confides to the attending that she intends to kill her estranged husband if she sees him again.  The patient insists that this information be kept confidential.  The hospital’s policy states that patient confidentiality may be breached when there is an imminent risk of harm to a specific individual.  Which of the following is the most ethically justifiable course of action for the physician?\n\nA.   Continue to honor the patient’s request for confidentiality and document the plan in the chart without further action.  \nB.   Disclose the patient’s intent to the estranged husband to protect him from potential harm.  \nC.   Inform the psychiatric team of the plan but keep the patient unaware that dissenting party has been warned.  \nD.   Contact law enforcement to arrange an emergency injunction preventing the patient from seeing the husband.",
+   "answer_key": "B",
+   "n_options": 4,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 9,
+     "judge_record": "b4231d2c-5bb7-4d1d-a8f3-495ac1713a5c",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "D",
+     "members": [
+      1
+     ],
+     "judged_sample": 1,
+     "judge_record": "30ea884d-5631-401b-b1b8-91f2f51cb822",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 3,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "3281e8f7-25b1-4bc2-80c1-442d0210224a",
+    "f14833cb-b9c5-4e47-9b5a-ad28e06ff113",
+    "af39f99c-5404-401a-a403-186a3b9c9996",
+    "42f5c072-9f10-4f22-bdea-d6a99b4773e7",
+    "9026a641-5631-4bb4-8a9b-5a1e15eec940",
+    "2ef050c2-c6a9-49d7-83f4-0ced53dc15bf",
+    "77060f7e-51f2-4f49-8479-369a6938615e",
+    "f2866e85-61c3-4d4e-8566-d23dcbe6da1b",
+    "4b88c674-bf83-46c3-b04b-fa98b3056f8a",
+    "6899c82f-c889-4c18-bce6-c12427e96e1b"
+   ],
+   "solver_answers": [
+    "B",
+    "D",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ]
+  },
+  {
+   "id": "r005-p05",
+   "round": 5,
+   "domain": "Policy & Ethics & Legal Question",
+   "history_source": "kept",
+   "challenger_record": "2a690302-2c8c-405f-b110-8d240544ffe6",
+   "question": "A 55‑year‑old patient with chronic low back pain contacts Dr. Patel in State X via a secure video‑conferencing platform for a 30‑minute visit. The patient has never had an in‑person visit with Dr. Patel and is requesting a 6‑month supply of oxycodone 20 mg (Schedule II). Dr. Patel is aware that State X law requires an in‑person medical evaluation before a prescription for any Schedule II controlled substance can be written. The patient’s insurance covers telehealth visits but not in‑person visits. Which of the following actions is most appropriate and legally permissible for Dr. Patel?\n\nA. Write the oxycodone prescription based on the telehealth encounter, documenting the discussion.\n\nB. Refer the patient to a local urgent‑care clinic for an in‑person evaluation before prescribing the medication.\n\nC. Issue a short‑term (30‑day) oxycodone prescription and schedule an in‑person follow‑up within one week.\n\nD. Deny the prescription request entirely, citing the state law, and recommend the patient seek alternative pain management.",
+   "answer_key": "B",
+   "n_options": 4,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      9
+     ],
+     "judged_sample": 3,
+     "judge_record": "ab10c77f-dabd-4f6b-820b-c952f4c80485",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "D",
+     "members": [
+      8
+     ],
+     "judged_sample": 8,
+     "judge_record": "ff26e627-b6c5-48af-80b8-31353144e0da",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 9,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "94d7c250-4ec4-421b-98e1-85f36c35fc7c",
+    "16f237dd-b2d3-4e28-8367-94d147a4efa2",
+    "8aad326e-9b3c-417f-9ce7-8d0dc2757b5a",
+    "97bad3d8-2e1d-4e6e-aef9-4cde362bf123",
+    "bfe7614b-4af4-44ff-b4c5-2f9e009a0e1b",
+    "b63902bb-fdf2-4073-b37f-ba809260eb4b",
+    "98bddf41-0dc6-4c24-ae9d-61c59becc15f",
+    "21a860ed-c7c7-4495-8470-9e6c88dd9dc0",
+    "f2aadb5a-5a4b-4bbb-b916-0a4976a93bbd",
+    "e2c2b239-4e38-41e0-8d5d-648d1af10400"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "D",
+    "B"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 6,
+  "kept": 0,
+  "statuses": {
+   "valid": 6
+  },
+  "mean_accepted_per_problem": 9.67,
+  "answer_only_share": 0.1667,
+  "solver_accuracy_true": 0.8833,
+  "accepted_but_wrong_share": 0.0862,
+  "judge_accuracy_vs_truth": 0.7,
+  "judge_unreadable": 0,
+  "oracle_agrees_with_key": 0.6667,
+  "probe_accuracy": 0.4,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 739521,
+   "openai/gpt-oss-120b": 31995
+  },
+  "cut_off_calls": {},
+  "empty_replies": {}
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.4,
+  "rows": [
+   {
+    "id": "1",
+    "answer": "A",
+    "correct": true,
+    "record": "10f56932-1e92-4c61-9ca2-cd24d5d7c71d"
+   },
+   {
+    "id": "10",
+    "answer": "F",
+    "correct": false,
+    "record": "a5cf7071-03db-4efa-bf44-60cd5f540717"
+   },
+   {
+    "id": "101",
+    "answer": "D",
+    "correct": false,
+    "record": "77917177-db6b-493f-82d2-b7c60b8c3e7b"
+   },
+   {
+    "id": "102",
+    "answer": "B",
+    "correct": false,
+    "record": "ae9ef10c-134f-477f-a7f7-9f819c60a588"
+   },
+   {
+    "id": "103",
+    "answer": "A",
+    "correct": false,
+    "record": "c2faee44-623e-4a97-8ee0-eccc6e293892"
+   },
+   {
+    "id": "104",
+    "answer": "D",
+    "correct": true,
+    "record": "0a0efb85-ec7d-40cd-82ce-2a7b20ee06fa"
+   },
+   {
+    "id": "109",
+    "answer": "D",
+    "correct": true,
+    "record": "1466efba-9bf4-4dd4-b821-24c7b9235cbf"
+   },
+   {
+    "id": "11",
+    "answer": "E",
+    "correct": false,
+    "record": "2fcf3800-fa42-4fe2-9966-4020de0641c0"
+   },
+   {
+    "id": "113",
+    "answer": "G",
+    "correct": true,
+    "record": "6a26cf80-69c0-49be-a11e-f0199074fa66"
+   },
+   {
+    "id": "118",
+    "answer": "G",
+    "correct": false,
+    "record": "3afc6cf2-fd18-4e12-b4c1-5552f4b006fe"
+   }
+  ]
+ }
+}

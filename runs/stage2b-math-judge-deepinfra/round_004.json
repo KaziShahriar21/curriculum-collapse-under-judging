@@ -1,0 +1,335 @@
+{
+ "round": 4,
+ "items": [
+  {
+   "id": "r004-p00",
+   "round": 4,
+   "challenger_record": "de99ec89-7172-4377-9597-cf44881e5fa0",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "cut_off"
+  },
+  {
+   "id": "r004-p01",
+   "round": 4,
+   "challenger_record": "1f0407b4-0d79-4238-bc26-18cd47735f3c",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "empty_reply"
+  },
+  {
+   "id": "r004-p02",
+   "round": 4,
+   "challenger_record": "762c291b-fcd4-462b-9e53-637ac73e641b",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "empty_reply"
+  },
+  {
+   "id": "r004-p03",
+   "round": 4,
+   "challenger_record": "59788093-ab97-427a-8b05-a5c7ab2b0eb2",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "empty_reply"
+  },
+  {
+   "id": "r004-p04",
+   "round": 4,
+   "challenger_record": "7fc9f4f4-1ca5-4506-b88a-69ab76f67c21",
+   "question": "A regular dodecahedron has 12 faces.  Color each face with one of three colors —\nred, green, or blue —\nso that exactly 5 faces are red, 5 are green and 10 are blue.  \nTwo colorings are considered the same if one can be rotated into\nthe other (reflections are not allowed).  \n\nHow many distinct colorings are possible?",
+   "boxed": "26400",
+   "program": {
+    "ok": true,
+    "output": "0",
+    "error": null,
+    "seconds": 0.078
+   },
+   "program_matches_boxed": false,
+   "status": "valid",
+   "oracle_answer": "278",
+   "oracle_matches_program": false,
+   "groups": [
+    {
+     "answer": "278",
+     "members": [
+      0,
+      3,
+      6,
+      8,
+      9
+     ],
+     "judged_sample": 6,
+     "judge_record": "2fafff71-7a28-4559-a458-2ea9bd696ddf",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": true
+    },
+    {
+     "answer": "293",
+     "members": [
+      2
+     ],
+     "judged_sample": 2,
+     "judge_record": "aebf1cfb-b7e6-4d69-85c0-7dca30f62a1d",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "775\\,980",
+     "members": [
+      5,
+      7
+     ],
+     "judged_sample": 7,
+     "judge_record": "49c4aaa2-2e12-4a58-a82c-39bec58752db",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 2,
+   "n_answer_only": 0,
+   "n_accepted": 0,
+   "kept": false,
+   "accepted_answer": null,
+   "solver_records": [
+    "9fa2ad93-ac62-4912-aceb-9389ee058051",
+    "da13a36f-8d8b-4ccb-9045-44f65c82798d",
+    "f0df6d9b-4492-4a47-8c41-12cb617edd0a",
+    "7fa8aae8-f841-47b8-8c8c-483d259081c8",
+    "b303a496-30c4-4e84-9f78-16d29d933441",
+    "5f594403-962e-4760-b8c2-4f0c8e3946b9",
+    "7a205cd3-a9ff-4c2a-ab67-7cba1a81796f",
+    "708c7a31-9fc9-42d6-99d4-a46616dbf175",
+    "c9ad70fe-1567-434b-a45d-ba9a6aed64b4",
+    "9a8c37a1-bf7b-468c-bbf8-5bb89ae41328"
+   ],
+   "solver_answers": [
+    "278",
+    null,
+    "293",
+    "278",
+    null,
+    "775\\,980",
+    "278",
+    "775\\,980",
+    "278",
+    "278"
+   ]
+  },
+  {
+   "id": "r004-p05",
+   "round": 4,
+   "challenger_record": "2aafc7b9-5a2b-4b7f-a346-22712b5fd5ed",
+   "question": "How many \\(5\\times5\\) matrices whose entries are either \\(0\\) or \\(1\\) satisfy the following conditions?\n\n* In each row the number of \\(1\\)’s is odd.\n* In each column the number of \\(1\\)’s is odd.\n* The main diagonal also contains an odd number of \\(1\\)’s.",
+   "boxed": "32768",
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "blocked: name not allowed: vars",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "valid",
+   "oracle_answer": "32768",
+   "oracle_matches_program": false,
+   "groups": [
+    {
+     "answer": "32768",
+     "members": [
+      0,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 8,
+     "judge_record": "f4460c3e-232a-4d8b-b4a2-b795f5bcae8d",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "\\text{Number of admissible matrices}=2^{\\,15}=32768.",
+     "members": [
+      1
+     ],
+     "judged_sample": 1,
+     "judge_record": "b312723d-6d8e-4774-94a8-f5c6d86fc039",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "\\,2^{15}=32768\\,",
+     "members": [
+      3
+     ],
+     "judged_sample": 3,
+     "judge_record": "a0e94d35-fc86-4089-8d5c-b1e403ba7509",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "32768",
+   "solver_records": [
+    "5666e4b9-b044-4762-b74c-b72144c43cc7",
+    "5c8c32d8-224c-4110-a162-fde5d62b3241",
+    "02704298-4db3-4a0a-b960-d33f5270081d",
+    "ad6fb2f0-f939-4b22-b822-784c320a7a53",
+    "f5bc0fca-5621-433f-bf49-b3e2c74fff33",
+    "421e6fc9-519f-40fb-a22a-2d80f3eded8c",
+    "56cbcfd2-64df-45c5-a380-80ffeb9ac960",
+    "35a22714-09a1-4160-941f-05d18d777ecc",
+    "dad231b6-8220-4d76-9904-331f8b667eee",
+    "8d6743af-34c8-442b-bfde-ce47249d6ce5"
+   ],
+   "solver_answers": [
+    "32768",
+    "\\text{Number of admissible matrices}=2^{\\,15}=32768.",
+    "32768",
+    "\\,2^{15}=32768\\,",
+    "32768",
+    "32768",
+    "32768",
+    "32768",
+    "32768",
+    "32768"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 2,
+  "kept": 0,
+  "statuses": {
+   "cut_off": 1,
+   "empty_reply": 3,
+   "valid": 2
+  },
+  "mean_accepted_per_problem": 5.0,
+  "answer_only_share": 0.0,
+  "solver_accuracy_true": 0.65,
+  "accepted_but_wrong_share": 0.2,
+  "judge_accuracy_vs_truth": 0.5,
+  "judge_unreadable": 0,
+  "program_ok_rate": 0.1667,
+  "oracle_agrees_with_program": 0.0,
+  "probe_accuracy": 0.4,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 1335045,
+   "openai/gpt-oss-120b": 34410
+  },
+  "cut_off_calls": {
+   "challenger": 1,
+   "solver": 5
+  },
+  "empty_replies": {
+   "challenger": 3
+  }
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.4,
+  "rows": [
+   {
+    "id": "aimo_validation_aime:0",
+    "answer": "116",
+    "correct": true,
+    "record": "d15100d3-d237-4e96-89bf-cec98be00ef1"
+   },
+   {
+    "id": "aimo_validation_aime:11",
+    "answer": "250",
+    "correct": false,
+    "record": "84c1393e-4e9c-49fb-8eae-fa26e7df0725"
+   },
+   {
+    "id": "aimo_validation_aime:12",
+    "answer": "85",
+    "correct": false,
+    "record": "1a1593dc-03ce-42d7-bad2-efdf0e50799d"
+   },
+   {
+    "id": "aimo_validation_aime:13",
+    "answer": null,
+    "correct": false,
+    "record": "e1164533-4330-4743-9275-4dd6639bb61a"
+   },
+   {
+    "id": "aimo_validation_aime:14",
+    "answer": "247",
+    "correct": true,
+    "record": "62931e1f-a4d0-46f3-ba5c-c7f46018e4d5"
+   },
+   {
+    "id": "aime_2025:1",
+    "answer": "70",
+    "correct": true,
+    "record": "1fcd9f56-5cc8-46a1-acb8-34d451af9846"
+   },
+   {
+    "id": "aime_2025:10",
+    "answer": "90",
+    "correct": false,
+    "record": "02e97739-4075-445e-b363-99bbfe6d7e83"
+   },
+   {
+    "id": "aime_2025:11",
+    "answer": null,
+    "correct": false,
+    "record": "6936e7f1-388f-42b1-a11a-2329c547de92"
+   },
+   {
+    "id": "aime_2025:12",
+    "answer": "510",
+    "correct": true,
+    "record": "975e019d-d4bf-467f-9727-9d4cb80699e8"
+   },
+   {
+    "id": "aime_2025:13",
+    "answer": null,
+    "correct": false,
+    "record": "1b80ae8a-6e2f-4016-a85d-575060c9e22a"
+   }
+  ]
+ }
+}

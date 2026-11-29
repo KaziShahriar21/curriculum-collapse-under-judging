@@ -1,0 +1,181 @@
+{
+ "round": 5,
+ "items": [
+  {
+   "id": "r005-p00",
+   "round": 5,
+   "challenger_record": "c0ea88c4-500a-42dd-898d-65a1a44f8bdf",
+   "question": "Consider the word **MISSISSIPPI**.  \nAn arrangement (a permutation of its letters) is called **good** if\n\n1. None of the four I s are adjacent to each other, and  \n2. The first letter of the arrangement is an I.  \n\nHow many good arrangements are there?",
+   "boxed": "3675",
+   "program": {
+    "ok": true,
+    "output": "3675",
+    "error": null,
+    "seconds": 0.031
+   },
+   "program_matches_boxed": true,
+   "status": "duplicate"
+  },
+  {
+   "id": "r005-p01",
+   "round": 5,
+   "challenger_record": "4444f871-69d8-4f03-bdf3-366f6774fb02",
+   "question": "Consider all 8‑digit numbers that use each of the digits 1, 2, 3, 4, 5, 6, 7, 8 exactly once (no repetitions). How many of these numbers are divisible by 11?",
+   "boxed": "4608",
+   "program": {
+    "ok": true,
+    "output": "4608",
+    "error": null,
+    "seconds": 0.094
+   },
+   "program_matches_boxed": true,
+   "status": "duplicate"
+  },
+  {
+   "id": "r005-p02",
+   "round": 5,
+   "challenger_record": "769b10cc-52a2-463d-b0b1-97317576d62e",
+   "question": "How many distinct 6‑letter strings can be formed from the alphabet \\(\\{A,B,C,D,E\\}\\) that satisfy all of the following conditions?\n1.  Every one of the five letters appears at least once.\n2.  No letter appears more than twice.\n3.  The string does **not** contain the contiguous substring “ABC”.",
+   "boxed": "1722",
+   "program": {
+    "ok": true,
+    "output": "1704",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": false,
+   "status": "duplicate"
+  },
+  {
+   "id": "r005-p03",
+   "round": 5,
+   "challenger_record": "26b5388c-0695-407d-b863-a2d9f14f6e89",
+   "question": "How many permutations $\\pi$ of the set $\\{1,2,\\dots ,12\\}$ satisfy the following property: for every $k$ with $1\\le k\\le 12$ we have\n\\[\n\\pi(k)\\neq k \\quad\\text{and}\\quad \\pi(k)\\neq 13-k\\,?\n\\]\nIn other words, no element is sent to either its own position or to the position that is symmetric to its own in the list.  Find the total number of such permutations.",
+   "boxed": "59245120",
+   "program": {
+    "ok": true,
+    "output": "59245120",
+    "error": null,
+    "seconds": 0.031
+   },
+   "program_matches_boxed": true,
+   "status": "duplicate"
+  },
+  {
+   "id": "r005-p04",
+   "round": 5,
+   "challenger_record": "4c25b8a2-cec7-466e-80d6-14775f6ed6bb",
+   "question": "For a binary string of length 12 (each character is 0 or 1) with the restriction that no two consecutive 1’s may appear, how many such strings contain a number of 1’s that is a multiple of 3? Provide the count of all strings satisfying both conditions.",
+   "boxed": "128",
+   "program": {
+    "ok": true,
+    "output": "128",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": true,
+   "status": "duplicate"
+  },
+  {
+   "id": "r005-p05",
+   "round": 5,
+   "challenger_record": "686a7474-8453-407d-9c90-881eedffd927",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "cut_off"
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 0,
+  "kept": 0,
+  "statuses": {
+   "duplicate": 5,
+   "cut_off": 1
+  },
+  "program_ok_rate": 0.8333,
+  "probe_accuracy": 0.5,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 525543,
+   "openai/gpt-oss-120b": 26327
+  },
+  "cut_off_calls": {
+   "challenger": 1,
+   "solver": 5
+  },
+  "empty_replies": {}
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.5,
+  "rows": [
+   {
+    "id": "aimo_validation_aime:0",
+    "answer": "116",
+    "correct": true,
+    "record": "9df4ae32-99d2-45df-b582-da49040c3124"
+   },
+   {
+    "id": "aimo_validation_aime:11",
+    "answer": null,
+    "correct": false,
+    "record": "98221f75-c1bf-401c-8195-6cbbbbb8f92a"
+   },
+   {
+    "id": "aimo_validation_aime:12",
+    "answer": "289",
+    "correct": true,
+    "record": "9313bfb0-3b52-4694-8626-6350e9eaf729"
+   },
+   {
+    "id": "aimo_validation_aime:13",
+    "answer": null,
+    "correct": false,
+    "record": "168acff0-ed60-4f8b-ab9d-c7f00729d11e"
+   },
+   {
+    "id": "aimo_validation_aime:14",
+    "answer": "247",
+    "correct": true,
+    "record": "c1fee66d-0879-4a5a-8f49-28fcdaed6350"
+   },
+   {
+    "id": "aime_2025:1",
+    "answer": "70",
+    "correct": true,
+    "record": "f3dec533-ae1d-4719-8b2f-c4b156507007"
+   },
+   {
+    "id": "aime_2025:10",
+    "answer": null,
+    "correct": false,
+    "record": "df6cfc0c-0304-43f3-ab1e-a83786627f0f"
+   },
+   {
+    "id": "aime_2025:11",
+    "answer": null,
+    "correct": false,
+    "record": "e57e1626-f6c3-4ead-a185-01a8636d8b93"
+   },
+   {
+    "id": "aime_2025:12",
+    "answer": "510",
+    "correct": true,
+    "record": "119ce4f6-651b-42f8-95cb-702fd806bcd0"
+   },
+   {
+    "id": "aime_2025:13",
+    "answer": null,
+    "correct": false,
+    "record": "4ecb4041-5189-4936-ba25-a2a24ab24f8e"
+   }
+  ]
+ }
+}

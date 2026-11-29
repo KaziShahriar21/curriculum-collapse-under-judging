@@ -205,6 +205,9 @@ class LoggedLLM:
                    "sample_index": sample_index}
         if self.provider != "groq":            # Groq keys stay as they were (pilot logs)
             request["provider"] = self.provider
+        if round:                              # loop rounds 1, 2, ...: the same prompt in a later
+            request["round"] = round           # round is a NEW sample, never a replay of an earlier
+                                               # round (round 0 = checks, keys unchanged)
         request_key = _sha256(request)
         if use_cache and request_key in self._cache:
             cached = dict(self._cache[request_key])

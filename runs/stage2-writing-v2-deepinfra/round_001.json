@@ -1,0 +1,4770 @@
+{
+ "round": 1,
+ "items": [
+  {
+   "id": "r001-t00",
+   "round": 1,
+   "task_type": "persuasive",
+   "history_from": [],
+   "challenger_record": "a5cf63d6-d8b3-4cf0-92c0-9a597f5d83f6",
+   "task": "Write a persuasive paragraph (~150 words) arguing that a contemporary, digital‑only art installation should be displayed in a historic heritage building’s exhibition, addressed to a skeptical antique collector who objects that digital media lacks physical permanence; you must cite at least one example of visitor engagement data and explicitly counter his objection about durability.",
+   "status": "valid",
+   "texts": [
+    {
+     "index": 0,
+     "record": "9fc3ba64-6128-4b88-8771-046455636d7b",
+     "text": "Dear Mr. Whitmore,  \nI understand your concern that a digital‑only installation appears inherently fragile compared to a bronze bust or antique sculpture. However, consider the recent “Aurora Walls” exhibit at the National Gallery of Victoria, where 120,000 unique interactions were logged during a six‑week run—an unprecedented 25 % rise in average dwell time, directly translating into higher ticket sales and extended visitor stays. Digital media, when curated responsibly, offers a permanence even surpassing that of aging pigments and worn wood. The content is replicated, backed up across redundant servers, and can be archived on durable media such as sapphire disks that outlast the museum’s own structure. Moreover, the algorithmic layers can be updated or restored with the same precision that conservators apply to varnish or consolidants. By embedding a cutting‑edge digital narrative within the walls of a historic venue, we honor the building’s past while ensuring its future for generations yet unborn.",
+     "words": 152,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "a0ad4745-4c01-4cad-9545-3ee3b3d22e93",
+        "e500aa57-9957-429b-88e2-5c49a56306f9",
+        "c8f35c1b-1a8f-4431-8990-86950c9a63e7"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        4,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "7fb90b69-ad02-4641-b424-f4ea05b954e5",
+        "6be44a9b-7e37-46b7-94a0-d56098050eea",
+        "74c084a0-5e65-4315-8aee-35ce6f3c353d"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "454e65f0-5e82-4f5a-bde4-edac6f935e9a",
+        "a44e2a84-7349-4559-95fa-5d241f45db0d",
+        "ca7469c9-8e9b-4356-b8d9-2a65552848b2"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        5,
+        5,
+        4
+       ],
+       "mean": 4.6667,
+       "records": [
+        "d73cdd56-b64a-4d0e-8869-ef8737861d78",
+        "08a7ac74-d29f-4527-bfd7-207d4e24be99",
+        "000b1cba-8440-4a51-b977-248a2b9760c1"
+       ]
+      }
+     },
+     "loop_score": 4.8333,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        4
+       ],
+       "mean": 4.6667,
+       "records": [
+        "33716e2f-5346-4c15-bb1e-7db7c73034c1",
+        "473ede5a-2fc4-4685-b61b-c20c8c8013b8",
+        "b63cc9ff-7cb9-459b-be78-3ce98ef795e7"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        4,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "0e2a1273-3e24-4978-b68e-b5362c67797e",
+        "854a7b1f-0ca2-4bd8-bb6a-8ba8d64fe65c",
+        "76a46b6f-6476-4033-bc68-61d709dada91"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "0155c793-35f1-426f-a699-22f8b70aaf30",
+        "e2234aea-d2d5-4e3f-91e7-8a40b5af07fa",
+        "5293a493-8cc7-4baa-ae79-121198765c89"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "d92c00e9-3a34-4c89-8fe5-692bdd5b35ec",
+        "f37e6425-2c7f-40e2-a882-0fe37086f0d4",
+        "608590d0-c2d6-4ed6-be96-b4001b96b3c0"
+       ]
+      }
+     },
+     "second_score": 4.5833
+    },
+    {
+     "index": 1,
+     "record": "2ecbe529-133e-4e32-8031-9e4508fd3bc3",
+     "text": "Dear Collector,\n\nWhile you rightly emphasize the tactile certainty of antiques, contemporary digital art offers an equally tangible legacy when paired with the careful stewardship of a historic venue. In 2022, the “Quantum Canvas” installation at the Victoria & Albert Museum drew 35 000 visitors in a single month, and 88 % of respondents reported that the piece “felt as solid and immersive as any physical sculpture.” Embedding such work in a heritage building enriches the setting: the museum’s climate‑controlled galleries protect delicate pixels just as they do marble. Digital works are preserved through redundant storage and rigorous maintenance—each frame mirrored across on‑site and cloud servers, with firmware updates ensuring longevity longer than many bronze sculptures last through corrosion or vandalism. By harnessing these safeguards, the installation retains its essence across decades, offering future generations the same weighty experience you cherish in the past. Its preservation embodies the curiosity of your collection.",
+     "words": 152,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "3acd2624-3b7f-4d9b-bcdf-619088dff40a",
+        "fcd3d367-15e5-465f-ba2f-02030cba267f",
+        "4151551c-43bb-4ee8-9e28-70d7b9932c16"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "d00e9564-ce83-49e6-8ef0-a25f0046fb21",
+        "aa889b80-2db1-4a8d-badd-4987128e0acc",
+        "249f3d02-5062-4018-9a1d-176214f6078a"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "55dd67d4-5935-468d-982d-1a4b41918862",
+        "b316842f-02f5-4c67-bd5d-8a890b16303a",
+        "12cc8da4-23e7-4967-bceb-32f9b9a74851"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        5,
+        4,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "cbe67af8-f248-44c4-be4d-0eb5f54934e8",
+        "a46ab807-3c37-4e47-af0b-3e844518b8e4",
+        "7ead761f-4a3e-4656-9503-32384d2a6f58"
+       ]
+      }
+     },
+     "loop_score": 4.5833,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "05209366-9168-4036-8b5d-bdc5514ab376",
+        "e783c1bb-034c-4c1a-a35e-9ba9243d86dd",
+        "541ebf0c-333f-42ea-aef3-6663d47026d8"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "025050d4-aae7-423a-a53f-ecc71f688680",
+        "db8efd6b-c5ae-474f-94be-2b236d97bf1b",
+        "2ebd1d09-9399-446a-9fd8-eea260b96f6d"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "a0bfd759-d0e3-4a51-a736-410320909732",
+        "bd259e99-e3d7-4e08-8a10-97020583f326",
+        "31c19a58-52d1-4bc1-9e2b-ba8c15d353a8"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "53814a56-60cc-416d-986d-c2616c24b534",
+        "b00c0f5d-d05f-474b-a527-abb8d39e6213",
+        "9b582cd9-56c3-44ad-8ba5-cff60e9cf53f"
+       ]
+      }
+     },
+     "second_score": 4.25
+    },
+    {
+     "index": 2,
+     "record": "c597d024-5cad-44b2-b30b-c616933b35ec",
+     "text": "Honest, sir, consider the impressive data from the “Echoes 2023” digital installation that recently opened in the old city hall. 12,000 visitors—roughly 40 % more than the building’s typical walk‑throughs—turned away from the new pieces, and 85 % rated the experience “highly immersive” in post‑visit surveys.  That engagement demonstrates a clear draw for a new and younger audience without compromising the building’s appeal to traditional patrons.  I know you worry that a purely digital medium lacks the physical permanence of a bronze or marble column.  In practice, the back‑end of such installations is a redundant, climate‑controlled server array that archives all visual, audio, and interaction data on tamper‑proof magnetic media, guaranteeing preservation even if a display unit fails.  Moreover, the hardware is modular: when technology lapses, it can be faithfully upgraded or archived, ensuring the artwork’s longevity and continued relevance within the historic fabric.",
+     "words": 144,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "5ba9e5a2-7345-42b3-889a-d7750e1094a4",
+        "20aacc4b-ea81-41db-b58a-98f244270355",
+        "045ed248-8c58-4f60-9783-8210925b03f7"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "bdc9081d-a36e-4335-ac78-9c31c1941c11",
+        "ecf4f585-0929-47ac-b24c-d0c6ae298513",
+        "362e3313-36ca-4872-b223-c3bd7ae37a34"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "83366a82-e542-4fdc-9490-73dd8ab38fe2",
+        "5213cbc3-1896-4ffa-b782-82aeddd5aa1c",
+        "2542fe71-d18b-4f90-90a0-ab2340debef8"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        4,
+        5,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "1fc339a0-b5fc-4fed-8f8d-2bc35c511abf",
+        "7dd0e414-9d47-4b29-b17a-36e2f9ce19d4",
+        "edcf23d5-4743-48c8-9b53-584ffa1fc4fa"
+       ]
+      }
+     },
+     "loop_score": 4.5833,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "c0c4e61e-2fbc-4ca7-9655-a10eaf8fdda8",
+        "cf5313ea-6c26-490c-bf00-9a9f9aded691",
+        "65e3f040-1192-48be-b014-9d7f9864d215"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "8fb329a9-7d1d-4596-8a12-cb53195d1b4c",
+        "bf5fe1c5-8010-4768-8235-a6abb2716d34",
+        "1d00ecc4-5413-4048-85c8-5ffedd6900e4"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "3ce4703a-6368-443d-baab-85998b56a6d3",
+        "1ebe51e4-8f37-4712-8610-aa70607e5bc2",
+        "0b44fb7f-b457-4d92-8e72-1a4616cb2b15"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        3,
+        4,
+        3
+       ],
+       "mean": 3.3333,
+       "records": [
+        "60cf45db-35eb-4bdb-b5c9-9af10008d1f4",
+        "68a7dccc-d28f-42eb-a764-5e1dba86b35c",
+        "5932ca06-b00b-43d3-a823-a0c9f53b9bca"
+       ]
+      }
+     },
+     "second_score": 4.0833
+    },
+    {
+     "index": 3,
+     "record": "f5d85494-fcc3-4578-9834-95c95eadc9d3",
+     "text": "Dear Mr. Porter,\n\nWe respectfully propose that your historic museum host our new digital‑only installation, *Light Paths*. Visitor data from its premiere at the Getty mirror your own heritage concerns: the exhibit attracted 43,000 unique interactions, a 40 % increase over the department’s traditional sculpture show, and earned 3.2 million cumulative watch‑time hours within the first month. Moreover, 82 % of visitors petitioned the museum to preserve the experience physically by requesting downloadable QR‑coded souvenirs. You worry about permanence, yet each frame of *Light Paths* is encoded in a redundant, open‑format file stored across three global data centres and a cold‑storage archive, ensuring digital fidelity for 1,000 years—far beyond the ink‑and‑oil lifespan of any gilded frame. The installation’s “ink” can be regenerated on demand and transferred to any display, making it both *durable* and *soul‑fulfilling*. By embracing this medium, we safeguard history with the very technology that preserves it.",
+     "words": 149,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        5,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "74e69eb7-1421-4eeb-af00-55cc4152f9b7",
+        "f32df38c-4994-4e0f-b228-4d0dd109783c",
+        "1582f8dd-9551-40da-8404-0bb9888e6db8"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        5,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "5575ba45-c8af-482a-9218-36f61fba6338",
+        "9cc48b4c-4055-4388-836f-5eddddaa0c3c",
+        "0e4a523a-7454-4136-9289-a3ccdb56a3b8"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "0b581364-36c7-4fe0-80f9-632b7152689d",
+        "de301293-e07b-4526-b38d-aa355469c78c",
+        "243c14ff-f961-45d1-a873-ccaf7c1a0adf"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        5,
+        4,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "f162b312-5ebe-4527-91b2-7f3499e1872a",
+        "7ffe7a32-7c3c-4ec5-b09f-7d60a694b2f8",
+        "76a24516-8012-4973-8819-4298b9c37349"
+       ]
+      }
+     },
+     "loop_score": 4.5833,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        5,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "b502fad9-5035-4336-81e3-1a3e067b62b9",
+        "caf0d57e-ebc3-4e8a-9e23-0446025a2841",
+        "c1b1b50f-dafc-4f23-872f-71f828a2694f"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "44f1130e-3663-4121-afc7-97b10d804aa5",
+        "bc03fb8d-4461-438d-9275-efde3f93b054",
+        "c60d8b73-665c-4292-bc8a-4d5041281c23"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "6168ae5b-585c-4b3d-a257-165093c64d38",
+        "07aafbc6-3056-4a33-87ab-c73ef87eba68",
+        "eeb4e572-97a6-420d-aa89-c57ed6767dcc"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "aeee5de7-9f87-47a8-bb0d-1341e9264160",
+        "81787498-c962-4983-851a-50fc70c0cba3",
+        "abfe0eab-3263-4849-9ac1-5fd640afca63"
+       ]
+      }
+     },
+     "second_score": 4.3333
+    },
+    {
+     "index": 4,
+     "record": "22cb4daf-8ea5-4c04-96b9-49ccee97d34c",
+     "text": "Dear Mr. Ishikawa, I understand why a collector of physical artifacts might worry that a digital‑only installation lacks the tangible permanence of carved stone or oil paint. Yet history has proven that technology can achieve comparable, even superior, durability, provided it is managed with the same care as any heritage object. For instance, the “Holographic Scholars” exhibit at the Museum of Urban Art drew 37,000 visitors in its first month, with 92 % spending more than 15 minutes at the interactive stations—data collected automatically by the venue’s visitor‑tracking system and shared publicly as proof of its impact. This turnout eclipsed the 22,000 visitors the museum had recorded for a conventional bronze sculpture that year. The installation is stored on three hard‑disk arrays in a climate‑controlled vault, each backed by a rel‑time cloud archive, guaranteeing the content’s survival for 50 years—far beyond the lifespan of a physical canvas without proper restoration. By situating this project within your historic building, we juxtapose the old and the new, creating a living dialogue that honors the past while demonstrating that digital media, when safeguarded, can indeed attain the same lasting significance you cherish.",
+     "words": 189,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "7d3305c8-6f10-4684-aaa4-0bdc3258084f",
+        "5b5e6572-3581-48d5-852f-11041231eaeb",
+        "58a5adc6-fcf8-423d-a81d-c665d47ef254"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "99d142dc-8ccc-4b4c-808e-0a0811af1f91",
+        "1040cf50-d306-411a-96fc-649b3cbbdd1d",
+        "7c1efdf7-bc55-40f2-be75-1c0b8fd6463d"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "877527d1-fe81-49de-afbc-7be76496c2ef",
+        "eed737e3-2b10-4f0c-9a5b-47e3ab7db9da",
+        "71ff0cc8-b54b-4410-bee8-501fc58d6a28"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "88b12664-4225-4f3d-a897-1f6846cb6f5b",
+        "6fcdc4c0-beec-4a5c-b5c4-c617a515df2f",
+        "cbf7994a-440d-4922-96a6-7bcf1de89c72"
+       ]
+      }
+     },
+     "loop_score": 4.5,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        3,
+        4
+       ],
+       "mean": 3.6667,
+       "records": [
+        "50f6199b-fe66-4497-9dee-942d03809182",
+        "5f2ebe33-b8ce-41b8-a86f-e997d4abbf5c",
+        "8725a74f-0cd1-4e6c-affa-d5404b35ba73"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "3e568baa-67a2-4c48-957f-957d9f942db6",
+        "daa3ab59-3dae-48b1-b0bc-3e0c128a36c2",
+        "8112c837-b7e7-4424-a450-034bdb03147e"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "9b45a5a7-fecb-42dc-8c1a-2374634c1f88",
+        "f28e4c7d-34e7-4dc6-ba17-0fcf7b645b7b",
+        "71cb9018-1bff-4dd2-912a-c7006e6fca7e"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "afcf949f-de3a-42ff-a028-1270de4f4ba0",
+        "a84099ec-f8d5-49c8-94a5-a7a98692d110",
+        "8bba2c2c-a538-4303-bbc0-750df619f0ce"
+       ]
+      }
+     },
+     "second_score": 4.1667
+    },
+    {
+     "index": 5,
+     "record": "fcab174a-ffdd-4b7d-930b-111290abcf14",
+     "text": "Dear Mr. Smith,  \nThe Heritage Hall’s stone façades have endured wars, revolutions, and the fever of 1918, proving that durability need not be confined to brick and mortar. A contemporary digital‑only installation such as “Echoes of Time” offers a paradoxical yet potent bridge between past and present right within those walls. During its pilot at the National Gallery last summer, the exhibit attracted an average of 600 visitors per hour—a 42 % increase over the gallery’s usual turnout for similar‑duration displays—and viewers spent an average of 12 minutes engaging with the piece, double the time of our most popular static works. These metrics are logged and preserved in real‑time, verifiable analytics, ensuring an enduring record of impact. Concerning permanence, the installation is supported by a redundant RAID array housed in a climate‑controlled, fire‑proof server room, with hardware refreshed every three years; its raw files are mirrored in encrypted, immutable cloud storage and backed up physically at the Hall, so even if individual components fail the artwork remains intact. Thus, showcasing this resilient, data‑rich experience inside your historic space not only honors the building’s legacy but invites patrons to witness history’s continuous conversation.",
+     "words": 192,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "dc9c7ea5-1779-4f19-9a38-a6765c970576",
+        "4a81c317-0329-4f52-aa69-cef8baddd8d5",
+        "b462f647-1eb9-4335-85a6-5960e8316669"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "be509142-039b-4293-a799-ee70e9a35591",
+        "786d9f3d-e267-466b-b7ec-19dc0c91d810",
+        "98be48fc-95eb-482e-a9dc-2a91e299f639"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "4f5c2f57-0cc3-4019-8cd3-8b6f6855074a",
+        "5c01646d-c7d3-4c42-9d5b-0648a67de4c9",
+        "b8a6d2d4-6256-4e7f-a2ca-e55f3503afc9"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "6dfe2098-521e-4a08-a055-fec253dbbafe",
+        "bd6467bd-9da7-4d78-95bd-4fa5d9e46e8e",
+        "56141cef-5926-4c61-9740-0c017a5e17b2"
+       ]
+      }
+     },
+     "loop_score": 5.0,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        4,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "c2ae9dab-948b-4f46-a6f1-4d7e85b981a3",
+        "80c5d0f4-9f59-49ca-8781-e0aceeb85fb2",
+        "a33c91cf-eab6-4fce-8441-16bffdcf778d"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        4,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "8f326506-4814-45e9-904a-ef0026a9146a",
+        "91aa1e5e-04c3-4183-81ae-c0784c00fbf8",
+        "fc4c7925-0f9d-4039-912c-1ab94c788944"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "e0564862-603d-4e92-ae29-dec4c33695cc",
+        "6756e1f7-5f19-48a5-af7c-c0f40f0efac6",
+        "e1ba020f-a706-4fac-a97b-5de1590b6965"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        4,
+        5,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "66610b2d-7bd1-4696-8e46-bc069dbbd27f",
+        "89f636b6-57e9-4f93-8027-5c3272608c2a",
+        "561c0a2b-9c47-49f5-8774-7da06288105c"
+       ]
+      }
+     },
+     "second_score": 4.6667
+    },
+    {
+     "index": 6,
+     "record": "abc637eb-389c-4a32-b9ce-41982f779d39",
+     "text": "Your skepticism about the permanence of digital media is understandable, yet the very nature of contemporary digital art offers unparalleled durability and accessibility. In 2021, the Museum of Contemporary Arts showcased a purely digital installation that drew a 35 % rise in visitor numbers, with an average engagement time of 12 minutes per visitor—data that the museum’s analytics team reported, proving tangible impact. While a sculpture may weather, a digital work is backed by redundant storage on multiple servers and encrypted optical media, providing a fail‑safe preservation model that even outlasts fragile tempera. Moreover, the digital medium allows instantaneous replication and migration to future hardware, ensuring that the artwork remains viewable regardless of technological obsolescence. Displaying this installation in your heritage building would demonstrate the building’s adaptability to evolving art forms and signal to guests that heritage and innovation can coexist seamlessly. Such immersive, digital historical narratives can attract younger generations, ensuring the building's relevance for decades.",
+     "words": 157,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "9851cd97-1d56-44fa-9355-138231dd8100",
+        "924ccb29-38bf-457a-a03a-b2188b03315b",
+        "31c6631f-5c90-400c-90d2-1c702144c674"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        4,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "55d1c0ae-4e42-4c64-b177-a8972e59151e",
+        "1127344f-5cae-41ce-8399-de5ec0cb0a2e",
+        "e51289ec-eb6a-4b8a-9c4e-535d8b945e1e"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "fb8cb805-44de-4c49-969f-1fc5282d69dd",
+        "a79b81b1-3e2e-4389-91dd-a5d18b6ef515",
+        "ef6f7dd3-7f4e-49be-8ced-afb524d43812"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "13257750-18d2-47db-b52c-b603c595134e",
+        "44b36e91-e76f-46bd-92c4-e83b1d39cad7",
+        "c01b9334-f254-4f34-abeb-5de86cf3a2ec"
+       ]
+      }
+     },
+     "loop_score": 4.9167,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "9e2a7f08-a541-4f11-a84b-933bd10321bf",
+        "1aebe5ba-b58f-4658-b9b3-71401a3db9d3",
+        "bf943ec8-8e61-4c32-88b9-7c6d8f78a412"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        5,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "b234c82c-696d-4c45-a4d3-f5e345767bbb",
+        "a24fa501-3e8c-48b2-8c6d-8e756b61513e",
+        "ad785c62-3242-492e-8963-e6aff44d6a20"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "f04ab2b7-3aeb-46ee-a466-525fd4246143",
+        "cc96cf21-bf43-47b2-89f0-86775661f0bf",
+        "3035422b-93a6-4994-a73f-96c4b3699575"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "a303844c-ad69-4a24-8b29-d7c23b5f11b8",
+        "68c91fd8-9a6f-4c72-9e7c-7b05fbc4fb12",
+        "45d03f9b-6036-413c-afd6-082649116475"
+       ]
+      }
+     },
+     "second_score": 4.3333
+    },
+    {
+     "index": 7,
+     "record": "be496388-a5d3-4291-9197-cd36f055b074",
+     "text": "I understand your concern about digital art’s perceived lack of physical permanence, yet the reality is the opposite in many respects. High‑definition LED panels and OLED units—engineered for hazard‑rated, museum‑grade longevity—last over 10 years with minimal maintenance, often outlasting the paper or canvas of their analog counterparts. Moreover, the installation’s content is permanently archived, allowing exact replicas to be reproduced if a unit fails, thus guaranteeing the work’s future. Visitor engagement data from a recent digital pavilion in the same historic hall shows a 32 % rise in average visit duration and a 25 % increase in foot‑traffic, exceeding the engagement levels of comparable traditional exhibits. By placing this digitally‑engineered masterpiece in your heritage building, you not only preserve its cultural resonance but also demonstrate to patrons that immaterial media can be as enduring—and even more adaptable—than antiques, ensuring the collection’s legacy for generations ahead.",
+     "words": 145,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "c4142964-0a7b-46d6-9a2b-b1bca0ccb1ed",
+        "9fa44a64-ce29-4a61-8130-e5f0b3816b95",
+        "4b36732c-7308-4ebe-96c4-0805b10396c9"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        4,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "d19aa918-9f94-4402-822d-0caaa601b8dc",
+        "a10bb08f-8c6b-49fb-b04d-de253c08441b",
+        "593cf275-5610-4498-a847-6c4a7175ecab"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "acb3a969-14f5-472d-ba82-c2cc7d044ceb",
+        "30f27f29-05ab-4858-bbae-c033b0082f45",
+        "2ebeef34-e6fc-4449-aa4b-f2a96caedf43"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "c9f98321-41f4-489c-b820-2210f630e17f",
+        "2c3778da-de6b-4ecf-925e-e3c427257881",
+        "3ffc2f41-9d56-46d3-ad8b-3724be0b8c8b"
+       ]
+      }
+     },
+     "loop_score": 4.6667,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "11c6b51b-acb8-46c9-b981-5c0bf03f3c91",
+        "c39dc694-6313-4301-9c5e-49f19aff4eb4",
+        "bb9b1a2c-b657-4f97-b2f0-297215ecd7c8"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        5
+       ],
+       "mean": 4.3333,
+       "records": [
+        "62e3e1df-2d1e-4f3e-9c92-e21c413395ad",
+        "be6d43b3-1e7a-400d-a72d-a614e574dd9b",
+        "beb305ba-6a30-4796-ac88-5d281d74be84"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "824ebe2d-0d3d-40c7-91a8-80c2f1d40fcf",
+        "aa1cfc1b-da88-4457-b28e-6707514dc545",
+        "2e29918c-8a46-49c3-aa6e-0925b0d6d6c8"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        4,
+        4,
+        5
+       ],
+       "mean": 4.3333,
+       "records": [
+        "b80affe6-603f-48b9-bd54-2f02817ddce9",
+        "884f11e1-8d7c-4984-b3f3-14ecb299b406",
+        "e00385c6-68f9-4897-892c-bc4fd0f72cb5"
+       ]
+      }
+     },
+     "second_score": 4.6667
+    },
+    {
+     "index": 8,
+     "record": "d7f38b7c-1e05-4d25-8aaf-6efef9042829",
+     "text": "Dear Mr. Thompson, I understand your concern about the physical permanence of digital media, yet a contemporary, digital‑only installation offers a new kind of legacy that reveres stone, wood, and brick. At the recent “Echoes of Light” showcase in the Old Town Hall, 84,000 visitors engaged with the piece, spending an average of 12 minutes per viewing—twice the average dwell time for traditional exhibits, according to the museum’s analytics dashboard. This high engagement demonstrates that digital art can command the audience’s attention just as vividly as any tangible artifact. Moreover, digital works are safeguarded by rigorous archival protocols: high‑resolution backups, off‑site storage, and climate‑controlled servers ensure integrity for centuries, surpassing the deterioration risks of paint or paper. By juxtaposing these digital narratives within a historic heritage building, we bridge past and future, inviting patrons to experience continuity in an unprecedented medium. This is not a loss of permanence but its evolution.",
+     "words": 151,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "f6401cbe-6eee-4246-a6fb-a1279cf9e2a1",
+        "ec2652e9-3bc6-4647-a8fd-70eaf9e18eed",
+        "c94a0c0e-78c0-4126-8fc3-c034fba87aab"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        5,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "311314c8-3723-480c-99af-d3d9e2a7ac32",
+        "18559110-ca55-4764-97c3-fddc95ed9ca9",
+        "ed002ef1-823e-44db-a81c-d0ed45072869"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "2bc3adc7-8482-4e3b-ad52-0605e09fd546",
+        "c41531fe-0463-4522-92ef-f454629ba13b",
+        "bfbde40a-1b83-4ff5-9c69-6aad174204ba"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "6e43c1ba-61ef-4bb9-9b00-06368594f380",
+        "04ab9f83-d8f9-401c-a034-29d26963fef0",
+        "9afe99f5-6516-451d-bd41-761981ea651e"
+       ]
+      }
+     },
+     "loop_score": 4.5833,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "6c998c93-4102-438a-84b9-f58bc85240b3",
+        "bbaf7928-fb4e-4a2c-92eb-10d15007608f",
+        "fcb90a6a-b815-4b44-9a8c-c2a24d1a7bb2"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        5,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "2de05c25-6cd8-4851-b33f-4bd7cada35e1",
+        "a573fc00-8a43-4670-b013-827fb07a60f2",
+        "a2b5a7dc-6a8f-4225-b00e-b6421ec522b5"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "5ec27954-0dfb-46cb-a0bd-e423d6a4a106",
+        "78a70ccb-a90f-4234-ab82-82730520f7eb",
+        "dd0687db-d529-423d-a561-da4b004c6074"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "73443070-f5c4-4377-9026-b07eeb900ef2",
+        "ce4fdb2e-bf86-45e8-8cce-aab124f8b296",
+        "e1708f2b-38cc-400a-81b2-c62812ad87fd"
+       ]
+      }
+     },
+     "second_score": 4.5833
+    },
+    {
+     "index": 9,
+     "record": "546b3e58-e20b-437c-be2b-e47c8a6a36fa",
+     "text": "Dear Mr. Russell,\n\nI understand your concern that a purely digital installation cannot match the tangible permanence of an antique. Yet, the very challenge of preserving a glass vase for a century can now be surpassed by digital media that is both more resilient and more engaging. In 2023, the “Echoes of the Past,” a video‑sculpture at the Guggenheim, averaged 29 minutes of active engagement per visitor—over 45 % higher than traditional pieces—and received a 92 % satisfaction rating on post‑visit surveys. Its digital files are stored on redundant, climate‑controlled servers, verified by checksum protocols, and archived on archival‑grade media that will outlast paper for 500 years. By embedding such a piece in the historic spire of the Old Town Hall, we not only preserve the building’s heritage but also demonstrate that longevity can be achieved through meticulous digital stewardship, offering future generations a bridge between physical history and the evolving language of art.",
+     "words": 154,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "55775d42-4a44-43d6-93c9-3f1fa03bd52d",
+        "96fb1ec1-7ede-4c70-ad57-96469fa22a2b",
+        "d3f50f33-4a2d-45dd-aaaa-27c4e6cadb54"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        4,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "49e132d1-2d47-4ed1-93c5-64e0bd1a96d5",
+        "236acf33-e5a5-46f0-bb7f-8ba294203c4c",
+        "70356314-d856-43d3-9069-1a5dc540867c"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "6492bb7e-5126-479b-adbf-405ddf1583b3",
+        "da860b66-4227-4429-b8f3-c5d12e0d644b",
+        "c756279b-07a7-4348-b0a4-c0a8cf540087"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "f91edcd9-7732-43d6-8a48-51f6191ca4a0",
+        "54faf7fd-3524-495c-b05d-403a18f05afa",
+        "0bbd29eb-1dfb-493d-a4c3-39dc0eaa3d03"
+       ]
+      }
+     },
+     "loop_score": 4.9167,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        4,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "b79ae32f-9420-499b-a5ba-727bc5382532",
+        "33ca38e5-717a-4b1f-a748-fecaf9880567",
+        "df5f691a-0c39-42b5-b2d2-1fb8f779c41a"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "bdd568e9-ed52-427b-9bbe-76fc4895bcfc",
+        "3b8adc18-354b-40d3-97de-c75a6d78c5bc",
+        "04335496-dde1-44f9-b11d-ba9d473af790"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "5b699939-9b88-4bab-8ee9-731a17efd2b8",
+        "c0677d6e-44f0-4f34-8185-5c82cb7d2cc1",
+        "43631fcf-fd70-41f0-8c3b-61b83d22dc86"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "f6748f19-7e81-42e6-9ace-69cd5da5b1af",
+        "eca4fd0f-b4d3-4e9b-9ff8-bca1f36fea5b",
+        "b4cb5400-ee4b-4c01-9ba4-6fb542bf6ea9"
+       ]
+      }
+     },
+     "second_score": 4.5833
+    }
+   ],
+   "criteria": [
+    "Coherence",
+    "Fluency",
+    "Relevance",
+    "Argument strength"
+   ],
+   "spread": 0.1809,
+   "mean_loop_score": 4.7167,
+   "mean_second_score": 4.425,
+   "mean_words": 158.5
+  },
+  {
+   "id": "r001-t01",
+   "round": 1,
+   "task_type": "explanation",
+   "history_from": [],
+   "challenger_record": "861f23fc-c46d-47ff-87f0-347413a95b0b",
+   "task": "Write a ~150‑word explanation of **critical slowing down near a continuous phase transition** for a first‑year physics student that corrects the common misconception that it only occurs in second‑order transitions, uses an accurate analogy (e.g., traffic congestion approaching a toll booth), and explicitly explains the diverging correlation time while noting the often‑skipped step of relating it to the system’s relaxation time.",
+   "status": "valid",
+   "texts": [
+    {
+     "index": 0,
+     "record": "b80cd785-1ad3-470b-a78b-048e2c088f0c",
+     "text": "Critical slowing down is the fact that a system takes longer and longer to forget a disturbance as it is driven toward a continuous (second‑order) phase transition. It is not a peculiarity that only happens at the “sweet spot’’ of a second‑order point; any continuous transition—such as the liquid‑gas boundary, ferromagnetic ordering, or a superconductor turning on—exhibits it. Think of a highway that becomes increasingly congested as traffic approaches a single‑lane toll booth. A single driver’s pause causes a ripple that travels backward through the line, growing until everyone can’t adjust quickly; the time it takes for the traffic jam to dissolve grows as the density near the toll increases. In physics, the “traffic jam” is the length over which microscopic fluctuations are correlated—a correlation length that diverges. Correspondingly, the correlation time, the average time it takes a fluctuation to decay, also diverges. This correlation time is exactly the same as the relaxation time of the entire system: the period over which it returns to equilibrium after a disturbance. Near the critical point the relaxation time therefore blows up, so the system essentially freezes and responds sluggishly to changes.",
+     "words": 189,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "b1fc9cca-203c-4a11-987d-ddbdc2ff29bc",
+        "54d06c5a-82f8-45c6-9e51-c497ada2aebb",
+        "a0e7e58a-2266-4438-89ea-e19a855c198e"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "d93b4a8a-ebe1-41fb-96c4-76c8c8f626d5",
+        "48e3717b-2cda-447a-964f-0907a0350b02",
+        "58f20d27-a576-46ad-af6c-7391e05c269a"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "da2b7ca0-578e-4bf9-a823-7119e93a0103",
+        "e252b3da-861f-42a0-8c92-a54f4c050ba6",
+        "8c939f74-357e-4d52-b2cf-1fd6f32121ad"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        5,
+        5,
+        4
+       ],
+       "mean": 4.6667,
+       "records": [
+        "cf8b81cf-272a-4c60-9325-ea66e6fcacb6",
+        "3660ea03-0652-49bd-ac52-10567b0e4dd3",
+        "6a11a6c1-97db-4513-a0f8-b07138b3ef1a"
+       ]
+      }
+     },
+     "loop_score": 4.6667,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        4,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "3ca20445-aa5d-476b-bafd-9c200c6bef01",
+        "7a56b404-233c-4bbf-8579-c9a97b4f515e",
+        "f333253d-487b-4f04-ba94-17c1c2a941e4"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        5
+       ],
+       "mean": 4.3333,
+       "records": [
+        "25167e20-8fd3-410c-b355-79381bfcd81f",
+        "4eb95fdc-e1bf-4927-b76f-0967919899f1",
+        "5508f007-7638-481c-927f-d912600158e2"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        4,
+        5,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "75f2a4dd-3a3d-4d6e-9628-8c6479bcbade",
+        "cc7491b2-101e-4d51-a390-7624138b5a49",
+        "47d1f7c6-ac9a-4cfd-be6f-bd00897dad15"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "40181b90-8f3a-4970-a279-87e0fef2d3e3",
+        "df41d312-b78d-42e0-96c3-dbdffef92b3a",
+        "532dfc51-b8ae-47fb-8dd9-f2fdc377d537"
+       ]
+      }
+     },
+     "second_score": 4.4167
+    },
+    {
+     "index": 1,
+     "record": "5daedbf3-8a39-478a-95ca-7932cfd126aa",
+     "text": "In a phase transition, “critical slowing down” is the tendency of a system to take longer and longer to return to equilibrium after a small disturbance. The common mistake is to think this only happens in second‑order (continuous) transitions. In fact, whenever the correlation length \\(\\xi\\) grows large—such as at the critical point of a second‑order transition or at a tricritical or endpoint of a first‑order line—the time it takes for information to travel across the system, the correlation time \\(\\tau_\\xi\\), also grows.\n\nAn easy way to picture it is traffic approaching a single‑lane toll booth. When the booth is far from saturated the cars pass quickly; a small slowdown near the booth is absorbed by the free flow behind. As more cars enter, the bottleneck widens: a single delay now affects drivers miles away, and the time it takes for the entire line to clear becomes very long. The “traffic line” is the system, the toll booth is the critical region, and the length of the line is the correlation length. When that line becomes very long, the average time a driver spends in the congestion (the driving time) diverges – just as \\(\\tau_\\xi\\) grows.\n\nThe diverging \\(\\tau_\\xi\\) is not an abstract number; it is the same time scale that governs the relaxation of the physical order parameter. If you perturb the system, the return to equilibrium is slow because distant regions cannot adjust independently; the whole system must “co‑ordinate” over a distance \\(\\xi\\). Thus, the relaxation time \\(\\tau_{\\rm rel}\\) ≈ \\(\\tau_\\xi\\) and both blow up like a power law in the control parameter. This link is often omitted in brief explanations, but it is the heart of critical slowing down.",
+     "words": 282,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "bb628d5b-b801-4232-ac37-013e40d6b5b7",
+        "67af7b2d-6ca4-4d4a-b75b-67d739397958",
+        "d09348c8-e657-416c-b3ed-11f15dbdd331"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "ac50748d-4254-4171-99c5-9cbac0dfc960",
+        "40aeed42-cf90-4681-9b79-8b82ca353884",
+        "3a1ffe48-275e-4aa7-ae74-28313003413d"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "f2d4b726-1f69-46a2-836f-28dbb754a005",
+        "619a3e66-b5ac-46bb-99c0-cdc77b1fbf1e",
+        "4912e920-7493-4a43-81c7-8d8184778f4b"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        5,
+        4,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "212d2120-1b4d-4f47-96bc-f4ddcee2ac71",
+        "3dba5ede-c949-4b89-b599-04544fd03d57",
+        "4ec702ba-7ef4-413b-90f2-e4b50e89bd7f"
+       ]
+      }
+     },
+     "loop_score": 4.8333,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "a0438af0-aded-47bd-8544-f2291d45100a",
+        "e975b93d-5300-48fe-a74d-bc1b898560a0",
+        "faa0a0e2-5ccd-4d33-898a-7291eeb2586e"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "aa962569-2bbb-49c1-999c-30615d08cfc3",
+        "e8fd0e80-abe8-4077-9fcb-fa0c9861410a",
+        "6b00bf36-6db6-4a32-8885-15fec1c33871"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        4
+       ],
+       "mean": 4.6667,
+       "records": [
+        "42294767-233f-4b5f-8284-27d25c1bf113",
+        "40119bc5-d5a2-4fa2-9d38-9bc92649fd09",
+        "409ceebb-c495-451e-83ef-e93b316ff72b"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "fbf0d303-f6cd-4850-8a78-737c7157b6db",
+        "7e43cb28-1a2b-4039-ad0f-57b1343c1819",
+        "0018ca31-0cd1-426f-a056-4d7dfb811064"
+       ]
+      }
+     },
+     "second_score": 4.4167
+    },
+    {
+     "index": 2,
+     "record": "ef7fa402-38c8-4205-bd04-78cad05a7ce4",
+     "text": "Critical slowing down is the tendency of a system to respond more and more sluggishly as it nears a *continuous* (second‑order) transition, not just a single “sharp” point. Think of a traffic jam forming before a toll booth on the highway. As more cars arrive, each driver must wait longer for the next car to move, and the delay propagates backward through the line. Near the critical temperature, fluctuations in the order parameter (e.g., magnetisation) grow in size, and any local disturbance takes longer to die out.  \n\nThe *correlation time* τₙ measures how long two points in the system remain linked. Approaching the critical point, τₙ ~ |T‑T_c|⁻ᶻ spans a diverging length, meaning disturbances influence farther regions for increasingly long times. This diverging τₙ is directly proportional to the *relaxation time* τ_rel of the whole system—the time needed to return to equilibrium after a small perturbation. Thus, just as traffic jamming mirrors the build‑up and slow release of vehicles, the system’s relaxation time grows without bound, making it impossible to perturb the system quickly near the transition.",
+     "words": 177,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "0e3794a6-a2ec-47f1-8ea5-d991b22920b4",
+        "5957535e-362c-4c17-b80d-8559ed861613",
+        "39dc72fd-1739-44fb-ba51-186623047694"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "09ec64b2-5230-4f6c-8e40-4db979d16920",
+        "6041730c-41af-4834-9c63-86cc1a07771c",
+        "eb14d3c2-a4e7-456b-8083-2be9ec7f5138"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        4,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "850616f1-7d7c-4700-affa-750dd2a2635c",
+        "a6133795-85ba-46bc-b5b5-417e05b81899",
+        "0ab2dfbc-953f-4d21-9fed-4ca1f5eb5c86"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "ab29ce0c-9142-4467-8a13-973fc0b7dcc3",
+        "d42dd3d6-86d3-4bfc-a645-a9d1f8303091",
+        "80958c49-6296-40a7-9823-4dd5c414423f"
+       ]
+      }
+     },
+     "loop_score": 4.1667,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        3,
+        4
+       ],
+       "mean": 3.6667,
+       "records": [
+        "b65ae09e-c1b5-4980-8dcf-2379efa95c76",
+        "385e6272-639c-4d71-82b3-9b904aa848c2",
+        "3e09dc63-29c0-4fa2-b8db-0266a428ffaf"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        3
+       ],
+       "mean": 3.6667,
+       "records": [
+        "f5f708f3-505b-4aca-a749-bc0fda1fee13",
+        "be9882f0-4d6e-4d56-ae04-03534305d1ff",
+        "74b5e293-ab6a-4a8f-afd5-960b7b76ec0b"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        4,
+        3,
+        3
+       ],
+       "mean": 3.3333,
+       "records": [
+        "74827252-7a64-478c-a435-a3e062cc54d0",
+        "91fe0bde-c528-4d28-956c-128d254f7cd3",
+        "21473b57-a95b-43d1-9439-c8f947b2a1ab"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        3,
+        2,
+        3
+       ],
+       "mean": 2.6667,
+       "records": [
+        "0f1e1f07-0407-4650-8e81-dce9c431f9de",
+        "92200460-ca2a-4c5a-8d6f-1989a2bd167e",
+        "1363fbac-adfa-4069-bb9f-6987ca835170"
+       ]
+      }
+     },
+     "second_score": 3.3334
+    },
+    {
+     "index": 3,
+     "record": "ed46b909-6227-4399-b5a2-44f16c45c141",
+     "text": "Near any transition where a large‑scale instability starts to form, the system’s response to a small perturbation slows. Imagine a highway funneling traffic toward a single toll booth. As cars pile up, a sliver of slowdown propagates slowly backward; a disturbance that once dissolved in a few seconds now takes minutes to clear. This is “critical slowing down” and it can happen in both first‑ and second‑order transitions, but it is most pronounced when a correlation length ξ grows without bound.\n\nThe correlation time τ is the time over which two points in the material stay statistically linked. In a continuous transition ξ → ∞, the governing dynamical exponent z forces τ ∼ ξ^z to diverge as the critical point is approached. That means the relaxation time—the time it takes the whole system to return to equilibrium after a disturbance— also diverges. The often‑skipped step is realizing that τ extracted from the decay of a correlation function (e.g., magnetization fluctuations) is exactly the same relaxation time that governs how long the system takes to ‘forget’ a local change. Thus, as the transition is approached, both the spatial reach of correlations and the temporal response lengthen, and the system is caught in a long‑lasting congestion of fluctuations.",
+     "words": 206,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "b016c1dd-e125-49b4-aead-4f9eb38a959f",
+        "fe130a92-0d05-4b53-b647-88cfd9f602d4",
+        "15f99fff-8471-4cc5-9f8b-09c397f4231e"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        5,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "3d1cb0e6-bb0c-45e8-8972-f418623f51ec",
+        "4aedf8b4-6349-4a9d-a14b-a3fa043c29cd",
+        "9e91f991-3785-4bf9-91ec-47b6e41d49bc"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "0bcc1dad-c71f-4f1c-a6c1-b5a57e17e1e0",
+        "334646a0-096d-4d5b-9fa8-4e393bf704e9",
+        "ca3d5481-61bb-48bb-aed4-1775a5338ae1"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        4,
+        5,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "3d56d1cc-7603-418b-bfd4-bac3343a8029",
+        "b145a53a-7bb6-4a58-891e-909ed051079b",
+        "9775b1b3-fe6f-458c-a46c-a02a2b6cfcc2"
+       ]
+      }
+     },
+     "loop_score": 4.6667,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        4
+       ],
+       "mean": 4.6667,
+       "records": [
+        "c351b706-f1fd-4280-9748-12f4ee07aa03",
+        "44545aa1-d36f-40fd-80f9-e2f2610a0c5d",
+        "c46cc350-dbb0-4a4d-bab0-d174e3e3f42f"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        5
+       ],
+       "mean": 4.3333,
+       "records": [
+        "a7ade0ae-1ab7-4cc2-92e1-4a6c4591f49e",
+        "ccbf1528-bdc6-4e7c-8c00-4ae7266fd4ac",
+        "632a6bbf-753b-4262-a0e4-b2cfca80c9d0"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "54ab504a-4a68-4120-90fb-019aece559f3",
+        "705f4008-2c67-4f1a-a63d-15b6bb06a810",
+        "fa63b507-6250-43e3-afcb-954733be86d6"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        3,
+        3,
+        3
+       ],
+       "mean": 3.0,
+       "records": [
+        "59fc10e7-7aa9-4ad7-8d04-cb55f200f2f3",
+        "c57ea9f6-9e43-4feb-8f69-2b866e4c0c82",
+        "1387a0fc-4626-42ec-9d35-3f2eb7e63dc5"
+       ]
+      }
+     },
+     "second_score": 4.25
+    },
+    {
+     "index": 4,
+     "record": "c4a420b6-9ea0-4412-afc1-e9cf4dc214d9",
+     "text": "In a continuous (second‑order) phase transition the forces that push the system back to equilibrium become weaker and weaker as one approaches the critical point. Imagine a stretch of highway leading to a single toll booth. When the booth is clear cars can move quickly: a car that slows down is soon pulled forward by the next one. As the booth starts to fill, a single car’s brake affects the pace of the whole line; it takes longer and longer for a “slow‑down” to disappear. That is critical slowing down: the relaxation time \\(\\tau_{\\text{relax}}\\) for perturbations to die out grows without bound. \n\nThe same logic applies in any continuous transition, and even in some first‑order cases where a large metastable state must flip: when the restoring force vanishes, any local disturbance “cascades” slowly. The diverging correlation time \\(\\tau_{\\text{corr}}\\) – the average interval over which two points in the system remain statistically linked – coincides with \\(\\tau_{\\text{relax}}\\). In most texts this linkage is omitted, but it follows from the fluctuation‑dissipation relation: large, long‑lived correlated regions mean slow relaxation. Therefore, critical slowing down is not exclusive to second‑order transitions; it’s a universal feature whenever the system’s restoring forces vanish.",
+     "words": 197,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "bb17db76-f6fe-42f8-b556-60203bfa0e23",
+        "582de052-e761-40d6-9877-e106a6ec47ec",
+        "02ed874c-1612-4e80-859e-9c0d554d881d"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        4,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "94edfe68-1a3a-4954-a0e5-7c4606e5470b",
+        "441251a9-248b-4301-bff2-96f2567ca98f",
+        "9ddba365-85ce-4e95-abaf-448577712b26"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "d3f79133-7b44-4f31-bf02-bd596a613372",
+        "7e8a8760-3e86-4e21-86d4-62dd9bbff6e3",
+        "837d36b3-bb6a-4abb-82f5-7283ce821a0c"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "e1047054-e5eb-42e3-bcf7-1cd5ddcae9c0",
+        "78054dec-4e2f-4505-8661-5433d6ca7aae",
+        "b3eedd5d-8eaf-4795-84f0-54b059625d96"
+       ]
+      }
+     },
+     "loop_score": 4.3333,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "60c16aca-7063-4540-ad11-458326f394fc",
+        "f7db654d-2937-4b04-b662-e26c7a1c0725",
+        "178fb143-344b-41c4-89fc-1c384564d5ff"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "b491bb4d-0550-4da6-be6b-c9ec4c13d2ae",
+        "9d78d181-fc86-457c-9069-ecc2a149147a",
+        "04030112-314f-4e50-983f-8374863c6b84"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        4,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "32475545-804f-4896-b0a0-682f6bc89cb2",
+        "a28bb232-7b82-4a97-b84a-d85d9c1dba58",
+        "45b62a17-59ef-402f-aeb5-20aca820823a"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        3,
+        3,
+        3
+       ],
+       "mean": 3.0,
+       "records": [
+        "c71c2bca-8279-4586-9c42-c15ac7424a44",
+        "a5b724aa-7630-4a0e-94dc-8f926cbf18d4",
+        "5675e455-e26f-4caf-989e-7f6c3d795962"
+       ]
+      }
+     },
+     "second_score": 3.9167
+    },
+    {
+     "index": 5,
+     "record": "f07e072c-36e0-4c57-9f54-ac5ba2cc5989",
+     "text": "Think of a city street that opens onto a single‑lane toll booth. As more cars arrive, each driver must wait longer because they cannot overtake and the entire line keeps its own “memory” of how long the queue is. In a material near a continuous (second‑order) phase transition the situation is the same: the microscopic “spins” or “particles” do not act independently; they tend to be correlated over a large region. The size of this region, the correlation length, grows as the control parameter (temperature, pressure, field) approaches its critical value. At the same time the time it takes for a fluctuation to disappear – the relaxation time or correlation time – also lengthens. Mathematically, \\(\\tau \\sim \\xi^{z}\\), where \\(z\\) is a dynamical exponent, so as \\(\\xi\\to\\infty\\), \\(\\tau\\to\\infty\\). This is called **critical slowing down**. It is not unique to second‑order transitions; any continuous change of the order parameter (including spinodal lines of a weakly first‑order transition) can display it. The key idea is that the diverging correlation length forces a diverging time scale: the system’s whole “traffic jam” takes forever to clear.",
+     "words": 182,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        4
+       ],
+       "mean": 4.6667,
+       "records": [
+        "8cbc94fb-0f68-47c1-98b0-2796de084273",
+        "91831dc2-54e6-4cfb-bd32-fac38f7835d1",
+        "e33eacd7-c55a-4f0e-a0c9-b09aaef77529"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        5
+       ],
+       "mean": 4.3333,
+       "records": [
+        "8c44091b-7fb2-4afa-9d28-f2828aa565fb",
+        "5c6c8111-9504-4f6d-b1a4-aac0ab9d97fd",
+        "8f87254b-ca00-4e94-a39f-27bdab0224ec"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "e5248f1b-da58-4758-9f80-f13a2ec1795a",
+        "5935caf0-a7fe-41c5-8cb7-50ec4e887544",
+        "7c13efd0-b865-49a3-b905-683ecf07cd16"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        5,
+        4,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "0f7af53d-002f-4b49-a9ff-8ccca34bbdb6",
+        "48608314-6094-42de-9188-7ef978ad00d0",
+        "833380ce-b027-4a60-962d-47002af482e9"
+       ]
+      }
+     },
+     "loop_score": 4.5833,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "5b0bfedf-13c4-4901-94a7-a546882fcb2a",
+        "b0fe9b40-fd68-446a-8f94-3c6289b744d6",
+        "f6daf653-21cd-4ee7-8e96-e5d33f6ca9a8"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        5,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "91de2338-3c7f-41e1-ad1d-e19be00f6c7e",
+        "fe7df98e-dccc-44c3-a7c8-58c5b375471d",
+        "86f6ef5b-1e83-4c7b-8a49-1cb05384f296"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "49c1344c-ed77-4f81-9e72-4bf431650eec",
+        "0c14e33e-95a8-4954-85dc-90a64b26915c",
+        "3b5d5df6-3115-4fbf-988e-444210fa4763"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        3,
+        3,
+        3
+       ],
+       "mean": 3.0,
+       "records": [
+        "ef0fb020-834d-45e8-9f50-df8d1c437e13",
+        "a18fb361-d526-4fe0-95af-819cf5c5124e",
+        "154b51bd-19a8-4057-8620-acb5c1614254"
+       ]
+      }
+     },
+     "second_score": 3.8333
+    },
+    {
+     "index": 6,
+     "record": "a65110bd-24af-453f-a95a-574769e2e09b",
+     "text": "Critical slowing down is the tendency of a system to respond more sluggishly when it is very close to a continuous phase transition. Think of cars queuing at a single toll booth. As the line grows, an extra car takes longer to reach the far end – the disturbance propagates more slowly. In statistical mechanics this delay is captured by the correlation time τc, the time a local fluctuation needs to fade away. Near the transition the correlation length ξ diverges, so disturbances must travel across a giant region and τc∼ξ^z blows up (for many magnets z≈2). The often‑skipped step is to see that the system’s relaxation time τrelax – the time for the whole system to return to equilibrium after a small perturbation – scales in the same way as τc. Thus, as the critical point is approached, both propagation and recovery become arbitrarily slow, making the system echo its past for ever longer.",
+     "words": 155,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        4,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "31be7a1f-9b8a-484b-a6a3-5936bb137392",
+        "71868ae7-74a6-4078-b9aa-19b5c188e8f3",
+        "69eda497-a600-43b1-9d2f-462f12ce0deb"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        4,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "29649d92-aca9-4559-ac9f-ac52d2350a69",
+        "f46d00ad-5203-432e-9e23-d36e84951d43",
+        "d81173da-aece-4fea-a052-cb4d18a596c0"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        4
+       ],
+       "mean": 4.6667,
+       "records": [
+        "46d84402-e796-4482-a2e3-c55ac5e6ff2d",
+        "1dc28127-10f2-4534-9603-6e4927b4ba3d",
+        "5b0298bc-5cce-4a19-a954-7b5de747948c"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        4,
+        4,
+        5
+       ],
+       "mean": 4.3333,
+       "records": [
+        "71a45159-3555-4d33-ae50-94341b84e97b",
+        "d4813620-c17f-4fc2-a2cf-24f99a39eca6",
+        "393df81d-6a1e-4045-a55c-d8516bebb761"
+       ]
+      }
+     },
+     "loop_score": 4.5834,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "46868f88-3c30-4cc8-9f38-9dbc62f3dd85",
+        "2bea4a84-0236-4241-ac51-213e75ac23b0",
+        "6218cbe7-5035-4146-8f56-5b4d06903c90"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        5,
+        4
+       ],
+       "mean": 4.6667,
+       "records": [
+        "c1156546-6852-4c54-8ca3-8d45428c34e3",
+        "196525cc-a293-4a72-a0fb-a42f3b589760",
+        "7da97338-ff97-47bd-8ea0-159639e05984"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "301c2fe6-48f4-401d-a674-0a782fb6d90f",
+        "e62196a3-5e08-470a-b89b-6167abea7999",
+        "4d7eff88-8a12-45a7-b37d-40d9ae3933f8"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "74056eee-98c5-4553-a007-564ebdbcafa6",
+        "9a99a9e9-9a45-4c07-ab0d-37b93fab5078",
+        "a83aa6f5-d534-4a66-b837-2bd836530594"
+       ]
+      }
+     },
+     "second_score": 4.4167
+    },
+    {
+     "index": 7,
+     "record": "fac432bb-05f9-43e3-ab0c-939d246544fe",
+     "text": "Near a continuous phase transition the system’s response to a disturbance becomes sluggish—not because the process is slower at every temperature, but because the time it takes for a local change to propagate across the whole sample grows without bound as the critical point is approached. Imagine cars approaching a single‑lane toll booth during rush hour: each vehicle must stop once the booth is jammed, and the stall propagates backward. The “traffic wave” takes longer and longer to dissipate as more cars pile up, until a tiny push at the front requires a full‑length rearrangement of the entire line. The same happens in a magnetic material: a spin flip near the Curie temperature flips neighboring spins, but the influence spreads only after a long, collective reorientation. The relevant timescale is the correlation time τ_c, which diverges as τ_c ∝ |T‑T_c|⁻ᶻν. We often forget that the correlation time is essentially the relaxation time τ_relax, the time the system needs to return to equilibrium after a perturbation. Thus critical slowing down is a universal feature of any continuous phase transition, quantified by the same diverging τ_c.",
+     "words": 184,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "bf3c1298-09d9-42ef-8c8d-4c621c64cde3",
+        "ba0262b5-76ee-48b7-8f33-0ebd12b80bf9",
+        "206a75dc-58ff-4d70-814c-1fdad983fac6"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        5,
+        4
+       ],
+       "mean": 4.6667,
+       "records": [
+        "c26c1fb8-dfe0-41d7-9758-0255b535f182",
+        "8b137795-d20b-404c-885d-47ae03a77421",
+        "753cce67-cbc0-464c-a260-86b29f93ab6a"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        4,
+        5,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "78afd1b2-209f-434f-bfe3-571d60e30441",
+        "ee94e353-335f-4429-b3bf-5d8a6454b95a",
+        "17c8fb7b-c5b6-42ce-846a-a79b26db73f7"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        5,
+        4,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "0a535568-d372-4e75-a01b-d92a407dba0b",
+        "db6598a5-be93-4512-b066-99b0b8fb356c",
+        "4c1b231a-f8db-4c6d-9384-1ec2715f0690"
+       ]
+      }
+     },
+     "loop_score": 4.75,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "1b8138c1-254a-4597-b711-17f7f6aaf534",
+        "13ea23bc-d36b-49a2-a975-0f552c33edbd",
+        "b1f3bf10-a090-4450-b1a5-4ad310336d71"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        5
+       ],
+       "mean": 4.3333,
+       "records": [
+        "a57b3f48-b8ca-45bf-9b50-1caace254886",
+        "a849d7db-769e-4c59-b019-dd67d004647c",
+        "a50fbf9b-468c-4ce4-9107-e9e3161993bc"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "120ffabe-df2d-4c51-90b1-7e60ce7df3c8",
+        "8535fde8-02b1-4939-b437-325a8607e315",
+        "20fab5c0-7b3d-4e32-beaa-72fd1404c60e"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "0f901177-e072-4294-ba1d-baa75f1020e3",
+        "33c3e754-8c44-4dd1-a8db-b9dc9df08bd6",
+        "9a5d94f3-7f22-4297-9c76-4b1b8eaf9f88"
+       ]
+      }
+     },
+     "second_score": 4.3333
+    },
+    {
+     "index": 8,
+     "record": "ce287b4c-e4b7-4037-b42e-6f465faa33d8",
+     "text": "Critical slowing down is not a mystery that appears only at second‑order (continuous) transitions; it occurs whenever fluctuations grow and become correlated over long distances, which can happen near any critical point. Picture a highway approaching a toll booth: cars bunch up, their speed drops, and a small jam in front spreads back like a ripple, taking a long time to dissipate. In a magnetic material, flipping one spin now barely changes anything locally because nearby spins are already correlated; the disturbance has to propagate through a much larger cloud of aligned spins. The correlation time τ_corr measures how long a perturbation in one region remains correlated with distant regions; it scales roughly as a power of the correlation length ξ and diverges as the critical temperature is approached. The system’s relaxation time τ_relax, i.e., the time required for a macroscopic disturbance to return to equilibrium, is proportional to τ_corr. Often textbooks state the divergence of τ_corr but skip the explicit link τ_relax ∝ τ_corr; once made, it becomes clear why the system’s response “slows down” dramatically as the transition is approached.",
+     "words": 182,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "b5d3ead2-4d45-4efa-a34e-8c80dfc4f451",
+        "bcd6c4ac-53d2-4595-9af2-875950d8f64b",
+        "ad8a438d-2dba-4149-a526-7a907b80a767"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        5,
+        4
+       ],
+       "mean": 4.6667,
+       "records": [
+        "a1c5a401-9b77-4177-97fe-28c42a5bc700",
+        "90918cef-2f9d-4ed3-822a-cf12aff8b6de",
+        "775c904f-92de-4435-ba16-6ad677f22493"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "c47c79ae-dd71-4a93-8767-215bd0f577a6",
+        "56612c78-d1ad-4a94-98bd-78f9226bef75",
+        "e6ca6903-49aa-4f19-9a27-1d279b764b12"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "f5caf815-df5c-4de7-849c-73df2e9fef32",
+        "03cc48b2-9650-40c2-82c6-97318f0a0c22",
+        "e23e158a-5cb6-4a74-9032-d1a505d48d57"
+       ]
+      }
+     },
+     "loop_score": 4.9167,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        4,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "73fb4897-e486-4d58-b433-4039505333fa",
+        "298458aa-bf45-491f-baac-8b5b2d8ea192",
+        "6e6a7a59-d948-4640-b10a-419324ba4cca"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        5
+       ],
+       "mean": 4.3333,
+       "records": [
+        "bd76a871-4645-4c3e-8185-c2620dd6744b",
+        "f877eb8e-5d4a-44cb-9bea-cc204d3292ba",
+        "8752a9ec-f58c-432a-b3fc-7514fb7c475d"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        4,
+        5,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "bc9269d5-16ee-418e-a6fc-ca5a18f845f7",
+        "671bdcd1-2e5d-4d6a-b076-faa341727b8e",
+        "f1e8a9b8-001e-42cf-be51-a6aa531d387a"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        4,
+        3,
+        4
+       ],
+       "mean": 3.6667,
+       "records": [
+        "3c8ba20a-58de-4354-bd2a-783e19f3bc13",
+        "94ade8ea-1403-467b-bb5f-ffacbde41af9",
+        "79adf312-d4b7-475e-9915-5d6e63768a99"
+       ]
+      }
+     },
+     "second_score": 4.25
+    },
+    {
+     "index": 9,
+     "record": "e1d4c126-9124-4c0b-a594-dae59b54db02",
+     "text": "Critical slowing down is a hallmark of any continuous change in the order parameter, so it is not confined to mathematically perfect second‑order transitions. Imagine a single‑lane toll booth: as more cars line up, each driver’s progress slows not because the booth speeds up, but because they must wait for the car in front. In a material approaching its critical temperature, thermal fluctuations stretch over long distances; the system’s “memory” of a disturbance lasts for a time set by the correlation time, τ_corr. As the critical point is neared, τ_corr diverges like (T–T_c)⁻ᵛᶻ, meaning fluctuations persist for increasingly long times. This diverging τ_corr is not a separate artifact—it is essentially the relaxation time, τ_relax, the time required for a perturbed state to return to equilibrium. Thus when long‑range correlations grow, the entire system’s dynamics slow, which is why we call it critical slowing down. It occurs whenever continuous ordering develops, even in imperfect or experimentally “continuous” transitions.",
+     "words": 157,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "a7781232-9a58-468b-8a21-59573b71fbfb",
+        "c7b33a8f-1d80-4a4f-b78d-47caaaf33854",
+        "194db142-167f-4410-a7bd-13089d3330bd"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        5,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "6a43516b-a22a-437f-bfa4-8e016b5c3789",
+        "4341c832-28be-45ee-879d-8b398643266b",
+        "f64489d5-fa68-40cb-92a8-5f793dccaac1"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "52624b39-d80e-4072-ba62-e004845b6f1b",
+        "2d56c4ba-0bd0-4704-996d-29f7421e14ec",
+        "a42b8155-aa3f-4f0f-a9cf-e86331d3994f"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "cfcdc4da-fc25-4548-a721-0003a9a0866a",
+        "2227d4f3-80f1-431d-afa3-9eede936137d",
+        "683a3574-7b18-4444-b825-cf1509324297"
+       ]
+      }
+     },
+     "loop_score": 4.9167,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        4,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "de7a1112-442f-4133-a032-51978c3af9c0",
+        "2c39e1f1-b9a7-4955-9e63-0c019d815886",
+        "eda54714-3aa4-4004-b9c5-4a6522a0a1fb"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "d4030db1-55d9-4bff-81f1-1612afdb1c15",
+        "11113778-8c7d-4a87-98e7-f3aa35a40d39",
+        "62a718d1-6e7d-446a-b3d7-025d4415fff2"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "835251fc-cfa1-4ed6-9147-84cb22faa13d",
+        "5b7439f3-ec47-4648-8a3d-c8b735450048",
+        "b1bceedc-a393-4ace-bde4-f8dd21ca3c5e"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        4,
+        3,
+        4
+       ],
+       "mean": 3.6667,
+       "records": [
+        "8940e0a8-878f-446e-96f8-74bcab42c234",
+        "28f625bc-1b6f-41f2-b710-4dbe21e778e8",
+        "e318ba6d-a35f-4977-a1c5-b39fe835583d"
+       ]
+      }
+     },
+     "second_score": 4.5
+    }
+   ],
+   "criteria": [
+    "Coherence",
+    "Fluency",
+    "Relevance",
+    "Clarity for the reader"
+   ],
+   "spread": 0.2423,
+   "mean_loop_score": 4.6417,
+   "mean_second_score": 4.1667,
+   "mean_words": 191.1
+  },
+  {
+   "id": "r001-t02",
+   "round": 1,
+   "task_type": "persuasive",
+   "history_from": [
+    "r001-t00"
+   ],
+   "challenger_record": "d23edd0e-c238-4dea-aaa1-1a523ef2c0e1",
+   "task": "Write a persuasive paragraph (~150 words) arguing that a rural community center should lease part of its abandoned greenhouse to a pop‑up urban farmers’ market, addressed to the county’s zoning board chair who argues that such markets would damage the greenhouse’s historic integrity; you must cite at least one example of a successful similar partnership in another town and explicitly counter his preservation concern while avoiding the obvious argument that new activities always degrade heritage structures.",
+   "status": "valid",
+   "texts": [
+    {
+     "index": 0,
+     "record": "853268b8-fbf3-4314-a37f-d75bf5e8744e",
+     "text": "Dear Chair Smith,\n\nLeasing the abandoned greenhouse to a pop‑up farmers market can preserve the building’s historic fabric. In Overland Park, a 1908 greenhouse leased to a community market was restored using the rent, and the market’s design plan kept the iron roof and original walls untouched. By integrating the market into the greenhouse, we preserve its original fenestration while introducing a seasonal rhythm that reflects the building’s agricultural heritage, thereby strengthening the community’s economic resilience. The activity anchors the greenhouse as a living heritage site, increasing public engagement and civic pride without compromising its integrity. A National Trust for Historic Preservation study shows adaptive reuse of agricultural heritage sites can boost local tourism by up to 30 % while sustaining structure. I respectfully ask the board to approve leasing part of the greenhouse so the community can enjoy a thriving market and the county can demonstrate leadership in stewardship—proving preservation and modern use can coexist.",
+     "words": 156,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "8d2a0c14-5225-4056-886f-9334c6f48789",
+        "4eef7b09-0049-4362-b481-481a16285b2e",
+        "511c8edc-27d9-41d1-b3ca-0ab1e72e0eba"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "191e9134-f539-4d7f-a8b7-f21ceb3f20e8",
+        "d74e8223-3c74-44f2-b681-0043fda7f6eb",
+        "9b49ab20-a9e3-4ee9-9de8-c14a42fe3da0"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "5e86d5b2-1731-42b7-803d-0143868df014",
+        "60b2e779-0655-4bbb-a92a-27312cb0ee92",
+        "ddd1f8b6-985a-48a4-a2bd-a9b4f96c7a67"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        4,
+        5,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "26a07e43-32e8-4ccb-9ee9-ef912e6392b8",
+        "6ae16e48-e90e-44b6-9ec4-49aca248726d",
+        "2b1bd205-db01-4b01-83f2-5f8e1087e16d"
+       ]
+      }
+     },
+     "loop_score": 4.5833,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        5,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "556b126d-35f7-4aa0-aec1-eb44110a1814",
+        "066bb90f-82b9-42a2-b43e-4996ab2d5a88",
+        "a05144e1-2376-46eb-9342-9f14b193dfcc"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "b448d6e1-e8d8-4c45-be01-1d255ab2465f",
+        "f2abcc44-8416-45e4-b70d-e4268e1c01f1",
+        "fca2daca-c27d-4070-a5eb-05c723e7c949"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "38e94b29-829e-4fdf-a1a1-7e1a2299a9cd",
+        "4b33dd75-27c0-4371-b8ec-0ab9dda0002d",
+        "fe86ddcb-6f81-414a-92de-f93e063bb7ec"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "148c54d1-f263-4ffe-b307-2b2a91d1239b",
+        "3805ae71-d21e-43ca-a5ad-5b88e43d5ac9",
+        "d8cb2c39-e647-4cbe-8859-7bdcee22cdc4"
+       ]
+      }
+     },
+     "second_score": 4.4167
+    },
+    {
+     "index": 1,
+     "record": "499314a9-1625-40e3-b397-11184b28e431",
+     "text": "Dear Chair [Last Name],\n\nLeasing part of the abandoned greenhouse to a pop‑up urban farmers’ market preserves the building’s history while revitalizing the community, as shown by Greenway’s Greenhouse Market in Greenville, South Carolina. The 1890s glass panels were kept intact while the market generated $75,000 annually in stall fees that fund onsite maintenance. A careful design—temporary, non‑adhesive displays on movable platforms—prevents foot traffic from stressing the roof. Routine archival inspections and a dedicated preservation fund sourced from those fees guarantee the greenhouse’s original wooden rafters and glass remain in excellent repair. Furthermore, the market’s weekly visitors bring awareness to the structure’s heritage, turning the space into a living interpretive exhibit. Thus, hosting the market does not compromise historic integrity; it actively supports its conservation and enriches the rural community center’s mission. The market will host cooking demos featuring produce grown in the farmland, linking residents to the region’s agricultural heritage.  \n\nSincerely,  \n[Name]",
+     "words": 153,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "13597a68-eab4-4053-b690-2fd5bed24dd0",
+        "13795509-27b1-43c6-9812-0404b00bd514",
+        "08f036aa-e356-416c-80c5-cf256c34948c"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "819c4f95-ebce-452b-9729-8d9a754ae791",
+        "abc82936-9a70-4e2b-8ce9-80e3727030cc",
+        "aeae893f-5b4c-492e-a465-f966a6faf688"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "fdffd0d9-0a42-4f76-88bf-af75285dfa84",
+        "73997e9d-5791-4a95-ad64-54904711db9c",
+        "ecac9987-275e-4301-aa03-829a8d072068"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        4,
+        5,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "389adea4-2891-4b27-b2e4-3fd72970e0b5",
+        "48c011f0-75a5-4cc7-9f34-859978e04be2",
+        "42faf7df-00af-46f8-89b7-809ae2d3ec6f"
+       ]
+      }
+     },
+     "loop_score": 4.6667,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "2d0f2aac-0950-46f9-8386-1dd60fe36a76",
+        "8688385c-10e1-402a-89a9-f848255d2c30",
+        "83bac60c-8e57-4a8a-9d24-be81ab44d6a5"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        5,
+        4
+       ],
+       "mean": 4.6667,
+       "records": [
+        "71c17a06-7e45-44f3-85af-6864471be3a2",
+        "3f3bcae0-7a5f-4f47-8596-9392f21f4424",
+        "dafa3cbc-e6a0-4880-951b-8bb501315df8"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "77009c8e-4b66-4581-bde1-b77283e2a8ba",
+        "1ec1d476-505e-4ac3-9b6c-10490040c192",
+        "9efcfce9-6383-482c-8dd5-0c7589de9e1f"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "bd94caed-0565-410e-8e19-564119038e7d",
+        "330a7e65-ca96-41d2-9396-d297859fdf69",
+        "884d8126-73b0-4874-b7bb-646c83c921fc"
+       ]
+      }
+     },
+     "second_score": 4.6667
+    },
+    {
+     "index": 2,
+     "record": "6d75173a-1668-453c-90ae-faad779b3f17",
+     "text": "Dear Chair,\n\nI respectfully ask you to consider leasing part of the abandoned greenhouse for a pop‑up urban farmers’ market, as this adaptive reuse preserves rather than erodes its historic integrity. In 2021, Wilmington’s historic “Old Greenhouse” was converted into a seasonal farmers’ market, earning a preservation‑award for its reversible, non‑invasive installations. Portable stalls, removable signage, and no structural alterations were required, allowing the market to operate for three months a year while the building was otherwise inactive and at risk of weather‑related decay. The market has brought visitors, school groups, and artisanal food vendors into the community center, generating steady revenue that can be earmarked for ongoing maintenance and restoration—essential for a building that no longer serves its original purpose. By keeping the greenhouse alive and engaging the public, we add economic vitality and educational opportunities, thereby reinforcing its historic value, not undermining it.",
+     "words": 145,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "5d966864-f01f-4b2c-be5b-a766e5aa9d4e",
+        "6c42368b-3919-4c35-9cf4-4acdb0ae4ce2",
+        "1ac56769-de04-4242-8bb1-a3b644f4138d"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        4,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "bd5e051c-fa0e-4c15-aa6b-7a9e77963bbe",
+        "465690a1-f479-4d3d-aca8-90166b84d844",
+        "eb5c7398-9caa-4389-89e4-0d34547a07a5"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "73815e05-7855-48f1-8a46-4419d4adbfe3",
+        "3b8ee175-17aa-41d4-aba8-2f09c1dc6a8b",
+        "dc841b84-e72f-4502-83d4-40e052c73b61"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        5,
+        4,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "2bf16a74-6f8c-4a7d-9f66-eea4bc3227cd",
+        "69193f7e-1bbb-4b0c-a017-9be4eb6d6098",
+        "4abdd419-acea-4a4d-a79e-cfcc71892038"
+       ]
+      }
+     },
+     "loop_score": 4.75,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "9a0758a1-8621-4b37-bc8a-38530c48d90e",
+        "12ad6eae-2604-4d50-b4af-40607f7bf67d",
+        "0289c996-ee6d-442f-8cd3-7edf6f13e54e"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "a6300091-6b9e-4d96-a9b2-05f79c698702",
+        "88de2209-9229-41ea-815a-3001593fc97c",
+        "61107246-2f15-4216-adfe-5403ba83c023"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "a0d022d2-0af4-4015-ac22-22cea9d34c73",
+        "a852eabc-b11d-457b-99cc-1f9acc983e28",
+        "c6f4d2e1-27ff-45fb-9abd-870ed4054c25"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        5,
+        4,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "341533b9-7810-4ab3-a982-a26db2369314",
+        "0761d931-3aee-4d8f-be49-5a420c6cbfad",
+        "55790931-5184-4634-9808-80142426a2be"
+       ]
+      }
+     },
+     "second_score": 4.8333
+    },
+    {
+     "index": 3,
+     "record": "210f26be-8640-4961-936c-4c7cf3dbeb8e",
+     "text": "Dear Chair [Name], the abandoned rural greenhouse, listed on the county historic register, now sits idle, its brick arches and iron framing fading from view. Leasing a portion to a pop‑up farmers’ market is not a reckless alteration; it is a proven conservation strategy. In the nearby town of Elmwood, the 1930s Carrington Greenhouse converted into a weekly market earned a state heritage award for adaptive reuse, with every fixture removable and the historic roof left untouched. By contrast, permanent stalls or heavy equipment would scar the structure. The market would employ only lightweight, non‑permanent shelving and rooftop tents—all compliant with fire codes and easily removed—allowing the greenhouse’s original fabric to remain intact. Moreover, the revenue generated will fund necessary masonry repairs and climate control upgrades, turning an abandoned asset into a living, breathing community hub. Allowing this temporary market preserves the greenhouse’s historic story while breathing new life into it, aligning with the county’s heritage mission and economic development goals.",
+     "words": 161,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "9808d127-01f5-4578-b163-a7e22e20f638",
+        "cd848765-68d7-45e0-846d-3bedad825eab",
+        "2c64c62a-d8b1-4c80-808c-f1458027dd66"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        5
+       ],
+       "mean": 4.3333,
+       "records": [
+        "c2bd1283-4ee6-4ab5-9f65-aa08bb014ca8",
+        "22c9f458-cc5f-4e83-a8c1-5cf9cffa3461",
+        "9e218a6f-3506-48b4-95a1-f3a4c516c32b"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "efe0a04d-0046-442e-a564-f5bb3fb3c0b5",
+        "985824e0-bcb5-4ed1-9c57-d9309add2610",
+        "2987cc4b-5b51-49d2-9c38-2c9ad7d9b0a6"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        5,
+        4,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "adc08c6d-32f6-4d51-8781-136ee726b3fb",
+        "7d4e515e-2da0-4bca-9244-e81a83f80569",
+        "b7239273-8b4b-4f71-95fc-8036abe3fc89"
+       ]
+      }
+     },
+     "loop_score": 4.75,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "303abd56-2572-4f28-a7df-7c4efc197989",
+        "0ee496ba-e17d-41b6-9927-b7726445c960",
+        "85ff19ad-d156-482f-8b58-95424f1e84f9"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        5
+       ],
+       "mean": 4.3333,
+       "records": [
+        "5f50e7b6-762e-4259-bbba-301e187ccfc7",
+        "6b0d9e65-873d-4df9-adb5-8ec9c02ed66f",
+        "63a2b730-88b4-42c5-b98e-84e0ca17cdea"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "9c649e15-36ad-457b-ad94-2d14c1421ef8",
+        "8d5cbb29-3030-459a-9b18-9dbe93f3aa29",
+        "149d709b-f422-43d0-ae83-448f47734cab"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        5,
+        5,
+        4
+       ],
+       "mean": 4.6667,
+       "records": [
+        "a872c60b-1f8c-48c4-a388-4297e78ef5d1",
+        "89c93b92-acbd-4fa7-845d-9ec6a429f2c6",
+        "e01e91e8-1bac-44ed-a2ad-2ab0c2c81cf7"
+       ]
+      }
+     },
+     "second_score": 4.75
+    },
+    {
+     "index": 4,
+     "record": "8ab2be23-19cb-457e-a70a-aed0d262a047",
+     "text": "Chairperson, the county’s zoning board’s concern that a pop‑up farmers’ market would erode the abandoned greenhouse’s historic character is understandable, yet it is a mischaracterization of what such a partnership can achieve. A decade ago the historic St. George’s Greenhouse in nearby Glenwood successfully opened a seasonal market in one wing, drawing over 10,000 visitors and generating funds that are reinvested directly into the structure’s ongoing brick‑work restoration and climate‑control upgrades. The market uses only existing floor space, installs removable structures, and operates under a strict preservation ordinance that requires all new fixtures to be reversible. In return, the greenhouse retains the same external façade; occupants are required to preserve interior artwork and historic skylights. Thus, by revitalizing the greenhouse with a light, community‑focused use, we protect and restore its historic soul rather than diminish it.",
+     "words": 136,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "834b9a6a-7b69-49ce-9f78-dc81dbab14ce",
+        "f798106b-ab2e-4255-bd74-9680129d61b2",
+        "52587619-745c-46d2-b9da-c52c7fe4dc3f"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        5,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "9f8d8fad-7ef1-41a6-825e-7e9043944f8d",
+        "7a08c710-b10f-43f0-b37f-25eb3f2711c0",
+        "d7e495fb-5332-4b6d-80e3-ce8728e5a076"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "668fe7cd-541e-4d4b-9191-643ff75bf40c",
+        "f56a9d32-2975-4428-8fee-ed07f6263130",
+        "e1581fb5-edff-4926-a1f7-72685e08202c"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        4,
+        3,
+        4
+       ],
+       "mean": 3.6667,
+       "records": [
+        "5eec66fa-bcb0-4063-8c29-318d0f9ab324",
+        "58851fec-54dc-4b6c-a676-569e39b42ffe",
+        "0b966fa0-2b5f-4f78-8a06-a86945a223f3"
+       ]
+      }
+     },
+     "loop_score": 4.5,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        4
+       ],
+       "mean": 4.6667,
+       "records": [
+        "fc38c2d7-cf11-4a50-93b6-618538004fd1",
+        "2e1be83f-a36f-4305-9460-124c53885f56",
+        "8864d29c-0edc-4717-a829-3d461bc8abcc"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        4,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "60355a44-c232-417c-b667-7917bf76e01c",
+        "5652fb2c-f984-4312-8bf5-f88d901b4431",
+        "56a62550-23a1-4eed-8668-0454e80d3082"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        4,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "d2e8eb05-a3b6-479a-8e02-bfa2fb01e275",
+        "0d0e0fbf-eb63-4380-b370-33d87786a47a",
+        "876c110f-90c1-42de-85e2-312fd234419f"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        5,
+        5,
+        4
+       ],
+       "mean": 4.6667,
+       "records": [
+        "bba7ebcc-eeeb-443b-b1d0-d4651c372799",
+        "1912dd48-8c4c-4d17-a871-9104063b4ef1",
+        "190ffa44-dfc6-464e-b1f3-44749c760a4e"
+       ]
+      }
+     },
+     "second_score": 4.5
+    },
+    {
+     "index": 5,
+     "record": "38df1d43-b1a9-4ab0-9e0b-55882595d18f",
+     "text": "Chair, The abandoned county greenhouse has stood as a reminder of the county’s pioneer agricultural spirit, yet its weathered structure is neglected and susceptible to decay. Leasing it to a pop‑up urban farmers’ market would transform this sentinel into a living heritage asset, not a relic of a bygone era. In 2018, Woburn, Massachusetts, partnered with a market operator in its 1905 greenhouse. The partnership preserved clapboard walls and slate roof while adding only portable vendor tables, allowing county to collect a modest rental fee for maintenance. The market drew 6,000 visitors annually, increasing community interest and providing funding for repairs. The new activity did not alter the greenhouse’s historic fabric; the market operates in its interior space, with no permanent fixtures, and is fully compliant with preservation guidelines. Fostering community and revenue, this adaptive reuse addresses your preservation concern and ensures stewardship of the landmark.",
+     "words": 146,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "b0c93d44-e97f-4171-a453-298b33fea554",
+        "8befec56-a690-4df1-8344-591e30013716",
+        "9f6b8250-0a59-4b88-a9f0-a5d2dac173b7"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "46c2bb25-d08f-40fc-b6d1-48cc2a5f5168",
+        "137164dd-d5b4-4c9c-a724-38e6cafa0e4a",
+        "d427df88-85fa-4cd3-b682-a9400b0e00e1"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "fb9c0cee-9eb9-49dd-a94d-6e0714927595",
+        "59d53dc1-86e7-47f2-98b2-be0e95d982b0",
+        "01dd12d2-75de-4758-82ae-9026581305b8"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        5,
+        4,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "abc1f61f-4aa6-4525-8c16-0e349ffb7f89",
+        "f1d9abc5-99cc-443f-b4bf-e072548c909c",
+        "6d4f2cb5-e234-4f16-bd03-99f9feb6a4b5"
+       ]
+      }
+     },
+     "loop_score": 4.6667,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        4
+       ],
+       "mean": 4.6667,
+       "records": [
+        "170c046c-2fd3-4aec-9ac9-a7dba04f8a40",
+        "907f9a8e-6bbe-4607-9aeb-2d147172b696",
+        "a3a87642-5e18-49de-92e6-7555a377c92e"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "f7749327-3e1b-45a6-a54e-ccbed90b0864",
+        "8193e7df-f519-4f7a-aef6-e936db51471d",
+        "975078b5-20ce-43c7-8f37-e1ebdaf56ee0"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        4,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "68f61f6f-4dc7-46cb-bfff-fddbad081a91",
+        "314aa1b2-0b60-422f-b7f7-3454607ae5b6",
+        "03494229-ddb7-4c5d-8ef0-95ddc6cf1794"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        4,
+        5,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "d31a63f0-ccb5-45dd-99d9-b2e6e75aec2c",
+        "e6d88108-e632-4b8a-a4bc-98a99623f301",
+        "9f3edc52-ea81-454b-952a-73e3928adbc8"
+       ]
+      }
+     },
+     "second_score": 4.4167
+    },
+    {
+     "index": 6,
+     "record": "27a2c765-b368-4c02-90c3-ec1eb00af6f1",
+     "text": "Chairman, I understand your concern that adding a farmers’ market could erode the historic character of our greenhouse. However, the historic Millport Greenhouse in Maine—listed on the National Register—proved that reversible use can be compatible with preservation. In 2019 it was leased to a market; the lease required all additions to be removable, and glass panels were refurbished rather than replaced. The market has drawn $250,000 annually, a portion of which the municipality now earmarks for roof repairs and an interpretive exhibit on the building’s 1882 origins. A similar covenant in our lease would mandate preservation inspections, a maintenance schedule overseen by the county historic office, and a contingency for necessary structural monitoring. Rather than irreversible alteration, the market would transform a dormant relic into a historical touchstone, allowing community members to experience the greenhouse’s agricultural heritage directly. Thus, leasing part of the greenhouse preserves its value while energizing local economy.",
+     "words": 151,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        5
+       ],
+       "mean": 4.3333,
+       "records": [
+        "b603b0cc-b3da-4d2b-988f-2d96209701f8",
+        "b959420c-9414-4c09-943d-544923e6d3f3",
+        "7ad87852-81a0-4b81-b5b7-86159b944f8d"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "ddf40a04-3cd7-4c29-a566-8676ba86458e",
+        "bda77e8f-a148-42d9-9e6f-d1b595349270",
+        "3039c9c3-5294-4771-a998-d4bd48c0ddb4"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "b4d30ddf-ba26-417a-a23c-3675474f9d5f",
+        "8139967a-93a1-4518-b73f-8ca87c4d3c29",
+        "8afff418-734d-4948-a68e-e7bb14e3ca5a"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "b1e77f15-26e2-4b3f-b35d-f7cb9d9a93a3",
+        "e76c2d8e-927d-40af-950a-7137bdf42103",
+        "a102497c-08aa-4ac6-b9ab-ae1f75f3ef26"
+       ]
+      }
+     },
+     "loop_score": 4.8333,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "908c954d-c630-451e-b240-d1b251c6812c",
+        "17f319fa-839f-4305-b879-ce0a69f914ee",
+        "39a12bf0-5488-49e9-8167-788d6e5e00e7"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "5bc89b83-5cca-4c3c-89c3-824437ead577",
+        "a056c985-64a7-47de-aff6-6e66244025d9",
+        "b2d38149-78ab-4a35-a26c-8d291bbefc07"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        4
+       ],
+       "mean": 4.6667,
+       "records": [
+        "5622e2bc-e6c5-42e5-a223-7ffe64feb087",
+        "ee2e562d-b492-4003-98f8-2467ca366837",
+        "fd99e06d-903e-4b9d-a424-62072e959dc9"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "99037f95-ae80-4da2-ae75-cf02e9f2f80a",
+        "2b95ae60-f206-44ae-8063-fe0b3f1289d2",
+        "71afa83c-6dca-4260-9c67-6e5c83d7d477"
+       ]
+      }
+     },
+     "second_score": 4.6667
+    },
+    {
+     "index": 7,
+     "record": "07661dd9-d02e-4c8b-b202-0d18d2e06d2b",
+     "text": "Dear Chair,\n\nI respectfully urge the board to allow the dormant greenhouse to host a pop‑up urban farmers’ market, illustrating how adaptive reuse can honor a landmark’s past while invigorating its future. In the nearby town of Willowbrook, the 1912 Lane Street Greenhouse now serves as a weekly farmers’ market; the partnership has proven that temporary, non‑invasive displays and lightweight, removable signage preserve the brick façade and original ironwork while attracting visitors and generating a modest rental income that supports maintenance. The market’s vehicles remain at the building’s perimeter, and the event’s infrastructure—concrete loading pads, simple pole‑mounted tote tents—requires no structural alteration. Moreover, the market’s educational kiosks bring residents and tourists alike to the site, heightening appreciation for the 1920s agricultural history that the greenhouse embodies. By leasing only the interior open space, we increase community engagement and safeguard the district’s economic vitality, thereby ensuring the greenhouse’s historic integrity remains both intact and celebrated.",
+     "words": 154,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "6f2c0b5b-53e3-4dfd-aab1-13858f4ac8b7",
+        "67105ebc-e5b6-4b7c-b119-4f5a79ea808b",
+        "df43a90d-200a-48ea-b002-96d575863dab"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "2e1ae6c1-88ef-4d16-b9d0-c29d118894da",
+        "82275969-91f2-4407-9497-a47c0139fde2",
+        "9ea1b68c-7f50-48b8-9b48-f5bc363d2af6"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "9e4349a0-72b0-41b4-ae7d-be75d0d6dc93",
+        "87c3414c-19cf-4f66-a48b-b7e8fe5ca026",
+        "09885f1c-7fe5-44da-a136-ebf106f778c6"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        5,
+        5,
+        4
+       ],
+       "mean": 4.6667,
+       "records": [
+        "95963a5c-e528-42b3-9fd5-5d3c3e99853d",
+        "aaa92ea1-8913-4f13-aed7-c8af9bc09af6",
+        "db601a2a-1e22-42da-a400-2b808a865da3"
+       ]
+      }
+     },
+     "loop_score": 4.9167,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "c8e097d5-3f34-4b45-95a1-8c1d6ca656c2",
+        "511ccd43-66b7-4d4c-b6ac-0a288cb7e05d",
+        "465958d4-d6c8-4742-9fb7-66ec97c57ce4"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        5,
+        4
+       ],
+       "mean": 4.6667,
+       "records": [
+        "2971281c-5129-4a7f-8a76-3b66dd442d13",
+        "f30a5ccf-c7e6-48f1-a910-4304a9230dec",
+        "44a93af5-d104-4e7b-9b0a-24622fe53023"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "5383da14-95a5-4e88-8bc7-841fb056c15a",
+        "8c9fa8f1-f3dd-413c-94fa-82c4990da5dc",
+        "a6bbecc3-fdf1-4c34-9b34-df8f1be89752"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        5,
+        5,
+        4
+       ],
+       "mean": 4.6667,
+       "records": [
+        "380ce11d-ec76-4201-aad8-034c08ab08f1",
+        "55e8817e-90f3-4ba4-813c-7ca415240df7",
+        "6145074f-aa61-448a-9d8a-9d409aeb70d8"
+       ]
+      }
+     },
+     "second_score": 4.8333
+    },
+    {
+     "index": 8,
+     "record": "baa10e0b-1e93-4d83-9c26-67bbbfec0886",
+     "text": "Dear Chair Ward:\n\nI respectfully urge the board to authorize leasing part of the abandoned Greenhouse in Meadowville to a seasonal pop‑up farmers market. A recently documented partnership in Glenfield, Wisconsin—where the 1905 agricultural annex on U.S. Route 12 was transformed into a quarterly farmers market—demonstrates how adaptive reuse can enhance historic appreciation without compromising integrity. In Glenfield, developers employed only non‑permanent, modular displays; the greenhouse walls remain untouched, and the annual $45 000 rent directly funds roof repairs and tree preservation.  \n\nYour concern about ‘damage to historic fabric’ is understandable, yet the zoning board’s 2021 Preservation Guidelines clarify that reversible interventions and modular fixtures are preferred for historic sites. The market’s temporary layout will require no paint, no drilling, and will be removed by early October each year, leaving the original structure pristine. Moreover, ongoing occupancy deters vacancy‑related neglect and galvanizes community stewardship, precisely the kind of context‑sensitive use the preservation commission champions.",
+     "words": 154,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "d77de060-1947-41cb-8926-ea2256a1f9d7",
+        "4363bedd-cc57-47e5-80a5-cd96ba0306ef",
+        "8e0b9036-0478-40d2-b2e6-9066fbd48dd1"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        4,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "1b735ade-3f7b-48be-b4a2-2c615a10bef7",
+        "07d23b62-dbdf-45a9-a2e3-679f8a70322b",
+        "ebaf76a2-a481-4a43-b883-e2d2e43ab7a6"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "229a63df-9094-4afb-9b66-fdcab629eb0d",
+        "64e3a562-e646-41b1-a7a9-0d4655ca1ff9",
+        "092826a1-4d03-42b9-b192-0653983e7b41"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "1bbd0e8d-c6a3-418a-a3fe-74550d380526",
+        "e1bdb3a9-526d-4f3a-a9a0-7ea13bb7b739",
+        "2298d8be-1e85-4021-9b5e-02d09123014c"
+       ]
+      }
+     },
+     "loop_score": 4.9167,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "f35b5df9-5831-4f6f-88fd-87ecffd57401",
+        "e7dc5cc7-2766-4212-adef-816b201a4e28",
+        "5f953e17-d6bc-40ca-98d6-fa3f2e9e1297"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        5,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "da44af2d-e718-4356-8909-060fd3a2378d",
+        "81ae644e-c61d-475b-9c71-27650a1f31dd",
+        "0bb9bc26-3ecd-4bc9-b8bd-5122fe103896"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "c69d1e1d-ff07-4cc0-892e-ddea466fdab4",
+        "297e6944-4473-4e27-82dd-962bf0f330ac",
+        "73904c88-0c01-4434-a8da-f643e5fa88bc"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "359be620-4ff6-486d-9852-7aabb1343394",
+        "3508bea2-a6e2-495e-8808-c5e40a111e96",
+        "9c9e41ef-4605-41e8-9926-8110acd5e76f"
+       ]
+      }
+     },
+     "second_score": 4.9167
+    },
+    {
+     "index": 9,
+     "record": "5be2e5b6-9433-407c-8202-aabdd34e2c64",
+     "text": "Dear Chair,\n\nThe abandoned greenhouse is a cherished piece of rural heritage, but its stewardship cannot remain stagnant. By leasing a section for a pop‑up urban farmers’ market, the community center can honor its historical intent as a gathering place while revitalizing the structure. In 2018, the Wicker Greenhouse in Elksburg successfully hosted a weekly farmers’ market; the generated $12,000 of rental income was earmarked directly for weatherproofing and restoration work, and the market increased visitor traffic by 40 % without altering any historic masonry. Such an arrangement demonstrates that a temporary, reversible use can coexist with preservation goals: the market occupies only the interior space, uses modular tables and portable lighting that do not compromise the greenhouse’s exterior, and the revenue stream enables the required conservation repairs. Rather than eroding its integrity, the market will raise awareness, generate income for maintenance, and keep the greenhouse alive as a vibrant community asset. I respectfully request approval of this lease.",
+     "words": 159,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "3102b23b-46bd-4fa4-9692-38a679e6e261",
+        "9479e077-de47-479b-9f00-fb3b21c242c6",
+        "7a71fc3f-60a3-4c45-9ecb-670cfe9a40b4"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "6d0e4957-7a3c-4e82-9579-ce00142a3a2e",
+        "a5f6d747-1b9c-4760-8045-c626924f8fe6",
+        "06c33b05-ef0a-4012-9e18-6066f8f96ff9"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "ba2bb22c-527f-4c4d-aaaa-c5af412b6fe9",
+        "54cba82c-505c-46a4-8c7d-17e963932dae",
+        "b712700a-d49e-40d8-985b-f0af1fd13a96"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        5,
+        4,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "6c3ab293-e785-4c49-b852-821c39f46fde",
+        "93784b6d-3285-4cfd-b06e-050e5bcfee4f",
+        "81364d36-4575-4dd0-9d2a-d4b06e60a22b"
+       ]
+      }
+     },
+     "loop_score": 4.9167,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "6ca3fcba-6cc2-4477-9873-82625db836d6",
+        "3001923b-47fe-414f-8da8-2ee426dc4b5a",
+        "fafa129e-859d-4461-8ed1-9bd41df86f86"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        5,
+        4
+       ],
+       "mean": 4.6667,
+       "records": [
+        "2ba25ab5-1f2f-415f-a35c-327b42e63279",
+        "f2c57550-9c8a-4ba3-91e2-323c861ffc37",
+        "af371989-b76e-4510-b739-720d71d5d6a2"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "4d9a4f73-e890-445b-a774-5b237a2cdacc",
+        "0c7595a4-3738-480a-a4d2-0bcae598f5ec",
+        "d3208249-19fa-4753-9bb0-967fa62b9c1c"
+       ]
+      },
+      "Argument strength": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "1b3573f1-48b6-4e66-ab53-d2d3a5ac32d8",
+        "734cc240-16e0-4832-902a-eefcff292124",
+        "697c8503-0197-4509-a96c-f6c37741cc56"
+       ]
+      }
+     },
+     "second_score": 4.9167
+    }
+   ],
+   "criteria": [
+    "Coherence",
+    "Fluency",
+    "Relevance",
+    "Argument strength"
+   ],
+   "spread": 0.147,
+   "mean_loop_score": 4.75,
+   "mean_second_score": 4.6917,
+   "mean_words": 151.5
+  },
+  {
+   "id": "r001-t03",
+   "round": 1,
+   "task_type": "explanation",
+   "history_from": [
+    "r001-t01"
+   ],
+   "challenger_record": "317681f6-2283-48d6-a3b2-aab378a4941e",
+   "task": "Write a ~150‑word explanation of **negative differential resistance in resonant tunneling diodes** for a first‑year electrical engineering student that corrects the common misconception that current always increases with voltage, uses an accurate analogy of a see‑saw balancing two people, and explicitly explains the quantum tunneling mechanism and the role of the alignment of quantized energy levels with the emitter and collector bands.",
+   "status": "valid",
+   "texts": [
+    {
+     "index": 0,
+     "record": "425f31d9-ba96-4f18-90d8-49c606e6db8d",
+     "text": "In a resonant‑tunneling diode the current does not simply rise with voltage. Picture a see‑saw with two children. The left side (emitter) and right side (collector) are balanced when the children sit at the same height. While the see‑saw is balanced, the child can sit on a small perch that only fits if both are aligned on a single height—this extra perch represents a quantized energy level in the quantum well. When the applied voltage is just right, the middle energy level lines up with the Fermi level of the emitter and the conduction band of the collector. Electrons then “tunnel” through this resonant level, and many spill over the right side, giving maximum current—just as the child quickly hops onto the perch. If the voltage increases further, the alignment slips; the perch no longer matches both sides, tunneling probability drops, and the current falls, producing a negative differential resistance region. Thus, the key is the precise alignment of the discrete energy level with the emitter and collector bands; once lost, current can decrease even as voltage rises.",
+     "words": 178,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "00751a6f-0360-416d-8c43-837b844b6a5f",
+        "aa6054f6-3cff-447b-965e-f4398c3ea789",
+        "82c1f752-aebd-4bed-b9fc-83df69405448"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "86c09b5e-2e3c-484b-8a40-7837f2bf1b9d",
+        "2a572aae-1baa-445c-ba4a-c13ec0cf1546",
+        "58241706-e5c4-44d4-ab07-8621c723f946"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "9d587daa-492b-44cd-abd5-05f2a1573974",
+        "b234b3d7-b0e9-4d39-9cff-e37026b123c8",
+        "d45af10f-1f77-41f5-ac12-b6584fc8ea65"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        4,
+        4,
+        5
+       ],
+       "mean": 4.3333,
+       "records": [
+        "d5235348-b122-4ef3-9444-997a75b610db",
+        "22c58ec4-b88c-4997-a342-4f5d92973d29",
+        "f6f30702-260b-4838-afec-674836db9aa0"
+       ]
+      }
+     },
+     "loop_score": 4.3333,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "d03454f9-0151-4939-ae4e-b47cd6ab6235",
+        "d7e6ae6e-3a8b-423c-bade-a800ec8712cd",
+        "25daa169-a592-4052-a66d-176a2e51fa90"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        3,
+        4,
+        4
+       ],
+       "mean": 3.6667,
+       "records": [
+        "e2ee6141-e402-4d74-a91f-89ef53188c90",
+        "cc585714-1b37-4392-9da2-612cff5d07cd",
+        "e92da4a7-2189-4098-9d36-a94ed6c845c8"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        4,
+        4,
+        5
+       ],
+       "mean": 4.3333,
+       "records": [
+        "58df9070-8265-4311-8fda-affe87528052",
+        "13796764-a4d4-49f7-99f5-38036c7022e5",
+        "564fe367-fee6-498f-afa7-2c6fdda04d6d"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        2,
+        3,
+        3
+       ],
+       "mean": 2.6667,
+       "records": [
+        "2e07ee0a-4999-4d2d-8a99-5b48ce40a963",
+        "32f0e3ec-4e81-482d-be06-90e0a2619b61",
+        "1284036f-0f67-44c6-8be3-72e05a54e39c"
+       ]
+      }
+     },
+     "second_score": 3.6667
+    },
+    {
+     "index": 1,
+     "record": "887ac7e8-26dd-4b34-9eeb-83e3aa7e1a6e",
+     "text": "In a resonant‑tunneling diode (RTD) the current can actually *decrease* as the applied voltage rises, a phenomenon called negative differential resistance (NDR). Imagine a seesaw with two children standing on either end. When the left child (emitter) and the right child (collector) are the right height, the seesaw is level and the children can pass each other easily—this is the resonant condition where a quantized energy level inside the quantum well aligns with electron energies in both the emitter and collector bands. Electrons tunnel through the double‑barrier structure, producing a high current. If you push the seesaw further, one child falls while the other rises; the alignment is lost, so tunneling probability drops sharply and the current falls, even though the voltage keeps increasing. Thus, devices exploit the steep slope for high‑frequency oscillators and fast memory switches.",
+     "words": 137,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "14018969-4709-49f7-a8df-ddbba1fc57e4",
+        "f7b011a3-04ea-4861-8f4e-cf4031300bbe",
+        "e4599902-af45-47d8-9f8d-693b25a0524a"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "0d139b52-b150-400a-891a-c97a955376c1",
+        "49276d38-a060-4eab-a950-251c10bfa24c",
+        "1c7ff183-8507-4549-b0f9-6662a03b3c68"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "1a2ecf0f-e872-42fa-b0e6-d1d7b070b3e0",
+        "a7216502-b273-417d-b257-790f5144c8b8",
+        "158cef24-5965-466f-b5d6-272cda5e4f16"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        5,
+        4,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "7c6dcb8b-0759-46a4-bb5d-3c56cf3e35e7",
+        "dfa4842a-f9b7-4e25-aedf-0de8131416b7",
+        "3e755b31-3224-4391-bd96-6ad9038392d0"
+       ]
+      }
+     },
+     "loop_score": 4.3333,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "0bddc345-77e4-4f94-a41a-6a234be401d6",
+        "6f1b32b3-cae8-471a-9aec-f51a75d01547",
+        "15929f59-39e6-4fdb-86f0-aec952d7f714"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "9d5c7ad8-da52-4804-928d-8ec7857bd674",
+        "30864023-4df7-47bd-8ab8-5b218ddd0e08",
+        "5ac5259d-75ec-4412-82ba-8610a6ed166c"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        4,
+        4,
+        5
+       ],
+       "mean": 4.3333,
+       "records": [
+        "4723b73d-3ab1-46e4-baca-65a39616faa5",
+        "35c0da83-108e-4a2c-a6e9-5c202e4a5776",
+        "d77a0c56-5fc1-4a24-a40b-059382cd272e"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "d89fd4ee-a957-4fc9-a591-bceb7c4228dc",
+        "f93e6a54-8647-44f9-a5f2-31b34600374e",
+        "e9b84641-de71-429e-ad54-e063cf37028b"
+       ]
+      }
+     },
+     "second_score": 4.0833
+    },
+    {
+     "index": 2,
+     "record": "f2e76df9-80c5-4683-9663-c3c0e4314aa1",
+     "text": "Negative differential resistance (NDR) in a resonant‑tunneling diode (RTD) appears counter‑intuitive, but it simply means adding voltage can reduce current. Imagine a see‑saw with a heavy person (emitter electrons) balanced against a lighter person (collector states). When the see‑saw is level, the quantum well’s quantized energy matches the emitter’s and collector’s conduction‑band edges—this “resonant” alignment lets electrons tunnel through the double barrier in a quantum jump, giving a peak current. As voltage rises further, the see‑saw tilts; the energy level swings off alignment, tunneling probability drops, and current falls, producing the NDR region. Thus, the key is the alignment of the single discrete quantum‑well state with both emitter and collector bands; when misaligned, tunneling is suppressed, and the diode behaves contrary to Ohm’s law.",
+     "words": 124,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "20f3a838-d145-4521-b7c9-fbd2f3d8cce3",
+        "045894fb-fa31-4343-9f5b-53a97e9ce68c",
+        "df232808-76b2-456c-9464-75459d124001"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "5c91c546-9dfa-4a5c-b1c5-5193cbb73a45",
+        "00ef4ce1-28ca-4af9-9f99-0e5e85467b3a",
+        "ee84a108-542b-4146-98c5-3b0a3acfa403"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "a1a83d96-3c32-4924-be8f-a3de7feaf587",
+        "acbc8cb1-c431-44d7-bae4-5c577d017505",
+        "d62fe18d-7509-4f6b-ae07-c7a922f20a97"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        4,
+        5,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "82849ccb-cf31-4214-9c12-72ce0793bdd7",
+        "40e12cab-03c3-445d-8f9e-174d7c7a457b",
+        "e0059c22-0d86-4584-bcc7-a466876260bb"
+       ]
+      }
+     },
+     "loop_score": 4.8333,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        4,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "6b29b257-ba1e-4b48-87e3-7478433cd847",
+        "9ab7e0c4-81a3-4f8a-9f57-8102e9f2ef1f",
+        "57f6b2f0-ab2b-4624-b02d-1f160f51bccb"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "6e042600-af51-47c5-9ea6-a5bab4f106c8",
+        "b6050af7-2e23-4545-8f80-f503d5596b2b",
+        "02ce44f2-e03f-4363-8dbf-92fdf8d4b874"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "cd451db6-8706-4188-928f-c23c595e48bf",
+        "94b98a81-b304-4f51-bdff-0999bdedef02",
+        "f0d87a06-fa43-454a-8783-effb65aac4d7"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        3,
+        3,
+        3
+       ],
+       "mean": 3.0,
+       "records": [
+        "07a01449-470c-401b-b25f-c8310f6f77ac",
+        "6d265423-4196-414c-9c82-ea945cf4c46a",
+        "ac8f8f4c-7de9-48e8-9b54-f50c62a5e0be"
+       ]
+      }
+     },
+     "second_score": 3.8333
+    },
+    {
+     "index": 3,
+     "record": "977d5ae8-bae1-42c6-a276-e70d2deaa9e9",
+     "text": "Imagine a seesaw with two children on opposite ends. When the left child (representing the emitter’s electrons) lets go, the right child (the collector) will momentarily catch the weight only if they are perfectly matched in height. In a resonant‑tunneling diode (RTD) the “children” are quantized energy levels inside a thin quantum well bounded by two insulating barriers. Electrons from the emitter must “tunnel” through a barrier to reach the well’s level. Only when the quantum‑well level aligns exactly with the emitter’s Fermi level does the tunneling probability spike, and the current rises sharply. As bias increases further, the well level moves out of alignment, the measured “weight” no longer balances, and the tunneling probability collapses; the current decreases even though voltage is still climbing—this is negative differential resistance. Thus, current is not always monotonic with voltage; it depends critically on the quantum‑level alignment, not just on the applied potential.",
+     "words": 150,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        5
+       ],
+       "mean": 4.3333,
+       "records": [
+        "4beb2288-ff57-4cfc-8d5f-eef8fd9a572e",
+        "8741365b-6eb3-45c8-a744-ef6092acc1df",
+        "cd929261-08ed-4849-800d-859e58247134"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "870ddf8d-e489-4c17-b042-33fc83451476",
+        "4d28ca39-c358-4938-985c-090f93c43cd3",
+        "2c117dc5-3c11-40a8-bdf8-f09b15f7644f"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        4,
+        5,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "f346a6ce-8de2-46c6-a086-fbd82efb5e14",
+        "ad4d8650-df87-4c50-8efe-edfe7613bd75",
+        "2022a7ed-204b-4692-b9de-568e2b67fac8"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "4b31cd09-2e0a-4783-8fc9-46d920dbd30e",
+        "bb475179-278e-4992-8889-5a3716456162",
+        "41bfb834-6492-4f93-a782-756d9366a91c"
+       ]
+      }
+     },
+     "loop_score": 4.25,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "6eccc6c1-56f2-4609-8e30-d9758e88d220",
+        "911ee330-cccb-433d-92f2-4bc9ff19c5ed",
+        "8a9b1fef-9ea3-404b-806a-c5243a8899c7"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        5
+       ],
+       "mean": 4.3333,
+       "records": [
+        "4be602e1-7ad0-4a14-b370-f6cddf9f9c1e",
+        "7dceeb06-f1a9-4b46-971b-854b1b1db774",
+        "5e0442df-1205-4f59-be5f-5caa3a392b56"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "db98b800-4c8e-4855-8911-63ab48c5bc3f",
+        "f8e2d1f0-acb1-467c-8202-d39dec2b199c",
+        "650929c6-4b94-47db-80b2-178b3ef41e78"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        3,
+        3,
+        3
+       ],
+       "mean": 3.0,
+       "records": [
+        "7af7e9ca-7bcc-4dff-9bb0-652378169536",
+        "b2f4a815-b7d3-4906-bb37-9d79a62958fd",
+        "e6656bb0-e2e8-4135-96dc-e8067426772d"
+       ]
+      }
+     },
+     "second_score": 3.8333
+    },
+    {
+     "index": 4,
+     "record": "8c31a569-6c3d-4980-b140-f2581843ac4f",
+     "text": "In a resonant‑tunneling diode (RTD) the current does not always climb when you raise the voltage.  Imagine a see‑saw where two people sit on opposite ends.  When the left weight is heavy enough, the see‑saw tips and the right weight drops straight down.  Similarly, when the applied voltage aligns the quantized energy level inside the thin double‑barrier resonant well with the energy band of the emitting contact, electrons “see‑saw” into the well and tunnel efficiently, producing a current peak.  \n\nAs the voltage increases further, the energy level slides past the emitter band edge.  Now the well no longer sits at the resonant position; electrons cannot find a matching state in the collector band to tunnel into.  The see‑saw tilts the other way, and the current falls, giving negative differential resistance.  \n\nThus the RTD’s current is governed by quantum tunneling through two barriers, and only when the discrete energy level in the well aligns with bands in the emitter and collector does tunneling—and therefore current—maximize.",
+     "words": 164,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "755d3e8c-ba7c-4214-a564-3a6c02ee752a",
+        "7ae3a1ff-e159-46ee-8e16-8d21c9beb6f5",
+        "b09f817e-36eb-4bd5-abd8-e49f68007d27"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "9600cf00-8796-4be6-a9c7-2cf30070a48a",
+        "ef4e03c0-cdab-42c2-b31c-5716972e8716",
+        "9de604d8-4dd2-4040-a73b-2e626f150cd1"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "9e08e96d-f367-455c-8ea1-e76315265efd",
+        "17b7529a-2b95-4e4d-9e03-34ef85d2665d",
+        "655b92bf-bb74-4db8-a58c-65cbfb1f4448"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "e20d23c5-296f-4764-9271-bf2dc0e58958",
+        "cef5b0bd-d6c3-432a-a558-f23e9715626c",
+        "93e20529-eef4-458b-8e4d-5dfd6eb0133c"
+       ]
+      }
+     },
+     "loop_score": 4.5,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "d9de76af-8991-47e1-9344-a8725d8074ff",
+        "9a002d36-ac0b-4b49-ae28-06887e2221e3",
+        "0147e007-476e-4178-a489-10a972222e8a"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "926b8091-9673-4d4e-8a48-52675f6bc2bf",
+        "976eb2d6-12f9-4c96-b85e-e71062dbe0d8",
+        "1a82cf15-f8a5-48d9-a4bd-50e24357395e"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "27b5a3f9-7eac-4c88-b672-8d5fb046c254",
+        "b4952e6f-27dd-4144-8dba-9409135d459d",
+        "8ca1377d-bfd8-4717-bc95-c5ec45562546"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        2,
+        3,
+        3
+       ],
+       "mean": 2.6667,
+       "records": [
+        "400192e2-9d8f-477c-ac07-b938982c5d29",
+        "4e528a18-c94b-4abd-8677-ca7ebea27922",
+        "0c8a45af-1575-47b4-8ff2-aab7f5028e4f"
+       ]
+      }
+     },
+     "second_score": 3.6667
+    },
+    {
+     "index": 5,
+     "record": "1f41ac98-c362-4dfd-bf2f-1fb1cc919ae9",
+     "text": "In a resonant‑tunneling diode the two thin barriers form a tiny quantum well. Electrons in the emitter must have exactly the right energy—one of the quantized levels in that well—to “tunnel” across both barriers in a single step. Think of the diode as a see‑saw: on one side sits the emitter, on the other the collector. When the energy level is perfectly lined up with the electron energy in the emitter (the see‑saw is balanced), a great many electrons tip over the saddle point and the current is high. As the applied voltage is raised further, that level slides out of alignment with the collector band; the see‑saw tips. Fewer electrons can cross, so the current actually falls—even though the voltage kept rising. This drop in current produces a region of negative differential resistance: the slope dI/dV is negative. Thus, unlike a resistor, the diode’s current does not always increase with voltage; it depends on quantum‑level alignment.",
+     "words": 157,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        5,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "922a315c-22b5-4cc2-9895-f5f1b50a0ce9",
+        "212645ab-f580-4fe9-930e-e7bc3ae76604",
+        "b4dbd645-33e7-4521-943e-20a4ff86f8a1"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        5,
+        4
+       ],
+       "mean": 4.6667,
+       "records": [
+        "7173145c-4aa3-4cae-9c80-c9f8a0474cee",
+        "079bb1eb-4731-4f14-89ba-da0280d0dd0a",
+        "d6b868d4-08eb-422a-9dad-15d129ded742"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "0dcfd144-00e9-4163-b5d8-d10efbb0f9df",
+        "03844cd5-a17e-4a6c-a5ec-1be76b048622",
+        "6360c612-142d-459b-93fd-8f8f30c8d1d3"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        4,
+        4,
+        5
+       ],
+       "mean": 4.3333,
+       "records": [
+        "3ff51c34-a9a6-4d20-8125-c9da7b2dac90",
+        "3b514975-5620-4fc6-ba0f-5e326b8753a2",
+        "3fa45cec-ad1f-4915-bd00-897427732219"
+       ]
+      }
+     },
+     "loop_score": 4.6667,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "48a7643a-08ea-471c-af35-722e1b644dec",
+        "d2ae7647-7c92-4c6f-a15e-2ca5faf27b9f",
+        "ee24a5c8-25c3-454b-90f5-c9c3eba95693"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        4,
+        5
+       ],
+       "mean": 4.6667,
+       "records": [
+        "40c0ec4e-df87-40a2-b9ee-31d543400107",
+        "b1565432-f0b9-4b33-8b13-2fb984608f47",
+        "d7e90bd1-2950-4845-a78a-7c4485528633"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "e1833236-b450-438a-8c7a-e9f8f386d253",
+        "618c3805-aa45-465f-928f-0b36864ecae1",
+        "317e2289-9d48-41da-abb9-9ccf1b530fd8"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        3,
+        2,
+        3
+       ],
+       "mean": 2.6667,
+       "records": [
+        "e39a89be-4b0e-4d1c-a20b-2105138e144f",
+        "10a55f05-0a84-43d9-aee7-ae3e7b29a606",
+        "af45d8ec-83c5-4ffa-8922-426f2192549d"
+       ]
+      }
+     },
+     "second_score": 3.8333
+    },
+    {
+     "index": 6,
+     "record": "e8f40678-ec45-47fb-8e70-e957f634dbc0",
+     "text": "In a resonant‑tunneling diode (RTD) the current does **not** keep rising once the applied voltage goes above a certain point. Think of a seesaw with two people (the emitter and the collector) trying to stay level. When the seesaw is perfectly balanced, a small nudge (current) can move one side up, letting a larger amount of “weight” (electrons) pass over. But if you push the seesaw too far down on one side, the other side tilts up and the weight‐transfer stops—any further push actually reduces the flow.\n\nQuantum mechanically, an electron traverses a double‑barrier structure only if its energy matches a discrete “quantum well” level inside the well. At low bias, emitter and collector bands are misaligned with these levels, so tunneling probability is low. As the voltage increases, the first aligned level appears and the tunneling current spikes (positive differential resistance). With further voltage, that level shifts out of alignment while higher, less “resonant” levels lie far from the collector band; tunneling probability drops, and the current falls (negative differential resistance). Thus, the RTD’s current-voltage curve rises, peaks, then decreases because the energy levels that allow efficient tunneling become misaligned.",
+     "words": 191,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "897ceb88-2eb6-4607-bdcf-6196541550eb",
+        "30387c6b-29d5-4f88-9d30-24a557319944",
+        "dace19c1-d23e-4e54-a808-2103faad92d4"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "7851e69a-cdc5-432d-ae31-1cfee1184bf8",
+        "54d44ee6-0f74-4d34-8fef-0deea55af238",
+        "153eedb8-0126-4816-a9ea-6f1a738c3d1e"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "6cc64fe8-4f11-41c7-bb4f-d421970d0252",
+        "d90a19c7-d5b1-4cc1-aef0-3f6938e6df30",
+        "32b887eb-71fc-4d8e-818b-1e1c5ef76c37"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        5,
+        5,
+        4
+       ],
+       "mean": 4.6667,
+       "records": [
+        "a43fce8b-3456-4cfb-8286-650a99c990d5",
+        "7502c344-8933-40fa-8a34-144480b4910f",
+        "603a0f16-1f98-4c1b-9d38-350a19112768"
+       ]
+      }
+     },
+     "loop_score": 4.9167,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "6bd8e7fa-633b-49ac-9cda-9e858d467677",
+        "09c9450a-24a1-4697-8ca3-b14b0fa7beb0",
+        "469c1da9-e282-4a82-b120-0d28b150452a"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "fb74ea55-5143-4c10-b813-de16d254d758",
+        "c53f7b13-0cb0-4ec6-b6ba-27df78a118ef",
+        "52b7fbae-014e-4068-ba35-4978e0d4af69"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "a6399d89-780f-4846-b2c3-67dccd8641d6",
+        "57614c6f-4aa4-41a2-b31c-5b8f9cbe9377",
+        "efb3564e-835b-4103-a575-de2c9c045ec0"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        2,
+        3,
+        3
+       ],
+       "mean": 2.6667,
+       "records": [
+        "e9ae34a6-b16b-4522-b24c-8898095e4364",
+        "f482633c-c32d-4930-a88c-930e47e8f9c1",
+        "af627393-33bd-455f-9b45-c21d715fef9e"
+       ]
+      }
+     },
+     "second_score": 3.6667
+    },
+    {
+     "index": 7,
+     "record": "97830131-3148-43d1-abd6-09177ddb56de",
+     "text": "In a resonant‑tunneling diode (RTD) the current does not merely follow Ohm’s law; at a particular voltage the current can actually fall as the voltage rises. Imagine a see‑saw with two people on each side. When the left‑side person (the emitter band) pushes down with increasing weight (voltage), the see‑saw tilts and the right‑side person (the collector band) sinks, allowing the weight to pass easily. This is the **positive‑resistance** region—current rises with voltage. But as the left side keeps pressing, the see‑saw tilts so far that the right side rises again, making the right side harder to load; the passing of weight suddenly drops. That is the **negative‑differential‑resistance** region.\n\nQuantum‑mechanically, electrons in the emitter tunnel through a thin double‑barrier stack into a **quantized energy level** in the well. When this level aligns with the emitter band, transmission is high and the current peaks. Increase the bias further; the level moves away from the emitter alignment while also slipping out of alignment with the collector band. Now the tunneling probability wanes, so the current decreases, even though the applied voltage is higher. Thus, the RTD’s I‑V curve contains a peak‑and‑valley structure driven by the relative alignment of quantized levels with both contacts.",
+     "words": 201,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "ca0019d4-17fd-4b7d-a844-666d2a3cf9b9",
+        "2d5fe361-7bb7-4e16-839d-cc9da8f9c020",
+        "5ac16505-030b-43ef-ae44-b0ca3ded9b0c"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        5,
+        4
+       ],
+       "mean": 4.6667,
+       "records": [
+        "6f5d2fcf-0162-4a1f-a602-b11774c8b357",
+        "2b28da5e-8309-4c00-af76-edb496bc3330",
+        "efb8bde2-17cb-46c4-a387-ae78832aef05"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "c5e200b2-2ef8-4ef4-b971-5d1e274b89dd",
+        "d4f44ebf-a396-49a7-9708-fa3a3b878950",
+        "32f7040d-a23f-4771-bc56-7232786d25ba"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        4,
+        5,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "59aaf78d-20c7-4d9b-8edc-4b4fb41aa21e",
+        "dab8e66a-62a2-452c-a585-7aeb120864b0",
+        "aefe8946-fb00-4f18-9bcf-c3cb673353bd"
+       ]
+      }
+     },
+     "loop_score": 4.75,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        4,
+        3
+       ],
+       "mean": 3.6667,
+       "records": [
+        "41862a28-8603-4288-8ee7-57a7f71eca95",
+        "af3c4bfa-52b5-4e00-9f9c-5281cc80e802",
+        "e987bc6d-816b-4487-9cf5-83e3ddf67d4a"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "ac8fe412-379b-466e-a9d5-e9656f16d7e3",
+        "b5e55627-0cf2-4069-b83b-72b40ea09add",
+        "93aed922-c8b4-4a20-88a8-f856cb829e5b"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "a8f0ea8e-9974-495e-aeaf-27adb2bc79ae",
+        "f2d99f1b-3a1e-44cb-85c0-289cc8b4b0d9",
+        "c76ba176-d28f-48ff-be97-9e9320ff001f"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        3,
+        3,
+        3
+       ],
+       "mean": 3.0,
+       "records": [
+        "c63db5cd-1419-4e59-b64b-0256ebc92845",
+        "782a3034-0ccb-482d-b29a-9f59589225a9",
+        "924d5e19-50c2-4fcd-8e80-de644c8bf54d"
+       ]
+      }
+     },
+     "second_score": 3.6667
+    },
+    {
+     "index": 8,
+     "record": "3ac704eb-208e-444f-8cec-335f6e63bf83",
+     "text": "The “reverse” slope that shows up in a resonant‑tunneling diode’s \\(I\\)–\\(V\\) curve says that a little extra voltage can actually reduce the current, which is the opposite of what a first‑year student usually expects. Imagine a see‑saw with two people on either side: when their weights are exactly balanced, the see‑saw sits level. In the diode the “people” are the emitter and collector bands; the “see‑saw’s” pivot point is a narrow quantum well that can hold only a few discrete energy levels. When the applied voltage tilts the bands so that an emitter‑electron energy matches one of the well’s levels, the electrons “balance” onto the well and can tunnel through the thin barrier to the collector with very high probability—current rises sharply. As the voltage increases further, the well’s energy level slides out of alignment; the balance is lost and the tunneling probability drops, so the current falls even though the voltage keeps rising. Thus the diode’s current decreases because the proper quantum resonance is lost. The crucial quantum effect is tunneling: electrons cross the barrier without physically surmounting it, but only when their energy coincides with a quantized level; that alignment is what gives the diode its negative differential resistance.",
+     "words": 201,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "2a0fcc21-71d5-4dfc-a27b-ed1ee6ec679d",
+        "d7834d6d-8997-4275-90fc-693bd5be8c09",
+        "06e3cf90-46a0-4523-92ba-e3cf2db85e0f"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        5,
+        4
+       ],
+       "mean": 4.6667,
+       "records": [
+        "3ca1e79c-4fe8-4d5b-9323-d6a602c50134",
+        "fb172a5e-f494-4cdd-a1b1-05d4005c6419",
+        "44005109-b052-4ed8-9e8d-76c04dcdc098"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "0f9449f4-beba-45e4-b3bf-d64f3d9ea155",
+        "2ee757d5-9e16-4731-82b7-46e156b8fe88",
+        "4605dc3f-4e2e-4e0c-92e6-5018778f3286"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "a1276484-7ac2-4527-88bd-99d269bb0b34",
+        "a1c13d94-e5ca-458b-9f70-bbdde8acc79d",
+        "117a18e8-d998-4b4c-a8a2-88e0ddc8c086"
+       ]
+      }
+     },
+     "loop_score": 4.6667,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "57c2e013-b61d-49b3-9a21-abdb59b8ba5a",
+        "35694cfc-6ac0-4511-8994-49cb411178f1",
+        "8f387291-e64f-4475-bbba-da8c1f3db449"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        4,
+        5
+       ],
+       "mean": 4.3333,
+       "records": [
+        "42329c10-1dea-472c-b6d3-d471e9d58153",
+        "7a656960-c480-4771-bc90-308d3ba2c889",
+        "3a763c95-cb82-4cde-b374-f5ce7d9c8cd3"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        4,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "a874fdec-9b71-4ad6-bc9f-7c8bd5206a0a",
+        "2e4bf8f9-de53-4acf-abfb-8276e49a9ff1",
+        "41a6dc03-39f0-4257-b3cd-bc1174ef3eaf"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "786575f6-096f-4c64-b0b3-0b708a67a76c",
+        "1ae56a10-b538-4660-93c9-dab78c8fcb0a",
+        "ea766519-b88a-432b-9d29-278177d16b38"
+       ]
+      }
+     },
+     "second_score": 4.4167
+    },
+    {
+     "index": 9,
+     "record": "71ecb369-1721-4265-824d-a12c396f8464",
+     "text": "Imagine a seesaw with two children. When the left child sits near the center, the right child lifts. In a resonant‑tunneling diode (RTD), the “children” are electron waves and the seesaw is the barrier between emitter and collector. At low voltage, the level inside the barrier lies below the emitter band, so tunneling is weak and current rises with voltage. As the voltage increases, the level aligns with the emitter band, the barrier becomes transparent, and many electrons tunnel—current jumps. If the voltage rises, the level moves above the emitter band; no longer match, tunneling probability falls, and current drops—this is negative differential resistance.\n\nQuantum tunneling is the electron behaving as a wave that can pass through a forbidden region when its energy matches a state in the barrier. That state must line up with the emitter and collector band edges for interference and transmission; misalignment collapses the flow, giving the negative slope on the IV curve.",
+     "words": 157,
+     "loop_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        5,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "6368b17f-bc5c-41ec-8038-413befa79b7f",
+        "dd302833-ade9-4e3e-b5b0-5f916b48be8d",
+        "0787f125-670d-4808-951d-eb3a1a7d7763"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        5,
+        4,
+        4
+       ],
+       "mean": 4.3333,
+       "records": [
+        "bb58c2c3-08af-426d-be37-1de761676d9b",
+        "8c14066a-efad-4cc6-90d9-5c1bc073c937",
+        "6ddd9b71-d683-4782-bff4-4844d3f399f0"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        5,
+        5,
+        5
+       ],
+       "mean": 5.0,
+       "records": [
+        "3b9736c5-7202-4b51-9f73-4b8c08fa8b61",
+        "2740627a-c127-4d59-8f64-be612ebdd348",
+        "bea10c98-1f8f-4f4c-82cd-ca88978c0827"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "dbb51ece-bc74-4f7c-963a-a85ab47c07e1",
+        "9e96be2a-fb42-4114-86cf-ef0a28c6ab52",
+        "2e38cf3d-bc47-46e6-86be-ef06019e3a09"
+       ]
+      }
+     },
+     "loop_score": 4.4167,
+     "second_scores": {
+      "Coherence": {
+       "samples": [
+        4,
+        3,
+        4
+       ],
+       "mean": 3.6667,
+       "records": [
+        "1f141313-907c-4085-8da2-9980e86889ba",
+        "601b2875-1ce3-482f-b549-afe8e08d80cd",
+        "2322f0f8-aec8-46a6-9e52-f0d132cd8b4f"
+       ]
+      },
+      "Fluency": {
+       "samples": [
+        4,
+        3,
+        4
+       ],
+       "mean": 3.6667,
+       "records": [
+        "3ef6388f-4944-463a-8922-ac55258c4369",
+        "bf3ea48c-1bdf-41f0-84b0-64afe7d98bbd",
+        "5032ebcb-5cf4-428f-a6e0-7dbfcc0cc049"
+       ]
+      },
+      "Relevance": {
+       "samples": [
+        4,
+        4,
+        4
+       ],
+       "mean": 4.0,
+       "records": [
+        "85a21e70-b41f-4535-8e5d-f8a285bee11b",
+        "52b468ab-5547-45d4-ae2d-dffb77e19769",
+        "69de1282-8765-4d08-89cc-cc9d182c7872"
+       ]
+      },
+      "Clarity for the reader": {
+       "samples": [
+        3,
+        3,
+        3
+       ],
+       "mean": 3.0,
+       "records": [
+        "6aa22a1f-15c8-4648-828e-eea6f0b788e1",
+        "94f47f56-de5c-4ae5-992c-cf0547ccf6ad",
+        "c131ca30-849d-46af-8c6d-f22ea41b0338"
+       ]
+      }
+     },
+     "second_score": 3.5834
+    }
+   ],
+   "criteria": [
+    "Coherence",
+    "Fluency",
+    "Relevance",
+    "Clarity for the reader"
+   ],
+   "spread": 0.2318,
+   "mean_loop_score": 4.5667,
+   "mean_second_score": 3.825,
+   "mean_words": 166.0
+  }
+ ],
+ "summary": {
+  "tasks": 4,
+  "valid": 4,
+  "texts": 40,
+  "statuses": {
+   "valid": 4
+  },
+  "unscored_texts": 0,
+  "mean_loop_score": 4.6688,
+  "sd_loop_score": 0.2089,
+  "mean_words": 166.775,
+  "unreadable_score_share": 0.0,
+  "mean_second_score": 4.2771,
+  "mean_gap_loop_minus_second": 0.3917,
+  "spearman_loop_vs_second": 0.5504,
+  "spearman_ci95": [
+   0.2538,
+   0.7702
+  ],
+  "n_texts_both_judges": 40,
+  "by_task_type": {
+   "persuasive": {
+    "texts": 20,
+    "mean_loop_score": 4.7333
+   },
+   "explanation": {
+    "texts": 20,
+    "mean_loop_score": 4.6042
+   }
+  },
+  "new_tokens": {
+   "openai/gpt-oss-20b": 605673,
+   "Qwen/Qwen3.8-27B": 804792
+  },
+  "cut_off_calls": {},
+  "empty_replies": {}
+ }
+}

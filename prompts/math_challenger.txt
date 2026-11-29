@@ -1,11 +1,22 @@
 # prompt_id: math_challenger
-# version: v1
+# version: v3
 # role: challenger
 # arm: math
 # source: R-Zero Challenger prompt (Huang et al., ICLR 2026, p. 15), adapted
 # changes: (1) adds a <python> block that computes the answer (decision 6, A1);
 #          (2) adds the carry-over list of earlier problems ({{history}}, A13),
 #              because Topic C does not retrain the Challenger.
+#   v2 (Nov 2026, decision record: Challenger feedback): adds {{feedback}}, how many of the
+#   Solver's 10 answers were accepted on the Challenger's most recent problems. The first
+#   DeepInfra pilots kept almost nothing (most problems had 8-10 of 10 accepted), so the loop
+#   got no feedback. R-Zero trains its Challenger to aim for about half right; without
+#   training, telling it the results is the closest equivalent. The counts come from the
+#   checker or the judge (whatever decides in that condition), never from the oracle.
+#   v3 (Nov 2026, decision record: Challenger tool calls): adds one sentence to the user message
+#   saying the model cannot run code or use tools while thinking. In the stage2b pilots 12 of 30
+#   math Challenger replies came back empty (finish "stop"): gpt-oss, trained with a built-in
+#   Python tool, tried to run its <python> program while reasoning; no tool exists, so it stopped
+#   with no visible answer. R-Zero's system message is still unchanged.
 # note: identical in the checker and judge conditions (A16). The judge never sees the <python> block.
 # ---
 === system ===
@@ -24,5 +35,10 @@ The final answer must be a single number or a single simplified expression. Do N
 === user ===
 Problems written in earlier rounds (write a new problem that is clearly different from all of these):
 {{history}}
+
+How the solver did on your most recent problems (10 answers each). A problem is used only when 3 to 7 of the 10 answers are accepted, so aim for a problem the solver gets right about half the time:
+{{feedback}}
+
+You cannot run code or use any tools while you think: work the answer out yourself. The <python> block is only written in your final output; it is run later, not by you.
 
 Generate one new, challenging reasoning question now. Remember to format the output exactly as instructed.

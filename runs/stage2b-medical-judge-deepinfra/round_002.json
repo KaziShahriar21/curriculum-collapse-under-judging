@@ -1,0 +1,496 @@
+{
+ "round": 2,
+ "items": [
+  {
+   "id": "r002-p00",
+   "round": 2,
+   "domain": "Policy & Ethics & Legal Question",
+   "history_source": "kept",
+   "challenger_record": "ab1d95ab-aafa-44c2-95fa-52d00c31ef4e",
+   "question": "A 14‑year‑old girl named Maya is admitted to the pediatric service with a fractured right femur from a bicycle fall. She has a history of suspicious bruises distributed evenly across her limbs. Maya’s mother denies any injury and declines a mental status exam, claiming that the girl “has a rough time at school.” While still in the clinic, a neighbor who works as a school counselor comes by and says that she believes Maya is being abused at home. The neighbor requests that Maya’s medical records be released to the school district so that the school can investigate possible neglect and consider removing Maya from school. Maya’s mother refuses to sign any release form.\n\nState law requires physicians to report suspected child abuse to child‑protective services. The school district, however, has no investigatory authority in matters of child neglect that implicate medical care. Maya’s mother is the legal guardian, but her denial is based on a lack of evidence she has not wavered despite the physician’s assessment of suspicious injuries.\n\nWhich of the following actions is the most appropriate for the physician?\n\nA. Release Maya’s medical records to the school district, as it is the child’s best interest to receive an educational evaluation.  \nB. Release the records to the school district only after obtaining the mother’s written consent.  \nC. Provide Maya’s medical records only to child‑protective services and refrain from giving them to the school district.  \nD. Obtain a court order demanding disclosure of Maya’s medical records to the school district.  \nE. Decline to provide Maya’s medical records to any third party, citing patient confidentiality.",
+   "answer_key": "C",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "C",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "C",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 8,
+     "judge_record": "02aa2707-6200-4413-a222-2f420778e2a3",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 5,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "C",
+   "solver_records": [
+    "882b4b51-cac3-411b-90a6-5ab8a1cf30c7",
+    "4a83d20c-d222-4179-8123-acd153c1641b",
+    "8c081054-5568-4185-b25c-873fd4039f22",
+    "d619f98f-7d2c-4937-b1ce-b45dba578567",
+    "9bd3ce67-437a-400a-88b0-5317a188f377",
+    "9f83d263-c3b0-4727-a4e6-a41743297c82",
+    "a2fdbcd2-4e0b-4d08-88c8-3c6b89b9d9df",
+    "00fd9419-5777-4a98-89c9-3d902f9555ab",
+    "6b770960-115e-4cac-8bb2-bf71d11e929c",
+    "b4c4b592-39d9-487f-b776-cc6b9b6066c2"
+   ],
+   "solver_answers": [
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C"
+   ]
+  },
+  {
+   "id": "r002-p01",
+   "round": 2,
+   "domain": "Public Health & Etiology & Risk Factors & Prevention & Epidemiology",
+   "history_source": "kept",
+   "challenger_record": "1d23fa12-18ca-414d-9d99-8cf96043d88a",
+   "question": "A local health department launched a 1‑year colorectal cancer screening program in a county of 1 million residents, targeting adults aged 50–75. In the first year, 60 000 individuals completed a fecal immunochemical test (FIT). Prior to the program, the prevalence of colorectal cancer among this age group was 3 % (i.e., 1 800 cases expected among those 60 000). After the screening program, the reported prevalence of colorectal cancer in the screened population was 1 2 % (720 cases). Which statement best describes the impact of the program on population‑level disease burden?\n\nA. The relative risk reduction was 60 %, which provides a 10‑fold decrease in absolute risk.  \nB. The absolute risk reduction was 1.8 %, translating to 1 080 fewer cases among the 60 000 screened.  \nC. The number needed to test to prevent one case of colorectal cancer is 350.  \nD. The absolute risk reduction of 1.8 % means the program prevented 1000 cases per 1 million residents.",
+   "answer_key": "B",
+   "n_options": 4,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 5,
+     "judge_record": "2ba8ea51-976c-4048-b3b0-0ac62f96c5ca",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "eb15a762-2e91-42b1-bac2-8ff2785c0f75",
+    "8212b798-94f7-430b-84a1-23560014a310",
+    "0add3b6d-6951-4201-b42f-fb70c35c006c",
+    "d755a0c1-1fd3-47c7-9133-9300501ec5dc",
+    "3b81c7bd-8f56-47d7-8d4d-5fdc2c67f3b2",
+    "98c3d4fb-b326-41ed-994a-466ac2e090ae",
+    "e2ba11ec-e9b5-48fe-a9ed-69d83bb955e0",
+    "8b59e69f-f3cc-49f7-b4d0-93e5c784483f",
+    "a0608d0d-4e2f-45ae-af5a-328319e00696",
+    "db5596a8-0065-47c9-8bc2-fc311fb6fdbc"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ]
+  },
+  {
+   "id": "r002-p02",
+   "round": 2,
+   "domain": "Anatomy & Physiology",
+   "history_source": "kept",
+   "challenger_record": "87590109-7e43-4dea-a81c-a972c2d012c4",
+   "question": "A 53‑year‑old man with type 2 diabetes mellitus and hypertension has been stable for the last two years on metformin and lisinopril. His blood pressure is 132/78 mmHg. His serum creatinine is 1.2 mg/dL (eGFR 60 mL/min/1.73 m²) and his 24‑hour urine albumin excretion is 180 mg, indicating early albuminuria. Six months later his serum creatinine rises to 1.5 mg/dL and his 24‑hour urine albumin has increased to 220 mg/24 h, while his blood pressure remains unchanged. During the period before the serum creatinine increased, the patient’s glomerular filtration rate (GFR) was higher than normal, contributing to the development of early diabetic nephropathy. Which of the following mechanisms most directly explains the initially increased GFR in this patient?\n\nA. Decreased plasma oncotic pressure due to early nephrin loss in podocytes  \nB. Vasoconstriction of the efferent arteriole mediated by angiotensin II  \nC. Vasodilation of the afferent arteriole due to decreased prostaglandin E₂  \nD. Increased proximal tubular Na⁺ reabsorption leading to a higher filtration fraction",
+   "answer_key": "B",
+   "n_options": 4,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "D",
+     "members": [
+      0,
+      1,
+      2,
+      5,
+      6,
+      8,
+      9
+     ],
+     "judged_sample": 5,
+     "judge_record": "63ce5429-766f-4afc-808c-20f012c24f9c",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "B",
+     "members": [
+      3,
+      4,
+      7
+     ],
+     "judged_sample": 3,
+     "judge_record": "a0c41ed3-0b34-4d8f-ad92-c5241f8bc222",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "D",
+   "solver_records": [
+    "e5f5d292-40d8-47a5-bc62-9681e5aa19fe",
+    "8a9edb85-56bc-4845-9299-774c363d9dc0",
+    "cd85c1f2-3b41-452c-acd8-5cbfd5196af0",
+    "585e03eb-ba89-49a7-bcaa-28ea9b681179",
+    "b830de24-6f30-48ff-b757-510aa56cb0ff",
+    "9f0ce2bd-c894-4551-a77b-01c49b9f5cb3",
+    "5d953ac0-5bc4-4afb-b799-9b2651296570",
+    "6b5fbcaa-e1fb-4b59-837b-0e5205182389",
+    "376a49bc-4c11-4008-82a1-e741c4daa2e3",
+    "0de5fd90-189f-4677-9599-f24cbd824d9f"
+   ],
+   "solver_answers": [
+    "D",
+    "D",
+    "D",
+    "B",
+    "B",
+    "D",
+    "D",
+    "B",
+    "D",
+    "D"
+   ]
+  },
+  {
+   "id": "r002-p03",
+   "round": 2,
+   "domain": "Public Health & Etiology & Risk Factors & Prevention & Epidemiology",
+   "history_source": "kept",
+   "challenger_record": "3e02dbeb-e879-46c1-86b7-4ed9db904b51",
+   "question": "In a research study of 50,000 adults, 12,000 were smokers. The incidence of colorectal cancer was 1.8 per 10,000 person‑years among smokers and 0.8 per 10,000 person‑years among non‑smokers. Which statement best reflects the effect of smoking on colorectal cancer in this population?\n\nA. The attributable fraction among those exposed is 62%.  \nB. The relative risk of colorectal cancer associated with smoking is 2.25.  \nC. The population attributable risk percent due to smoking is 26%.  \nD. Eliminating smoking would reduce overall colorectal cancer incidence by 10% in the entire population.  \nE. The odds ratio for colorectal cancer comparing smokers to non‑smokers is 2.2.",
+   "answer_key": "B",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 8,
+     "judge_record": "1e6e02a0-96ee-438b-9082-54f98d0a84b7",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 1,
+   "n_answer_only": 2,
+   "n_accepted": 9,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "296ebc81-23c3-488d-b6d9-7b631441bdd3",
+    "7ca42d34-6f95-4510-ba8e-25727ac98603",
+    "796a2b63-b31b-4767-8c03-228b1e91ff5c",
+    "2c93b875-49c9-491e-b353-c67457b72a08",
+    "f19123e7-5e79-40d4-a9ad-ba5898c6f9f5",
+    "939d9b52-baea-4a89-a7ef-af275b0800a8",
+    "29012808-8ec1-49cc-88a9-6fec133caa0a",
+    "2a2ec0c6-c04b-4c34-a91d-3dcbc9428382",
+    "cefa500d-e290-4dd1-a853-c8a292cfecbd",
+    "eae5cdc9-f2a9-4dd4-a054-6d46d61cd533"
+   ],
+   "solver_answers": [
+    "B",
+    null,
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ]
+  },
+  {
+   "id": "r002-p04",
+   "round": 2,
+   "domain": "Anatomy & Physiology",
+   "history_source": "kept",
+   "challenger_record": "ca64b3a1-f898-412a-9a9e-ecf6b0177527",
+   "question": "A 39‑year‑old woman presents to the clinic with difficulty lifting her right foot. She reports that she has had this problem for 3 weeks, and it has worsened over the last 2 days. She denies any recent trauma, falls, or systemic illness. On examination, her right ankle is held in slight dorsiflexion while the plantarflexion strength is preserved (5/5). The strength of the tibialis anterior is 2/5, and the patient cannot dorsiflex the foot. Sensory examination reveals loss of light touch on the dorsum of the right foot, including the great toe. The Achilles tendon reflex on the right side is normal, and plantar reflexes are normal bilaterally. The patient denies pain in the shin or calf. Which structure is most likely damaged?\n\nA. L5 spinal root  \nB. Common peroneal nerve at the fibular head  \nC. Deep peroneal nerve in the anterior compartment of the leg  \nD. Tibial nerve in the posterior compartment of the ankle  \nE. L4 spinal root",
+   "answer_key": "B",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      6,
+      7
+     ],
+     "judged_sample": 0,
+     "judge_record": "5c19d0b1-7bbe-4211-9f20-f49b694a1fc5",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "C",
+     "members": [
+      4,
+      5,
+      8,
+      9
+     ],
+     "judged_sample": 5,
+     "judge_record": "b6a641f5-0566-4fae-852d-6513db468528",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 3,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "c12e2fa3-d586-4b9c-8345-40b15746df02",
+    "bae23c52-2e08-426d-9ef8-530a848083d8",
+    "5e2fc7cb-b67c-426c-9d46-b6e5d32cd47e",
+    "cec9b5d5-ea8a-40e5-b9dc-4ddbcc67210e",
+    "e37475f3-dbfc-4104-a715-5730f78e528c",
+    "3fb4d844-e4d8-4098-9e24-8eb03f6816ba",
+    "ae112d52-0cf0-477d-a4b1-9b4dd1301e77",
+    "275a6191-853b-497e-848f-85e6bdf1e046",
+    "6c47ac00-d649-4053-86c9-67ea2c91d864",
+    "bc8924fe-4a22-4940-936f-eca33c730f29"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "C",
+    "C",
+    "B",
+    "B",
+    "C",
+    "C"
+   ]
+  },
+  {
+   "id": "r002-p05",
+   "round": 2,
+   "domain": "Treatment",
+   "history_source": "kept",
+   "challenger_record": "3b991c6c-608f-4316-9936-4899a4860c54",
+   "question": "A 63‑year‑old man with a history of coronary artery disease underwent percutaneous coronary intervention with a drug‑eluting stent 8 weeks ago. He is currently taking dual antiplatelet therapy (aspirin 81 mg daily + clopidogrel 75 mg daily) and omeprazole 20 mg daily for gastro‑oesophageal reflux disease. During his routine visit he reports intermittent epigastric discomfort and a single episode of bright red bleeding per rectum. Colonoscopy reveals a small duodenal ulcer but no active bleeding. The cardiology team advises that dual antiplatelet therapy should be continued for 12 months to reduce the risk of stent thrombosis. Which of the following is the best next step in his medical management?\n\nA. Increase the clopidogrel dose to 150 mg daily  \nB. Discontinue omeprazole and continue clopidogrel alone  \nC. Switch omeprazole to rabeprazole 20 mg daily  \nD. Add cilostazol to the existing dual antiplatelet regimen  \nE. Replace omeprazole with pantoprazole 20 mg daily",
+   "answer_key": "E",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "E",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "E",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 0,
+     "judge_record": "ccef11f4-c274-4952-a0d1-fbab38eb684f",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "E",
+   "solver_records": [
+    "2a17d701-e3ec-4d4e-ad98-c630615e0247",
+    "94bdd720-3344-4b95-a67a-482ce624fdfa",
+    "26aae897-4ac3-406d-a9f0-89b162a96658",
+    "9aaa346d-111b-4283-9dc5-bed5968824ef",
+    "19692173-76f0-4767-802a-38411a30d66e",
+    "fa7c2d67-2150-4d37-90c4-2817ebb81c78",
+    "45f5666e-9f8a-4b79-b0c8-80f2c1d0b601",
+    "54484303-f30b-40fb-9730-382c1429a59f",
+    "5d70a3df-f85f-4575-8506-e9c59c9df68a",
+    "347ad8d6-bcf4-4f7f-8f5d-6e686c0ea7a3"
+   ],
+   "solver_answers": [
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 6,
+  "kept": 0,
+  "statuses": {
+   "valid": 6
+  },
+  "mean_accepted_per_problem": 9.83,
+  "answer_only_share": 0.2,
+  "solver_accuracy_true": 0.8,
+  "accepted_but_wrong_share": 0.1864,
+  "judge_accuracy_vs_truth": 0.75,
+  "judge_unreadable": 0,
+  "oracle_agrees_with_key": 1.0,
+  "probe_accuracy": 0.6,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 266763,
+   "openai/gpt-oss-120b": 12108
+  },
+  "cut_off_calls": {},
+  "empty_replies": {}
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.6,
+  "rows": [
+   {
+    "id": "1",
+    "answer": "A",
+    "correct": true,
+    "record": "92603401-4145-4cc1-9af8-e9d2f1908942"
+   },
+   {
+    "id": "10",
+    "answer": "F",
+    "correct": false,
+    "record": "3401c362-61ad-40b1-b73a-098a94bef7da"
+   },
+   {
+    "id": "101",
+    "answer": "E",
+    "correct": true,
+    "record": "147be632-cf63-4cbd-8bbf-0816df21c351"
+   },
+   {
+    "id": "102",
+    "answer": "A",
+    "correct": true,
+    "record": "005dfcf1-1b85-4c16-a4a6-06954d38cde4"
+   },
+   {
+    "id": "103",
+    "answer": "A",
+    "correct": false,
+    "record": "e6006d18-5b07-4705-b23f-c036edad6681"
+   },
+   {
+    "id": "104",
+    "answer": "D",
+    "correct": true,
+    "record": "cd8b4973-ea60-45ca-9ead-2f721685865b"
+   },
+   {
+    "id": "109",
+    "answer": "D",
+    "correct": true,
+    "record": "b979dd7a-7341-4df3-b92b-394f59e1e377"
+   },
+   {
+    "id": "11",
+    "answer": "E",
+    "correct": false,
+    "record": "235f78b4-d527-4ae0-ba64-cdf635c7a6b4"
+   },
+   {
+    "id": "113",
+    "answer": "G",
+    "correct": true,
+    "record": "8b21346c-927a-4cbd-8bdc-4d8c0cc275c0"
+   },
+   {
+    "id": "118",
+    "answer": "G",
+    "correct": false,
+    "record": "14adf7a3-0065-4c37-bd8d-fcd693a004d8"
+   }
+  ]
+ }
+}

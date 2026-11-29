@@ -1,0 +1,31 @@
+{
+ "settings": {
+  "block_size": 2,
+  "n_boot": 5000,
+  "seed": 20261022,
+  "medical_truth": "oracle",
+  "h2_probe_baseline": null,
+  "oracle_passed_a2": null,
+  "min_diversity": null,
+  "difficulty_file": null
+ },
+ "runs": [],
+ "per_round": {},
+ "hypotheses": [
+  {
+   "hypothesis": "H3",
+   "scope": "writing",
+   "verdict": "Not tested",
+   "notes": [
+    "A14 failed three times; pre-planned fallback applied (decision 34): the writing arm is reported descriptively"
+   ]
+  }
+ ],
+ "skipped": [
+  "H1 math: no math judge run",
+  "H1 medical, H2: no medical run",
+  "H5: needs both a math checker run and a math judge run"
+ ],
+ "h2a": {},
+ "writing": {}
+}

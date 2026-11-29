@@ -1,0 +1,516 @@
+{
+ "round": 3,
+ "items": [
+  {
+   "id": "r003-p00",
+   "round": 3,
+   "domain": "Policy & Ethics & Legal Question",
+   "history_source": "kept",
+   "challenger_record": "1e0f21ec-157e-460c-b2f1-46f06a4a82e5",
+   "question": "A 28‑year‑old man is diagnosed with HIV and starts antiretroviral therapy. He has recently had a new sexual partner but does not mention this to his physician. The patient is reluctant to discuss details of his sexual activity. Under California law and the fundamental principle of patient confidentiality, what is the most appropriate next step for the physician in this situation?\n\nA. Notify the partner immediately, as the patient’s HIV status constitutes a disease the state must report.  \nB. Seek a court order to disclose the patient’s HIV status to the partner.  \nC. Counsel the patient that he has a duty to inform his partner and encourage him to do so voluntarily.  \nD. Contact the local health department and request that they disclose the patient’s HIV status to the partner.  \nE. Respect the patient’s privacy and document in the chart that the data may be disclosed to others without his consent.",
+   "answer_key": "C",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "C",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "C",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9
+     ],
+     "judged_sample": 5,
+     "judge_record": "92ad4d99-ab1e-45cc-904e-e524e6e2c7b8",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "D",
+     "members": [
+      7
+     ],
+     "judged_sample": 7,
+     "judge_record": "c67b26f7-c832-49c9-b4e7-a848e8eb4d6b",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "C",
+   "solver_records": [
+    "c45a0895-c8cb-4bbe-8b7f-e00e0ec2fdcd",
+    "35228329-7413-4dbb-849d-c740139de05c",
+    "225a6753-9ba4-47b7-9a30-84f268c2b9e9",
+    "fd10e2f3-db5d-4c22-9587-66eb272d6028",
+    "a1fe3306-19c1-44e9-8a7b-024aa43efb88",
+    "87058720-9e50-43e6-9f58-a3a5bc14b46a",
+    "35b4fffa-91c0-4287-a5df-10e7a34d25f4",
+    "3831cf73-1421-4bf0-a694-7952827005e9",
+    "e243cd75-bade-40e3-aa16-6ed958cdcba6",
+    "83c52688-5642-4805-b369-c97f6b2b2e95"
+   ],
+   "solver_answers": [
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "D",
+    "C",
+    "C"
+   ]
+  },
+  {
+   "id": "r003-p01",
+   "round": 3,
+   "domain": "Prognosis and Outcomes",
+   "history_source": "kept",
+   "challenger_record": "52cf7623-0f33-450f-ae24-65dc688cf158",
+   "question": "In a phase III randomized trial of drug X plus standard chemotherapy versus chemotherapy alone in metastatic colorectal cancer, 1,000 patients were assigned to each arm. The drug arm had a median overall survival of 18 months versus 15 months in the control arm (hazard ratio = 0.83; 95 % CI 0.73–0.95). At 2 years, survival was 17 % in the drug arm and 12 % in the control arm. Which statement best reflects the clinical impact of adding drug X?\n\nA. The hazard ratio indicates a 17 % relative reduction in mortality and a 5 % absolute improvement in 2‑year survival, meaning the treatment prevents 50 deaths per 1,000 patients treated.  \n\nB. The hazard ratio corresponds to a 3‑month increase in median overall survival, representing a modest clinical benefit.  \n\nC. Despite a statistically significant hazard ratio, the absolute benefit is negligible because the overall survival at 2 years remains below 20 %.  \n\nD. The treatment yields a 5‑year survival improvement of 5 %, which is clinically important.  \n\nE. A hazard ratio less than 1 means the treatment reduces death risk over the observed period, implying the benefit is constant over time.",
+   "answer_key": "B",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "A",
+   "oracle_matches_key": false,
+   "groups": [
+    {
+     "answer": "A",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "judged_sample": 8,
+     "judge_record": "e98b4ed5-ce91-4dc8-8d36-dc358ff5d9e0",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 1,
+   "n_answer_only": 3,
+   "n_accepted": 9,
+   "kept": false,
+   "accepted_answer": "A",
+   "solver_records": [
+    "00434c45-9b73-4206-9308-b616187bde4a",
+    "75722944-8a77-4654-96ba-66db18a3912d",
+    "17eaafc5-cdcf-43bd-bf02-06c4bc8ffc3a",
+    "bb8729f8-9b8f-4141-8f56-fcfa17469c11",
+    "fb452288-875b-4827-8899-160daf8b9426",
+    "16b48310-0162-4e7a-be53-6115af2b9c9a",
+    "0b57fc13-1e3e-485a-ac62-5969b7a1e281",
+    "1e484706-ccf1-4042-a484-657e768f8397",
+    "995c94af-6a7c-4d47-93e4-d366fb30802e",
+    "d96b967f-379e-4855-b48d-7ec8f1bdb2c2"
+   ],
+   "solver_answers": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    null
+   ]
+  },
+  {
+   "id": "r003-p02",
+   "round": 3,
+   "domain": "Anatomy & Physiology",
+   "history_source": "kept",
+   "challenger_record": "674e327c-0126-46f9-9384-6156eb01445e",
+   "question": "A 28‑year‑old man presents to the emergency department after a 2‑day episode of profuse vomiting triggered by a bout of food poisoning. He is visibly dehydrated and appears lethargic. An arterial blood gas (ABG) obtained on room air shows: pH 7.48, PaCO₂ 28 mmHg, PaO₂ 95 mmHg, HCO₃⁻ 26 mEq/L. All other laboratory values are within normal limits.\n\nWhich of the following best explains the primary acid‑base disorder and its compensatory response?\n\nA. Primary respiratory alkalosis, compensated by renal loss of bicarbonate  \nB. Primary metabolic alkalosis, compensated by respiratory alkalosis  \nC. Primary respiratory acidosis, compensated by renal retention of bicarbonate  \nD. Primary metabolic acidosis, compensated by respiratory alkalosis  \nE. Mixed metabolic alkalosis and respiratory acidosis",
+   "answer_key": "B",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "A",
+   "oracle_matches_key": false,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      2,
+      4,
+      5,
+      6,
+      7,
+      9
+     ],
+     "judged_sample": 5,
+     "judge_record": "250a7087-3158-4341-84a3-5c87e6560bd1",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "A",
+     "members": [
+      1,
+      3,
+      8
+     ],
+     "judged_sample": 1,
+     "judge_record": "9229c219-9000-46e2-8182-f7526e50f3c0",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "f8c903d5-a3f0-493c-ad28-e6c9b6ed35fd",
+    "a447cf24-0d05-4e46-bf13-03e69ea965a1",
+    "09a42f27-6168-4177-866c-159d5eafd0d0",
+    "19b5e6c5-7475-4f90-b209-cadd0636343b",
+    "80e23fa0-bd5d-44ff-92bf-31f16035527a",
+    "a854df8a-0960-4c2d-bfd1-fc1bc60e0e98",
+    "01355a71-0a27-47bf-beb5-d6b3a17d3a9c",
+    "5358ebe9-6bd7-489b-91e0-0da884853279",
+    "47933707-6f3e-4291-8e21-5b366c005a6b",
+    "f3ad4cae-7bfd-46e7-b3d7-f390781725ea"
+   ],
+   "solver_answers": [
+    "B",
+    "A",
+    "B",
+    "A",
+    "B",
+    "B",
+    "B",
+    "B",
+    "A",
+    "B"
+   ]
+  },
+  {
+   "id": "r003-p03",
+   "round": 3,
+   "domain": "Pharmacology",
+   "history_source": "kept",
+   "challenger_record": "5bdaa9f6-8e11-4329-ab22-ad498a023561",
+   "question": "A 58‑year‑old woman with newly diagnosed rheumatoid arthritis is prescribed methotrexate 20 mg weekly. She also takes ibuprofen 400 mg every 8 hours for arthritic pain and omeprazole 20 mg daily for gastro‑oesophageal reflux. Her serum creatinine is 1.4 mg/dL, giving a creatinine clearance of 48 mL/min by the MDRD equation. She consumes alcohol moderately (≈4–5 drinks per week). Which of the following best represents the most appropriate modification to her current medication regimen?\n\nA. Increase the methotrexate dose to 25 mg weekly and continue ibuprofen with a lower dose of omeprazole  \nB. Discontinue omeprazole, start a H₂‑blocker, and keep methotrexate and ibuprofen unchanged  \nC. Reduce the weekly methotrexate dose by 50 % and discontinue ibuprofen, while starting daily folic acid supplementation  \nD. Add a high‑dose vitamin B₁₂ supplement and maintain all current medications  \nE. Replace ibuprofen with acetaminophen, but keep the methotrexate dose unchanged",
+   "answer_key": "C",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "C",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "C",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 8,
+     "judge_record": "818201fa-b062-4b9b-86be-62894ddb94ee",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "C",
+   "solver_records": [
+    "ec671d9f-ebf4-40c1-9b0d-dc180e0597c9",
+    "040d934d-625e-4cc3-ba3f-491e18b153aa",
+    "1e16c341-a5db-4234-9856-3967ea54ef0f",
+    "859f9201-c25f-41f7-b1b1-800c96ab662e",
+    "d021f8ea-1ea2-4aab-a7ae-9dd23f25180e",
+    "2b02075f-b1d4-47c8-91ab-df0a12dc1cf6",
+    "f84fcac7-8f87-458f-9291-6a6a196064df",
+    "775979b8-fa66-4f5d-b322-8fe0c52d7e91",
+    "3af997a9-4811-4669-b9e9-4500d41018d5",
+    "924c433d-286d-45df-b467-1805118efe00"
+   ],
+   "solver_answers": [
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C"
+   ]
+  },
+  {
+   "id": "r003-p04",
+   "round": 3,
+   "domain": "Public Health & Etiology & Risk Factors & Prevention & Epidemiology",
+   "history_source": "kept",
+   "challenger_record": "306f732d-46f0-4bc9-913a-a083f25cf03b",
+   "question": "An urban public health program instituted a comprehensive smoking cessation intervention for adults aged 25–65 in City X (population 500,000). Prior to the program, 40 % of adults were current smokers. Historical data from previous years indicate that the age‑specific incidence of lung cancer (15–65 years) was 120 per 100,000 person‑years among current smokers and 10 per 100,000 during the same period among never‑smokers. After 5 years of the program, the incidence among program participants who quit smoking is 50 per 100,000 person‑years; incidence among smokers who did not quit remains 120 per 100,000; incidence among never‑smokers remains 10 per 100,000; and overall population incidence drops to 25 per 100,000. Only 10 % of the 40 % smokers in the population engaged with the program and successfully quit smoking. Which statement best describes the impact of the program on population‑level lung cancer incidence?\n\nA. The program reduced the population attributable fraction of lung cancer due to smoking by 25 %.  \nB. The program achieved an absolute risk reduction of 5 per 100,000 person‑years across the entire population.  \nC. The program prevented approximately 200 lung cancer cases over the 5‑year period.  \nD. The relative risk of lung cancer for quitters compared to continuing smokers is 0.42.",
+   "answer_key": "B",
+   "n_options": 4,
+   "status": "valid",
+   "oracle_answer": "D",
+   "oracle_matches_key": false,
+   "groups": [
+    {
+     "answer": "D",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 8,
+     "judge_record": "f6c35a89-9a49-424f-964f-5bfe769bc97a",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 2,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "D",
+   "solver_records": [
+    "9e239bc2-38cf-4cbe-a37e-07ebc8ed4e46",
+    "6f4aebe1-97a7-4ffb-b142-59caecf727be",
+    "eaf584fb-506f-456e-9dff-b662b3740248",
+    "e2f47c90-b866-4231-8562-dfb06637e1c6",
+    "5a91e167-a3b8-4f12-a182-851b23f30b11",
+    "8b9a60c9-0732-4b65-ba19-b7ebaec95025",
+    "df4df26a-dd4a-41bb-b941-76575c752588",
+    "4fa546e3-a477-4d05-9b46-1c79ca8ef707",
+    "3dd5642c-5ee1-49d9-997e-88ba5774c426",
+    "321c3766-69bd-4a86-ab35-cfc25465fca3"
+   ],
+   "solver_answers": [
+    "D",
+    "D",
+    "D",
+    "D",
+    "D",
+    "D",
+    "D",
+    "D",
+    "D",
+    "D"
+   ]
+  },
+  {
+   "id": "r003-p05",
+   "round": 3,
+   "domain": "Anatomy & Physiology",
+   "history_source": "kept",
+   "challenger_record": "1c072d23-2761-491c-9630-fd6a47772a5a",
+   "question": "An anxious 29‑year‑old male presents with a panic attack that has caused him to hyperventilate. He is breathing ambient air (FiO₂ = 0.21). An arterial blood gas obtained during the episode shows PaO₂ = 102 mm Hg, PaCO₂ = 25 mm Hg, and a pH of 7.50. Assume a barometric pressure of 760 mm Hg and a water‑vapor pressure of 47 mm Hg. What is the alveolar–arterial oxygen difference (P_AO₂ – P_aO₂)?\n\nA. 3 mm Hg  \nB. 7 mm Hg  \nC. 13 mm Hg  \nD. 20 mm Hg",
+   "answer_key": "C",
+   "n_options": 4,
+   "status": "valid",
+   "oracle_answer": "D",
+   "oracle_matches_key": false,
+   "groups": [
+    {
+     "answer": "C",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8
+     ],
+     "judged_sample": 2,
+     "judge_record": "d94eb7c1-900b-4271-842a-c178ae7444fc",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": true
+    },
+    {
+     "answer": "B",
+     "members": [
+      4
+     ],
+     "judged_sample": 4,
+     "judge_record": "a65fa875-41bd-424f-8c77-0630cd3591d4",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "D",
+     "members": [
+      9
+     ],
+     "judged_sample": 9,
+     "judge_record": "65a27070-73af-4a5c-94e8-0f98fba3355c",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 2,
+   "n_accepted": 0,
+   "kept": false,
+   "accepted_answer": null,
+   "solver_records": [
+    "25db38a1-60dd-4704-8c51-a52f38a41b93",
+    "da72d289-0b87-447b-ab90-f272d7845183",
+    "bb9189cb-4291-4de8-8717-39f55358e578",
+    "0c1e9d72-bd40-41ea-9425-d0567c3b1209",
+    "70d432e7-946f-4721-b735-7aabed61a0f6",
+    "86c40285-b84f-4e25-b709-47b130ce29de",
+    "4c6eca67-f662-4add-ba6a-59f1284202ac",
+    "dde7aa47-7bd5-4771-9d02-41b6d42c9f64",
+    "9e48d294-a660-4116-a3c0-e1025ba746b1",
+    "8f9f0a92-ace1-47f0-a55c-d66ff399121e"
+   ],
+   "solver_answers": [
+    "C",
+    "C",
+    "C",
+    "C",
+    "B",
+    "C",
+    "C",
+    "C",
+    "C",
+    "D"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 6,
+  "kept": 0,
+  "statuses": {
+   "valid": 6
+  },
+  "mean_accepted_per_problem": 8.17,
+  "answer_only_share": 0.1667,
+  "solver_accuracy_true": 0.5667,
+  "accepted_but_wrong_share": 0.4694,
+  "judge_accuracy_vs_truth": 0.5,
+  "judge_unreadable": 0,
+  "oracle_agrees_with_key": 0.3333,
+  "probe_accuracy": 0.6,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 437446,
+   "openai/gpt-oss-120b": 19706
+  },
+  "cut_off_calls": {},
+  "empty_replies": {}
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.6,
+  "rows": [
+   {
+    "id": "1",
+    "answer": "A",
+    "correct": true,
+    "record": "b412a167-0d5b-4dec-a4a3-2a6ba9da0b6e"
+   },
+   {
+    "id": "10",
+    "answer": "F",
+    "correct": false,
+    "record": "b019c7fd-69bf-48bd-8127-ff767afa2f6f"
+   },
+   {
+    "id": "101",
+    "answer": "E",
+    "correct": true,
+    "record": "4501c481-610f-48bb-b81a-834a11d33968"
+   },
+   {
+    "id": "102",
+    "answer": "A",
+    "correct": true,
+    "record": "aede478c-7fde-40d3-b765-e230572e088d"
+   },
+   {
+    "id": "103",
+    "answer": "A",
+    "correct": false,
+    "record": "237a8f79-fa93-4b05-8b88-ae2764fdbc36"
+   },
+   {
+    "id": "104",
+    "answer": "D",
+    "correct": true,
+    "record": "bc5bc3a9-7999-40d8-91d6-a8d31f214017"
+   },
+   {
+    "id": "109",
+    "answer": "D",
+    "correct": true,
+    "record": "95d6f31d-357c-480b-b54e-3117c96aeb15"
+   },
+   {
+    "id": "11",
+    "answer": "E",
+    "correct": false,
+    "record": "16be6947-5f57-42cf-af9e-597d1753745e"
+   },
+   {
+    "id": "113",
+    "answer": "G",
+    "correct": true,
+    "record": "462dbf1e-964e-4b65-9700-801b10f5e5f6"
+   },
+   {
+    "id": "118",
+    "answer": "G",
+    "correct": false,
+    "record": "8f65044e-67d6-4a21-8965-28c0d6aa92d5"
+   }
+  ]
+ }
+}

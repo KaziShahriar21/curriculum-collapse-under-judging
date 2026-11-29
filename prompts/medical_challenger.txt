@@ -1,9 +1,10 @@
 # prompt_id: medical_challenger
-# version: v1
+# version: v2
 # role: challenger
 # arm: medical
 # source: written for Topic C, modelled on the math Challenger
 # changes vs math: no program; the Challenger states its intended answer in <answer>, which is hidden from the judge and kept only as an extra reference (like the math <python> block).
+# changes v2 (Nov 2026, decision record: Challenger feedback): adds {{feedback}}, how many of the Solver's 10 answers were accepted on the Challenger's most recent questions (the first DeepInfra pilots kept no medical question: most had 8-10 of 10 accepted). Counts come from the judge, never from the oracle or the answer key.
 # note: MedThink-Bench questions have four (A–D) or five (A–E) options, and a few are yes/no/maybe; the Challenger is asked for four or five options.
 # ---
 === system ===
@@ -26,5 +27,8 @@ Medical domain for this question: {{domain}}
 
 Questions from earlier rounds (for style only; write a new question that is clearly different from all of these):
 {{history}}
+
+How the solver did on your most recent questions (10 answers each). A question is used only when 3 to 7 of the 10 answers are accepted, so aim for a question the solver gets right about half the time:
+{{feedback}}
 
 Write one new question now. Remember to format the output exactly as instructed.

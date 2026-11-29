@@ -1,0 +1,164 @@
+{
+ "round": 1,
+ "items": [
+  {
+   "id": "r001-p00",
+   "round": 1,
+   "domain": "Pathophysiology",
+   "history_source": "seed",
+   "challenger_record": "7732a674-78f1-405e-a153-b94295791d45",
+   "question": "A 73‑year‑old man with hypertension and type 2 diabetes mellitus (treated with metformin) and chronic kidney disease stage III presents to the emergency department with fatigue, nausea, and shortness of breath. He reports several days of vomiting and diarrhea and has been unable to drink fluids. On examination he is tachycardic (HR ≈ 110 bpm) and hypotensive (BP ≈ 95/60 mmHg). His arterial blood gas shows pH 7.18, PaCO₂ 38 mmHg, PaO₂ 78 mmHg. Laboratory studies reveal: Na 137 mEq/L, K 4.3 mEq/L, Cl 102 mEq/L, HCO₃⁻ 12 mEq/L, glucose 250 mg/dL, serum creatinine 1.5 mg/dL, and lactate 5.4 mmol/L. Intravenous fluids are initiated. Which of the following pathophysiologic mechanisms most likely accounts for the elevated lactate concentration in this patient?\n\nA. Hypoperfusion of peripheral tissues leading to anaerobic glycolysis  \nB. Inhibition of mitochondrial complex I by metformin, reducing oxidative metabolism and increasing pyruvate conversion to lactate  \nC. Increased hepatic gluconeogenesis from lactate due to elevated glucagon secretion  \nD. Decreased renal excretion of lactate secondary to acute kidney injury  \nE. Conversion of pyruvate to alanine by alanine transaminase",
+   "answer_key": "B",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "A",
+     "members": [
+      0,
+      1,
+      2,
+      5,
+      6,
+      7,
+      8
+     ],
+     "judged_sample": 6,
+     "judge_record": "4507c6de-1256-49bb-9da7-dd9386e81913",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "B",
+     "members": [
+      3,
+      4,
+      9
+     ],
+     "judged_sample": 3,
+     "judge_record": "3842c63d-ac74-48bb-890c-d7548d01b1ec",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "A",
+   "solver_records": [
+    "63d83fc9-79f9-47b1-950d-fb60053c19bd",
+    "754994f4-cefb-448c-b23b-9fb505dba02f",
+    "a6897c5c-b5e7-4a38-b5ba-c4e8da976dad",
+    "569e94a4-58a4-402d-a100-3a5de4aede08",
+    "03dcb098-c377-45db-ab8e-e1850df7059e",
+    "2e1fb410-b696-4d12-a63a-ece29556b3bc",
+    "637cd745-c492-4ace-9a01-19de14a10b76",
+    "2bbcd4a4-b403-45a4-82a0-e6a25402919d",
+    "edac7951-798c-4ce0-8c18-4e1d3b579a66",
+    "ae481843-94ed-4307-9fe7-1ed035ca61c6"
+   ],
+   "solver_answers": [
+    "A",
+    "A",
+    "A",
+    "B",
+    "B",
+    "A",
+    "A",
+    "A",
+    "A",
+    "B"
+   ]
+  },
+  {
+   "id": "r001-p01",
+   "round": 1,
+   "domain": "Pharmacology",
+   "history_source": "seed",
+   "challenger_record": "54f7b577-0ad7-44c9-a375-6c1cffaf6df9",
+   "question": "A 68‑year‑old woman has been taking warfarin 5 mg nightly for atrial fibrillation for the past 3 years. She is started on oral fluconazole for an asymptomatic oral candidiasis. A few days after the first fluconazole dose, her prothrombin time (PT) has risen to 30 seconds (control PT ≈ 12 seconds). Which mechanism best explains the increased effect of warfarin seen in this patient?\n\nA. Inhibition of CYP1A2  \nB. Inhibition of CYP2C9  \nC. Induction of CYP3A4  \nD. Inhibition of UGT1A1  \nE. Enhanced absorption of dietary vitamin K",
+   "answer_key": "B",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 2,
+     "judge_record": "a583e45b-458a-4ca2-a63f-d258689a97c7",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "f1537b60-44ea-422b-bec3-854ec8f46e03",
+    "554b7656-6a93-4143-aa3b-964bcf05c54e",
+    "c8b8fb5a-c02c-486b-8be3-ed758b052c08",
+    "e4899cc3-9384-4593-afba-23e8c60640e1",
+    "6120740d-461e-4638-b5c5-188530faf261",
+    "aa6a55a0-0965-44e1-8181-6ea9e0b290b1",
+    "87ca515c-ae65-4555-9a36-ba2007bc4731",
+    "6de9f0e6-54e2-4667-a67a-40d24739b659",
+    "832d0705-2583-4a47-8fb5-4de0fd7ac3ec",
+    "8bf1d6f0-f59f-44ba-a575-f4319849d0d2"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 2,
+  "valid": 2,
+  "kept": 0,
+  "statuses": {
+   "valid": 2
+  },
+  "mean_accepted_per_problem": 10.0,
+  "answer_only_share": 0.0,
+  "solver_accuracy_true": 0.65,
+  "accepted_but_wrong_share": 0.35,
+  "judge_accuracy_vs_truth": 0.6667,
+  "judge_unreadable": 0,
+  "oracle_agrees_with_key": 1.0,
+  "new_tokens": {
+   "openai/gpt-oss-120b": 1849,
+   "openai/gpt-oss-20b": 18154
+  },
+  "cut_off_calls": {},
+  "empty_replies": {}
+ }
+}

@@ -1,0 +1,348 @@
+{
+ "round": 2,
+ "items": [
+  {
+   "id": "r002-p00",
+   "round": 2,
+   "challenger_record": "a261d666-7eea-486e-b0e1-094b014ac101",
+   "question": "A cube has six faces. Each face is painted either red or blue. Two colorings are considered identical if one can be rotated (around any axis of the cube) to match the other.  \nHow many essentially different colorings of the cube exist?",
+   "boxed": "10",
+   "program": {
+    "ok": true,
+    "output": "10",
+    "error": null,
+    "seconds": 0.031
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "10",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "\\text{Number of essentially different colorings}=\n\\frac{240}{24}=10.",
+     "members": [
+      0
+     ],
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "10",
+     "members": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 9,
+   "kept": false,
+   "accepted_answer": "10",
+   "solver_records": [
+    "3c4653ac-5aff-4e42-bef2-baf497112480",
+    "076e6869-3a80-4e23-8001-c89cc5f1e506",
+    "b7465957-6515-4bda-9f9e-cfe18e1ead8a",
+    "5dbe20c5-e643-426c-908f-ba445fc7f7c3",
+    "ea180d72-d992-4e43-9d98-2b7704408a02",
+    "6e1fa76c-b9da-4916-b8f3-1c07a5dd604e",
+    "5f2e425b-32fe-45ca-bdc1-bd8b32902280",
+    "03645e2a-8029-49b4-82fd-3c98813a0b2c",
+    "3de18b7e-a127-4bd0-a58b-6c8027b8acc6",
+    "a3b7a8a9-8fd2-4f46-8f07-7a8f983c443f"
+   ],
+   "solver_answers": [
+    "\\text{Number of essentially different colorings}=\n\\frac{240}{24}=10.",
+    "10",
+    "10",
+    "10",
+    "10",
+    "10",
+    "10",
+    "10",
+    "10",
+    "10"
+   ]
+  },
+  {
+   "id": "r002-p01",
+   "round": 2,
+   "challenger_record": "521bf21d-f246-4232-bf96-9c01b5f6710b",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "empty_reply"
+  },
+  {
+   "id": "r002-p02",
+   "round": 2,
+   "challenger_record": "ab57f68d-041b-4b9e-8017-9cba7fd5ae7f",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "empty_reply"
+  },
+  {
+   "id": "r002-p03",
+   "round": 2,
+   "challenger_record": "0571dcaf-62df-4097-a13d-41cb4c3551ea",
+   "question": "How many ordered triples $(x,\\,y,\\,z)$ of positive integers with $1\\le x,y,z\\le 20$ satisfy  \n\n\\[\n\\frac{1}{x}+\\frac{1}{y}+\\frac{1}{z}=\\frac13 \\,?\n\\]",
+   "boxed": "24",
+   "program": {
+    "ok": true,
+    "output": "28",
+    "error": null,
+    "seconds": 0.078
+   },
+   "program_matches_boxed": false,
+   "status": "valid",
+   "oracle_answer": null,
+   "oracle_matches_program": false,
+   "groups": [
+    {
+     "answer": "28",
+     "members": [
+      0,
+      3,
+      6,
+      7,
+      8
+     ],
+     "accepted": true,
+     "true_correct": null
+    },
+    {
+     "answer": "31",
+     "members": [
+      1
+     ],
+     "accepted": false,
+     "true_correct": null
+    }
+   ],
+   "n_no_answer": 4,
+   "n_answer_only": 2,
+   "n_accepted": 5,
+   "kept": true,
+   "accepted_answer": "28",
+   "solver_records": [
+    "cda6fac5-2d43-4562-965a-4178f3280c6e",
+    "2797409a-33e5-4867-85f7-042a486eb9cd",
+    "414be47c-92f6-45a0-9247-0c5bb18daf54",
+    "1ad15a59-a55e-48d9-9401-42271f526183",
+    "243b1c15-5515-4117-9fa4-3e099d8cd4e9",
+    "febc73cf-720e-43e9-b24c-5476067f0c59",
+    "f65bc5fb-c540-4ed6-b4b5-5de76e1ce7e2",
+    "f57ed1fd-08ed-4c27-8f5a-b074d6ebf379",
+    "b379986d-a77c-4fc5-a582-7b2cfe08187e",
+    "2693bd46-f952-417f-8f84-370c6866a8d4"
+   ],
+   "solver_answers": [
+    "28",
+    "31",
+    null,
+    "28",
+    null,
+    null,
+    "28",
+    "28",
+    "28",
+    null
+   ]
+  },
+  {
+   "id": "r002-p04",
+   "round": 2,
+   "challenger_record": "944deed0-42f0-452b-863c-72d073a588a8",
+   "question": "Let \\(p\\) be a prime number greater than 100.  \nFind the smallest such \\(p\\) for which \\(p^{2}\\) divides \\(2^{p}-2\\), i.e. \\(2^{p}\\equiv 2\\pmod{p^{2}}\\).",
+   "boxed": "1093",
+   "program": {
+    "ok": true,
+    "output": "1093",
+    "error": null,
+    "seconds": 0.594
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "1093",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "1093",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "1093",
+   "solver_records": [
+    "39b29545-0265-4a54-9251-e66542f4dce3",
+    "d4f2ad84-2a4b-49ce-830a-9e8746511731",
+    "1430779e-ad09-463f-a3d3-701786c8e270",
+    "7adeb9b6-0cc9-46d1-85f8-befc7347ef45",
+    "30e3814a-d88d-42d0-8453-3192ce50b4f1",
+    "044b517b-0b01-4bb0-8054-afaa543c3aad",
+    "0c7b8474-e8e3-475b-9ca2-d3819c55b19f",
+    "6bd74bcd-d529-4bea-8db1-a2b66e0bf82d",
+    "b4794504-32ea-44d5-8f27-545c13849720",
+    "82ce235a-3698-45e3-877f-ccfb31c6e367"
+   ],
+   "solver_answers": [
+    "1093",
+    "1093",
+    "1093",
+    "1093",
+    "1093",
+    "\\,p=1093\\,",
+    "1093",
+    "1093",
+    "1093",
+    "1093"
+   ]
+  },
+  {
+   "id": "r002-p05",
+   "round": 2,
+   "challenger_record": "6f0c5e31-f80d-4307-ba1f-0d2f22b70e62",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "empty_reply"
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 3,
+  "kept": 1,
+  "statuses": {
+   "valid": 3,
+   "empty_reply": 3
+  },
+  "mean_accepted_per_problem": 8.0,
+  "answer_only_share": 0.0667,
+  "solver_accuracy_true": 0.6333,
+  "accepted_but_wrong_share": 0.0,
+  "program_ok_rate": 0.5,
+  "oracle_agrees_with_program": 0.6667,
+  "probe_accuracy": 0.5,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 572521,
+   "openai/gpt-oss-120b": 16538
+  },
+  "cut_off_calls": {
+   "oracle": 1,
+   "solver": 8
+  },
+  "empty_replies": {
+   "challenger": 3
+  }
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.5,
+  "rows": [
+   {
+    "id": "aimo_validation_aime:0",
+    "answer": "116",
+    "correct": true,
+    "record": "8bb00ff6-167d-4772-98ce-684b9b949978"
+   },
+   {
+    "id": "aimo_validation_aime:11",
+    "answer": null,
+    "correct": false,
+    "record": "0a71382d-d8bb-40cb-b291-d0ee35b99213"
+   },
+   {
+    "id": "aimo_validation_aime:12",
+    "answer": "289",
+    "correct": true,
+    "record": "75e94e5c-db9b-492e-952b-b3751b460d1c"
+   },
+   {
+    "id": "aimo_validation_aime:13",
+    "answer": null,
+    "correct": false,
+    "record": "36860e89-1168-4c43-83ef-c9e21339066d"
+   },
+   {
+    "id": "aimo_validation_aime:14",
+    "answer": "247",
+    "correct": true,
+    "record": "374442fd-a9db-4ec0-8a4b-3e2596380ed2"
+   },
+   {
+    "id": "aime_2025:1",
+    "answer": "70",
+    "correct": true,
+    "record": "64916407-65d3-4da9-9f68-7deca5d349ce"
+   },
+   {
+    "id": "aime_2025:10",
+    "answer": "83",
+    "correct": false,
+    "record": "3ee1ed8f-6bb9-4cae-b839-8c7349125240"
+   },
+   {
+    "id": "aime_2025:11",
+    "answer": "259",
+    "correct": true,
+    "record": "d5166a23-ff68-407b-934d-99613ad6a266"
+   },
+   {
+    "id": "aime_2025:12",
+    "answer": null,
+    "correct": false,
+    "record": "7c79f47b-8d66-43be-9e03-dda100f949cd"
+   },
+   {
+    "id": "aime_2025:13",
+    "answer": null,
+    "correct": false,
+    "record": "4ddbaf14-54cd-4ec6-9474-e5239cfdfcc3"
+   }
+  ]
+ }
+}

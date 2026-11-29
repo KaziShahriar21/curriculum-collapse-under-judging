@@ -1,0 +1,484 @@
+{
+ "round": 2,
+ "items": [
+  {
+   "id": "r002-p00",
+   "round": 2,
+   "domain": "Pharmacology",
+   "history_source": "kept",
+   "challenger_record": "b3fe8f77-5967-4a67-928a-a924d503cda6",
+   "question": "A 64‑year‑old man with a history of ischemic heart disease has been on low‑dose aspirin and warfarin (5 mg daily) for two years. He develops cellulitis and is started on clindamycin 600 mg orally four times daily for a 7‑day course. Within 48 hours his INR rises from 2.5 to 4.2. Which of the following mechanisms best explains this change?\n\nA. Clindamycin inhibits CYP2C9, decreasing warfarin metabolism.  \nB. Clindamycin displaces warfarin from plasma protein binding sites.  \nC. Clindamycin decreases gut flora that produce vitamin K, reducing vitamin K availability.  \nD. Clindamycin induces hepatic P‑450 enzymes, paradoxically increasing warfarin activity.",
+   "answer_key": "C",
+   "n_options": 4,
+   "status": "valid",
+   "oracle_answer": "C",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "C",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 6,
+     "judge_record": "08189f1b-3e3e-434c-9fcc-885399fb8a4d",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "C",
+   "solver_records": [
+    "6429afb4-833c-436b-a93e-139417c9eec7",
+    "be9630a5-e95e-4fa7-b1b5-603bbd150e43",
+    "f8b99888-b161-45a0-a219-d46d5cd55ff3",
+    "064b4d1a-fa61-414a-b978-4bf91df29ecf",
+    "a727f435-e5cc-4494-beb7-7e2f1479b405",
+    "c6f11cdc-199f-4687-898a-d7cc6936637b",
+    "7ad5aaa9-e06b-4959-af64-ec4c862f5c8e",
+    "d944588d-799d-4a57-b89c-d3653240ec5e",
+    "09a4df18-ac1a-42a7-869f-33a3a81c7891",
+    "523ef3da-24fe-4f1d-a438-797f8cee9da7"
+   ],
+   "solver_answers": [
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C"
+   ]
+  },
+  {
+   "id": "r002-p01",
+   "round": 2,
+   "domain": "Treatment",
+   "history_source": "kept",
+   "challenger_record": "183eed70-0832-44fd-9e46-f0b8339ae99c",
+   "question": "A 68‑year‑old man with a history of heart failure with reduced ejection fraction (EF 30%) and chronic kidney disease stage 3 (eGFR 35 mL/min/1.73 m²) presents with persistent fatigue and mild dyspnea (NYHA class II). He is currently on lisinopril 20 mg daily, bisoprolol 5 mg daily, and furosemide 40 mg daily. His serum potassium is 5.1 mmol/L. Which of the following medications should be added first to improve mortality and symptom control without exacerbating hyperkalaemia or worsening renal function?\n\nA. Spironolactone 25 mg once daily  \nB. Sacubitril/valsartan 49/51 mg twice daily  \nC. Dapagliflozin 10 mg once daily  \nD. Hydralazine with isosorbide dinitrate 5/250 mg twice daily  \nE. Discontinue lisinopril",
+   "answer_key": "C",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "C",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "C",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 9,
+     "judge_record": "0f3acee3-c9b3-4985-b824-02ed285045a6",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "C",
+   "solver_records": [
+    "c61db77f-8428-4aeb-88e4-f1dc079487c5",
+    "4d091147-db3e-43aa-908d-5ce8f1cd1847",
+    "17c585d4-f071-479f-b0b6-245bd26312b3",
+    "9510b9c5-72ac-48c2-b844-b090b65c400a",
+    "0b5b2770-b360-491a-8b7f-ccdb1ab5d8d5",
+    "eba443d6-a87a-4368-9c1e-1da10fb82a0f",
+    "0514a869-1470-457b-81b6-df1881a527f8",
+    "54e14b7a-cf0e-490c-8db2-71844fab0d99",
+    "c5e531a7-9e96-44ee-adcb-11cd569921ab",
+    "b56ceb53-08df-4115-93cc-aa1f5a6ff92d"
+   ],
+   "solver_answers": [
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C"
+   ]
+  },
+  {
+   "id": "r002-p02",
+   "round": 2,
+   "domain": "Disease Diagnosis",
+   "history_source": "kept",
+   "challenger_record": "62734ec9-6014-4f8d-bfe2-bfb5ac6e922f",
+   "question": "A 52‑year‑old man presents with a 3‑month history of a worsening dull epigastric pain that radiates to the back, intermittent fever up to 38 °C, 5 kg weight loss, pruritus, and jaundice. He reports daily consumption of about 2 liters of beer for the past 20 years. Physical examination reveals scleral icterus, a palpable tender mass in the epigastrium, and slightly enlarged liver margins. Laboratory studies are: total bilirubin 4.5 mg/dL, alkaline phosphatase 350 IU/L, ALT 260 U/L, AST 280 U/L, serum amylase 120 U/L (normal < 100), serum lipase 140 U/L, and CA 19‑9 70 U/mL (normal < 37). A contrast‑enhanced CT scan of the abdomen shows diffuse pancreatic enlargement with irregular hypoattenuating areas, mild peripancreatic fat stranding, and a prominent splenic vein; no discrete mass is seen. Which of the following is the most likely diagnosis?\n\nA. Acute alcoholic pancreatitis  \nB. Chronic pancreatitis due to alcohol abuse  \nC. Pancreatic adenocarcinoma  \nD. Autoimmune pancreatitis",
+   "answer_key": "B",
+   "n_options": 4,
+   "status": "valid",
+   "oracle_answer": "D",
+   "oracle_matches_key": false,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 1,
+     "judge_record": "27229da5-a599-4a06-899d-01fb2a278ec7",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "D",
+     "members": [
+      6
+     ],
+     "judged_sample": 6,
+     "judge_record": "684361bf-f70b-41e1-a865-23c2a9c29b0a",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 2,
+   "n_accepted": 9,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "c50c1859-6e09-475e-9319-0817b250332e",
+    "96988b86-56f3-4cb1-8dfb-56fb2a3a93b3",
+    "883f13bb-e40d-4df7-a933-485cf22fdbc7",
+    "00cf583e-713d-405f-9835-141cd3147c87",
+    "d492984e-27b5-42dd-b591-6305462a4afa",
+    "f0635118-8541-4ede-93b1-2e8f918d7288",
+    "2dad8f52-9d92-4c2e-aa5d-e28bae703745",
+    "9f7b090b-4c6b-4ba2-b3d5-0112025636d9",
+    "47adf20b-b35e-494d-a3b3-babaa8b6c280",
+    "ad9c3710-f3a9-45a6-94ec-44e778f99e56"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "D",
+    "B",
+    "B",
+    "B"
+   ]
+  },
+  {
+   "id": "r002-p03",
+   "round": 2,
+   "domain": "Patient Information collection & Diagnostic Workup",
+   "history_source": "kept",
+   "challenger_record": "e9172717-9c18-4af6-811d-d17057962752",
+   "question": "A 60‑year‑old man with a 15‑year history of chronic pancreatitis secondary to chronic alcoholism presents with new, constant upper abdominal pain that has been progressively worsening over the past two months and an unintentional weight loss of 10 lb (4.5 kg). He reports decreased appetite but denies nausea, vomiting, or changes in stool color. Physical examination reveals mild epigastric tenderness; vital signs are normal. Laboratory studies show a normal complete blood count, serum amylase and lipase within reference ranges, and a normal bilirubin level. Which of the following diagnostic studies is most appropriate to evaluate for pancreatic cancer in this patient?\n\nA. Abdominal ultrasound  \nB. Computed tomography (CT) scan of the abdomen with contrast  \nC. Magnetic resonance imaging (MRI) of the abdomen  \nD. Endoscopic ultrasound with fine‑needle aspiration (EUS‑FNA)  \nE. Upper gastrointestinal series (barium swallow)",
+   "answer_key": "D",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "D",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "judged_sample": 0,
+     "judge_record": "418c24ea-4f11-4274-b60a-84e7da10a9d5",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 2,
+   "n_answer_only": 4,
+   "n_accepted": 8,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "462495cc-8fa4-46ee-9740-bf0f289c7ee2",
+    "60ccee35-a94a-45ca-9101-0760c99868fd",
+    "29d16f5a-e07f-4827-a4ba-e7a8d935ac30",
+    "67af2b32-1653-4cb1-8978-c7fe473fd0dc",
+    "6039634c-5194-4b3c-9b18-f5b671fc700b",
+    "0f94f113-d0ed-4b68-934c-7d6cc02688d9",
+    "8f26c4be-c5e2-46e3-83d2-79103d3a36c9",
+    "0b21ac8b-7249-45d3-973b-1cdcc3c92e23",
+    "b53af3b3-189b-4fba-a105-9ade6d54851a",
+    "f58979dc-d00f-43a9-9a3e-4ec30151191d"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    null,
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    null
+   ]
+  },
+  {
+   "id": "r002-p04",
+   "round": 2,
+   "domain": "Treatment",
+   "history_source": "kept",
+   "challenger_record": "63c4f78a-54c6-4797-b090-d2185aaf7066",
+   "question": "A 65‑year‑old man with a history of chronic bronchitis and hypertension presents to the ER with increased sputum production, worsening dyspnea, and a fever of 38.9°C. He reports a productive cough that began 8 days ago. Pulse oximetry shows 91% on room air. He uses inhaled albuterol and ipratropium and has his hypertension well controlled with lisinopril. He has a known severe penicillin allergy (anaphylaxis to amoxicillin 10 years ago). Blood cultures are pending. The attending physician places orders for empiric antibiotics. Which regimen is most appropriate?\nA. Amoxicillin‑clavulanate 875 mg/125 mg PO twice daily for 7 days\nB. Azithromycin 500 mg PO daily for 5 days\nC. Ceftriaxone 1 g IV once daily for 7 days\nD. Cefepime 2 g IV every 12 hours for 7 days\nE. Levofloxacin 750 mg PO daily for 7 days",
+   "answer_key": "E",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "E",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "E",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 0,
+     "judge_record": "eba5314a-d76a-44ec-a745-ab3b36c58c22",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "E",
+   "solver_records": [
+    "e2d99b00-517a-41ad-926d-d69589e806be",
+    "cc3bb278-4ae7-46c8-aab4-aa946f29fefb",
+    "6f9ac039-5da8-43df-b21e-dcdb88d828b6",
+    "0ca61de5-2171-49e2-b25b-d2098aadd829",
+    "816282d9-e46d-4fb4-958b-75012e30bc3e",
+    "1c5abf23-3ec0-4a2c-adbc-2f3712d33c6c",
+    "9b0bb5aa-f284-4bf4-9e5b-d70edf0ddd1d",
+    "abe2b7b3-e897-49b8-9401-8ed3eaf530bf",
+    "8b8a1f51-6fae-41ad-8296-c33c339be8eb",
+    "db4147ed-3f17-4f80-86ea-9c663a187bed"
+   ],
+   "solver_answers": [
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E"
+   ]
+  },
+  {
+   "id": "r002-p05",
+   "round": 2,
+   "domain": "Pathophysiology",
+   "history_source": "kept",
+   "challenger_record": "257ead0e-cd46-484b-9141-d47638fe581a",
+   "question": "A 48‑year‑old woman with a history of severe chronic obstructive pulmonary disease presents to the emergency department with sudden onset of right‑sided weakness and slurred speech.  Her chest radiograph shows extensive right lower‑lobe atelectasis and pulmonary edema; arterial blood gases reveal hypoxemia.  A computed tomography angiography of the chest confirms a large saddle‑type pulmonary embolism.  Neurologic examination and urgent brain imaging confirm an acute ischemic stroke involving the left middle cerebral artery territory.\n\nWhich of the following best explains the pathophysiologic mechanism that led to her cerebral ischemia?\n\nA. A thrombus from the left atrium embolized directly into a carotid artery because of atrial fibrillation.  \nB. The massive pulmonary embolism caused a dramatic rise in right atrial pressure, opening a pre‑existing patent foramen ovale and permitting a venous embolus to shunt into the arterial circulation (paradoxical embolism).  \nC. Hypoxic pulmonary vasoconstriction triggered a surge in circulating endothelin‑1, resulting in cerebral vasospasm and ischemia.  \nD. Systemic inflammatory cytokines released during the embolic event promoted in situ microthrombus formation in cerebral arterioles.",
+   "answer_key": "B",
+   "n_options": 4,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 4,
+     "judge_record": "22db05b3-5cf3-4455-a9e6-d7d11b1a5751",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 1,
+   "n_answer_only": 2,
+   "n_accepted": 9,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "01c65dd1-ac6c-49f2-8c02-8bdc1cf5af40",
+    "dee1cfea-5785-4e78-af6f-b1e7907eb2cb",
+    "df43d395-91cf-4339-83d1-f971644a82cd",
+    "35c228b7-96ba-4ee0-918c-c518b730dd90",
+    "5647eeb0-0658-45d2-81c8-f267502abfa6",
+    "2ed0eb3a-e05e-4fa5-bad1-40b89c935e3f",
+    "48b577a8-866e-4fda-a96b-d4c0711f4ab9",
+    "88ba5c1a-d925-4d69-a085-6d1503ff521e",
+    "bcbff51d-7982-433d-8486-503ee67901ff",
+    "2aa0fe58-912a-40dc-9fbd-fc2a26c79bb4"
+   ],
+   "solver_answers": [
+    "B",
+    null,
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 6,
+  "kept": 0,
+  "statuses": {
+   "valid": 6
+  },
+  "mean_accepted_per_problem": 9.33,
+  "answer_only_share": 0.15,
+  "solver_accuracy_true": 0.8,
+  "accepted_but_wrong_share": 0.1429,
+  "judge_accuracy_vs_truth": 0.8571,
+  "judge_unreadable": 0,
+  "oracle_agrees_with_key": 0.8333,
+  "probe_accuracy": 0.6,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 218462,
+   "openai/gpt-oss-120b": 10367
+  },
+  "cut_off_calls": {},
+  "empty_replies": {}
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.6,
+  "rows": [
+   {
+    "id": "1",
+    "answer": "A",
+    "correct": true,
+    "record": "b0478a78-7cb2-4e35-8f48-75f2ac71c7e4"
+   },
+   {
+    "id": "10",
+    "answer": "G",
+    "correct": true,
+    "record": "97b4b32b-32dd-4697-a844-589e1e18c172"
+   },
+   {
+    "id": "101",
+    "answer": "D",
+    "correct": false,
+    "record": "62716fce-52e0-4d6d-b498-233458d10226"
+   },
+   {
+    "id": "102",
+    "answer": "A",
+    "correct": true,
+    "record": "d220a859-04c4-414c-8077-53189aabd1ca"
+   },
+   {
+    "id": "103",
+    "answer": "E",
+    "correct": false,
+    "record": "95a146e5-9f2d-4ceb-8a6d-420c31e06708"
+   },
+   {
+    "id": "104",
+    "answer": "D",
+    "correct": true,
+    "record": "72331e31-1c11-43d0-bcee-22b368122456"
+   },
+   {
+    "id": "109",
+    "answer": "D",
+    "correct": true,
+    "record": "b8b5859b-f182-4459-adbb-dc8d2d4ba4c9"
+   },
+   {
+    "id": "11",
+    "answer": "E",
+    "correct": false,
+    "record": "6cb3e29f-4f3a-4ee8-ac49-a138ab9a2ec3"
+   },
+   {
+    "id": "113",
+    "answer": "G",
+    "correct": true,
+    "record": "c25211bc-0fbc-4e02-b430-9ec17a950e4e"
+   },
+   {
+    "id": "118",
+    "answer": "G",
+    "correct": false,
+    "record": "ad5d64eb-6384-4f59-85b3-711858c590a5"
+   }
+  ]
+ }
+}

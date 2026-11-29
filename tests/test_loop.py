@@ -266,3 +266,64 @@ def test_provider_tables_and_cache_key(tmp_path, monkeypatch):
     monkeypatch.setenv("LLM_PROVIDER", "nope")
     with pytest.raises(RuntimeError):
         providers.active_name()
+
+
+class AllRightFake(LoopFake):
+    """The Solver is always right, so nothing is kept and every round's prompts are identical
+    (what happened in the first DeepInfra pilots)."""
+    def reply(self, msgs):
+        t = "\n".join(m["content"] for m in msgs)
+        if "Please reason step by step" in t and "Solved problems from earlier rounds" in t:
+            return "work\n\\boxed{4}"
+        return super().reply(msgs)
+
+
+def test_identical_prompts_in_later_rounds_are_new_samples_not_replays(frozen_root, tmp_path):
+    fake = AllRightFake()
+    done = _run(frozen_root, tmp_path, ["--arm", "math", "--condition", "checker", "--rounds", "3",
+                                        "--problems", "2", "--probe-n", "2"], fake)
+    assert all(not it["kept"] for r in done for it in r["items"])       # nothing kept
+    statuses = [it["status"] for r in done for it in r["items"]]
+    assert "duplicate" not in statuses                                  # round 2+ got fresh problems
+    assert fake.n_q == 6                                                # 3 rounds x 2 Challenger calls
+    log = [json.loads(l) for l in open(tmp_path / "logs" / "stage2-math-checker-deepinfra.jsonl")]
+    probe = [r for r in log if r["item_id"].startswith("probe")]
+    assert len(probe) == 6 and not any(r.get("cache_hit") for r in probe)   # probe answered afresh each round
+    # but a resume of the same round still replays instead of paying again
+    fake2 = AllRightFake()
+    _run(frozen_root, tmp_path, ["--arm", "math", "--condition", "checker", "--rounds", "3",
+                                 "--problems", "2", "--probe-n", "2"], fake2)
+    assert fake2.calls == 0
+
+
+
+def test_challenger_sees_how_its_recent_problems_did(frozen_root, tmp_path):
+    fake = AllRightFake()          # every answer right: every problem is "too easy"
+    done = _run(frozen_root, tmp_path, ["--arm", "math", "--condition", "judge", "--rounds", "2",
+                                        "--problems", "2"], fake)
+    log = [json.loads(l) for l in open(tmp_path / "logs" / "stage2-math-judge-deepinfra.jsonl")]
+    chal = [r for r in log if r["role"] == "challenger"]
+    r1 = [r["messages"][-1]["content"] for r in chal if r["round"] == 1]
+    r2 = [r["messages"][-1]["content"] for r in chal if r["round"] == 2]
+    assert all("How the solver did" in t and "(none yet)" in t.split("How the solver did")[1] for t in r1)
+    q1 = done[0]["items"][0]["question"]
+    assert all(q1 in t and "10 of 10 answers accepted (too easy)" in t for t in r2)
+    # the counts are the judge's acceptances, never the oracle's
+    import topic_c.loop as L
+    loop = L.Loop.__new__(L.Loop)
+    loop.cfg = L.LoopConfig(run_id="x", arm="math", condition="judge")
+    item = {"status": "valid", "question": "Q?", "n_accepted": 5,
+            "groups": [{"answer": "4", "members": list(range(10)), "accepted": False, "true_correct": True}]}
+    assert "5 of 10 answers accepted (kept)" in loop.challenger_feedback([{"items": [item]}])
+    item["n_accepted"] = 1
+    assert "(too hard)" in loop.challenger_feedback([{"items": [item]}])
+
+
+def test_feedback_can_be_switched_off_and_is_recorded(frozen_root, tmp_path):
+    import run_loop
+    from topic_c.loop import LoopConfig
+    assert LoopConfig(run_id="x", arm="math", condition="judge").challenger_feedback is True
+    _run(frozen_root, tmp_path, ["--arm", "math", "--condition", "checker", "--rounds", "1", "--problems", "1"],
+         LoopFake())
+    cfg = json.loads((tmp_path / "runs" / "stage2-math-checker-deepinfra" / "config.json").read_text())
+    assert cfg["challenger_feedback"] is True

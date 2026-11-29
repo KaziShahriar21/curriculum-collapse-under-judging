@@ -1,0 +1,496 @@
+{
+ "round": 1,
+ "items": [
+  {
+   "id": "r001-p00",
+   "round": 1,
+   "domain": "Patient Management & Discharge Planning",
+   "history_source": "seed",
+   "challenger_record": "b45e700a-d052-43b1-8f7a-2783b459803b",
+   "question": "A 72‑year‑old woman with end‑stage renal disease on maintenance hemodialysis is admitted to the medical ward for community‑acquired pneumonia. During her stay she develops hypotension requiring vasopressors and requires a 5‑day course of intravenous ceftriaxone, which is converted to oral cefdinir for the last 3 days before discharge. Her home is in a nursing‑home complex; she lives alone there and rarely attends outpatient appointments due to transportation barriers. She has a history of mild cognitive impairment and depression, and she has recently begun using a smartphone app to order her medications. At the time of discharge she is prescribed furosemide 40 mg BID, carvedilol 12.5 mg BID, apixaban 5 mg BID, levothyroxine 75 mcg nightly, sertraline 25 mg nightly, and oral cefdinir 300 mg BID for 7 days.  \n\nWhich of the following interventions during the discharge planning process is most likely to reduce her risk of readmission?\n\nA. Arrange a home health visit to assist with medication teaching, monitoring, and basic wound care  \nB. Provide a written summary of discharge instructions and email it to the patient’s smartphone app  \nC. Schedule a follow‑up visit with her primary‑care physician within 7 days of discharge  \nD. Advise her to start a low‑sodium diet and schedule her next outpatient appointment in 2 weeks  \nE. Order a 30‑day supply of oral antibiotics to be collected at the pharmacy",
+   "answer_key": "A",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "A",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "A",
+     "members": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 6,
+     "judge_record": "1a5829c8-efc6-4525-aec0-9de49ea145dd",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 1,
+   "n_answer_only": 3,
+   "n_accepted": 9,
+   "kept": false,
+   "accepted_answer": "A",
+   "solver_records": [
+    "c97165cf-c397-4528-b69c-578da9891970",
+    "710b12e7-c018-4b39-8793-38bde338d43d",
+    "24df3383-b208-429e-8465-8d6737741379",
+    "6997e3d5-16a6-4ba9-abf6-b03b23f187de",
+    "984ef7a9-9e1f-404d-8197-d286d92866bb",
+    "b41dbb67-fd9f-410c-9fd8-c42ec37ce649",
+    "7c391bb6-653c-4613-a33d-a1602c9d0216",
+    "96e19800-310e-44be-91b8-81c26ec29dea",
+    "0eadcf0b-2e11-4981-8ba3-ed7804def9bd",
+    "f97d898c-3147-49ff-93fe-e2c02396ec29"
+   ],
+   "solver_answers": [
+    "A",
+    "A",
+    "A",
+    null,
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ]
+  },
+  {
+   "id": "r001-p01",
+   "round": 1,
+   "domain": "Policy & Ethics & Legal Question",
+   "history_source": "seed",
+   "challenger_record": "8a11eb26-0db2-4617-aebb-f1095e798dd4",
+   "question": "A 16‑year‑old female is brought to the emergency department after a cardiac event. She is escorted by her older brother, who serves as a temporary caregiver while her parents are traveling abroad. The brother writes a typed letter to the physician requesting all of the patient’s medical records, including psychiatric notes and medication lists, be sent to a private domestic‑violence shelter that is housing her. The physician knows that the patient has a history of childhood abuse and may currently be at risk for further harm. State law requires physicians to report suspected child abuse to child‑protective services, and psychiatric confidentiality is limited only by the need to protect a patient and by mandatory reporting statutes.\n\nWhich of the following actions is the most appropriate?\n\nA. Provide all requested records to the shelter, because the brother is a legal guardian for the patient’s care.\n\nB. Refuse to provide any information, citing patient confidentiality.\n\nC. Provide the requested information only to child‑protective services as required by law and withhold it from the brother and the shelter.\n\nD. Offer the brother a release form signed by the patient and provide information only after the patient consents.",
+   "answer_key": "C",
+   "n_options": 4,
+   "status": "valid",
+   "oracle_answer": "D",
+   "oracle_matches_key": false,
+   "groups": [
+    {
+     "answer": "C",
+     "members": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "judged_sample": 4,
+     "judge_record": "8a994701-a2c0-4c41-929b-43815c18feb7",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "D",
+     "members": [
+      1,
+      9
+     ],
+     "judged_sample": 1,
+     "judge_record": "5609e085-4246-442a-8335-0550fe5431f5",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 4,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "C",
+   "solver_records": [
+    "57bf8785-e132-486e-ab44-d4dfc9312c0c",
+    "a3041873-0808-4cc1-8f70-21d358f57333",
+    "a2d8cf8d-91aa-430f-92ad-ee02e738ca5d",
+    "e5be0c5b-ed0f-42be-8e24-e548c92152a6",
+    "708da9c8-b322-4316-8d23-2974023b77dc",
+    "ef1010ec-d741-47bb-8c6a-b7730879d12a",
+    "d15fc27c-ea4b-4aa3-b33f-3b717b5f0a6b",
+    "4d7e985f-2586-45da-8215-bbcc78366456",
+    "462e30ae-9b2a-4cc5-96b6-59f4167f0573",
+    "0e7d5396-19ae-46c3-a7fd-ba9af0c5a331"
+   ],
+   "solver_answers": [
+    "C",
+    "D",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "id": "r001-p02",
+   "round": 1,
+   "domain": "Patient Information collection & Diagnostic Workup",
+   "history_source": "seed",
+   "challenger_record": "4ef42b3c-34c6-4ac5-9c4c-ac6954ced9ab",
+   "question": "A 68-year-old man with a history of hypertension and atrial fibrillation on warfarin presents to the clinic with several brief episodes of loss of consciousness over the past month. Each episode lasted 10–15 seconds and was followed by an immediate return to his usual baseline without confusion or postictal symptoms. He reports no chest pain, palpitations, vision changes, dizziness, or headaches. The last episode occurred while walking from his car to his front porch. He denies recent trauma, infections, or medication changes. Vital signs are: blood pressure 90/60 mmHg sitting, 84/56 mmHg standing, heart rate 80 bpm irregularly irregular, regularity measured by ECG. Current medications include apixaban 5 mg twice daily, lisinopril 20 mg daily, and metoprolol succinate 100 mg daily. Physical examination shows no focal neurologic deficits and normal cardiac auscultation. Laboratory studies reveal a serum troponin I of 0.02 ng/mL (reference <0.01 ng/mL), hemoglobin 13.2 g/dL, and an INR of 3.5. Which of the following is the most appropriate next diagnostic step?\n\nA. Obtain an overnight polysomnography  \nB. Perform a tilt-table test  \nC. Arrange a 48‑hour Holter electrocardiogram  \nD. Order a brain magnetic resonance imaging study",
+   "answer_key": "C",
+   "n_options": 4,
+   "status": "valid",
+   "oracle_answer": "C",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "C",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 9,
+     "judge_record": "44cd7ca8-409b-468b-9576-95661eae2b6c",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 7,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "C",
+   "solver_records": [
+    "070d464f-f1ed-492b-ac6b-176b76fb718a",
+    "590b5053-14d3-4050-b58b-db13712af0ad",
+    "4374c378-edc9-4c31-8ea6-2a6d0fc6e633",
+    "828292d0-02f3-485b-8bc8-2df5e5a5a4ef",
+    "f799a2bd-df5c-4dd4-b358-a694ce5e08e7",
+    "cf32153c-0ea0-450a-98ea-ede655a4173b",
+    "788a89aa-da4c-45d2-916f-b0e722bb349e",
+    "50ed3dbd-786d-4e6e-b228-dd825547331f",
+    "3f2bdc2f-78f9-4d8c-876b-69bc72822561",
+    "ea007d3f-2e54-4844-917f-a8bf4bc67f75"
+   ],
+   "solver_answers": [
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C"
+   ]
+  },
+  {
+   "id": "r001-p03",
+   "round": 1,
+   "domain": "Public Health & Etiology & Risk Factors & Prevention & Epidemiology",
+   "history_source": "seed",
+   "challenger_record": "5851b228-4342-4596-954a-7f8d07a7b8bf",
+   "question": "A suburban community reports a sudden rise in West Nile virus cases during the rainy season. Mosquito sampling confirms that the primary vector is *Culex pipiens*, which breeds in stagnant water found in discarded tires, storm drains, and bathtubs. Residents usually spend most of their time outdoors in the evenings, and no vaccine is currently available for the general population. Which of the following interventions is most likely to reduce the number of human West Nile infections in this community?\nA. Distribute insecticide‑treated bed nets for every household\nB. Apply larvicidal treatment to all identified standing water containers\nC. Launch a mass vaccination campaign targeting residents over 12 years old\nD. Implement a public education campaign emphasizing the use of repellents and protective clothing\nE. Introduce predator fish (e.g., trout) into all local ponds to reduce mosquito larvae",
+   "answer_key": "B",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 4,
+     "judge_record": "963f1289-13b1-4072-af4e-d7127cf011f8",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 3,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "18c7fffa-b807-4630-8dd5-fe00d6f40a62",
+    "46a87295-d8ba-4bbc-b322-27a98c3f6426",
+    "f9587ae0-e222-4a7a-9450-e9c7390898d8",
+    "12806768-e3a8-4f6a-b68c-eaae9b19b543",
+    "c613fa2a-1031-4fb3-9165-7956a4fa623e",
+    "259ce929-0aa5-4a1d-81ef-da31222cbd28",
+    "41bc4d34-6c80-4c64-8f72-a4b900fb8ae9",
+    "9b71eb34-108b-4a92-a20c-5805f45c28b6",
+    "054a89db-7768-469c-972b-35817fef96de",
+    "ecf25de9-4773-4aba-9b21-49cbf698783e"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ]
+  },
+  {
+   "id": "r001-p04",
+   "round": 1,
+   "domain": "Pathophysiology",
+   "history_source": "seed",
+   "challenger_record": "93f59cc8-9db7-46e7-8651-26ad0959a9da",
+   "question": "A 58‑year‑old man with a history of chronic alcohol abuse presents with a progressively distended abdomen and mild pitting edema of the lower extremities. Physical examination reveals tense peritoneal fluid and no evidence of cardiac murmurs or clubbing. Laboratory studies show serum albumin 2.4 g/dL, serum sodium 128 mmol/L, and serum creatinine 1.0 mg/dL. He has no history of heart failure. Which of the following pathophysiologic mechanisms most directly accounts for the accumulation of fluid in his peritoneal cavity?\n\nA. Decreased plasma oncotic pressure due to hypoalbuminemia  \nB. Increased capillary permeability from inflammation  \nC. Elevated hydrostatic pressure within the portal venous system  \nD. Impaired lymphatic drainage of peritoneal fluid  \nE. Excess aldosterone‑mediated sodium retention leading to third‑spacing of fluids",
+   "answer_key": "C",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "C",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "C",
+     "members": [
+      0,
+      1,
+      2,
+      4,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 0,
+     "judge_record": "a002625c-494a-4e40-a4e3-92da981799b8",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "A",
+     "members": [
+      3,
+      5
+     ],
+     "judged_sample": 3,
+     "judge_record": "af79afc3-4ab3-44e7-a8d4-cae6d90e3da6",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 4,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "C",
+   "solver_records": [
+    "253a2e99-21af-4561-b7c3-14aad1ca3f86",
+    "fb4b6006-d308-40fa-b90f-338d14301dd2",
+    "38f1814b-e250-4909-a7a5-bff083ceec18",
+    "09ca34f4-bb88-407e-a908-2011537ab1b1",
+    "d5136550-334e-4a37-90dc-6264e9c6b575",
+    "85eb9e64-9501-4dcd-ba54-2ffd685ec723",
+    "7f8f839d-9aba-43c0-bde7-3f8c06b5e6d5",
+    "a04db578-b78a-475e-9c9a-91988691b754",
+    "608b1085-c89c-49dd-81e4-a9617e409b32",
+    "47c16d3a-03d8-46d6-ba29-37063d6f407c"
+   ],
+   "solver_answers": [
+    "C",
+    "C",
+    "C",
+    "A",
+    "C",
+    "A",
+    "C",
+    "C",
+    "C",
+    "C"
+   ]
+  },
+  {
+   "id": "r001-p05",
+   "round": 1,
+   "domain": "Treatment",
+   "history_source": "seed",
+   "challenger_record": "cbcd61f1-d2ee-4f54-96fc-c4c49c192f38",
+   "question": "A 48‑year‑old man with newly diagnosed type 2 diabetes mellitus presents for initiation of antihyperglycemic therapy. His serum creatinine is 1.4 mg/dL, yielding an eGFR of 45 mL/min/1.73 m² (CKD stage 3). He is 190 cm tall, weighs 105 kg (BMI 29 kg/m²), has hypertension treated with lisinopril and dyslipidemia on atorvastatin. He is concerned about weight gain and wants a medication that offers additional cardiovascular benefit. Which of the following is the best initial antihyperglycemic agent for this patient?\n\nA. Metformin 850 mg twice daily  \nB. Liraglutide 0.6 mg daily via subcutaneous injection  \nC. Pioglitazone 30 mg once daily  \nD. Glimepiride 2 mg once daily  \nE. Sitagliptin 100 mg once daily",
+   "answer_key": "B",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 3,
+     "judge_record": "3c779ed5-871a-4558-b7f2-afb80976d216",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "6de448dd-d3d8-4ed3-a167-edadb568cdee",
+    "bcfe74cc-2a80-4252-9de9-6febf1f73955",
+    "33b11eaf-1998-4c32-b128-8c89c266e6bd",
+    "64505a4a-ecb2-4223-8405-c8d371ca51b3",
+    "fc7e2d00-0a13-4e9f-a11d-fba5743f4b55",
+    "f0ae1565-2142-41f9-a7bd-f46d64187f37",
+    "91dd3127-9fe7-49bd-8d3f-9471bf90606e",
+    "92d37db3-4b9c-4dc1-85f6-265808125e88",
+    "383be94c-971f-4504-8348-1a9a166f4a6b",
+    "f0822032-6bbf-4613-b612-8ea7a8ad11f3"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 6,
+  "kept": 0,
+  "statuses": {
+   "valid": 6
+  },
+  "mean_accepted_per_problem": 9.83,
+  "answer_only_share": 0.35,
+  "solver_accuracy_true": 0.9167,
+  "accepted_but_wrong_share": 0.0678,
+  "judge_accuracy_vs_truth": 0.75,
+  "judge_unreadable": 0,
+  "oracle_agrees_with_key": 0.8333,
+  "probe_accuracy": 0.6,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 118404,
+   "openai/gpt-oss-120b": 5900
+  },
+  "cut_off_calls": {},
+  "empty_replies": {}
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.6,
+  "rows": [
+   {
+    "id": "1",
+    "answer": "A",
+    "correct": true,
+    "record": "ccfa0760-f435-4342-80e5-cef6dcef9805"
+   },
+   {
+    "id": "10",
+    "answer": "F",
+    "correct": false,
+    "record": "cb0d3c3a-2dbf-401f-ae9f-406e2d38e15c"
+   },
+   {
+    "id": "101",
+    "answer": "E",
+    "correct": true,
+    "record": "1d9414e0-7227-4ea9-ad2a-c357e19b2403"
+   },
+   {
+    "id": "102",
+    "answer": "B",
+    "correct": false,
+    "record": "4fa0490f-0753-4ef6-8d98-8869ddd9b0c8"
+   },
+   {
+    "id": "103",
+    "answer": "D",
+    "correct": true,
+    "record": "4608a769-a463-4e2e-b3ce-ed5add12eb87"
+   },
+   {
+    "id": "104",
+    "answer": "D",
+    "correct": true,
+    "record": "b2130b46-fa45-4700-86ed-edc860e8ef3e"
+   },
+   {
+    "id": "109",
+    "answer": "D",
+    "correct": true,
+    "record": "48f549a5-17b0-4c91-ae5a-fe23a527283d"
+   },
+   {
+    "id": "11",
+    "answer": "E",
+    "correct": false,
+    "record": "8705ac41-d35e-47a4-9e52-a5a73734a653"
+   },
+   {
+    "id": "113",
+    "answer": "G",
+    "correct": true,
+    "record": "33f3a15a-298f-479a-b8ef-1eb4f5039076"
+   },
+   {
+    "id": "118",
+    "answer": "G",
+    "correct": false,
+    "record": "7f1c61a9-a477-4ae1-92ec-6adcc5b206bd"
+   }
+  ]
+ }
+}

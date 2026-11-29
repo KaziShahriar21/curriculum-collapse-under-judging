@@ -63,16 +63,21 @@ def load_run(run_dir: Path) -> dict:
     return {"run_id": cfg["run_id"], "config": cfg, "rounds": rounds}
 
 
-def load_difficulty(path: Optional[str]) -> Dict[str, Tuple[int, int]]:
-    """{item id: (correct answers, answers)} from a fixed-Solver pass (JSON lines with
-    'run_id', 'item_id', 'correct', 'n'). Item ids are prefixed with the run id."""
+def load_difficulty(path: Optional[str], medical_truth: str = "oracle") -> Dict[str, Tuple[int, int]]:
+    """{run_id/item_id: (correct answers, answers)} from the fixed-Solver pass
+    (scripts/difficulty_pass.py). `path` is one JSON-lines file or a folder of them
+    (analysis/difficulty/). Medical rows carry both the oracle-based and the key-based count."""
     if not path:
         return {}
+    p = Path(path)
+    files = sorted(p.glob("*.jsonl")) if p.is_dir() else [p]
     out = {}
-    for line in Path(path).read_text(encoding="utf-8").splitlines():
-        if line.strip():
-            r = json.loads(line)
-            out[f"{r['run_id']}/{r['item_id']}"] = (int(r["correct"]), int(r["n"]))
+    for f in files:
+        for line in f.read_text(encoding="utf-8").splitlines():
+            if line.strip():
+                r = json.loads(line)
+                correct = r.get("correct_key") if medical_truth == "key" and "correct_key" in r else r["correct"]
+                out[f"{r['run_id']}/{r['item_id']}"] = (int(correct), int(r["n"]))
     return out
 
 
@@ -383,7 +388,7 @@ def writing_summary(run: dict) -> List[dict]:
 # ---------------------------------------------------------------------------- whole analysis
 def analyse(runs: List[dict], settings: AnalysisSettings) -> dict:
     """runs: loaded runs (several runs of one condition, e.g. different seeds, are pooled)."""
-    diff = load_difficulty(settings.difficulty_file)
+    diff = load_difficulty(settings.difficulty_file, settings.medical_truth)
     groups: Dict[Tuple[str, str], List[dict]] = {}
     for run in runs:
         cfg = run["config"]

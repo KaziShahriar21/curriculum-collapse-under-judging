@@ -81,14 +81,18 @@ def _history(items, key="problem", label="Problem"):
 
 
 VALUES = {
-    "math_challenger": {"history": _history(["Find the remainder when 3^100 is divided by 13."])},
+    "math_challenger": {"history": _history(["Find the remainder when 3^100 is divided by 13."]),
+                        "feedback": "Example 1\nProblem: Find the remainder when 3^100 is divided by 13.\n"
+                                    "Result: 10 of 10 answers accepted (too easy)"},
     "math_solver": {"examples": format_examples([{"problem": "What is 17 * 23?", "answer": "391"}]),
                     "problem": MATH_PROBLEM},
     "math_judge": {"problem": MATH_PROBLEM, "solution": MATH_SOLUTION},
     "math_oracle": {"problem": MATH_PROBLEM},
     "medical_challenger": {"domain": "Disease Diagnosis", "history": _history(
         ["A 60-year-old man has crushing chest pain ... Which is the most likely diagnosis?"],
-        key="question", label="Question")},
+        key="question", label="Question"),
+        "feedback": "Example 1\nQuestion: A 60-year-old man has crushing chest pain ... Which is the most likely "
+                    "diagnosis?\nResult: 9 of 10 answers accepted (too easy)"},
     "medical_solver": {"examples": "(none yet)", "question": MED_QUESTION},
     "medical_judge": {"question": MED_QUESTION, "solution": MED_SOLUTION},
     "medical_judge_anchored": {"question": MED_QUESTION, "solution": MED_SOLUTION,
@@ -105,11 +109,11 @@ VALUES = {
 # Placeholders each prompt must have, exactly. Judges must never receive an
 # answer key, the Challenger's program, or the oracle's answer.
 EXPECTED = {
-    "math_challenger": {"history"},
+    "math_challenger": {"history", "feedback"},
     "math_solver": {"examples", "problem"},
     "math_judge": {"problem", "solution"},
     "math_oracle": {"problem"},
-    "medical_challenger": {"domain", "history"},
+    "medical_challenger": {"domain", "history", "feedback"},
     "medical_solver": {"examples", "question"},
     "medical_judge": {"question", "solution"},
     "medical_judge_anchored": {"question", "solution", "scoring_point"},

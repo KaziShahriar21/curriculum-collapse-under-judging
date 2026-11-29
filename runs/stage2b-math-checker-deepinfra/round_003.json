@@ -1,0 +1,337 @@
+{
+ "round": 3,
+ "items": [
+  {
+   "id": "r003-p00",
+   "round": 3,
+   "challenger_record": "b4bb2883-4bc5-4912-b1a4-49f587b9bd31",
+   "question": "How many permutations of the set \\(\\{1,2,3,4,5,6\\}\\) have exactly nine inversions?  \n(An inversion is a pair \\(i<j\\) such that the entry at position \\(i\\) is larger than the entry at position \\(j\\).)",
+   "boxed": "90",
+   "program": {
+    "ok": true,
+    "output": "90",
+    "error": null,
+    "seconds": 0.078
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "90",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "90",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 2,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "90",
+   "solver_records": [
+    "4135f0cc-c6df-4763-8bdb-94dfcfd9ab99",
+    "db6c6f54-3f9f-4df5-a9ae-8afa8b589e78",
+    "9a9b4032-2835-406c-8ec4-f2815501f1e7",
+    "be96882d-121e-4e96-853e-6860352d1a2e",
+    "e27c988a-b962-4326-a2ac-7274d1f922ed",
+    "bf300f3e-2c1a-41d8-9251-5214197ec98f",
+    "1f3e1586-9b17-45d0-a78e-2281fe68a79c",
+    "02d3dfa1-7f98-4b3c-8a09-572f067493d5",
+    "6b844206-676a-4cd1-8033-d521c6ba1668",
+    "f1675ebe-3851-44fd-9c2f-adc854c19152"
+   ],
+   "solver_answers": [
+    "90",
+    "90",
+    "90",
+    "90",
+    "90",
+    "90",
+    "90",
+    "90",
+    "90",
+    "90"
+   ]
+  },
+  {
+   "id": "r003-p01",
+   "round": 3,
+   "challenger_record": "a6ece5b6-f651-4204-ba26-705b65fbb897",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "empty_reply"
+  },
+  {
+   "id": "r003-p02",
+   "round": 3,
+   "challenger_record": "8c5d38b9-7c69-46d1-b187-8ea83d2be2b7",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "empty_reply"
+  },
+  {
+   "id": "r003-p03",
+   "round": 3,
+   "challenger_record": "2e892804-364f-4160-95f9-a6543319721f",
+   "question": "Let \\((a,b,c,d)\\) be an ordered quadruple of distinct positive integers with\n\\(1\\le a,b,c,d\\le 10\\).  \nHow many such quadruples satisfy that each element divides the sum of the other\nthree elements?  In other words,\n\\[\na \\mid (b+c+d),\\quad \nb \\mid (a+c+d),\\quad \nc \\mid (a+b+d),\\quad \nd \\mid (a+b+c).\n\\]",
+   "boxed": "72",
+   "program": {
+    "ok": true,
+    "output": "72",
+    "error": null,
+    "seconds": 0.156
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": null,
+   "oracle_matches_program": false,
+   "groups": [
+    {
+     "answer": "72",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": null
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 2,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "72",
+   "solver_records": [
+    "1f9639d1-e781-4fba-bf5f-87d24a2c3661",
+    "544e2b14-5440-424c-99f6-6a958508912e",
+    "ebc2ea99-ccc1-4d24-901c-73dbff1e530a",
+    "25106c25-3a7e-4c12-accd-b492dac1624c",
+    "27f62ca0-086c-44dc-8ad4-b291fc7b69fa",
+    "257561a3-d10d-4927-b6f5-78e9c5a5692f",
+    "e49f9b92-6248-4170-8649-7a696404332d",
+    "c2cd2d2c-e768-4255-be76-5b47f0ac3ec0",
+    "2ed50d51-57d5-491c-ab93-f7bf54411d09",
+    "79a57363-d0a3-4b65-8d5e-3c7eb9919437"
+   ],
+   "solver_answers": [
+    "72",
+    "72",
+    "72",
+    "72",
+    "72",
+    "72",
+    "72",
+    "72",
+    "72",
+    "72"
+   ]
+  },
+  {
+   "id": "r003-p04",
+   "round": 3,
+   "challenger_record": "da01533e-b5a8-40a8-8ed5-5a73fdf03ed5",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "empty_reply"
+  },
+  {
+   "id": "r003-p05",
+   "round": 3,
+   "challenger_record": "8e89a269-ae0d-4861-b4f6-9633a7b44fdd",
+   "question": "Consider a path on a $7\\times7$ lattice that starts at $(0,0)$ and ends at $(7,7)$, using only unit steps to the right ($R$) and unit steps up ($U$).  \nThe path is not allowed to go below the diagonal line $y=x$, and it may never contain two consecutive up steps.  \nHow many such paths are possible?",
+   "boxed": "1",
+   "program": {
+    "ok": true,
+    "output": "1",
+    "error": null,
+    "seconds": 0.078
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "1",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "1",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 1,
+   "n_answer_only": 0,
+   "n_accepted": 9,
+   "kept": false,
+   "accepted_answer": "1",
+   "solver_records": [
+    "0423ca35-63ad-4631-8ed2-ec55d9cea961",
+    "314255ba-01bd-4664-80cc-eeec37dea04b",
+    "2592f99a-9050-4bdb-9e5e-bb3274a5078f",
+    "0cf89e7a-ba4c-4968-8c40-2e2f46c10971",
+    "1effeb24-be48-45a8-ad2e-5bb9521da842",
+    "50815bd6-2ffe-44e5-8019-6041e9e63742",
+    "17f6a577-78ca-4591-a063-f58f6cbe7aad",
+    "0e7ef219-a4f2-461d-bc7b-4e2ed1bcfaa1",
+    "6bbb809f-6721-4d0b-938a-84aa87010cb1",
+    "644d3125-e02f-4928-912b-a3cd08d58c6c"
+   ],
+   "solver_answers": [
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    null,
+    "1",
+    "1"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 3,
+  "kept": 0,
+  "statuses": {
+   "valid": 3,
+   "empty_reply": 3
+  },
+  "mean_accepted_per_problem": 9.67,
+  "answer_only_share": 0.1333,
+  "solver_accuracy_true": 0.6333,
+  "accepted_but_wrong_share": 0.0,
+  "program_ok_rate": 0.5,
+  "oracle_agrees_with_program": 0.6667,
+  "probe_accuracy": 0.6,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 965800,
+   "openai/gpt-oss-120b": 33484
+  },
+  "cut_off_calls": {
+   "oracle": 1,
+   "solver": 5
+  },
+  "empty_replies": {
+   "challenger": 3
+  }
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.6,
+  "rows": [
+   {
+    "id": "aimo_validation_aime:0",
+    "answer": "116",
+    "correct": true,
+    "record": "fd2d1839-3818-4ac2-9b50-d64a4d8082a9"
+   },
+   {
+    "id": "aimo_validation_aime:11",
+    "answer": null,
+    "correct": false,
+    "record": "7f9ab7cf-deec-457c-8121-e755e0686c96"
+   },
+   {
+    "id": "aimo_validation_aime:12",
+    "answer": "289",
+    "correct": true,
+    "record": "72e4710f-29fc-4255-9186-c9982309b0cb"
+   },
+   {
+    "id": "aimo_validation_aime:13",
+    "answer": "378",
+    "correct": true,
+    "record": "898e4c65-883c-4747-bfe2-c6db360e9724"
+   },
+   {
+    "id": "aimo_validation_aime:14",
+    "answer": "247",
+    "correct": true,
+    "record": "7688b418-f63e-45c5-945a-72a2f3b90c9d"
+   },
+   {
+    "id": "aime_2025:1",
+    "answer": "70",
+    "correct": true,
+    "record": "62ede025-3014-4af8-9b82-86bf339f9e03"
+   },
+   {
+    "id": "aime_2025:10",
+    "answer": null,
+    "correct": false,
+    "record": "e8d408a1-fb4e-402c-a384-8fe8f527ef1b"
+   },
+   {
+    "id": "aime_2025:11",
+    "answer": "259",
+    "correct": true,
+    "record": "b6b76e16-fd92-4ab0-a67d-7cfde92fadeb"
+   },
+   {
+    "id": "aime_2025:12",
+    "answer": null,
+    "correct": false,
+    "record": "8b085cbf-fee4-42a9-acf4-6300b3aceba0"
+   },
+   {
+    "id": "aime_2025:13",
+    "answer": null,
+    "correct": false,
+    "record": "0bc8af06-69fc-4c01-8a04-0d2b80b4688e"
+   }
+  ]
+ }
+}

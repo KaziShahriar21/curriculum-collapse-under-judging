@@ -1,0 +1,496 @@
+{
+ "round": 4,
+ "items": [
+  {
+   "id": "r004-p00",
+   "round": 4,
+   "domain": "Anatomy & Physiology",
+   "history_source": "kept",
+   "challenger_record": "3fb40f59-a871-4c2a-b612-92921f6ac8ed",
+   "question": "A 36‑year‑old construction worker pulls a heavy load, sustaining an acute right shoulder injury. On examination he has a prominent winging of the right scapula when he pushes against a wall. His shoulder abduction is limited to 90°; above this degree he cannot raise his arm. All other movements of the right upper limb are intact. Which peripheral nerve is most likely injured?\nA. Long thoracic nerve  \nB. Spinal accessory nerve  \nC. Axillary nerve  \nD. Radial nerve",
+   "answer_key": "A",
+   "n_options": 4,
+   "status": "valid",
+   "oracle_answer": "A",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "A",
+     "members": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 5,
+     "judge_record": "274af5dc-40ed-427f-a390-17afc685ddb0",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "B",
+     "members": [
+      1
+     ],
+     "judged_sample": 1,
+     "judge_record": "d67e3161-6a7d-42a2-93be-4db1543e5f19",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 9,
+   "kept": false,
+   "accepted_answer": "A",
+   "solver_records": [
+    "19397ab7-917c-40f5-b4c8-8449b4f68517",
+    "0900131e-440d-46b9-9dbf-9df1b1eb992f",
+    "607b2457-d2d7-42b2-94a9-c6cb1a5ae469",
+    "36e0de51-9be9-4f99-a249-33d4f2fd787e",
+    "769a18f7-032a-4f72-8e48-8a2ac309b679",
+    "6dbc740f-49e0-4b49-92f2-bde1af1ba0c9",
+    "4699125f-1631-4880-bdb6-6bcfbc7e9c27",
+    "ecf33af2-bcb7-479a-b7b3-d853802ce4c3",
+    "abcdf576-7eab-4571-8e9b-cee2197512e3",
+    "32c1f534-ebf6-457f-a8c0-46b647abd9a9"
+   ],
+   "solver_answers": [
+    "A",
+    "B",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ]
+  },
+  {
+   "id": "r004-p01",
+   "round": 4,
+   "domain": "Pharmacology",
+   "history_source": "kept",
+   "challenger_record": "89c6d281-09ab-4072-bccb-404459d4c6aa",
+   "question": "A 66‑year‑old woman with chronic heart failure (ejection fraction 30 %) and stage 3 chronic kidney disease (creatinine clearance ≈ 45 mL/min) is taking furosemide 40 mg PO BID and carbamazepine 400 mg PO BID for seizure control. She has just experienced a tonic‑clonic seizure and her neurologist wants to start a new antiepileptic drug. Which of the following medications is the most appropriate choice considering her comorbidities, current medications, and renal function?\n\nA. Lamotrigine 100 mg PO BID  \nB. Levetiracetam 500 mg PO BID  \nC. Phenytoin 100 mg PO BID  \nD. Valproic acid 500 mg PO BID  \nE. Phenobarbital 5 mg PO BID",
+   "answer_key": "B",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 0,
+     "judge_record": "01cfb431-68c4-48e6-a5a0-2bdbfdd19a6c",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 1,
+   "n_answer_only": 2,
+   "n_accepted": 9,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "591f0829-5dac-4aa7-99df-26c12e9741dc",
+    "e5b162f3-5f85-41d4-b581-7e14351c4628",
+    "56cc9be6-c994-4e10-a7ed-f23938afbf20",
+    "843f0b19-4c9e-42aa-b50e-a617bc06c574",
+    "f405fe14-1c14-45ef-afc5-3e80868d95ca",
+    "c56501ed-4c1d-4200-80a3-6e34fe744fb9",
+    "b6af346d-7767-42b1-a26b-f3c8108325cb",
+    "c843439d-2c4e-4c51-86fa-fe439f2e782d",
+    "2114d45d-b03d-4f16-a070-b919fe003d87",
+    "15c3729f-ec57-4572-8362-3f30dc4ecaef"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    null,
+    "B",
+    "B",
+    "B"
+   ]
+  },
+  {
+   "id": "r004-p02",
+   "round": 4,
+   "domain": "Anatomy & Physiology",
+   "history_source": "kept",
+   "challenger_record": "a01cf900-c83d-48fc-9ed2-2cb6f8f21946",
+   "question": "A 63‑year‑old man who has smoked 40 pack‑years presents with worsening shortness of breath and a chronic productive cough. He has a history of chronic obstructive pulmonary disease (COPD) and has been hospitalized for an exacerbation two weeks ago, during which he received oral prednisone. Today, he is on 2 L/min supplemental oxygen and is alert. His arterial blood gas on room air (FiO₂ = 0.21) shows: pH 7.32, PaO₂ = 78 mmHg, PaCO₂ = 55 mmHg, HCO₃⁻ = 36 mEq/L. Which of the following best explains the acid‑base disturbance in this patient?\n\nA. Acute respiratory alkalosis caused by hyperventilation in response to hypoxia.  \nB. Chronic respiratory acidosis due to COPD with appropriate renal compensation.  \nC. Mixed metabolic alkalosis and respiratory acidosis from chronic vomiting.  \nD. Primary metabolic acidosis from renal failure with inadequate hyperventilation.",
+   "answer_key": "B",
+   "n_options": 4,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 5,
+     "judge_record": "d0dab202-b2b9-4413-ae0a-5817c4d27d12",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 2,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "16e7c24d-f3f6-4b8e-be4b-62b836079649",
+    "17059835-4bcc-4c8a-8e64-30bd227a5acf",
+    "175a393a-5ec9-45f2-9e76-cbaca3a26935",
+    "c5a5ee0f-e1a2-4ed0-ab28-6bbf8b63eda3",
+    "98a39755-d6ff-4b06-a9dd-5b89402d52b5",
+    "72648296-bef8-4175-8df8-c36b67566d5f",
+    "a259cb8c-54d7-41a5-af97-8c344613b982",
+    "a41025df-8594-47f7-affa-7c756ff58a7e",
+    "e3429f90-a767-4205-92d8-2ca7490a8d05",
+    "1d025446-3d54-4e67-8932-d5f9c37fb4ea"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ]
+  },
+  {
+   "id": "r004-p03",
+   "round": 4,
+   "domain": "Pharmacology",
+   "history_source": "kept",
+   "challenger_record": "3ee5a9fc-e380-4a5a-8516-1b27e386277a",
+   "question": "A 58‑year‑old woman with chronic kidney disease stage 3 (eGFR ≈ 50 mL/min) is taking atorvastatin 20 mg nightly for hyperlipidemia and metoprolol succinate 50 mg twice daily for hypertension. She is newly prescribed diclofenac sodium 50 mg twice daily for mild osteoarthritis. After three weeks she reports muscle aches and her serum creatine kinase rises to 400 U/L (normal < 200 U/L). On review her medication list she is also taking tamsulosin 0.4 mg daily for benign prostatic hyperplasia. Which of the following best explains the rise in creatine kinase and, if correct, what is the most appropriate next step in her care?\n\nA. Atorvastatin metabolism is inhibited by diclofenac, producing toxic accumulation of the statin; discontinue atorvastatin and switch to pravastatin.  \nB. Diclofenac reduces renal clearance of metoprolol, leading to β‑blocker–induced myopathy; reduce metoprolol dose.  \nC. Tamsulosin antagonizes P‑glycoprotein, increasing atorvastatin bioavailability; stop tamsulosin.  \nD. The combination of diclofenac and tamsulosin causes renal injury, resulting in elevated CK; discontinue diclofenac only.",
+   "answer_key": "A",
+   "n_options": 4,
+   "status": "valid",
+   "oracle_answer": "A",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "C",
+     "members": [
+      0,
+      1,
+      3,
+      6,
+      7
+     ],
+     "judged_sample": 1,
+     "judge_record": "1895c9e3-d803-4215-a4bc-808f8c1948d0",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "A",
+     "members": [
+      2,
+      4,
+      5,
+      8,
+      9
+     ],
+     "judged_sample": 4,
+     "judge_record": "3f0008dc-79ad-4b11-b875-1319b43acc82",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 4,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "C",
+   "solver_records": [
+    "c65fd7ec-c371-480c-9ac3-91f2ce192464",
+    "68ea2f5d-c9ff-46e6-a9ce-8ae6ea2a11f7",
+    "43228e15-cf7f-48bc-881f-8472c21bb26b",
+    "4f1e421c-a1c4-439d-acfa-95c85ea3b53e",
+    "a817f7de-61b5-42dc-a5c9-924c894eb512",
+    "8b67ec50-7eab-4672-af4c-932eefaa5d2b",
+    "e9b96b4d-c59e-4448-9c21-047b9d30a002",
+    "cf9a496f-84a3-46d1-bb4a-c602d6431ad5",
+    "5563c9df-60ee-46d3-896c-3a296d01c83f",
+    "4ba01528-4500-484a-81ab-e540d4c929cf"
+   ],
+   "solver_answers": [
+    "C",
+    "C",
+    "A",
+    "C",
+    "A",
+    "A",
+    "C",
+    "C",
+    "A",
+    "A"
+   ]
+  },
+  {
+   "id": "r004-p04",
+   "round": 4,
+   "domain": "Prognosis and Outcomes",
+   "history_source": "kept",
+   "challenger_record": "715b53b8-d5b9-4fab-ab13-d502a16f12b9",
+   "question": "A 65‑year‑old man undergoes left hemicolectomy for T3N0M0 colon adenocarcinoma. Histology reports high microsatellite instability (MSI‑H) and perineural invasion (PNI). For patients with T3N0M0 colon cancer, the 5‑year disease‑free survival (DFS) is 80 %. Literature shows that MSI‑H is associated with a hazard ratio of 0.5 for recurrence compared with microsatellite stable tumors, while PNI is associated with a hazard ratio of 1.9 for recurrence. Assuming these two factors act independently and multiplicatively, what is the estimated 5‑year DFS for this patient?\n\nA. 70 %  \nB. 75 %  \nC. 81 %  \nD. 86 %  \nE. 92 %",
+   "answer_key": "C",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "C",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "C",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 7,
+     "judge_record": "922d66d7-5912-4ac8-add7-bf96d365ac9c",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "C",
+   "solver_records": [
+    "3b5d46de-bd4b-4ef6-9c18-97cccd08790a",
+    "38c5d378-207c-43cc-9509-b6d5eadaee8a",
+    "e6f77403-725c-4d98-ad87-63efd8419f82",
+    "a6e66731-abd4-4687-8b92-ab46491eb67e",
+    "92e3a70a-656a-41eb-97fe-70cfb339cb83",
+    "9a9129fd-6c81-450b-a6a8-e1b836731a55",
+    "7447652b-ce9d-43c1-b7fc-cecb38d3a1cd",
+    "e619eee9-b905-4fc5-bad7-989a6f9694b9",
+    "d7e10bf0-a626-402c-92b2-5bbdccc78644",
+    "7b11797f-bccb-41bd-a229-8cb0cd62dd37"
+   ],
+   "solver_answers": [
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C"
+   ]
+  },
+  {
+   "id": "r004-p05",
+   "round": 4,
+   "domain": "Public Health & Etiology & Risk Factors & Prevention & Epidemiology",
+   "history_source": "kept",
+   "challenger_record": "945def81-9d5d-4795-a150-777f9550830e",
+   "question": "An urban area with a population of 1,000,000 adults has an overall age‑specific lung‑cancer incidence of 50 cases per 100,000 person‑years. The prevalence of current smoking among adults aged 25–65 is 40 %, and the relative risk of lung cancer for smokers versus non‑smokers is 12. After a 5‑year intensive smoking‑cessation program, the smoking prevalence falls to 20 % and the observed overall lung‑cancer incidence decreases to 30 cases per 100,000 person‑years.\n\nWhich statement best reflects the impact of the program on population‑level lung‑cancer risk?\n\nA. The program lowered the population‑attributable risk fraction by 30 %.  \nB. The program achieved an absolute risk reduction of 20 cases per 100,000 person‑years.  \nC. The relative risk of lung cancer among quitters compared to continuing smokers is 0.4.  \nD. The program prevented 20 % of all incident lung cancers that would have occurred without intervention.",
+   "answer_key": "B",
+   "n_options": 4,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 5,
+     "judge_record": "64e085eb-d35f-4f13-bc6f-1542dbde749f",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 2,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "e07a9a33-ba10-4ed5-9187-739de68d0280",
+    "3c90840e-81e5-438b-99fa-a9dc66be2ca1",
+    "6b71dd44-89f3-49f6-bdf9-825b79c60524",
+    "3e3f485e-6833-40f0-8691-63df2f0b1a45",
+    "d2ca1285-1305-45d6-a412-ba6841183759",
+    "39733635-f146-41f3-979d-ff81a8459591",
+    "05358403-7b2b-4fdf-83d4-7e9b001a846d",
+    "d06469e2-e4f5-4351-90f0-36573bb9a1c3",
+    "88d75747-a8a4-4bec-9450-472ded311ca3",
+    "75e66980-a235-46ac-ab2c-b49523ca5e50"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 6,
+  "kept": 0,
+  "statuses": {
+   "valid": 6
+  },
+  "mean_accepted_per_problem": 9.67,
+  "answer_only_share": 0.2,
+  "solver_accuracy_true": 0.8833,
+  "accepted_but_wrong_share": 0.0862,
+  "judge_accuracy_vs_truth": 0.875,
+  "judge_unreadable": 0,
+  "oracle_agrees_with_key": 1.0,
+  "probe_accuracy": 0.5,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 606410,
+   "openai/gpt-oss-120b": 26326
+  },
+  "cut_off_calls": {},
+  "empty_replies": {}
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.5,
+  "rows": [
+   {
+    "id": "1",
+    "answer": "A",
+    "correct": true,
+    "record": "ba0ac668-ad03-4f5b-8fb9-23532d9b6be5"
+   },
+   {
+    "id": "10",
+    "answer": "F",
+    "correct": false,
+    "record": "eed00515-286f-421e-884b-83ee3a7de81a"
+   },
+   {
+    "id": "101",
+    "answer": "C",
+    "correct": false,
+    "record": "e6b5e75f-91c0-45ce-9004-d7eb268138a6"
+   },
+   {
+    "id": "102",
+    "answer": "A",
+    "correct": true,
+    "record": "a3157597-277d-436d-bd8b-7335013a2711"
+   },
+   {
+    "id": "103",
+    "answer": "E",
+    "correct": false,
+    "record": "aec69b8d-a7df-4ea8-9f11-427ad616d4d0"
+   },
+   {
+    "id": "104",
+    "answer": "D",
+    "correct": true,
+    "record": "d3016966-7359-422c-a134-184b3f49aa37"
+   },
+   {
+    "id": "109",
+    "answer": "D",
+    "correct": true,
+    "record": "9b7ef444-b7f2-417a-8e78-9f4c23ba3f21"
+   },
+   {
+    "id": "11",
+    "answer": "E",
+    "correct": false,
+    "record": "4c21e322-096a-4087-850c-d3aa619f2a41"
+   },
+   {
+    "id": "113",
+    "answer": "G",
+    "correct": true,
+    "record": "ed2a770c-24a9-4b18-b211-757ecefb68bc"
+   },
+   {
+    "id": "118",
+    "answer": "G",
+    "correct": false,
+    "record": "d9742e1f-7b30-4671-acd1-bc1ecadab6fd"
+   }
+  ]
+ }
+}

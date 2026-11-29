@@ -1,0 +1,184 @@
+{
+ "round": 5,
+ "items": [
+  {
+   "id": "r005-p00",
+   "round": 5,
+   "challenger_record": "8fe1d7fa-bab3-4d1d-b7a5-500eb56c1be1",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "cut_off"
+  },
+  {
+   "id": "r005-p01",
+   "round": 5,
+   "challenger_record": "6438fce0-b926-4c61-80db-77db134fb70a",
+   "question": "How many positive integers less than 10 000 are palindromes when written in decimal notation and have a prime number of positive divisors?",
+   "boxed": "23",
+   "program": {
+    "ok": true,
+    "output": "23",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": true,
+   "status": "duplicate"
+  },
+  {
+   "id": "r005-p02",
+   "round": 5,
+   "challenger_record": "d691c6ca-b5ed-412f-9d31-9324f8b0de7d",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "empty_reply"
+  },
+  {
+   "id": "r005-p03",
+   "round": 5,
+   "challenger_record": "d238c6d3-06d3-4dca-9bd6-1aba191b3564",
+   "question": "Let $n$ be a positive integer such that the number of its positive divisors is a prime number, and $n$ itself is a perfect square.  \nWhat is the sum of all such $n$ that are strictly less than $2000$?",
+   "boxed": "10796",
+   "program": {
+    "ok": true,
+    "output": "10796",
+    "error": null,
+    "seconds": 0.594
+   },
+   "program_matches_boxed": true,
+   "status": "duplicate"
+  },
+  {
+   "id": "r005-p04",
+   "round": 5,
+   "challenger_record": "a010802d-a5f1-45ee-b84c-c3a54299ed82",
+   "question": "Consider all 5‑digit positive integers that have five distinct non‑zero decimal digits.  \nLet such an integer be written in decimal form as \\(d_1d_2d_3d_4d_5\\).  \nSuppose that if we sort its digits in increasing order we obtain an arithmetic progression (i.e. the sorted digits are \\(a,\\,a+d,\\,a+2d,\\,a+3d,\\,a+4d\\) for some integer \\(a\\ge1\\) and integer difference \\(d>0\\)).  \nCompute the sum of all 5‑digit integers that satisfy this property.",
+   "boxed": "39999600",
+   "program": {
+    "ok": true,
+    "output": "39999600",
+    "error": null,
+    "seconds": 0.609
+   },
+   "program_matches_boxed": true,
+   "status": "duplicate"
+  },
+  {
+   "id": "r005-p05",
+   "round": 5,
+   "challenger_record": "02ebebd6-cace-4348-a92e-29b302be0cf8",
+   "question": "Compute the sum of all positive divisors of \\(12!\\) that are perfect squares.",
+   "boxed": "3229590",
+   "program": {
+    "ok": true,
+    "output": "3229590",
+    "error": null,
+    "seconds": 0.578
+   },
+   "program_matches_boxed": true,
+   "status": "duplicate"
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 0,
+  "kept": 0,
+  "statuses": {
+   "cut_off": 1,
+   "duplicate": 4,
+   "empty_reply": 1
+  },
+  "program_ok_rate": 0.6667,
+  "probe_accuracy": 0.3,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 302385,
+   "openai/gpt-oss-120b": 9009
+  },
+  "cut_off_calls": {
+   "challenger": 1,
+   "solver": 6
+  },
+  "empty_replies": {
+   "challenger": 1
+  }
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.3,
+  "rows": [
+   {
+    "id": "aimo_validation_aime:0",
+    "answer": "116",
+    "correct": true,
+    "record": "83b4d373-bcd9-429d-be7a-a2b8ceb344c9"
+   },
+   {
+    "id": "aimo_validation_aime:11",
+    "answer": null,
+    "correct": false,
+    "record": "282e5a9a-4bfd-42d2-9f91-99936cab5d4a"
+   },
+   {
+    "id": "aimo_validation_aime:12",
+    "answer": "85",
+    "correct": false,
+    "record": "d3d6b039-6cd4-4a4d-a05c-e6b1786a1406"
+   },
+   {
+    "id": "aimo_validation_aime:13",
+    "answer": null,
+    "correct": false,
+    "record": "58fbe8bc-ad44-499e-a9ca-97854467def8"
+   },
+   {
+    "id": "aimo_validation_aime:14",
+    "answer": "247",
+    "correct": true,
+    "record": "eb7c9ca5-495f-46c3-bfe9-b613cd64bd63"
+   },
+   {
+    "id": "aime_2025:1",
+    "answer": "70",
+    "correct": true,
+    "record": "63464b2b-ab30-4c97-826c-8a1ebf894003"
+   },
+   {
+    "id": "aime_2025:10",
+    "answer": null,
+    "correct": false,
+    "record": "6f7edccf-0eec-4f9c-9afa-ada885427e02"
+   },
+   {
+    "id": "aime_2025:11",
+    "answer": null,
+    "correct": false,
+    "record": "26f028da-7dda-4765-8cb3-a92412328684"
+   },
+   {
+    "id": "aime_2025:12",
+    "answer": null,
+    "correct": false,
+    "record": "cc2f3128-dd62-49de-a1cf-049975a06254"
+   },
+   {
+    "id": "aime_2025:13",
+    "answer": null,
+    "correct": false,
+    "record": "103bbb18-4b22-4a4d-a816-f9ee6f3e43e8"
+   }
+  ]
+ }
+}

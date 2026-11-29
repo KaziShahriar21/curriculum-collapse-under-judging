@@ -25,8 +25,12 @@ Intervals: percentile bootstrap, 5,000 resamples, resampling problems within eac
 ## Run it
 
 ```bash
-pip install matplotlib        # once, for the charts
-python scripts/analyze.py --block-size 2 stage2-math-judge-deepinfra stage2-math-checker-deepinfra stage2-medical-judge-deepinfra
+python -m pip install matplotlib        # once, for the charts
+# 1. fixed-Solver difficulty (after the runs finish; about 4 calls per problem)
+python scripts/difficulty_pass.py stage2-math-judge-deepinfra stage2-math-checker-deepinfra stage2-medical-judge-deepinfra --dry-run
+python scripts/difficulty_pass.py stage2-math-judge-deepinfra stage2-math-checker-deepinfra stage2-medical-judge-deepinfra
+# 2. the analysis
+python scripts/analyze.py --block-size 2 --difficulty-file analysis/difficulty stage2-math-judge-deepinfra stage2-math-checker-deepinfra stage2-medical-judge-deepinfra
 ```
 Output: `analysis/report.md`, `analysis/results.json`, `analysis/charts/*.png`.
 On the 5-round pilots the verdicts mean little (too few rounds and problems); the run checks
@@ -39,11 +43,11 @@ Each is a setting printed in every report (marked *), so nothing is decided sile
 1. **Block size** (`--block-size`): rounds per block. Still open in the decision record
    ("set once the total number of rounds is known").
 2. **Difficulty needs a fixed Solver.** The record defines difficulty as a fixed Solver's
-   accuracy on each round's problems (R-Zero Table 5). The loop does not record this: its
-   Solver sees past examples, so it changes. Until a fixed-Solver pass exists, the analysis
-   uses the loop Solver's accuracy as a PROXY and says so. Decision needed: what the fixed
-   Solver is (suggestion: gpt-oss-20b with no examples, a few answers per problem, graded
-   against the oracle). Its results go in with `--difficulty-file`.
+   accuracy on each round's problems (R-Zero Table 5). The loop's Solver sees past examples,
+   so it changes. `scripts/difficulty_pass.py` measures it after a run, with this definition
+   (to confirm): gpt-oss-20b, the Solver prompt with NO past examples, the loop Solver's
+   settings, 4 answers per problem, graded against the oracle. Without its results the
+   analysis falls back to the loop Solver's accuracy as a PROXY and says so.
 3. **Medical truth** (`--medical-truth`): H1 and H2 are worded "against the oracle", so the
    default is the oracle's answer. The Stage 2 run report (`stage2_report.py`) uses the
    Challenger's answer key for medical. The key-based result can be run as a sensitivity check.

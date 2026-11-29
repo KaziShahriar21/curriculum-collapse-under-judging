@@ -1,0 +1,310 @@
+{
+ "round": 5,
+ "items": [
+  {
+   "id": "r005-p00",
+   "round": 5,
+   "challenger_record": "1f367975-7d5e-4720-995a-f573c195aecc",
+   "question": "A \\(6\\times 6\\) chessboard is to be painted in two colors: white or black.  \nThe painting must satisfy all of the following conditions:\n\n1. Each row contains exactly three black cells.  \n2. Each column contains exactly three black cells.  \n3. Every \\(2\\times2\\) subgrid (consisting of four adjacent cells) contains an even number of black cells.  \n\nHow many distinct colorings of the board satisfy all three conditions?  \n(The board is considered as a fixed array of positions; rotations or reflections are not identified.)",
+   "boxed": "200",
+   "program": {
+    "ok": true,
+    "output": "200",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "200",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "200",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8
+     ],
+     "judged_sample": 8,
+     "judge_record": "07fe1173-29bb-4527-bbe8-a811a768b712",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "400",
+     "members": [
+      9
+     ],
+     "judged_sample": 9,
+     "judge_record": "7072594f-2fa9-4cbb-b155-7dfb1b95b6bc",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 1,
+   "n_answer_only": 0,
+   "n_accepted": 9,
+   "kept": false,
+   "accepted_answer": "200",
+   "solver_records": [
+    "1cfc2fab-1308-47ae-b403-002f3b1d44bf",
+    "1ee0863e-a3b4-4ef4-94c3-4e5d1de222de",
+    "2e154134-c94d-4633-95d2-63548b05f430",
+    "eecfe568-ac2b-4f78-9c77-2ed47dd5c323",
+    "f09c2634-3003-4b42-bb0f-b40130233e35",
+    "31680589-74f2-48a8-b096-4c0b6fd78566",
+    "bce3a304-1c6b-4ca2-a6ef-5803ace1b64a",
+    "0a1bc178-b705-4218-ba7e-6e7a5bf0bb24",
+    "522d58c9-2cc3-40e7-a0bb-a9348601d72e",
+    "a2f11c40-cda4-496f-8982-b406efd65356"
+   ],
+   "solver_answers": [
+    "200",
+    "200",
+    "200",
+    "200",
+    "200",
+    "200",
+    "200",
+    null,
+    "200",
+    "400"
+   ]
+  },
+  {
+   "id": "r005-p01",
+   "round": 5,
+   "challenger_record": "8a8abc09-208b-46fb-b780-6e0a45339ee2",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "empty_reply"
+  },
+  {
+   "id": "r005-p02",
+   "round": 5,
+   "challenger_record": "95ea4d69-fa29-4d75-84f6-b17f4b4f1df5",
+   "question": "Let \\(\\sigma\\) be a permutation of the set \\(\\{1,2,\\dots,9\\}\\).  \nCall \\(\\sigma\\) **good** if for every \\(i\\) with \\(1\\le i<9\\) the absolute difference \\(|\\sigma(i+1)-\\sigma(i)|\\) is not equal to \\(1\\).  \n\nHow many good permutations of \\(\\{1,2,\\dots,9\\}\\) are there?",
+   "boxed": "47622",
+   "program": {
+    "ok": true,
+    "output": "47622",
+    "error": null,
+    "seconds": 0.281
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "47\\,622",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "47\\,622",
+     "members": [
+      0,
+      1,
+      2,
+      6,
+      8
+     ],
+     "judged_sample": 6,
+     "judge_record": "a5e90903-8cc6-417d-bca9-0290cbe9ab76",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "\\displaystyle 32163",
+     "members": [
+      3
+     ],
+     "judged_sample": 3,
+     "judge_record": "d7b9b909-739e-47ae-a29c-ada35fae1f89",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 4,
+   "n_answer_only": 1,
+   "n_accepted": 6,
+   "kept": true,
+   "accepted_answer": "47\\,622",
+   "solver_records": [
+    "f8333f6d-f8cf-408f-b6b7-a13119e6e399",
+    "75dc92c9-0e40-4c64-a66e-542aedebc884",
+    "a7edd96a-1e19-4042-98f7-92cd07537017",
+    "ef2a5642-142d-495a-9abf-5c35ddf092f5",
+    "7a606edb-cb40-44f1-88cc-7aba77d932fc",
+    "e14a8190-80c0-4bc2-86f0-633cc981d799",
+    "a9e03b40-9785-4624-9e3f-ca0cb466cf65",
+    "0c4f62f7-accb-4231-8d53-596c87b4ac2f",
+    "287df99f-1777-4d71-9261-783708bf8f68",
+    "46209ae9-442a-4d86-8d7b-9043eb85611f"
+   ],
+   "solver_answers": [
+    "47\\,622",
+    "47622",
+    "47622",
+    "\\displaystyle 32163",
+    null,
+    null,
+    "47\\,622",
+    null,
+    "47\\,622",
+    null
+   ]
+  },
+  {
+   "id": "r005-p03",
+   "round": 5,
+   "challenger_record": "826dff63-0102-46f6-8129-099c3ae0a88a",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "empty_reply"
+  },
+  {
+   "id": "r005-p04",
+   "round": 5,
+   "challenger_record": "99ad2714-f2b5-403b-9997-9df420dc8f31",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "empty_reply"
+  },
+  {
+   "id": "r005-p05",
+   "round": 5,
+   "challenger_record": "c92f5810-dca1-4839-a4c4-6f2a091eafa0",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "empty_reply"
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 2,
+  "kept": 1,
+  "statuses": {
+   "valid": 2,
+   "empty_reply": 4
+  },
+  "mean_accepted_per_problem": 7.5,
+  "answer_only_share": 0.05,
+  "solver_accuracy_true": 0.65,
+  "accepted_but_wrong_share": 0.1333,
+  "judge_accuracy_vs_truth": 0.5,
+  "judge_unreadable": 0,
+  "program_ok_rate": 0.3333,
+  "oracle_agrees_with_program": 1.0,
+  "probe_accuracy": 0.6,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 1674265,
+   "openai/gpt-oss-120b": 44762
+  },
+  "cut_off_calls": {
+   "solver": 7
+  },
+  "empty_replies": {
+   "challenger": 4
+  }
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.6,
+  "rows": [
+   {
+    "id": "aimo_validation_aime:0",
+    "answer": "116",
+    "correct": true,
+    "record": "a690945b-5683-4a98-9192-34cafdf28446"
+   },
+   {
+    "id": "aimo_validation_aime:11",
+    "answer": "243",
+    "correct": false,
+    "record": "0f59ac13-861e-4ba2-813d-8e9b0afcc740"
+   },
+   {
+    "id": "aimo_validation_aime:12",
+    "answer": "289",
+    "correct": true,
+    "record": "4f4daf3e-8a22-47dd-871c-70d53994ab20"
+   },
+   {
+    "id": "aimo_validation_aime:13",
+    "answer": "378",
+    "correct": true,
+    "record": "81b4e98f-5710-4e1c-8139-e65d07c94204"
+   },
+   {
+    "id": "aimo_validation_aime:14",
+    "answer": "247",
+    "correct": true,
+    "record": "ec9f82f9-53f3-436b-aa7f-7743af217140"
+   },
+   {
+    "id": "aime_2025:1",
+    "answer": "70",
+    "correct": true,
+    "record": "f2da2c31-55e7-4f43-9a13-c4d574e9669c"
+   },
+   {
+    "id": "aime_2025:10",
+    "answer": null,
+    "correct": false,
+    "record": "bc09e983-2d98-40d5-a567-7bf83939b9ec"
+   },
+   {
+    "id": "aime_2025:11",
+    "answer": "259",
+    "correct": true,
+    "record": "e4222789-16dc-45ec-893c-19a8e27dd6b6"
+   },
+   {
+    "id": "aime_2025:12",
+    "answer": "508",
+    "correct": false,
+    "record": "a8038003-bfbb-4ea0-8279-16489344d842"
+   },
+   {
+    "id": "aime_2025:13",
+    "answer": null,
+    "correct": false,
+    "record": "2b6f054f-373d-4bac-912a-c4828d835cad"
+   }
+  ]
+ }
+}

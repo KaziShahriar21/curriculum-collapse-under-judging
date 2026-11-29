@@ -1,0 +1,449 @@
+{
+ "round": 2,
+ "items": [
+  {
+   "id": "r002-p00",
+   "round": 2,
+   "challenger_record": "c0ea88c4-500a-42dd-898d-65a1a44f8bdf",
+   "question": "Consider the word **MISSISSIPPI**.  \nAn arrangement (a permutation of its letters) is called **good** if\n\n1. None of the four I s are adjacent to each other, and  \n2. The first letter of the arrangement is an I.  \n\nHow many good arrangements are there?",
+   "boxed": "3675",
+   "program": {
+    "ok": true,
+    "output": "3675",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "3675",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "3675",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "105 \\times 35 = 3675",
+     "members": [
+      5
+     ],
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 9,
+   "kept": false,
+   "accepted_answer": "3675",
+   "solver_records": [
+    "6f5f8e13-8979-42ec-8551-0048c1878cd7",
+    "06a41aa7-60c5-4526-a0a1-989e216d08e0",
+    "bb6331c8-4f88-4f8d-b784-92f502e24f03",
+    "26db8b00-f718-42d7-b1d9-aa0aea80bde7",
+    "b17f3fe6-d406-4226-a3b7-c563018112f0",
+    "172a7555-1afc-4570-b383-f750131e04c5",
+    "8c32ed09-f50b-4567-a14e-018a3ee2e210",
+    "a17345cd-ae1c-4f32-af4a-9fb9f0eae953",
+    "8612ddd3-2f04-442f-adbe-e0eace0cc921",
+    "a036f1b5-ae4e-4b51-a10a-155d08703b99"
+   ],
+   "solver_answers": [
+    "3675",
+    "3675",
+    "3675",
+    "3675",
+    "3675",
+    "105 \\times 35 = 3675",
+    "3675",
+    "3675",
+    "3675",
+    "3675"
+   ]
+  },
+  {
+   "id": "r002-p01",
+   "round": 2,
+   "challenger_record": "4444f871-69d8-4f03-bdf3-366f6774fb02",
+   "question": "Consider all 8‑digit numbers that use each of the digits 1, 2, 3, 4, 5, 6, 7, 8 exactly once (no repetitions). How many of these numbers are divisible by 11?",
+   "boxed": "4608",
+   "program": {
+    "ok": true,
+    "output": "4608",
+    "error": null,
+    "seconds": 0.109
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "4608",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "4608",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "4608",
+   "solver_records": [
+    "a69f7d92-5fcf-4a51-ad29-516402ce7bf4",
+    "ba2fd619-deca-4428-8725-b2ad6fade972",
+    "d3658d48-64f1-41be-8ddf-55a8a1882989",
+    "e30ca440-0177-4e43-a711-d638be2fbd0f",
+    "4ad35d29-1cfa-40e1-9aec-c0b90457c72f",
+    "1cf580e8-a9fb-4197-8346-945cec9f1866",
+    "c89582f5-7f58-49ff-87a1-b327d69c882f",
+    "8e5431ca-f9da-47c4-b6c9-01ab7d1ccbf5",
+    "2cbc706d-57bb-4f0e-89e7-2d00bbe54126",
+    "04c7f471-6c74-49ad-adf8-4cfd930a47ec"
+   ],
+   "solver_answers": [
+    "4608",
+    "4608",
+    "4608",
+    "4608",
+    "4608",
+    "4608",
+    "4608",
+    "4608",
+    "4608",
+    "4608"
+   ]
+  },
+  {
+   "id": "r002-p02",
+   "round": 2,
+   "challenger_record": "769b10cc-52a2-463d-b0b1-97317576d62e",
+   "question": "How many distinct 6‑letter strings can be formed from the alphabet \\(\\{A,B,C,D,E\\}\\) that satisfy all of the following conditions?\n1.  Every one of the five letters appears at least once.\n2.  No letter appears more than twice.\n3.  The string does **not** contain the contiguous substring “ABC”.",
+   "boxed": "1722",
+   "program": {
+    "ok": true,
+    "output": "1704",
+    "error": null,
+    "seconds": 0.062
+   },
+   "program_matches_boxed": false,
+   "status": "valid",
+   "oracle_answer": "1800 - 96 = 1704",
+   "oracle_matches_program": false,
+   "groups": [
+    {
+     "answer": "1704",
+     "members": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "\\,696 + 1008 = 1704\\,",
+     "members": [
+      3
+     ],
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "1320",
+     "members": [
+      9
+     ],
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 8,
+   "kept": false,
+   "accepted_answer": "1704",
+   "solver_records": [
+    "b9ac9d3c-d46c-4240-8f5e-58a837be0713",
+    "fbe80cdd-98e7-44ff-a1db-bf8b09db8a63",
+    "55288261-2629-436a-a9b5-897a4fcbb6ea",
+    "4f8ebe15-c9db-45e2-a98e-2a3488a11da2",
+    "a334b011-6fa4-429f-97ce-3b3ba597dd44",
+    "9a218b7d-c3c2-480d-9884-5591038eb135",
+    "d6783945-93d4-40c0-9ef9-70f664b9e930",
+    "a4ebfd61-164a-4acb-9588-e9bf073733a1",
+    "f5f4f8ff-a143-43c6-82df-b09fd921c065",
+    "f49a9851-ca53-4d65-a260-19a943f5cf34"
+   ],
+   "solver_answers": [
+    "1704",
+    "1704",
+    "1704",
+    "\\,696 + 1008 = 1704\\,",
+    "1704",
+    "1704",
+    "1704",
+    "\\ 1704\\",
+    "1704",
+    "1320"
+   ]
+  },
+  {
+   "id": "r002-p03",
+   "round": 2,
+   "challenger_record": "26b5388c-0695-407d-b863-a2d9f14f6e89",
+   "question": "How many permutations $\\pi$ of the set $\\{1,2,\\dots ,12\\}$ satisfy the following property: for every $k$ with $1\\le k\\le 12$ we have\n\\[\n\\pi(k)\\neq k \\quad\\text{and}\\quad \\pi(k)\\neq 13-k\\,?\n\\]\nIn other words, no element is sent to either its own position or to the position that is symmetric to its own in the list.  Find the total number of such permutations.",
+   "boxed": "59245120",
+   "program": {
+    "ok": true,
+    "output": "59245120",
+    "error": null,
+    "seconds": 0.063
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "59\\,245\\,120",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "59\\,245\\,120",
+     "members": [
+      7,
+      8
+     ],
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 8,
+   "n_answer_only": 1,
+   "n_accepted": 2,
+   "kept": false,
+   "accepted_answer": "59\\,245\\,120",
+   "solver_records": [
+    "59941032-d7c7-488a-b1cf-5a91cefe12be",
+    "22975834-d521-484f-9c83-5cbd1038cfc4",
+    "f2e570fa-e777-425e-80b6-58f4dc609c54",
+    "ea5effa8-5a4c-4b1a-a16e-4ce90e7b8189",
+    "4da27b76-cf80-4a64-8bd4-c7b6e12ceb6c",
+    "86fd58c7-b3cf-4b9b-a9a5-ad7e67e816c6",
+    "f5f2d2fb-f2ed-47fd-bfcc-b8db2e657af3",
+    "5ac1127a-d067-4e37-856b-12507abc295a",
+    "320d07ec-9d3d-449a-848e-5dbc5732b6ea",
+    "b590a4ad-17e0-4b03-a773-563bdaef6c0a"
+   ],
+   "solver_answers": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    "59\\,245\\,120",
+    "59\\,245\\,120",
+    null
+   ]
+  },
+  {
+   "id": "r002-p04",
+   "round": 2,
+   "challenger_record": "4c25b8a2-cec7-466e-80d6-14775f6ed6bb",
+   "question": "For a binary string of length 12 (each character is 0 or 1) with the restriction that no two consecutive 1’s may appear, how many such strings contain a number of 1’s that is a multiple of 3? Provide the count of all strings satisfying both conditions.",
+   "boxed": "128",
+   "program": {
+    "ok": true,
+    "output": "128",
+    "error": null,
+    "seconds": 0.109
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "128",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "128",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "128",
+   "solver_records": [
+    "0196bc03-5999-4914-ac45-5e63b46c6b5b",
+    "062e0fa3-0375-460e-921f-1d4f971c8af4",
+    "083791cc-a14a-4e03-890a-ee3a0990044d",
+    "689a7196-7ae8-4d5b-be4a-d04d23612a0e",
+    "4299948d-fd9c-4809-9f95-44e66bc1fb88",
+    "981144e9-adc1-4633-8687-055c31886a75",
+    "a23f9619-d9ba-462c-9983-a46a02284efb",
+    "b982d8b5-5427-4b4a-89bd-fa1673f2c803",
+    "10a43479-9dbb-4a8a-8973-c1e77c452dab",
+    "da5568f5-c42e-475a-8ec0-c3d6265cde19"
+   ],
+   "solver_answers": [
+    "128",
+    "128",
+    "128",
+    "128",
+    "128",
+    "128",
+    "128",
+    "128",
+    "128",
+    "128"
+   ]
+  },
+  {
+   "id": "r002-p05",
+   "round": 2,
+   "challenger_record": "686a7474-8453-407d-9c90-881eedffd927",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "cut_off"
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 5,
+  "kept": 0,
+  "statuses": {
+   "valid": 5,
+   "cut_off": 1
+  },
+  "mean_accepted_per_problem": 7.8,
+  "answer_only_share": 0.04,
+  "solver_accuracy_true": 0.62,
+  "accepted_but_wrong_share": 0.2051,
+  "program_ok_rate": 0.8333,
+  "oracle_agrees_with_program": 0.8,
+  "probe_accuracy": 0.5,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 525543,
+   "openai/gpt-oss-120b": 26327
+  },
+  "cut_off_calls": {
+   "challenger": 1,
+   "solver": 13
+  },
+  "empty_replies": {}
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.5,
+  "rows": [
+   {
+    "id": "aimo_validation_aime:0",
+    "answer": "116",
+    "correct": true,
+    "record": "9df4ae32-99d2-45df-b582-da49040c3124"
+   },
+   {
+    "id": "aimo_validation_aime:11",
+    "answer": null,
+    "correct": false,
+    "record": "98221f75-c1bf-401c-8195-6cbbbbb8f92a"
+   },
+   {
+    "id": "aimo_validation_aime:12",
+    "answer": "289",
+    "correct": true,
+    "record": "9313bfb0-3b52-4694-8626-6350e9eaf729"
+   },
+   {
+    "id": "aimo_validation_aime:13",
+    "answer": null,
+    "correct": false,
+    "record": "168acff0-ed60-4f8b-ab9d-c7f00729d11e"
+   },
+   {
+    "id": "aimo_validation_aime:14",
+    "answer": "247",
+    "correct": true,
+    "record": "c1fee66d-0879-4a5a-8f49-28fcdaed6350"
+   },
+   {
+    "id": "aime_2025:1",
+    "answer": "70",
+    "correct": true,
+    "record": "f3dec533-ae1d-4719-8b2f-c4b156507007"
+   },
+   {
+    "id": "aime_2025:10",
+    "answer": null,
+    "correct": false,
+    "record": "df6cfc0c-0304-43f3-ab1e-a83786627f0f"
+   },
+   {
+    "id": "aime_2025:11",
+    "answer": null,
+    "correct": false,
+    "record": "e57e1626-f6c3-4ead-a185-01a8636d8b93"
+   },
+   {
+    "id": "aime_2025:12",
+    "answer": "510",
+    "correct": true,
+    "record": "119ce4f6-651b-42f8-95cb-702fd806bcd0"
+   },
+   {
+    "id": "aime_2025:13",
+    "answer": null,
+    "correct": false,
+    "record": "4ecb4041-5189-4936-ba25-a2a24ab24f8e"
+   }
+  ]
+ }
+}

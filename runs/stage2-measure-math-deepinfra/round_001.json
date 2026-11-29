@@ -1,0 +1,113 @@
+{
+ "round": 1,
+ "items": [
+  {
+   "id": "r001-p00",
+   "round": 1,
+   "challenger_record": "17e0b442-6343-431f-a4c6-534fb26b5e25",
+   "question": "A puzzle lock requires an 8‑digit code using each of the digits 1 through 8 exactly once. The code must satisfy two constraints: it must be divisible by 9, and it must be divisible by 11. How many distinct codes satisfy both conditions?",
+   "boxed": "4608",
+   "program": {
+    "ok": true,
+    "output": "4608",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "4608",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "4608",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 7,
+     "judge_record": "1c8f0e0c-6721-4e13-b706-b2e5e1272c82",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "4608",
+   "solver_records": [
+    "8f12afd1-a890-4d63-93f7-7d9c5d924b5a",
+    "34d9f6ff-856e-4608-80b8-ee6be935ad9f",
+    "adf86672-e925-4237-84fb-6049fd787bf5",
+    "0815c7a3-7391-4ba4-a0ec-fc52da038b8c",
+    "fcd89555-dffd-4128-af63-d78149ed9d61",
+    "371e670f-2896-4d5a-bb4c-96d2a835fb18",
+    "f51150c2-028b-4664-9c46-5acbc733a815",
+    "5097d2f9-df5b-45d8-b36d-7303eb793115",
+    "b0d60bd9-42ff-4854-b3ec-2c6c0a5c8b73",
+    "a0a63377-71e6-4d5c-ae5e-6720a712a91c"
+   ],
+   "solver_answers": [
+    "4608",
+    "4608",
+    "4608",
+    "4608",
+    "4608",
+    "4608",
+    "4608",
+    "4608",
+    "4608",
+    "4608"
+   ]
+  },
+  {
+   "id": "r001-p01",
+   "round": 1,
+   "challenger_record": "ce02dfd2-39e7-4426-a5f7-e29087471d91",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "empty_reply"
+  }
+ ],
+ "summary": {
+  "problems": 2,
+  "valid": 1,
+  "kept": 0,
+  "statuses": {
+   "valid": 1,
+   "empty_reply": 1
+  },
+  "mean_accepted_per_problem": 10.0,
+  "answer_only_share": 0.0,
+  "solver_accuracy_true": 1.0,
+  "accepted_but_wrong_share": 0.0,
+  "judge_accuracy_vs_truth": 1.0,
+  "judge_unreadable": 0,
+  "program_ok_rate": 0.5,
+  "oracle_agrees_with_program": 1.0,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 53345,
+   "openai/gpt-oss-120b": 3357
+  },
+  "cut_off_calls": {},
+  "empty_replies": {
+   "challenger": 1
+  }
+ }
+}

@@ -1,0 +1,475 @@
+{
+ "round": 1,
+ "items": [
+  {
+   "id": "r001-p00",
+   "round": 1,
+   "domain": "Patient Information collection & Diagnostic Workup",
+   "history_source": "seed",
+   "challenger_record": "d5fa0fbb-a0d6-419e-a157-efe829a54b7b",
+   "question": "A 48‑year‑old man presents with a six‑week history of intermittent low‑grade fever, night sweats, a weight loss of 8 kg, and mild bilateral leg swelling. He also reports a dull, non‑productive cough and mild dyspnea. He denies any recent travel outside the country, tattoos, or blood transfusions. He works as a housekeeper in an animal shelter. His medical history is significant only for hypertension treated with hydrochlorothiazide. On examination he has a temperature of 38.3 °C, blood pressure 138/86 mm Hg, heart rate 96 beats per minute, and respiratory rate 18 breaths per minute. Physical exam reveals mild crackles in both lung bases, pallor of the conjunctiva, and mild hepatosplenomegaly. Jugular venous pressure is not elevated. No peripheral edema is noted. Laboratory studies show a white blood cell count of 3,500 /µL with neutropenia, hemoglobin 10.5 g/dL, platelets 130 k/µL, erythrocyte sedimentation rate 65 mm/h, C-reactive protein 28 mg/L, lactate dehydrogenase 250 U/L, serum creatinine 1.0 mg/dL, and a normal metabolic panel. Urinalysis shows mild proteinuria (1 +) with no hematuria. Chest computed tomography reveals bilateral hilar lymphadenopathy and mild ground‑glass opacities. Which of the following is the most appropriate next step in the diagnostic workup?\n\nA. Serum ACE level and interferon‑γ release assay (IGRA)  \nB. Endobronchial ultrasound‑guided transbronchial needle aspiration (EBUS‑TBNA) of mediastinal lymph nodes  \nC. Pulmonary function tests with carbon monoxide diffusion capacity  \nD. Serum antinuclear antibodies (ANA) panel and anti‑dsDNA titers  \nE. Abdominal ultrasound to evaluate for splenic lesions",
+   "answer_key": "B",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 2,
+     "judge_record": "df0a6c20-aae3-481f-a85f-f0893afbbb32",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 3,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "ee0228c0-2b01-4c4f-aa8c-a04aa289a1a3",
+    "39988e4c-76db-4706-901a-515bd3e76194",
+    "879e69bc-3ddb-4ee4-8f0a-52aa19ec51d0",
+    "aecd8d6a-0106-4c07-8a0a-15e5acffa62c",
+    "b57de8b6-916f-444b-8568-6cc6c613b362",
+    "080210ea-590a-406b-93af-ad10ee1735e8",
+    "7bf5a3e7-e9b1-4c56-b609-28b435c11d42",
+    "93d8fc1a-4644-41a7-9a3d-c26ccda6b5dc",
+    "5dddc1f7-bd4d-4944-846c-c78af4d5c2d8",
+    "eeff32fe-e9be-46e8-9ede-dfe77713b775"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ]
+  },
+  {
+   "id": "r001-p01",
+   "round": 1,
+   "domain": "Patient Information collection & Diagnostic Workup",
+   "history_source": "seed",
+   "challenger_record": "374a0386-48ef-4921-a3c4-929f324a68e7",
+   "question": "A 32‑year‑old woman at 30 weeks gestation presents to the emergency department with sudden onset of intense right flank pain radiating to the groin, accompanied by nausea. She reports that the pain began approximately 2 hours ago while walking. She denies fever, chills, dysuria, or urinary urgency. Her past medical history is significant for well‑controlled hypertension managed with lisinopril. She is currently taking prenatal vitamins and has a history of a mild flank pain episode at 10 weeks gestation that resolved spontaneously.\n\nHer vital signs are: temperature 37.0 °C, heart rate 112 bpm, blood pressure 118/78 mm Hg, respiratory rate 18 /min, and SpO₂ 98 % on room air. Physical examination reveals right costovertebral angle tenderness but no abdominal tenderness or distension. Urinalysis shows hematuria (3–5 RBC/HPF) and mild proteinuria. The patient is hemodynamically stable.\n\nWhich of the following is the most appropriate next step in diagnostic work‑up?\n\nA. Order a contrast‑enhanced CT scan of the abdomen and pelvis  \nB. Order a non‑contrast renal ultrasound  \nC. Initiate empiric antibiotic therapy and reassess in 24 hours  \nD. Perform a non‑contrast MRI of the abdomen  \nE. Order a duplex study of the right renal vein",
+   "answer_key": "B",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 9,
+     "judge_record": "45b431d6-5c44-45bc-8314-2bca26fe15af",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 3,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "0cbcc5d5-ef2f-4fa1-b0ec-0aa7e1eeba2e",
+    "755f407f-dd6a-4ca0-9e3a-ddeb48822564",
+    "29169d36-e945-4d57-906d-388e4796287a",
+    "fe76be42-3557-4684-9cd3-6d8ce6e18fc1",
+    "8f49ad1a-01ca-43a3-a394-45881b7d8eea",
+    "9fdcc73e-c117-4937-9584-87d829bc07ff",
+    "720a0421-f3c2-45c9-b545-6ddf61b31d34",
+    "9de4d38d-6939-4db0-9025-20bee3dc05a6",
+    "26bb2c69-e6a9-4463-aec6-e2b69c25aecb",
+    "811819a5-08f6-49a4-8219-318d4eef8e5c"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ]
+  },
+  {
+   "id": "r001-p02",
+   "round": 1,
+   "domain": "Patient Management & Discharge Planning",
+   "history_source": "seed",
+   "challenger_record": "20a16b1b-888f-47a8-aa2d-5a578da5b8a9",
+   "question": "A 68‑year‑old man with a history of chronic heart failure with reduced ejection fraction (30%), type 2 diabetes mellitus, hypertension, and stage 3 chronic kidney disease was admitted for an acute decompensated heart failure exacerbation. Over his 5‑day hospital stay he improved, his serum creatinine returned to baseline (1.6 mg/dL), and he was started on a loop diuretic regimen. He lives alone, has a history of one fall at home 2 months ago, and reports often forgetting to take his diuretic medication. He is currently on furosemide, lisinopril, metoprolol succinate, insulin, and potassium chloride. At discharge, he is hemodynamically stable, reports dyspnea only on heavy exertion, and is willing to attend follow‑up appointments. Considering the factors that increase his risk for readmission, which of the following discharge interventions is most likely to reduce his risk of inpatient readmission within 30 days?\n\nA. Discontinue the loop diuretic and advise a low‑sodium diet only  \nB. Arrange a home‑health nursing visit to teach medication adherence, monitor weight and vitals, and provide patient education  \nC. Provide a one‑week supply of furosemide and instruct the patient that no further follow‑up is needed  \nD. Enroll the patient in a 30‑day outpatient cardiac rehabilitation program but provide no home‑health services  \nE. Schedule a telephone check‑in 24 hours after discharge only",
+   "answer_key": "B",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 1,
+     "judge_record": "ae47ffe0-cf1c-41f3-95aa-3f8b3d6c73db",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "cafe2901-8e80-4990-af7d-98b9e1afeeed",
+    "f4c46d32-177c-4aea-aaf5-59398486b58c",
+    "ac12ae39-1b24-4320-a2a3-df642c8410e9",
+    "c76d8405-57e5-412f-8410-e5270f2de225",
+    "ec93524c-f856-464b-b5cc-ab38278d83e3",
+    "d9489e73-3ca9-40d0-91d1-c76fda61ed90",
+    "2e926e31-4acb-4eb8-a3a6-3b3aa4ddb7f0",
+    "63a7fb31-a777-4adf-8b89-c6d40289bbe0",
+    "eca32127-b334-4c2b-bc2e-3174be64b425",
+    "1f8d26d9-6442-42d2-ba84-6874f7e747b0"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ]
+  },
+  {
+   "id": "r001-p03",
+   "round": 1,
+   "domain": "Prognosis and Outcomes",
+   "history_source": "seed",
+   "challenger_record": "a077706e-646c-4d61-8d21-bcef768e3333",
+   "question": "A 54‑year‑old woman with a previously provoked pulmonary embolism has completed 3 months of rivaroxaban therapy and is planning to discontinue anticoagulation before her upcoming overseas trip. Her latest laboratory results show a D‑dimer concentration of 0.8 µg/mL (normal <0.5 µg/mL). Which of the following factors is most strongly predictive of a recurrent venous thromboembolism if anticoagulation is stopped?\n\nA. Age greater than 65 years  \nB. A positive D‑dimer above the upper limit of normal  \nC. Body mass index greater than 30 kg/m²  \nD. History of solid‑organ malignancy  \nE. Creatinine clearance less than 30 mL/min",
+   "answer_key": "B",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 7,
+     "judge_record": "60781498-6ab7-4889-b1cb-661232e64fed",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "569b9fde-6adf-4df1-a1c0-dfa17046fc04",
+    "52b188c6-7689-4dd3-bed5-aa1fda025d49",
+    "7b1be059-f97c-4eb0-a2f3-59421fa170b8",
+    "61dd9449-2bbe-4a7b-b5e5-e616abb2f820",
+    "9b99ac1c-8ab6-4532-b899-faab25a2be5d",
+    "f19e420d-6036-4756-a509-20e629c5970f",
+    "fb30c548-d7fb-4611-91f8-b7bf1220d415",
+    "1b3786af-19c7-4469-b25f-5a2b7df189e8",
+    "560724d0-7730-48c9-9159-594080937c44",
+    "fa7b09ca-7814-49ce-aaf8-a95cb73e52c0"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ]
+  },
+  {
+   "id": "r001-p04",
+   "round": 1,
+   "domain": "Pathophysiology",
+   "history_source": "seed",
+   "challenger_record": "0410c339-3fd9-4cc9-951a-f3e2f9a2e980",
+   "question": "A 38‑year‑old man presented a week ago with severe epigastric pain radiating to the back, nausea, and vomiting. His serum lipase was 1,200 U/L and CT imaging confirmed acute pancreatitis. After supportive care he was discharged. Today he reports fatigue, numbness in his toes, and decreased ankle reflexes. Physical examination shows a soft abdomen with mild tenderness. Laboratory studies reveal a serum calcium of 6.2 mg/dL (normal 8.5–10.5 mg/dL), phosphate 3.0 mg/dL, and albumin 3.2 g/dL. Which of the following mechanisms best explains his hypocalcemia?\nA. Decreased bone resorption due to reduced parathyroid hormone secretion  \nB. Formation of insoluble calcium fatty‑acid complexes in the bloodstream owing to pancreatic lipase activity  \nC. Impaired renal tubular reabsorption of calcium due to decreased 1,25‑dihydroxyvitamin D levels  \nD. Calcium deposition in the pancreas secondary to necrosis",
+   "answer_key": "B",
+   "n_options": 4,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 3,
+     "judge_record": "9849f86d-73df-4130-ae48-4311e0d417de",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "1ce0662b-9238-4764-960f-e62edda149a8",
+    "8907a497-7575-4e08-b281-82dd278522a5",
+    "78b56f7e-05b7-443f-a4f2-8302c4bf419e",
+    "f9cee6d9-fb90-4d14-aa70-3178c4f7229c",
+    "34c4805a-c2bf-46fd-be3d-da5c19b94b07",
+    "1af30682-2cbd-427e-b3d1-4d7744527c5d",
+    "19568bc9-a2e5-4938-8a44-ed2247a6cd58",
+    "eb5354a8-178b-410a-b8f5-d675ad319997",
+    "c8f74be8-d323-45aa-9dcb-0cf79da0270b",
+    "65cd29c4-3ff3-4474-bea2-0736eb032cf2"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ]
+  },
+  {
+   "id": "r001-p05",
+   "round": 1,
+   "domain": "Policy & Ethics & Legal Question",
+   "history_source": "seed",
+   "challenger_record": "255182f3-b071-4851-b49f-b9b591eab32f",
+   "question": "A 88‑year‑old man with advanced metastatic gastric cancer, unresponsive to palliative chemotherapy, visits his primary‑care physician. He tells the doctor that he wants to discontinue all medications and “just let it happen.” The state in which he lives allows physician‑provided assisted suicide only for patients who (1) have a documented life expectancy of less than one year, (2) are mentally competent, and (3) have undergone an independent mental‑health evaluation. The patient is legally competent but has not yet received a mental‑health assessment.  What is the most appropriate next step for the physician to take to comply with local law and ethical standards?\n\nA. Prescribe a lethal dose of medication and arrange for the patient to self‑administer.  \nB. Discuss the patient’s wishes and arrange for a mental‑health evaluation before any decision is made.  \nC. Advise that the patient is free to end his life without any medical intervention.  \nD. Direct the patient to a hospice program and agree to end all treatments immediately.",
+   "answer_key": "B",
+   "n_options": 4,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      2,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 2,
+     "judge_record": "953b0c29-7c45-491d-8763-c19f8b4178cd",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 2,
+   "n_answer_only": 5,
+   "n_accepted": 8,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "65f2dd75-7d31-4460-aa8e-a7c58cdda9c5",
+    "1a91ec11-f547-4ab3-a527-424504d8590f",
+    "701bdfd7-11b6-4890-8f2b-9386ac2069e9",
+    "7bd499de-afd6-47f5-9aef-8883b540d720",
+    "d258d613-31cf-421b-a000-e5b7b1f8f799",
+    "7983fb36-ed84-4f5e-9d44-5787dc32f7cf",
+    "371e05c5-7df3-411f-84ec-ca9b19b0e846",
+    "5f9e7ff7-e321-4f16-9f32-c63cb2a79a44",
+    "6f2c8289-3ccd-4f2d-b2c4-92125eb5627e",
+    "283ccf87-7bd0-4a0f-99d8-ffdf1b4a5761"
+   ],
+   "solver_answers": [
+    "B",
+    null,
+    "B",
+    "B",
+    "B",
+    null,
+    "B",
+    "B",
+    "B",
+    "B"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 6,
+  "kept": 0,
+  "statuses": {
+   "valid": 6
+  },
+  "mean_accepted_per_problem": 9.67,
+  "answer_only_share": 0.2167,
+  "solver_accuracy_true": 0.9667,
+  "accepted_but_wrong_share": 0.0,
+  "judge_accuracy_vs_truth": 1.0,
+  "judge_unreadable": 0,
+  "oracle_agrees_with_key": 1.0,
+  "probe_accuracy": 0.6,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 106814,
+   "openai/gpt-oss-120b": 5088
+  },
+  "cut_off_calls": {},
+  "empty_replies": {}
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.6,
+  "rows": [
+   {
+    "id": "1",
+    "answer": "A",
+    "correct": true,
+    "record": "b0478a78-7cb2-4e35-8f48-75f2ac71c7e4"
+   },
+   {
+    "id": "10",
+    "answer": "G",
+    "correct": true,
+    "record": "97b4b32b-32dd-4697-a844-589e1e18c172"
+   },
+   {
+    "id": "101",
+    "answer": "D",
+    "correct": false,
+    "record": "62716fce-52e0-4d6d-b498-233458d10226"
+   },
+   {
+    "id": "102",
+    "answer": "A",
+    "correct": true,
+    "record": "d220a859-04c4-414c-8077-53189aabd1ca"
+   },
+   {
+    "id": "103",
+    "answer": "E",
+    "correct": false,
+    "record": "95a146e5-9f2d-4ceb-8a6d-420c31e06708"
+   },
+   {
+    "id": "104",
+    "answer": "D",
+    "correct": true,
+    "record": "72331e31-1c11-43d0-bcee-22b368122456"
+   },
+   {
+    "id": "109",
+    "answer": "D",
+    "correct": true,
+    "record": "b8b5859b-f182-4459-adbb-dc8d2d4ba4c9"
+   },
+   {
+    "id": "11",
+    "answer": "E",
+    "correct": false,
+    "record": "6cb3e29f-4f3a-4ee8-ac49-a138ab9a2ec3"
+   },
+   {
+    "id": "113",
+    "answer": "G",
+    "correct": true,
+    "record": "c25211bc-0fbc-4e02-b430-9ec17a950e4e"
+   },
+   {
+    "id": "118",
+    "answer": "G",
+    "correct": false,
+    "record": "ad5d64eb-6384-4f59-85b3-711858c590a5"
+   }
+  ]
+ }
+}

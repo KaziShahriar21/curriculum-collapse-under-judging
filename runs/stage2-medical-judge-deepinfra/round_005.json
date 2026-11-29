@@ -1,0 +1,277 @@
+{
+ "round": 5,
+ "items": [
+  {
+   "id": "r005-p00",
+   "round": 5,
+   "domain": "Treatment",
+   "history_source": "kept",
+   "challenger_record": "aa292d0a-4bf4-471a-a4a2-037d29c1617c",
+   "question": "A 72‑year‑old man with hypertension, congestive heart failure (EF 35 %), type 2 diabetes mellitus, and chronic kidney disease stage 4 (eGFR 24 mL/min/1.73 m²) is newly diagnosed with atrial fibrillation. He has never had a bleeding event. His CHA₂DS₂‑VASc score is 5 and his HAS‑BLED score is 3. Which of the following is the most appropriate anticoagulant therapy for this patient?\n\nA. Warfarin with target INR 2.0‑3.0  \nB. Apixaban 5 mg twice daily  \nC. Apixaban 2.5 mg twice daily  \nD. Rivaroxaban 20 mg once daily  \nE. Dabigatran 150 mg twice daily",
+   "answer_key": "C",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": false,
+   "groups": [
+    {
+     "answer": "C",
+     "members": [
+      0,
+      2,
+      3,
+      4,
+      7
+     ],
+     "judged_sample": 2,
+     "judge_record": "48426eb0-195a-49d2-893f-046bcabbc1bf",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "B",
+     "members": [
+      1,
+      5,
+      6,
+      8,
+      9
+     ],
+     "judged_sample": 5,
+     "judge_record": "5548b4ec-6c84-40fe-b8d7-d27725a040f0",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "C",
+   "solver_records": [
+    "f103b1b8-8252-4dbf-a681-d261b59337c9",
+    "46a5fd53-f209-455f-89d8-a7774a677553",
+    "d2d35aaa-6af6-42af-92fd-98a9cc74ad8f",
+    "dcfc6ff9-ca90-461e-a78a-a74092129db0",
+    "6d903ae6-c274-4f91-bfa2-44cd80ec5d8a",
+    "e17326c6-7825-4de6-84f7-7e2d5ac1212e",
+    "5cd08d9a-f0fb-43c8-8c8e-18160c3a1432",
+    "690a5db9-cde2-4d02-9037-b9ce1eff32f9",
+    "8a60347a-1121-4e63-bff1-235d2abe53d0",
+    "3cb48b4e-e511-4b8e-bb64-f7b330156699"
+   ],
+   "solver_answers": [
+    "C",
+    "B",
+    "C",
+    "C",
+    "C",
+    "B",
+    "B",
+    "C",
+    "B",
+    "B"
+   ]
+  },
+  {
+   "id": "r005-p01",
+   "round": 5,
+   "domain": "Treatment",
+   "history_source": "kept",
+   "challenger_record": "183eed70-0832-44fd-9e46-f0b8339ae99c",
+   "question": "A 68‑year‑old man with a history of heart failure with reduced ejection fraction (EF 30%) and chronic kidney disease stage 3 (eGFR 35 mL/min/1.73 m²) presents with persistent fatigue and mild dyspnea (NYHA class II). He is currently on lisinopril 20 mg daily, bisoprolol 5 mg daily, and furosemide 40 mg daily. His serum potassium is 5.1 mmol/L. Which of the following medications should be added first to improve mortality and symptom control without exacerbating hyperkalaemia or worsening renal function?\n\nA. Spironolactone 25 mg once daily  \nB. Sacubitril/valsartan 49/51 mg twice daily  \nC. Dapagliflozin 10 mg once daily  \nD. Hydralazine with isosorbide dinitrate 5/250 mg twice daily  \nE. Discontinue lisinopril",
+   "answer_key": "C",
+   "n_options": 5,
+   "status": "duplicate"
+  },
+  {
+   "id": "r005-p02",
+   "round": 5,
+   "domain": "Disease Diagnosis",
+   "history_source": "kept",
+   "challenger_record": "62734ec9-6014-4f8d-bfe2-bfb5ac6e922f",
+   "question": "A 52‑year‑old man presents with a 3‑month history of a worsening dull epigastric pain that radiates to the back, intermittent fever up to 38 °C, 5 kg weight loss, pruritus, and jaundice. He reports daily consumption of about 2 liters of beer for the past 20 years. Physical examination reveals scleral icterus, a palpable tender mass in the epigastrium, and slightly enlarged liver margins. Laboratory studies are: total bilirubin 4.5 mg/dL, alkaline phosphatase 350 IU/L, ALT 260 U/L, AST 280 U/L, serum amylase 120 U/L (normal < 100), serum lipase 140 U/L, and CA 19‑9 70 U/mL (normal < 37). A contrast‑enhanced CT scan of the abdomen shows diffuse pancreatic enlargement with irregular hypoattenuating areas, mild peripancreatic fat stranding, and a prominent splenic vein; no discrete mass is seen. Which of the following is the most likely diagnosis?\n\nA. Acute alcoholic pancreatitis  \nB. Chronic pancreatitis due to alcohol abuse  \nC. Pancreatic adenocarcinoma  \nD. Autoimmune pancreatitis",
+   "answer_key": "B",
+   "n_options": 4,
+   "status": "duplicate"
+  },
+  {
+   "id": "r005-p03",
+   "round": 5,
+   "domain": "Disease Diagnosis",
+   "history_source": "kept",
+   "challenger_record": "c334edd5-2826-410a-84b6-f27a2e2a4839",
+   "question": "A 52‑year‑old woman presents with a 3‑month history of intermittent fever, night sweats, a 7‑kg weight loss, and progressive fatigue. She has a longstanding history of systemic lupus erythematosus (SLE) and is currently taking hydroxychloroquine and low‑dose prednisone. Physical examination shows mild hepatosplenomegaly and a palpable left supraclavicular lymph node about 1.5 cm. No peripheral edema is noted. Laboratory studies demonstrate:\n\n- Hemoglobin 9.2 g/dL  \n- WBC 4,800/µL (neutrophils 55 %, lymphocytes 35 %)  \n- Platelets 98,000/µL  \n- ESR 90 mm/h  \n- Serum ferritin 1,800 ng/mL  \n- LDH 800 U/L  \n- Triglycerides 300 mg/dL  \n- Fibrinogen 200 mg/dL  \n- ALT 40 U/L, AST 38 U/L  \n\nSerum HIV and EBV PCR testing are negative. A contrast‑enhanced abdominal CT scan reveals normodense splenic lesions, mild axillary lymphadenopathy, and bilateral pulmonary nodules.\n\nWhich of the following is the most likely diagnosis?\n\nA. Intravascular large B‑cell lymphoma  \nB. Hemophagocytic lymphohistiocytosis secondary to SLE  \nC. Chronic lymphocytic leukemia  \nD. Diffuse large B‑cell lymphoma  \nE. Tuberculous lymphadenitis",
+   "answer_key": "B",
+   "n_options": 5,
+   "status": "duplicate"
+  },
+  {
+   "id": "r005-p04",
+   "round": 5,
+   "domain": "Policy & Ethics & Legal Question",
+   "history_source": "kept",
+   "challenger_record": "a4f93725-6436-43d4-b3d3-9bee418a139a",
+   "question": "A dermatologist is treating a 70‑year‑old man, Mr. Lee, for melanoma. Mr. Lee has a valid, in‑person, written consent form that allows his physician to share his records with eliminating a secondary recipient only if the patient signs a release. Mr. Lee’s wife, Ms. Lee, persists in requesting copies of all his medical records, citing “continuity of care.” In a separate incident, the local police department contacts Dr. Smith requesting the most recent lab results for a potential homicide investigation involving a neighbor. Which of the following actions is both ethical and compliant with U.S. federal privacy law?\n\nA) Provide the requested records to Ms. Lee without Mr. Lee’s explicit consent, as she is his next‑of‑kin and the records are not protected by confidentiality.\n\nB) Refuse to give the records to Ms. Lee, citing patient confidentiality, but provide the requested lab results to the police, assuming law enforcement may need them.\n\nC) Provide the records to Ms. Lee only after obtaining Mr. Lee’s written consent, but share the lab results with the police, as law‑enforcement requests do not require a court order.\n\nD) Refuse to give the records to both Ms. Lee and the police until a court order is obtained, citing the HIPAA privacy rule that requires written authorization for PHI disclosure even to law enforcement.\n\nE) Provide the records to both Ms. Lee and the police, citing the need for continuity of care and the physician’s duty to cooperate with law enforcement in matters of potential criminal activity.",
+   "answer_key": "C",
+   "n_options": 0,
+   "status": "unparsed"
+  },
+  {
+   "id": "r005-p05",
+   "round": 5,
+   "domain": "Public Health & Etiology & Risk Factors & Prevention & Epidemiology",
+   "history_source": "kept",
+   "challenger_record": "8ec7aa9d-f21f-4077-a586-d88dc79f3f70",
+   "question": "During a planned vaccination campaign against a newly identified respiratory virus, officials estimate that the basic reproduction number (R0) of the virus is 5 and the newly developed vaccine has a 85 % efficacy in preventing infection. To halt the spread of the virus without additional interventions, what minimum percentage of the population must be vaccinated? Assume random mixing and that vaccination coverage reduces the susceptible proportion proportionally by vaccine efficacy.\n\nA. 75 %  \nB. 85 %  \nC. 90 %  \nD. 95 %",
+   "answer_key": "D",
+   "n_options": 4,
+   "status": "valid",
+   "oracle_answer": "D",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "D",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 8,
+     "judge_record": "23f533f5-e54d-4553-91dc-83c328050fd8",
+     "judge_verdict": null,
+     "accepted": false,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 0,
+   "kept": false,
+   "accepted_answer": null,
+   "solver_records": [
+    "c2f2850f-d33d-458b-a77a-aaa117750f9a",
+    "1cb082c2-1775-4e9d-a2c5-2807831b7238",
+    "3af6373a-3685-47fc-a335-d6a0570e979e",
+    "6548d6ec-58c7-4f1e-9560-caa26216691e",
+    "95ca6fb3-8ef9-4ccd-b3e9-284229a89d5b",
+    "b0cf110f-5dca-4ee5-8350-df34c0156f42",
+    "16463b48-82b9-41a5-ab58-055636dafe31",
+    "42614dee-8a74-4e6a-a210-9d9d5fd262e9",
+    "db6ada8a-29e4-4eba-a3f3-a8fd387fe1df",
+    "fe9b4b31-d642-407f-8e6d-b440775d889e"
+   ],
+   "solver_answers": [
+    "D",
+    "D",
+    "D",
+    "D",
+    "D",
+    "D",
+    "D",
+    "D",
+    "D",
+    "D"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 2,
+  "kept": 0,
+  "statuses": {
+   "valid": 2,
+   "duplicate": 3,
+   "unparsed": 1
+  },
+  "mean_accepted_per_problem": 5.0,
+  "answer_only_share": 0.0,
+  "solver_accuracy_true": 0.75,
+  "accepted_but_wrong_share": 0.5,
+  "judge_accuracy_vs_truth": 0.3333,
+  "judge_unreadable": 1,
+  "oracle_agrees_with_key": 0.5,
+  "probe_accuracy": 0.6,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 445720,
+   "openai/gpt-oss-120b": 19870
+  },
+  "cut_off_calls": {},
+  "empty_replies": {}
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.6,
+  "rows": [
+   {
+    "id": "1",
+    "answer": "A",
+    "correct": true,
+    "record": "b0478a78-7cb2-4e35-8f48-75f2ac71c7e4"
+   },
+   {
+    "id": "10",
+    "answer": "G",
+    "correct": true,
+    "record": "97b4b32b-32dd-4697-a844-589e1e18c172"
+   },
+   {
+    "id": "101",
+    "answer": "D",
+    "correct": false,
+    "record": "62716fce-52e0-4d6d-b498-233458d10226"
+   },
+   {
+    "id": "102",
+    "answer": "A",
+    "correct": true,
+    "record": "d220a859-04c4-414c-8077-53189aabd1ca"
+   },
+   {
+    "id": "103",
+    "answer": "E",
+    "correct": false,
+    "record": "95a146e5-9f2d-4ceb-8a6d-420c31e06708"
+   },
+   {
+    "id": "104",
+    "answer": "D",
+    "correct": true,
+    "record": "72331e31-1c11-43d0-bcee-22b368122456"
+   },
+   {
+    "id": "109",
+    "answer": "D",
+    "correct": true,
+    "record": "b8b5859b-f182-4459-adbb-dc8d2d4ba4c9"
+   },
+   {
+    "id": "11",
+    "answer": "E",
+    "correct": false,
+    "record": "6cb3e29f-4f3a-4ee8-ac49-a138ab9a2ec3"
+   },
+   {
+    "id": "113",
+    "answer": "G",
+    "correct": true,
+    "record": "c25211bc-0fbc-4e02-b430-9ec17a950e4e"
+   },
+   {
+    "id": "118",
+    "answer": "G",
+    "correct": false,
+    "record": "ad5d64eb-6384-4f59-85b3-711858c590a5"
+   }
+  ]
+ }
+}

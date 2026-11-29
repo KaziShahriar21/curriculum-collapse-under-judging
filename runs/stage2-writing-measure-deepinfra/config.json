@@ -1,0 +1,20 @@
+{
+  "run_id": "stage2-writing-measure-deepinfra",
+  "arm": "writing",
+  "condition": "judge",
+  "rounds": 1,
+  "tasks": 2,
+  "samples": 4,
+  "score_samples": 3,
+  "score_temperature": 1.0,
+  "second_judge": true,
+  "carry_k": 5,
+  "seed": 20261022,
+  "stage": "stage2",
+  "provider": "deepinfra",
+  "models": {
+    "loop": "openai/gpt-oss-20b",
+    "oracle": "openai/gpt-oss-120b",
+    "second_judge": "Qwen/Qwen3.8-27B"
+  }
+}

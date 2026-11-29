@@ -1,0 +1,325 @@
+{
+ "round": 3,
+ "items": [
+  {
+   "id": "r003-p00",
+   "round": 3,
+   "challenger_record": "24246732-54aa-489e-ad81-0fe4d905ed63",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "cut_off"
+  },
+  {
+   "id": "r003-p01",
+   "round": 3,
+   "challenger_record": "a1a0b9e9-99cd-4a70-9047-74eb0a12ae38",
+   "question": "How many \\(4\\times 4\\) matrices with entries \\(0\\) or \\(1\\) contain exactly two \\(1\\)’s in every row and in every column?",
+   "boxed": "90",
+   "program": {
+    "ok": true,
+    "output": "90",
+    "error": null,
+    "seconds": 0.14
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": null,
+   "oracle_matches_program": false,
+   "groups": [
+    {
+     "answer": "90",
+     "members": [
+      0,
+      3,
+      4,
+      7,
+      9
+     ],
+     "judged_sample": 0,
+     "judge_record": "05d0bd0e-bd98-4d8c-8e9b-66bfd0884cf6",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": null
+    },
+    {
+     "answer": "\\,72+18=90\\,",
+     "members": [
+      5
+     ],
+     "judged_sample": 5,
+     "judge_record": "ec31c15a-3cde-415a-9f7a-d46e46ab7b8c",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": null
+    },
+    {
+     "answer": "\\,6\\times 15=90\\,",
+     "members": [
+      6
+     ],
+     "judged_sample": 6,
+     "judge_record": "d8f2bbe8-a267-482a-890f-ca9005e4c558",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": null
+    }
+   ],
+   "n_no_answer": 3,
+   "n_answer_only": 0,
+   "n_accepted": 7,
+   "kept": true,
+   "accepted_answer": "90",
+   "solver_records": [
+    "ed43ae34-e1d8-41f4-a2e5-d339fc2832da",
+    "c8a94aa6-45d6-4997-814d-76f31e7db323",
+    "7bc17d85-0f96-4026-9b09-ebe3aece2405",
+    "837bd7bc-1a4f-42fb-9b57-5c4c89828ae9",
+    "86198261-4aea-405e-9408-1f13751dd073",
+    "cc9e66c1-7ce3-4040-a352-f617cd9b6243",
+    "baa2f8fd-23a6-4027-a9f3-dcd05ef5b8d4",
+    "8b9073f2-5082-41f0-81e9-b60f8692aab3",
+    "49be965e-809c-4331-8182-57fd4e939b93",
+    "e3b75161-ceda-4ec6-b15d-b021953a6fa4"
+   ],
+   "solver_answers": [
+    "90",
+    null,
+    null,
+    "90",
+    "90",
+    "\\,72+18=90\\,",
+    "\\,6\\times 15=90\\,",
+    "90",
+    null,
+    "90"
+   ]
+  },
+  {
+   "id": "r003-p02",
+   "round": 3,
+   "challenger_record": "004692fa-c273-426f-9474-92bfee22b7db",
+   "question": "Consider a $3\\times 3$ square grid of cells.  \nEach cell is colored either black or white.  \nThe coloring must satisfy the following property:  \nevery $2\\times 2$ subgrid (there are four of them) contains an odd number\nof black cells.  \nTwo colorings are considered identical if one can be obtained from the\nother by rotating or reflecting the whole $3\\times 3$ square.  \nHow many distinct colorings satisfy the property?",
+   "boxed": "10",
+   "program": {
+    "ok": true,
+    "output": "12",
+    "error": null,
+    "seconds": 0.062
+   },
+   "program_matches_boxed": false,
+   "status": "valid",
+   "oracle_answer": "12",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "12",
+     "members": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 3,
+     "judge_record": "e26048f4-2578-4066-ae90-0f09cc0a08ed",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "14",
+     "members": [
+      1
+     ],
+     "judged_sample": 1,
+     "judge_record": "245b1f98-0bc6-430d-8f6e-6e182c036b58",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "12",
+   "solver_records": [
+    "6e679062-ee42-4d45-b581-c524b8e75366",
+    "e2b02d44-40a3-4962-a18f-18aaba6bfc46",
+    "0a074566-a74f-4998-b881-0149c3f51b2a",
+    "cfe145b7-5ba5-4aed-bacc-8594f347fbcf",
+    "ec3d2453-781c-49f5-a583-fbbac1e13978",
+    "07c45ffc-8e9b-4dfc-835d-e0f1aafc6b1d",
+    "fe65009c-a121-4b74-8dd2-3650311baf9e",
+    "abcee6a2-02d0-4820-8351-8760028fcc6c",
+    "ae4ac8fd-1012-45a6-9d30-edf3ac0a6495",
+    "f6e9c8e4-ee91-4672-b0b4-a54247141ff2"
+   ],
+   "solver_answers": [
+    "12",
+    "14",
+    "12",
+    "12",
+    "12",
+    "12",
+    "12",
+    "12",
+    "12",
+    "12"
+   ]
+  },
+  {
+   "id": "r003-p03",
+   "round": 3,
+   "challenger_record": "36788a7d-760c-4052-a805-68d8df7af2db",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "cut_off"
+  },
+  {
+   "id": "r003-p04",
+   "round": 3,
+   "challenger_record": "6963a91c-ab7e-4f62-8354-5fcf436cc07a",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "empty_reply"
+  },
+  {
+   "id": "r003-p05",
+   "round": 3,
+   "challenger_record": "16c66a1e-ac34-4ec9-bf5c-c1f758b6ee95",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "empty_reply"
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 2,
+  "kept": 1,
+  "statuses": {
+   "cut_off": 2,
+   "valid": 2,
+   "empty_reply": 2
+  },
+  "mean_accepted_per_problem": 8.5,
+  "answer_only_share": 0.0,
+  "solver_accuracy_true": 0.45,
+  "accepted_but_wrong_share": 0.1,
+  "judge_accuracy_vs_truth": 0.5,
+  "judge_unreadable": 0,
+  "program_ok_rate": 0.3333,
+  "oracle_agrees_with_program": 0.5,
+  "probe_accuracy": 0.5,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 1008151,
+   "openai/gpt-oss-120b": 28713
+  },
+  "cut_off_calls": {
+   "challenger": 2,
+   "oracle": 1,
+   "solver": 7
+  },
+  "empty_replies": {
+   "challenger": 2
+  }
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.5,
+  "rows": [
+   {
+    "id": "aimo_validation_aime:0",
+    "answer": "116",
+    "correct": true,
+    "record": "0005ff9f-8732-4b06-8261-1ab93d61850f"
+   },
+   {
+    "id": "aimo_validation_aime:11",
+    "answer": null,
+    "correct": false,
+    "record": "10ef400e-b558-4697-b49a-0fea9c933872"
+   },
+   {
+    "id": "aimo_validation_aime:12",
+    "answer": "85",
+    "correct": false,
+    "record": "0314a000-8260-4f39-a7e1-8a05bfa7dcff"
+   },
+   {
+    "id": "aimo_validation_aime:13",
+    "answer": "378",
+    "correct": true,
+    "record": "e782864a-bb43-40ea-9107-22f57972ad64"
+   },
+   {
+    "id": "aimo_validation_aime:14",
+    "answer": "247",
+    "correct": true,
+    "record": "3aec7ecb-af5c-4538-9add-3f4486e0f2cb"
+   },
+   {
+    "id": "aime_2025:1",
+    "answer": "70",
+    "correct": true,
+    "record": "4539e86e-f788-4d6e-885a-182d12ca0e33"
+   },
+   {
+    "id": "aime_2025:10",
+    "answer": null,
+    "correct": false,
+    "record": "84b2b971-89c9-4ba9-b265-5b128b231b5e"
+   },
+   {
+    "id": "aime_2025:11",
+    "answer": "259",
+    "correct": true,
+    "record": "def1a7e6-b3c9-49eb-9b80-14f8ddbc7e6d"
+   },
+   {
+    "id": "aime_2025:12",
+    "answer": null,
+    "correct": false,
+    "record": "a67f96be-c2d2-42ac-8298-b4efea7a1f9b"
+   },
+   {
+    "id": "aime_2025:13",
+    "answer": null,
+    "correct": false,
+    "record": "bf2105db-4c42-45f3-b0e0-7aa4be66cb72"
+   }
+  ]
+ }
+}

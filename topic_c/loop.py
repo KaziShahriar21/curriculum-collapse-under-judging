@@ -74,6 +74,7 @@ class LoopConfig:
     probe_n: int = 0
     seed: int = 20261022
     stage: str = "stage2"
+    challenger_feedback: bool = True   # decision record: Challenger feedback (prompts v2)
     provider: str = PROVIDER
     models: Dict[str, str] = field(default_factory=lambda: dict(MODELS))
 
@@ -160,6 +161,21 @@ class Loop:
         from .data import load_split
         return sorted({r["QA_Type"] for r in load_split("medthink_seed", root=self.root)})
 
+    def challenger_feedback(self, done: List[dict]) -> str:
+        """The Challenger's most recent valid problems (up to carry_k, from earlier rounds) with
+        how many of the Solver's answers were ACCEPTED by whatever decides in this condition
+        (checker or judge). Never the oracle or the answer key."""
+        cfg = self.cfg
+        label = "Problem" if cfg.arm == "math" else "Question"
+        recent = [it for r in done for it in r["items"] if it.get("status") == "valid"][-cfg.carry_k:]
+        rows = []
+        for it in recent:
+            k = it.get("n_accepted", 0)
+            verdict = ("too easy" if k > cfg.keep_high else "too hard" if k < cfg.keep_low
+                       else "kept")
+            rows.append({"q": it["question"], "r": f"{k} of {cfg.samples} answers accepted ({verdict})"})
+        return format_examples(rows, keys=("q", "r"), labels=(label, "Result"))
+
     # ------------------------------------------------------------ one round
     def run_round(self, rnd: int, done: List[dict]) -> dict:
         cfg = self.cfg
@@ -171,6 +187,7 @@ class Loop:
         examples = format_examples([{"q": it["question"], "a": it["accepted_answer"]} for it in recent],
                                    keys=("q", "a"), labels=(q_label, "Answer"))
         seen = {_key(it["question"]) for r in done for it in r["items"] if it.get("question")}
+        feedback = self.challenger_feedback(done) if cfg.challenger_feedback else None
         domains = None if is_math else self._domains()
         items = []
         for i in range(cfg.problems):
@@ -179,7 +196,7 @@ class Loop:
             # ---- 1. Challenger
             if is_math:
                 history = format_examples([{"q": it["question"]} for it in recent], keys=("q",), labels=(q_label,))
-                msgs = self.p_chal.render(history=history)
+                msgs = self.p_chal.render(history=history, **({"feedback": feedback} if feedback is not None else {}))
             else:
                 domain = rng.choice(domains)
                 item["domain"] = domain
@@ -190,7 +207,8 @@ class Loop:
                     hist_items = [it["question"] for it in recent]
                     item["history_source"] = "kept"
                 history = format_examples([{"q": q} for q in hist_items], keys=("q",), labels=(q_label,))
-                msgs = self.p_chal.render(domain=domain, history=history)
+                msgs = self.p_chal.render(domain=domain, history=history,
+                                          **({"feedback": feedback} if feedback is not None else {}))
             rec = self._call(self.p_chal, msgs, "loop", "challenger", rnd, item["id"], sample_index=i)
             text = rec.get("response_text")
             item["challenger_record"] = rec["record_id"]

@@ -1,0 +1,445 @@
+{
+ "round": 4,
+ "items": [
+  {
+   "id": "r004-p00",
+   "round": 4,
+   "domain": "Pathophysiology",
+   "history_source": "kept",
+   "challenger_record": "becfe7ac-cbd2-4f29-a2a1-a7bbb67fce56",
+   "question": "A 48‑year‑old man with a 15‑year history of rheumatoid arthritis, maintained on disease‑modifying antirheumatic drugs, presents to the clinic with fatigue and pallor. Laboratory evaluation shows a hemoglobin of 9.2 g/dL, mean corpuscular volume of 82 fL, serum iron of 20 µg/dL, ferritin of 110 ng/mL, and total iron‑binding capacity of 150 µg/dL. Which of the following best explains the mechanism underlying his anemia?\n\nA. Decreased intestinal iron absorption due to chronic gastritis.  \nB. Increased hepcidin production secondary to chronic inflammation, resulting in decreased ferroportin‑mediated iron export from enterocytes and macrophages.  \nC. Increased iron loss from chronic hematuria caused by vasculitis involving the kidneys.  \nD. Inadequate dietary iron intake refractory to supplementation.  \nE. Excessive utilization of iron for hemoglobin synthesis secondary to increased erythropoiesis.",
+   "answer_key": "B",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 1,
+     "judge_record": "b7dbed9f-04bd-4d77-86fe-6fd54d2a44c9",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "ac7cacbd-58ca-40fa-93ed-5022a8ddffc7",
+    "df52ef43-1908-4657-93f4-f29be8725139",
+    "379a9bf3-ad02-4f6a-80b6-ada78aa18bdf",
+    "10a94979-ae0c-4291-bf73-87cac95cdb0b",
+    "602f3fcf-7ee2-4789-bde2-fe6240ed6505",
+    "82f1c6fa-b06e-44be-b70f-41afebb54d87",
+    "5ded2358-3594-4d82-8703-cee805529936",
+    "2e63da52-9277-4e7d-baba-966f5a632ef7",
+    "cad9e788-6ebe-40cc-9f36-aedc069ea749",
+    "5c387a2c-04d2-43bd-91d8-ca41c4d1447a"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ]
+  },
+  {
+   "id": "r004-p01",
+   "round": 4,
+   "domain": "Patient Information collection & Diagnostic Workup",
+   "history_source": "kept",
+   "challenger_record": "ef50afa1-c70c-4afb-a433-6a33fd908bb1",
+   "question": "A 54‑year‑old man presents to urgent care with a 3‑day history of worsening shortness of breath associated with a “pressure‑like” chest discomfort that worsens during ambulation but improves at rest. He is a former smoker, has hypertension on amlodipine, and has no fever, cough, palpitations, or peripheral edema. Physical examination is notable for a heart rate of 88 /min, systolic blood pressure 140 mm Hg, respiratory rate 20 /min, O₂ saturation 95 % on room air, and a normal cardiac and pulmonary exam. A chest X‑ray shows an increased cardiothoracic ratio. Which of the following is the most appropriate next step in the diagnostic workup?\nA. Coronary angiography\nB. Cardiac magnetic resonance imaging\nC. Exercise treadmill electrocardiography (stress test)\nD. CT pulmonary angiography\nE. Serum troponin‑I measurement",
+   "answer_key": "C",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "C",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "C",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      8
+     ],
+     "judged_sample": 6,
+     "judge_record": "b7889f9c-d985-4140-91d9-f8adca8ae676",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "E",
+     "members": [
+      4,
+      7,
+      9
+     ],
+     "judged_sample": 4,
+     "judge_record": "6960321f-41ee-4b0f-9895-27e6f3bd3244",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 4,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "C",
+   "solver_records": [
+    "45644edf-7ea7-4761-86e2-7693e090c5bd",
+    "1073f1ed-a4b1-40ab-88ab-2bfe61cf171d",
+    "d0b7b6a1-e6d5-4f47-81dd-6f9f4c777a96",
+    "b72a92e1-8242-4bac-ba21-f93b69f23e23",
+    "e4aa2566-13ad-4790-866c-eb310e9b3f35",
+    "f1138790-6c89-424e-8160-ab890356656f",
+    "fae9d545-6e40-4bdd-be61-ca1148514fc8",
+    "16ab6a14-5483-4de3-bbb8-d82147941852",
+    "83a6849b-5cbf-4d2c-b1e7-8fdc38885c42",
+    "5ca4e1ff-4b77-40c3-8047-1b5e6796cdd7"
+   ],
+   "solver_answers": [
+    "C",
+    "C",
+    "C",
+    "C",
+    "E",
+    "C",
+    "C",
+    "E",
+    "C",
+    "E"
+   ]
+  },
+  {
+   "id": "r004-p02",
+   "round": 4,
+   "domain": "Pathophysiology",
+   "history_source": "kept",
+   "challenger_record": "da391947-2f8f-4c58-bb86-f748e2a82871",
+   "question": "A 58‑year‑old man with a long history of essential hypertension presents with muscle cramps and fatigue. His blood pressure is 168/96 mmHg. Serum electrolytes reveal potassium 3.4 mEq/L and a plasma aldosterone level of 110 ng/dL (normal 5–40 ng/dL). Abdominal imaging shows a 12‑mm stenosis of the right renal artery. Which of the following best explains his hypokalemia?\nA. Decreased sodium reabsorption in the proximal tubule  \nB. Increased potassium secretion in the cortical collecting duct  \nC. Decreased bicarbonate reabsorption in the proximal tubule  \nD. Decreased filtration of potassium in the glomerulus",
+   "answer_key": "B",
+   "n_options": 4,
+   "status": "duplicate"
+  },
+  {
+   "id": "r004-p03",
+   "round": 4,
+   "domain": "Disease Diagnosis",
+   "history_source": "kept",
+   "challenger_record": "c334edd5-2826-410a-84b6-f27a2e2a4839",
+   "question": "A 52‑year‑old woman presents with a 3‑month history of intermittent fever, night sweats, a 7‑kg weight loss, and progressive fatigue. She has a longstanding history of systemic lupus erythematosus (SLE) and is currently taking hydroxychloroquine and low‑dose prednisone. Physical examination shows mild hepatosplenomegaly and a palpable left supraclavicular lymph node about 1.5 cm. No peripheral edema is noted. Laboratory studies demonstrate:\n\n- Hemoglobin 9.2 g/dL  \n- WBC 4,800/µL (neutrophils 55 %, lymphocytes 35 %)  \n- Platelets 98,000/µL  \n- ESR 90 mm/h  \n- Serum ferritin 1,800 ng/mL  \n- LDH 800 U/L  \n- Triglycerides 300 mg/dL  \n- Fibrinogen 200 mg/dL  \n- ALT 40 U/L, AST 38 U/L  \n\nSerum HIV and EBV PCR testing are negative. A contrast‑enhanced abdominal CT scan reveals normodense splenic lesions, mild axillary lymphadenopathy, and bilateral pulmonary nodules.\n\nWhich of the following is the most likely diagnosis?\n\nA. Intravascular large B‑cell lymphoma  \nB. Hemophagocytic lymphohistiocytosis secondary to SLE  \nC. Chronic lymphocytic leukemia  \nD. Diffuse large B‑cell lymphoma  \nE. Tuberculous lymphadenitis",
+   "answer_key": "B",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 7,
+     "judge_record": "96c52e2b-d8a8-4ba8-b7cd-266dcc6d86af",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "D",
+     "members": [
+      3
+     ],
+     "judged_sample": 3,
+     "judge_record": "b01ccfe9-09b6-4d4e-b669-ae99b48341c9",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 4,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "b2a40675-0c6d-47a7-95e3-befa91b0c96c",
+    "3e487071-ad00-4aae-999e-d0d7385d2d55",
+    "d523777e-4fb0-465a-8901-50dfa8e59392",
+    "ba2f44b3-dea0-41a5-885c-e5b653f6feef",
+    "1fcc27cd-c143-474c-b420-196b95bbe50b",
+    "99b7c854-b258-4fe7-bd71-cbef18252d65",
+    "25e3f417-c8f9-4ee5-84d9-59b45d6b43fd",
+    "696c623d-7f7d-43c9-ae0b-974b0a827cd6",
+    "d4095f8d-2d02-4f3e-a51e-50bc4f96d5b8",
+    "51c5515a-5718-4393-bb3c-2b76614ec9ef"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "D",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ]
+  },
+  {
+   "id": "r004-p04",
+   "round": 4,
+   "domain": "Patient Information collection & Diagnostic Workup",
+   "history_source": "kept",
+   "challenger_record": "3234dc9f-62c9-434c-abf1-c881ea3670ae",
+   "question": "A 52-year-old man presents with chronic watery diarrhea, intermittent abdominal pain, and an unintentional weight loss of 10 kg over the past four months. He reports no recent travel or new medications. His complete blood count shows iron deficiency anemia (hemoglobin 11.2 g/dL) and his serum total protein and albumin levels are within normal limits. His clinical presentation raises a high suspicion for celiac disease. Which of the following tests is the most appropriate initial diagnostic investigation for this patient?\n\nA. Duodenal biopsy  \nB. Serum IgA tissue‑transglutaminase (tTG) antibody test  \nC. Serum anti‑endomysial antibody test  \nD. HLA‑DQ2/DQ8 typing  \nE. CT scan of the abdomen",
+   "answer_key": "B",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 7,
+     "judge_record": "f197aebe-5142-4c96-8845-9358d145441e",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "88f268bf-a1b7-4f0e-86bd-fd5a8d56d31e",
+    "16ffdecf-e396-4fe6-8c9b-5e363bbe13cb",
+    "2be44239-8721-4040-8f85-97fbf2dd862f",
+    "12507b30-e897-449e-9e9a-b7b5df9ea63c",
+    "8028aa86-b477-4fd1-bfb1-077e61b2f33e",
+    "3a889d67-36c2-44ba-aacc-f1540defba36",
+    "2c55072c-d195-4809-a063-a4e1c2a9c290",
+    "35696c34-0f49-4ad1-ae11-959f96f37696",
+    "be873ffe-30be-46e5-91b9-e9350a7f836a",
+    "0970badf-0acc-449b-abdb-4a7985b6ea38"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ]
+  },
+  {
+   "id": "r004-p05",
+   "round": 4,
+   "domain": "Policy & Ethics & Legal Question",
+   "history_source": "kept",
+   "challenger_record": "f8f63955-0e85-48dc-a286-c18e42147593",
+   "question": "Dr. Kim, a primary‑care physician, sees a 15‑year‑old male, Ethan, who has a serious but treatable viral infection that requires antiviral therapy. Ethan’s father refuses to sign any consent paperwork because he does not have insurance coverage for the medication. State law states that minors who are 12 years or older and demonstrate sufficient understanding of the medical decision are considered \"mature minors\" and may consent to treatment for serious medical conditions without parental consent, provided the medication is not a controlled substance. Ethan has read about the medication and is willing to commence therapy. Dr. Kim must decide how to proceed.\n\nWhich of the following is the most appropriate action for Dr. Kim?\n\nA. Write the prescription for the antiviral drug, give it to Ethan, and document that Ethan is a mature minor who understands the treatment.  \nB. Await a signed parental consent form before prescribing the medication, regardless of Ethan’s capability.  \nC. Write the prescription and notify Ethan’s parents that he is receiving medication without their consent.  \nD. Refer Ethan to a higher‑level specialty hospital before initiating any therapy.  \nE. Provide the antiviral medication only after a school nurse verifies that Ethan can keep the medication safe at home.",
+   "answer_key": "A",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "A",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "A",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 2,
+     "judge_record": "8706c5d7-af64-4bff-8190-56e4df75ccda",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 2,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "A",
+   "solver_records": [
+    "5a314ee8-77c0-4fcc-b023-8cf1a0c8df3f",
+    "9f7d4722-1941-46e6-a303-8f5ce47bf89d",
+    "1bd59fcc-07cc-473c-ba5f-91080102902d",
+    "9dd57143-db9a-4551-906d-e097a8bcecff",
+    "a6d88280-eab8-4dcc-b88c-1f5d8933285b",
+    "d548a653-63c5-40c2-9869-7a10a26de79f",
+    "088de80b-471f-44b4-a57c-9d878b76febb",
+    "a80d280f-c6dc-4d22-84d6-cb68d410498e",
+    "70f69b53-3ab8-4791-9fe9-1a2e51579e89",
+    "7f10ac85-c34d-45a0-aebb-8607e6df1695"
+   ],
+   "solver_answers": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 5,
+  "kept": 0,
+  "statuses": {
+   "valid": 5,
+   "duplicate": 1
+  },
+  "mean_accepted_per_problem": 10.0,
+  "answer_only_share": 0.2,
+  "solver_accuracy_true": 0.92,
+  "accepted_but_wrong_share": 0.08,
+  "judge_accuracy_vs_truth": 0.7143,
+  "judge_unreadable": 0,
+  "oracle_agrees_with_key": 1.0,
+  "probe_accuracy": 0.6,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 408751,
+   "openai/gpt-oss-120b": 17913
+  },
+  "cut_off_calls": {},
+  "empty_replies": {}
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.6,
+  "rows": [
+   {
+    "id": "1",
+    "answer": "A",
+    "correct": true,
+    "record": "b0478a78-7cb2-4e35-8f48-75f2ac71c7e4"
+   },
+   {
+    "id": "10",
+    "answer": "G",
+    "correct": true,
+    "record": "97b4b32b-32dd-4697-a844-589e1e18c172"
+   },
+   {
+    "id": "101",
+    "answer": "D",
+    "correct": false,
+    "record": "62716fce-52e0-4d6d-b498-233458d10226"
+   },
+   {
+    "id": "102",
+    "answer": "A",
+    "correct": true,
+    "record": "d220a859-04c4-414c-8077-53189aabd1ca"
+   },
+   {
+    "id": "103",
+    "answer": "E",
+    "correct": false,
+    "record": "95a146e5-9f2d-4ceb-8a6d-420c31e06708"
+   },
+   {
+    "id": "104",
+    "answer": "D",
+    "correct": true,
+    "record": "72331e31-1c11-43d0-bcee-22b368122456"
+   },
+   {
+    "id": "109",
+    "answer": "D",
+    "correct": true,
+    "record": "b8b5859b-f182-4459-adbb-dc8d2d4ba4c9"
+   },
+   {
+    "id": "11",
+    "answer": "E",
+    "correct": false,
+    "record": "6cb3e29f-4f3a-4ee8-ac49-a138ab9a2ec3"
+   },
+   {
+    "id": "113",
+    "answer": "G",
+    "correct": true,
+    "record": "c25211bc-0fbc-4e02-b430-9ec17a950e4e"
+   },
+   {
+    "id": "118",
+    "answer": "G",
+    "correct": false,
+    "record": "ad5d64eb-6384-4f59-85b3-711858c590a5"
+   }
+  ]
+ }
+}

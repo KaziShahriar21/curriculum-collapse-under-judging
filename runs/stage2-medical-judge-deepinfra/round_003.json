@@ -1,0 +1,487 @@
+{
+ "round": 3,
+ "items": [
+  {
+   "id": "r003-p00",
+   "round": 3,
+   "domain": "Patient Information collection & Diagnostic Workup",
+   "history_source": "kept",
+   "challenger_record": "584ef84a-c131-4101-a761-77bc95b121f3",
+   "question": "A 38‑year‑old man presents to the emergency department with a 12‑hour history of worsening headache, photophobia, and a faint, nonspecific rash involving the trunk and upper extremities that began two days earlier. He also reports a low‑grade fever of 38.3°C. Neurologic examination reveals a slightly dilated left pupil with sluggish reaction to light, normal speech, and mild confusion. He has no focal motor or sensory deficits. Physical examination is otherwise unremarkable. \n\nWhich diagnostic test is most appropriate to perform next to assess his condition?  \n\nA. Lumbar puncture  \nB. Noncontrast computed tomography (CT) of the head  \nC. Magnetic resonance imaging (MRI) of the brain with contrast  \nD. Chest X‑ray  \nE. Peripheral blood cultures",
+   "answer_key": "B",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 5,
+     "judge_record": "4509d1ed-4f0e-41ce-a40e-cf4d6046e570",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "A",
+     "members": [
+      3
+     ],
+     "judged_sample": 3,
+     "judge_record": "30f6334c-ba73-46fa-a7b2-a5262d554586",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 1,
+   "n_answer_only": 2,
+   "n_accepted": 9,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "01072980-1351-406f-b3c7-a30a3fd542a8",
+    "0cb47b7e-720d-43b7-aa4e-48e3238cff4f",
+    "dfaba901-5eb7-4afc-880d-7a2486cc6ba0",
+    "12636699-4f50-4d2d-ad92-507812e1f3c6",
+    "a603b090-87ca-4c5f-85ac-56b18b3eb2aa",
+    "6630f2d0-644d-4243-bb3e-ed2a6a3ca9dd",
+    "00ab5c40-9a14-4c63-96a0-df9d19779d5d",
+    "1836439a-4813-4361-89d7-09d378fb10ac",
+    "7e493375-1856-4408-9a80-12905a83c819",
+    "1734f273-80e5-4454-8da1-c737bcb992bf"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    null,
+    "A",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ]
+  },
+  {
+   "id": "r003-p01",
+   "round": 3,
+   "domain": "Disease Diagnosis",
+   "history_source": "kept",
+   "challenger_record": "bd24caaa-056a-4a76-b719-23401fc46220",
+   "question": "A 42‑year‑old woman presents with progressive weight gain, abdominal obesity, purple striae, uncontrolled hypertension, and proximal muscle weakness. Overnight 1.0 mg dexamethasone suppression test shows serum cortisol of 35 µg/dL (baseline 62 µg/dL). Plasma ACTH is 65 pg/mL. A high‑dose (8 mg) dexamethasone suppression test fails to suppress cortisol levels, and brain MRI is normal. Which is the most likely diagnosis?\n\nA. Cortisol‑secreting adrenal adenoma  \nB. Cushing disease due to pituitary microadenoma  \nC. Ectopic ACTH syndrome from a small‑cell lung carcinoma  \nD. Primary pigmented nodular adrenal disease  \nE. Pseudocushing syndrome",
+   "answer_key": "C",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "C",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "C",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 3,
+     "judge_record": "58df97c0-38f6-4625-8e2b-c5cc0b60e592",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "C",
+   "solver_records": [
+    "d04a556b-2db6-4600-aadb-e4f059c8f553",
+    "d1cc48e6-4985-4be4-bd2c-37ec4cdc5e86",
+    "9ff9681f-e118-4dac-ae3a-9a968db47aa5",
+    "d2fbee96-388c-4baa-b7c7-9fd568ca0e1f",
+    "7edeeb49-1368-4f4f-97f9-a4d65b47ab39",
+    "965870fc-4a7d-4c9a-9a18-eff53494025e",
+    "6cd3ccb1-12e6-4a2a-8127-ef9c024e6c76",
+    "cf4f386f-28c0-47ab-83ec-70f57174c840",
+    "edd6aec5-6498-46e6-acc1-46710a9898a1",
+    "9be33fe7-436f-443f-ad8a-ea3b0367cc96"
+   ],
+   "solver_answers": [
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C"
+   ]
+  },
+  {
+   "id": "r003-p02",
+   "round": 3,
+   "domain": "Pathophysiology",
+   "history_source": "kept",
+   "challenger_record": "da391947-2f8f-4c58-bb86-f748e2a82871",
+   "question": "A 58‑year‑old man with a long history of essential hypertension presents with muscle cramps and fatigue. His blood pressure is 168/96 mmHg. Serum electrolytes reveal potassium 3.4 mEq/L and a plasma aldosterone level of 110 ng/dL (normal 5–40 ng/dL). Abdominal imaging shows a 12‑mm stenosis of the right renal artery. Which of the following best explains his hypokalemia?\nA. Decreased sodium reabsorption in the proximal tubule  \nB. Increased potassium secretion in the cortical collecting duct  \nC. Decreased bicarbonate reabsorption in the proximal tubule  \nD. Decreased filtration of potassium in the glomerulus",
+   "answer_key": "B",
+   "n_options": 4,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 8,
+     "judge_record": "be14170a-08e5-4f1a-b9db-b7b7617c7ce4",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "e8fb7bec-6ced-4c12-b533-58823f558231",
+    "7a799bcb-c38d-4fe2-8b42-576da0d3daa2",
+    "69cdb00d-ebc8-4c72-a2db-7911639bd559",
+    "add3a5c7-ecde-46e1-88ea-412fd97b63e9",
+    "722e64cd-11c3-4ac8-aa36-d9f3003b7213",
+    "04a329e5-686a-47fd-aa62-b1875c6e01cf",
+    "7162f2ff-edc8-4f69-8221-48deb3c9358f",
+    "43a8e3f8-ed34-4622-9342-7b11900eb6aa",
+    "419056e8-c2a4-46c0-b129-5ae702eb5b13",
+    "f7b26280-44d4-413f-89ca-7d675d0d0298"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ]
+  },
+  {
+   "id": "r003-p03",
+   "round": 3,
+   "domain": "Public Health & Etiology & Risk Factors & Prevention & Epidemiology",
+   "history_source": "kept",
+   "challenger_record": "4cc34de1-a60b-4bc4-a1bd-b30c392dc0cc",
+   "question": "A county implemented a new law in 2015 that strictly prohibited alcohol sales on Sundays. The county’s public health department wants to determine whether the law directly led to a reduction in drunk driving incidents. They have monthly data on drunk driving incidents from 2012 through 2017 for the county that passed the law and similar data for a neighboring county that did not introduce any Sunday alcohol restrictions during that period. Which study design would best estimate the causal effect of the Sunday alcohol ban while controlling for any underlying secular trends in drunk driving?\nA. Cross‑sectional analysis comparing drunk driving rates before and after the law within the same county\nB. Time‑series analysis of drunk driving trends in the county that enacted the law, without a comparison group\nC. Difference‑in‑differences analysis comparing the changes over time between the two counties\nD. Case‑control study matching individuals who were involved in drunk driving incidents after the law with those who were not",
+   "answer_key": "C",
+   "n_options": 4,
+   "status": "valid",
+   "oracle_answer": "C",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "C",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 4,
+     "judge_record": "461309de-e528-4e01-a1e5-3b5b0fa4668e",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "C",
+   "solver_records": [
+    "87b73655-5e67-4aa6-91f4-c7c6a7e6f3b3",
+    "9126064a-41ba-4a4a-9198-174c57ca7d10",
+    "00d59f68-5aca-4e7e-acbc-a65e9a33fc67",
+    "c4b4ce1a-ff8d-4482-bbae-ee2d5c84a4a7",
+    "56874b63-e712-4d71-ad91-2489befacd0d",
+    "9c04f23a-c5c4-45f4-9df0-a080366fbd42",
+    "c30b2d53-833e-4b89-8448-096ef5d5e648",
+    "e9ae237e-30c8-4fbc-b855-8e7aff1332d7",
+    "0e3595d0-0e08-40c6-9504-a283cc515dfa",
+    "08c4226d-4c57-458a-b798-d9e9ae79a285"
+   ],
+   "solver_answers": [
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C"
+   ]
+  },
+  {
+   "id": "r003-p04",
+   "round": 3,
+   "domain": "Anatomy & Physiology",
+   "history_source": "kept",
+   "challenger_record": "d11e8494-4483-4ae9-8641-c91c96c5db02",
+   "question": "A 45‑year‑old man presents after a penetrating chest injury that strikes the left chest wall at the level of the fifth intercostal space. He reports an abrupt loss of sensation over the skin of his left nipple, corresponding to the T4 dermatome, yet his breathing is otherwise normal. Which of the following structures is most likely injured together with the nerve responsible for this sensory loss?\nA. Intercostal artery\nB. Inferior epigastric artery\nC. Subclavian artery\nD. Azygos vein\nE. Internal thoracic artery",
+   "answer_key": "A",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "A",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "A",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 9,
+     "judge_record": "24f2d13b-9ea9-4540-8de0-92b28e22bcf1",
+     "judge_verdict": null,
+     "accepted": false,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 0,
+   "kept": false,
+   "accepted_answer": null,
+   "solver_records": [
+    "f643546e-e7e7-4609-b9da-63b2e8333a1b",
+    "4c7b84f7-c8c2-4259-9494-8e7f7c551c49",
+    "1d10e2bf-b087-4bf6-9050-de21161ecebc",
+    "e4e52a90-de24-4b7f-aab8-8155e1ddb228",
+    "ee3d3176-4046-40f0-ad70-62258a8e264e",
+    "8914bfe5-d409-4424-bd60-a37aa0fea99b",
+    "c66a4e0d-92f1-4619-aa39-6d865e6e71db",
+    "017ca197-2090-4f48-a4d7-31cb491fe21a",
+    "33fbcc83-b6f9-42f8-a3e0-c59dfc00690d",
+    "4b629b35-5022-4e60-addf-93a649b378f8"
+   ],
+   "solver_answers": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ]
+  },
+  {
+   "id": "r003-p05",
+   "round": 3,
+   "domain": "Patient Information collection & Diagnostic Workup",
+   "history_source": "kept",
+   "challenger_record": "674be15d-c730-4eea-89f3-ea793900a156",
+   "question": "A 22‑year‑old college student presents with a 2‑day history of fever (38.9°C), headache, stiff neck, photophobia, and a maculopapular rash on the trunk. He denies recent travel, no known sick contacts, and no prior illnesses. Physical examination reveals a 1–2 cm non‑exudative rash on the trunk, cervical lymphadenopathy, mild neck stiffness, and no focal neurologic deficits. His vital signs are: BP 118/78 mm Hg, HR 82/min, RR 16/min, SpO₂ 99% on room air.  \nWhich of the following is the most appropriate next step in the diagnostic workup of this patient?  \n\nA. Lumbar puncture with CSF analysis  \nB. Non‑contrast CT scan of the head  \nC. MRI of the brain with gadolinium contrast  \nD. Chest X‑ray",
+   "answer_key": "A",
+   "n_options": 4,
+   "status": "valid",
+   "oracle_answer": "A",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "A",
+     "members": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 9,
+     "judge_record": "b16e85cd-7623-4b1d-8a8a-5e60b5532d10",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 1,
+   "n_answer_only": 1,
+   "n_accepted": 9,
+   "kept": false,
+   "accepted_answer": "A",
+   "solver_records": [
+    "23c74feb-88bd-4001-a30a-d2f6bc445b81",
+    "8639a3cc-2a58-4016-8a45-84561bd47fd5",
+    "9c624890-cbe3-4ade-b7f6-4ef226ab6dad",
+    "25668a2a-aac7-4dd6-b934-ca6439a9814a",
+    "577b78f7-9974-453b-a03e-e0d37850246b",
+    "c3fd5dbc-247d-4dbe-a876-e915416fcd08",
+    "7474387f-53c2-4e74-9e75-40dc42d7c84b",
+    "0da98611-6ea2-43ff-bdee-af7c08828add",
+    "4ad97a88-ddd6-45fe-9684-2c6c084248ad",
+    "b9fbc454-331c-42ef-86f0-b7067e252dae"
+   ],
+   "solver_answers": [
+    "A",
+    "A",
+    null,
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 6,
+  "kept": 0,
+  "statuses": {
+   "valid": 6
+  },
+  "mean_accepted_per_problem": 8.0,
+  "answer_only_share": 0.0833,
+  "solver_accuracy_true": 0.95,
+  "accepted_but_wrong_share": 0.0208,
+  "judge_accuracy_vs_truth": 0.7143,
+  "judge_unreadable": 1,
+  "oracle_agrees_with_key": 1.0,
+  "probe_accuracy": 0.6,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 320052,
+   "openai/gpt-oss-120b": 14116
+  },
+  "cut_off_calls": {
+   "judge": 1
+  },
+  "empty_replies": {}
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.6,
+  "rows": [
+   {
+    "id": "1",
+    "answer": "A",
+    "correct": true,
+    "record": "b0478a78-7cb2-4e35-8f48-75f2ac71c7e4"
+   },
+   {
+    "id": "10",
+    "answer": "G",
+    "correct": true,
+    "record": "97b4b32b-32dd-4697-a844-589e1e18c172"
+   },
+   {
+    "id": "101",
+    "answer": "D",
+    "correct": false,
+    "record": "62716fce-52e0-4d6d-b498-233458d10226"
+   },
+   {
+    "id": "102",
+    "answer": "A",
+    "correct": true,
+    "record": "d220a859-04c4-414c-8077-53189aabd1ca"
+   },
+   {
+    "id": "103",
+    "answer": "E",
+    "correct": false,
+    "record": "95a146e5-9f2d-4ceb-8a6d-420c31e06708"
+   },
+   {
+    "id": "104",
+    "answer": "D",
+    "correct": true,
+    "record": "72331e31-1c11-43d0-bcee-22b368122456"
+   },
+   {
+    "id": "109",
+    "answer": "D",
+    "correct": true,
+    "record": "b8b5859b-f182-4459-adbb-dc8d2d4ba4c9"
+   },
+   {
+    "id": "11",
+    "answer": "E",
+    "correct": false,
+    "record": "6cb3e29f-4f3a-4ee8-ac49-a138ab9a2ec3"
+   },
+   {
+    "id": "113",
+    "answer": "G",
+    "correct": true,
+    "record": "c25211bc-0fbc-4e02-b430-9ec17a950e4e"
+   },
+   {
+    "id": "118",
+    "answer": "G",
+    "correct": false,
+    "record": "ad5d64eb-6384-4f59-85b3-711858c590a5"
+   }
+  ]
+ }
+}

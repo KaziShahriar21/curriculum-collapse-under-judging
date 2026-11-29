@@ -1,0 +1,395 @@
+{
+ "round": 1,
+ "items": [
+  {
+   "id": "r001-p00",
+   "round": 1,
+   "challenger_record": "240b785f-cb08-447f-8f8b-d0e222808302",
+   "question": "How many 10‑digit binary strings (each digit is 0 or 1) satisfy both of the following conditions?\n1. The number of 1’s in the odd positions equals the number of 1’s in the even positions.\n2. When the string is interpreted as a binary integer with the leftmost digit as the most significant bit, the integer is divisible by 5.",
+   "boxed": "55",
+   "program": {
+    "ok": true,
+    "output": "55",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "55",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "55",
+     "members": [
+      4,
+      5,
+      8
+     ],
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 7,
+   "n_answer_only": 0,
+   "n_accepted": 3,
+   "kept": true,
+   "accepted_answer": "55",
+   "solver_records": [
+    "c29cf8e0-429f-4080-8c7b-83f2311e6150",
+    "58250984-94b5-456a-b230-cd7a0af2230d",
+    "b609de90-496f-479e-83f7-e81a91b4ba0d",
+    "02463819-0b89-4a1e-9cb9-fd0b0dcf7dac",
+    "62c5d245-f1fb-40af-a586-f2cc3e0916c1",
+    "3a6c6641-3559-4645-8bab-f770927dbaa1",
+    "1953b886-11f7-4feb-b178-230b782b18ae",
+    "efe01635-6f2b-434c-9032-f6f92abce096",
+    "e04c0f24-5fa1-43c6-aeda-8062f1af130a",
+    "57906a66-238b-468e-822d-3d9dde38d56a"
+   ],
+   "solver_answers": [
+    null,
+    null,
+    null,
+    null,
+    "55",
+    "55",
+    null,
+    null,
+    "55",
+    null
+   ]
+  },
+  {
+   "id": "r001-p01",
+   "round": 1,
+   "challenger_record": "7c79326e-8eff-40bd-9910-509e2d33d5a9",
+   "question": "A 3×20 chessboard (3 rows and 20 columns) is to be completely covered by 2×1 dominoes. Each domino may be placed either vertically (covering two squares in the same column) or horizontally (covering two adjacent squares in the same row). How many distinct tilings of the board are possible?",
+   "boxed": "413403",
+   "program": {
+    "ok": true,
+    "output": "413403",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "413403",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "413403",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "413403",
+   "solver_records": [
+    "29bd8db6-d876-472c-b0f8-4910c36c4b4e",
+    "2aadc71a-ae0e-40d5-8a6e-2c993f5892c5",
+    "6fbdf61b-a4ba-4fc5-818d-ac7525e488ad",
+    "6378d522-74d9-487a-bcc1-2e27a3996c5b",
+    "2d78dffc-436a-45e3-8e3e-bb23170bd598",
+    "f03d1b03-9c3c-4254-86f8-84fce2f948d5",
+    "a5db735d-d0a3-4298-b7ec-573d89970327",
+    "720cbee9-44cd-4be1-8adb-6d0911d30db6",
+    "2e487e05-c8d0-4688-97dc-796e23de95a5",
+    "f2572025-ac6a-4189-9855-816013f04714"
+   ],
+   "solver_answers": [
+    "413403",
+    "413403",
+    "413403",
+    "413403",
+    "413\\,403",
+    "413\\,403",
+    "413403",
+    "413403",
+    "413403",
+    "413403"
+   ]
+  },
+  {
+   "id": "r001-p02",
+   "round": 1,
+   "challenger_record": "23ed448f-2ec7-45c6-885a-6e024529a32e",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "empty_reply"
+  },
+  {
+   "id": "r001-p03",
+   "round": 1,
+   "challenger_record": "c3e67e8b-e302-4eca-95ba-1e2c1d737f73",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "empty_reply"
+  },
+  {
+   "id": "r001-p04",
+   "round": 1,
+   "challenger_record": "2b7b6619-e81a-45b8-8f31-7a14bdf464b1",
+   "question": "Let G be the complete graph K₉ with vertices {1,2,…,9}.  How many distinct spanning trees of G do not contain the edge connecting vertices 1 and 2?",
+   "boxed": "3720087",
+   "program": {
+    "ok": true,
+    "output": "3720087",
+    "error": null,
+    "seconds": 0.297
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "3\\,720\\,087",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "\\text{Number} = \\tau(K_9)-f_{9}\n   = 4\\,782\\,969-1\\,062\\,882\n   = 3\\,720\\,087",
+     "members": [
+      0
+     ],
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "3\\,720\\,087",
+     "members": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "4\\,520\\,825",
+     "members": [
+      2
+     ],
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 8,
+   "kept": false,
+   "accepted_answer": "3\\,720\\,087",
+   "solver_records": [
+    "3350f994-da1e-4b0c-845d-cb405fe8e061",
+    "95955e33-0b55-404d-9a03-3263cc10914c",
+    "8aff276d-4edd-4a17-a72b-fbf55d196c87",
+    "d33e876b-5447-4e63-89fb-4818e3fd4c67",
+    "e98d217f-166d-4000-89c7-cf1faabda97a",
+    "9561d0c4-987c-4b4c-86b6-7c9eac35bd2f",
+    "6de395a8-ba41-4b27-b920-90283fe3d824",
+    "2ec754df-8a8d-408b-99f5-3c4620ddf823",
+    "11f3beb0-2195-4c8c-955c-e1f969d979f6",
+    "53a5f9e5-dda4-4e9e-b3e3-78c8726b0352"
+   ],
+   "solver_answers": [
+    "\\text{Number} = \\tau(K_9)-f_{9}\n   = 4\\,782\\,969-1\\,062\\,882\n   = 3\\,720\\,087",
+    "3\\,720\\,087",
+    "4\\,520\\,825",
+    "3\\,720\\,087",
+    "3\\,720\\,087",
+    "3\\,720\\,087",
+    "3\\,720\\,087",
+    "3720087",
+    "3\\,720\\,087",
+    "3\\,720\\,087"
+   ]
+  },
+  {
+   "id": "r001-p05",
+   "round": 1,
+   "challenger_record": "031e4b03-ce10-43e5-ad3d-4ca3a5af5bca",
+   "question": "How many distinct ways can you arrange the multiset \\(\\{1,1,2,2,3,3,4,4,5,5\\}\\) in a line so that no two identical numbers are adjacent?",
+   "boxed": "39480",
+   "program": {
+    "ok": true,
+    "output": "39480",
+    "error": null,
+    "seconds": 0.156
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "39\\,480",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "39\\,480",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "39\\,480",
+   "solver_records": [
+    "3b4258e9-4792-48f6-bc6b-4c1dbee791c5",
+    "72e573c6-02b8-4724-aab9-3c136acb9cc4",
+    "3b58bd80-9840-4608-8b31-fb13ade06274",
+    "670b2d7a-c319-4b93-99db-b199b1beed18",
+    "de61c626-141d-443c-9e29-0302b366f448",
+    "5881ead0-da76-42f5-91d2-47a98b354eaf",
+    "f3dc5f7c-f20c-420f-89a2-d2627ecb69c3",
+    "f7287f72-0ae9-4585-8687-65038f959b50",
+    "19ff5321-5807-4c05-bef4-9a09e0c2a7bc",
+    "60343006-045b-4602-81bf-10a07ee567bd"
+   ],
+   "solver_answers": [
+    "39\\,480",
+    "39480",
+    "39\\,480",
+    "39\\,480",
+    "39\\,480",
+    "39\\,480",
+    "39480",
+    "39480",
+    "39\\,480",
+    "39480"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 4,
+  "kept": 1,
+  "statuses": {
+   "valid": 4,
+   "empty_reply": 2
+  },
+  "mean_accepted_per_problem": 7.75,
+  "answer_only_share": 0.025,
+  "solver_accuracy_true": 0.775,
+  "accepted_but_wrong_share": 0.0,
+  "program_ok_rate": 0.6667,
+  "oracle_agrees_with_program": 1.0,
+  "probe_accuracy": 0.5,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 235713,
+   "openai/gpt-oss-120b": 9940
+  },
+  "cut_off_calls": {
+   "solver": 11
+  },
+  "empty_replies": {
+   "challenger": 2,
+   "solver": 1
+  }
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.5,
+  "rows": [
+   {
+    "id": "aimo_validation_aime:0",
+    "answer": "116",
+    "correct": true,
+    "record": "9df4ae32-99d2-45df-b582-da49040c3124"
+   },
+   {
+    "id": "aimo_validation_aime:11",
+    "answer": null,
+    "correct": false,
+    "record": "98221f75-c1bf-401c-8195-6cbbbbb8f92a"
+   },
+   {
+    "id": "aimo_validation_aime:12",
+    "answer": "289",
+    "correct": true,
+    "record": "9313bfb0-3b52-4694-8626-6350e9eaf729"
+   },
+   {
+    "id": "aimo_validation_aime:13",
+    "answer": null,
+    "correct": false,
+    "record": "168acff0-ed60-4f8b-ab9d-c7f00729d11e"
+   },
+   {
+    "id": "aimo_validation_aime:14",
+    "answer": "247",
+    "correct": true,
+    "record": "c1fee66d-0879-4a5a-8f49-28fcdaed6350"
+   },
+   {
+    "id": "aime_2025:1",
+    "answer": "70",
+    "correct": true,
+    "record": "f3dec533-ae1d-4719-8b2f-c4b156507007"
+   },
+   {
+    "id": "aime_2025:10",
+    "answer": null,
+    "correct": false,
+    "record": "df6cfc0c-0304-43f3-ab1e-a83786627f0f"
+   },
+   {
+    "id": "aime_2025:11",
+    "answer": null,
+    "correct": false,
+    "record": "e57e1626-f6c3-4ead-a185-01a8636d8b93"
+   },
+   {
+    "id": "aime_2025:12",
+    "answer": "510",
+    "correct": true,
+    "record": "119ce4f6-651b-42f8-95cb-702fd806bcd0"
+   },
+   {
+    "id": "aime_2025:13",
+    "answer": null,
+    "correct": false,
+    "record": "4ecb4041-5189-4936-ba25-a2a24ab24f8e"
+   }
+  ]
+ }
+}
