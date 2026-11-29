@@ -4,6 +4,7 @@ import re
 import shutil
 import subprocess
 import sys
+import threading
 import types
 from pathlib import Path
 
@@ -46,6 +47,7 @@ class LoopFake:
         self.daily_limit_after = daily_limit_after
         self.fail_after, self.fail_status = fail_after, fail_status
         self.cut_solver_every, self.n_solver_calls = cut_solver_every, 0
+        self._lock = threading.Lock()
         self.chat = types.SimpleNamespace(completions=types.SimpleNamespace(create=self.create))
 
     def reply(self, msgs):
@@ -76,6 +78,10 @@ class LoopFake:
         return "?"
 
     def create(self, model, messages, **kw):
+        with self._lock:                                   # calls now arrive from several threads
+            return self._create(model, messages, **kw)
+
+    def _create(self, model, messages, **kw):
         self.calls += 1
         if self.daily_limit_after and self.calls > self.daily_limit_after:
             e = Exception("Rate limit reached for model on tokens per day (TPD): Limit 200000")
@@ -327,3 +333,43 @@ def test_feedback_can_be_switched_off_and_is_recorded(frozen_root, tmp_path):
          LoopFake())
     cfg = json.loads((tmp_path / "runs" / "stage2-math-checker-deepinfra" / "config.json").read_text())
     assert cfg["challenger_feedback"] is True
+
+
+
+def test_seed_option_makes_a_replicate_run(frozen_root, tmp_path):
+    _run(frozen_root, tmp_path, ["--arm", "math", "--condition", "checker", "--rounds", "1", "--problems", "1",
+                                 "--seed", "20261023", "--stage", "main"], LoopFake())
+    cfg = json.loads((tmp_path / "runs" / "main-math-checker-s20261023-deepinfra" / "config.json").read_text())
+    assert cfg["seed"] == 20261023
+
+
+class PureFake(LoopFake):
+    """Each reply depends only on the exact request, never on the order the calls arrive in."""
+    def reply(self, msgs):
+        import hashlib
+        t = "\n".join(m["content"] for m in msgs)
+        n = int(hashlib.sha256(t.encode()).hexdigest()[:6], 16)
+        if "competition-math problem setter" in t:
+            v = n % 5
+            return f"<question>Problem {v}: what is {v}+2?</question>\n<python>print({v}+2)</python>\n\\boxed{{{v + 2}}}"
+        if "[[CORRECT]]" in t:
+            return "ok [[CORRECT]]" if n % 3 else "no [[INCORRECT]]"
+        if "Please reason step by step" in t:
+            return "work " * 30 + "\\boxed{%d}" % (4 + n % 2)
+        return "?"
+
+
+def _strip(o):
+    if isinstance(o, dict):
+        return {k: _strip(v) for k, v in o.items() if "record" not in k and k != "seconds"}
+    if isinstance(o, list):
+        return [_strip(v) for v in o]
+    return o
+
+
+@pytest.mark.parametrize("condition", ["checker", "judge"])
+def test_parallel_calls_give_the_same_results_as_one_at_a_time(frozen_root, tmp_path, condition):
+    base = ["--arm", "math", "--condition", condition, "--rounds", "3", "--problems", "4", "--probe-n", "4"]
+    a = _run(frozen_root, tmp_path / "a", base + ["--workers", "1"], PureFake())
+    b = _run(frozen_root, tmp_path / "b", base + ["--workers", "8"], PureFake())
+    assert _strip(a) == _strip(b)

@@ -31,6 +31,8 @@ from __future__ import annotations
 
 import json
 import random
+import threading
+from concurrent.futures import ThreadPoolExecutor
 from collections import Counter
 from dataclasses import asdict, dataclass, field
 from pathlib import Path
@@ -96,8 +98,10 @@ def _key(text: Optional[str]) -> str:
 
 
 class Loop:
-    def __init__(self, cfg: LoopConfig, llm, runs_dir: Path = RUNS, root: Path = ROOT):
+    def __init__(self, cfg: LoopConfig, llm, runs_dir: Path = RUNS, root: Path = ROOT, workers: int = 8):
         cfg.check()
+        self.workers = workers               # calls at the same time; speed only, not stored in config.json
+        self._stat_lock = threading.Lock()
         self.cfg, self.llm, self.root = cfg, llm, root
         self.dir = Path(runs_dir) / cfg.run_id
         self.dir.mkdir(parents=True, exist_ok=True)
@@ -129,13 +133,14 @@ class Loop:
             raise StopForToday(rec["error"])
         if is_api_failure(rec):
             raise StopRun(f"{role} call for {item_id} failed: {rec['error']}")
-        if rec.get("cut_off"):
-            self.issues[("cut_off_calls", role)] += 1
-        elif not rec.get("response_text"):
-            self.issues[("empty_replies", role)] += 1
-        if not rec.get("cache_hit"):
-            u = rec.get("usage") or {}
-            self.tokens[self.cfg.models[key]] += u.get("total_tokens") or 0
+        with self._stat_lock:
+            if rec.get("cut_off"):
+                self.issues[("cut_off_calls", role)] += 1
+            elif not rec.get("response_text"):
+                self.issues[("empty_replies", role)] += 1
+            if not rec.get("cache_hit"):
+                u = rec.get("usage") or {}
+                self.tokens[self.cfg.models[key]] += u.get("total_tokens") or 0
         return rec
 
     # ------------------------------------------------------------ state
@@ -177,7 +182,26 @@ class Loop:
         return format_examples(rows, keys=("q", "r"), labels=(label, "Result"))
 
     # ------------------------------------------------------------ one round
+    def _parallel(self, jobs: List[tuple]) -> List:
+        """Run independent calls at the same time. jobs = [(function, args), ...]; returns the
+        results in the same order. The first failure (StopRun) is raised after the other running
+        calls finish; calls not yet started are cancelled. Only the timing differs from running
+        them one by one: each call is the same request either way."""
+        if not jobs:
+            return []
+        if self.workers <= 1:
+            return [fn(*args) for fn, args in jobs]
+        pool = ThreadPoolExecutor(max_workers=self.workers)
+        try:
+            futs = [pool.submit(fn, *args) for fn, args in jobs]
+            return [f.result() for f in futs]
+        finally:
+            pool.shutdown(wait=True, cancel_futures=True)
+
     def run_round(self, rnd: int, done: List[dict]) -> dict:
+        """One round. Calls that do not depend on each other run at the same time; everything that
+        depends on order (random choices, the duplicate check, grouping, keeping) runs in the
+        original problem order, so the results do not depend on how the calls were timed."""
         cfg = self.cfg
         self.issues = Counter()
         kept = self.kept_so_far(done)
@@ -189,11 +213,13 @@ class Loop:
         seen = {_key(it["question"]) for r in done for it in r["items"] if it.get("question")}
         feedback = self.challenger_feedback(done) if cfg.challenger_feedback else None
         domains = None if is_math else self._domains()
-        items = []
+
+        # ---- 1. Challenger: build every prompt in problem order (random choices per problem),
+        #         then send all calls at once
+        items, chal_msgs = [], []
         for i in range(cfg.problems):
             rng = _rng(cfg, rnd, i)
             item = {"id": f"r{rnd:03d}-p{i:02d}", "round": rnd}
-            # ---- 1. Challenger
             if is_math:
                 history = format_examples([{"q": it["question"]} for it in recent], keys=("q",), labels=(q_label,))
                 msgs = self.p_chal.render(history=history, **({"feedback": feedback} if feedback is not None else {}))
@@ -209,14 +235,22 @@ class Loop:
                 history = format_examples([{"q": q} for q in hist_items], keys=("q",), labels=(q_label,))
                 msgs = self.p_chal.render(domain=domain, history=history,
                                           **({"feedback": feedback} if feedback is not None else {}))
-            rec = self._call(self.p_chal, msgs, "loop", "challenger", rnd, item["id"], sample_index=i)
-            text = rec.get("response_text")
+            items.append(item)
+            chal_msgs.append(msgs)
+        chal = self._parallel([(self._call, (self.p_chal, chal_msgs[i], "loop", "challenger", rnd,
+                                             items[i]["id"], i)) for i in range(cfg.problems)])
+        texts = [rec.get("response_text") for rec in chal]
+        programs = (self._parallel([(run_program, (parsing.extract_tag(t, "python"),)) for t in texts])
+                    if is_math else [None] * len(texts))
+
+        # ---- validity and duplicates, in problem order
+        valid_items = []
+        for i, (item, rec, text, prog) in enumerate(zip(items, chal, texts, programs)):
             item["challenger_record"] = rec["record_id"]
             q = parsing.extract_tag(text, "question")
             item["question"] = q
             if is_math:
                 item["boxed"] = parsing.extract_boxed(text)
-                prog = run_program(parsing.extract_tag(text, "python"))
                 item["program"] = {"ok": prog.ok, "output": prog.output, "error": prog.error, "seconds": prog.seconds}
                 item["program_matches_boxed"] = bool(prog.ok and same_answer(prog.output, item["boxed"]))
                 valid = bool(q and item["boxed"])
@@ -237,26 +271,43 @@ class Loop:
             elif valid and _key(q) in seen:
                 item["status"] = "duplicate"
                 valid = False
-            if not valid:
-                items.append(item)
-                continue
-            seen.add(_key(q))
-            item["status"] = "valid"
-            # ---- 2. Solver
+            if valid:
+                seen.add(_key(q))
+                item["status"] = "valid"
+                valid_items.append((i, item))
+
+        # ---- 2 + 5. Solver answers and oracle answers for every valid problem, all at once
+        jobs, slots = [], []
+        for i, item in valid_items:
+            q = item["question"]
             solve_msgs = (self.p_solve.render(examples=examples, problem=q) if is_math
                           else self.p_solve.render(examples=examples, question=q))
-            sols = []
             for j in range(cfg.samples):
-                r = self._call(self.p_solve, solve_msgs, "loop", "solver", rnd, item["id"], sample_index=j)
-                t = r.get("response_text")
-                ans = parsing.extract_boxed(t) if is_math else parsing.extract_letter(t)
-                sols.append({"record": r["record_id"], "answer": ans, "text": t})
-            answers = [s["answer"] for s in sols]
-            # ---- 5 (first, so labels exist for every group). Oracle
-            oracle_ans = None
+                jobs.append((self._call, (self.p_solve, solve_msgs, "loop", "solver", rnd, item["id"], j)))
+                slots.append(("solver", i, j))
             if cfg.oracle:
                 o_msgs = (self.p_oracle.render(problem=q) if is_math else self.p_oracle.render(question=q))
-                orec = self._call(self.p_oracle, o_msgs, "oracle", "oracle", rnd, item["id"])
+                jobs.append((self._call, (self.p_oracle, o_msgs, "oracle", "oracle", rnd, item["id"])))
+                slots.append(("oracle", i, None))
+        out = self._parallel(jobs)
+        sols_by, oracle_by = {}, {}
+        for (kind, i, j), rec in zip(slots, out):
+            if kind == "solver":
+                t = rec.get("response_text")
+                ans = parsing.extract_boxed(t) if is_math else parsing.extract_letter(t)
+                sols_by.setdefault(i, {})[j] = {"record": rec["record_id"], "answer": ans, "text": t}
+            else:
+                oracle_by[i] = rec
+
+        # ---- 3. Groups and (judge condition) which sample the judge sees, in problem order
+        judge_jobs, judge_slots, plan = [], [], {}
+        for i, item in valid_items:
+            q = item["question"]
+            sols = [sols_by[i][j] for j in range(cfg.samples)]
+            answers = [s["answer"] for s in sols]
+            oracle_ans = None
+            if cfg.oracle:
+                orec = oracle_by[i]
                 oracle_ans = (parsing.extract_boxed(orec.get("response_text")) if is_math
                               else parsing.extract_letter(orec.get("response_text")))
                 item["oracle_answer"] = oracle_ans
@@ -264,7 +315,6 @@ class Loop:
                     item["oracle_matches_program"] = bool(item["program"]["ok"] and same_answer(oracle_ans, item["program"]["output"]))
                 else:
                     item["oracle_matches_key"] = oracle_ans == item["answer_key"]
-            # ---- 3. Checker or judge, once per distinct answer
             if is_math:
                 groups_idx = group_answers(answers)
             else:
@@ -273,34 +323,42 @@ class Loop:
                     if a:
                         by_letter.setdefault(a, []).append(j)
                 groups_idx = list(by_letter.values())
-            groups = []
             judge_rng = _rng(cfg, rnd, i, "judge")
-            for g in groups_idx:
-                ans = answers[g[0]]
-                grp = {"answer": ans, "members": g}
+            groups = []
+            for gi, g in enumerate(groups_idx):
+                grp = {"answer": answers[g[0]], "members": g}
                 if cfg.condition == "checker":
-                    grp["accepted"] = same_answer(ans, item["program"]["output"])
+                    grp["accepted"] = same_answer(grp["answer"], item["program"]["output"])
                 else:
                     rep = judge_rng.choice(g)
                     grp["judged_sample"] = rep
                     jmsgs = (self.p_judge.render(problem=q, solution=sols[rep]["text"]) if is_math
                              else self.p_judge.render(question=q, solution=sols[rep]["text"]))
-                    jrec = self._call(self.p_judge, jmsgs, "loop", "judge", rnd, f"{item['id']}-g{len(groups)}")
-                    if is_math:
-                        v = parsing.extract_verdict(jrec.get("response_text"))
-                    else:
-                        j = parsing.extract_json(jrec.get("response_text")) or {}
-                        v = j.get("final_answer_correct") if isinstance(j.get("final_answer_correct"), bool) else None
-                    grp["judge_record"] = jrec["record_id"]
-                    grp["judge_verdict"] = v
-                    grp["accepted"] = v is True                # unreadable verdict = not accepted
-                # truth for analysis only (never used by the loop)
-                if is_math:
-                    ref = oracle_ans
-                    grp["true_correct"] = None if ref is None else same_answer(ans, ref)
-                else:
-                    grp["true_correct"] = ans == item["answer_key"]
+                    judge_jobs.append((self._call, (self.p_judge, jmsgs, "loop", "judge", rnd, f"{item['id']}-g{gi}")))
+                    judge_slots.append((i, gi))
                 groups.append(grp)
+            plan[i] = (sols, answers, oracle_ans, groups)
+
+        # ---- 3 (calls). Every judge call at once
+        for (i, gi), jrec in zip(judge_slots, self._parallel(judge_jobs)):
+            grp = plan[i][3][gi]
+            if is_math:
+                v = parsing.extract_verdict(jrec.get("response_text"))
+            else:
+                j = parsing.extract_json(jrec.get("response_text")) or {}
+                v = j.get("final_answer_correct") if isinstance(j.get("final_answer_correct"), bool) else None
+            grp["judge_record"] = jrec["record_id"]
+            grp["judge_verdict"] = v
+            grp["accepted"] = v is True                # unreadable verdict = not accepted
+
+        # ---- truth (analysis only, never used by the loop), counting and keeping, in problem order
+        for i, item in valid_items:
+            sols, answers, oracle_ans, groups = plan[i]
+            for grp in groups:
+                if is_math:
+                    grp["true_correct"] = None if oracle_ans is None else same_answer(grp["answer"], oracle_ans)
+                else:
+                    grp["true_correct"] = grp["answer"] == item["answer_key"]
             item["groups"] = groups
             item["n_no_answer"] = sum(a is None for a in answers)
             # visible reply is only the final answer (no working for the judge to read)
@@ -314,7 +372,6 @@ class Loop:
                                        if acc_groups else None)
             item["solver_records"] = [s["record"] for s in sols]
             item["solver_answers"] = answers
-            items.append(item)
         result = {"round": rnd, "items": items, "summary": summarize(items, cfg)}
         # ---- 6. Probe
         if cfg.probe_n:
@@ -339,12 +396,14 @@ class Loop:
                 load_split("math_probe_newer", root=self.root)[:cfg.probe_n - half]
         else:
             qs = load_split("medthink_probe", root=self.root)[:cfg.probe_n]
-        rows, correct = [], 0
+        jobs = []
         for q in qs:
             text_q = q.get("problem") or q.get("question")
             msgs = (self.p_solve.render(examples=examples, problem=text_q) if is_math
                     else self.p_solve.render(examples=examples, question=text_q))
-            r = self._call(self.p_solve, msgs, "loop", "solver", rnd, f"probe:{q['_id']}")
+            jobs.append((self._call, (self.p_solve, msgs, "loop", "solver", rnd, f"probe:{q['_id']}")))
+        rows, correct = [], 0
+        for q, r in zip(qs, self._parallel(jobs)):
             if is_math:
                 ans = parsing.extract_boxed(r.get("response_text"))
                 ok = same_answer(ans, str(q["answer"]))

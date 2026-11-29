@@ -34,6 +34,8 @@ from topic_c import providers  # noqa: E402
 from topic_c.config import PROVIDER  # noqa: E402
 from topic_c.loop import Loop, LoopConfig, StopForToday, StopRun, estimate  # noqa: E402
 
+DEFAULT_SEED = 20261022
+
 
 def build_config(args):
     if args.arm == "writing":
@@ -42,10 +44,11 @@ def build_config(args):
         return WritingConfig(run_id=run_id, rounds=args.rounds, tasks=args.tasks, samples=args.samples,
                              score_samples=args.score_samples, second_judge=not args.no_second_judge,
                              workers=args.workers, stage=args.stage)
-    run_id = args.run_id or providers.run_name(f"{args.stage}-{args.arm}-{args.condition}", PROVIDER)
+    seed_tag = "" if args.seed == DEFAULT_SEED else f"-s{args.seed}"
+    run_id = args.run_id or providers.run_name(f"{args.stage}-{args.arm}-{args.condition}{seed_tag}", PROVIDER)
     return LoopConfig(run_id=run_id, arm=args.arm, condition=args.condition, rounds=args.rounds,
                       problems=args.problems, samples=args.samples, probe_n=args.probe_n,
-                      oracle=not args.no_oracle, stage=args.stage)
+                      oracle=not args.no_oracle, stage=args.stage, seed=args.seed)
 
 
 def main(argv=None, client=None, runs_dir=None, log_dir=None, root=ROOT):
@@ -61,8 +64,12 @@ def main(argv=None, client=None, runs_dir=None, log_dir=None, root=ROOT):
     ap.add_argument("--score-samples", type=int, default=3,
                     help="writing: samples per score, averaged (provisional until the SummEval check)")
     ap.add_argument("--no-second-judge", action="store_true", help="writing: skip the Qwen second judge")
-    ap.add_argument("--workers", type=int, default=8, help="writing: judge calls run in parallel")
+    ap.add_argument("--workers", type=int, default=8,
+                    help="API calls at the same time (speed only; results do not depend on it)")
     ap.add_argument("--stage", default="stage2")
+    ap.add_argument("--seed", type=int, default=DEFAULT_SEED,
+                    help="seed for the loop's own random choices; a run with another seed is a replicate "
+                         "(its run id gets -s<seed>)")
     ap.add_argument("--run-id", default=None)
     ap.add_argument("--dry-run", action="store_true", help="only print the estimated calls and tokens")
     ap.add_argument("--min-gap", type=float, default=None,
@@ -100,7 +107,7 @@ def main(argv=None, client=None, runs_dir=None, log_dir=None, root=ROOT):
         from topic_c.writing_loop import WritingLoop
         loop = WritingLoop(cfg, llm, **({"runs_dir": runs_dir} if runs_dir else {}), root=root)
     else:
-        loop = Loop(cfg, llm, **({"runs_dir": runs_dir} if runs_dir else {}), root=root)
+        loop = Loop(cfg, llm, **({"runs_dir": runs_dir} if runs_dir else {}), root=root, workers=args.workers)
     try:
         done = loop.run()
     except StopForToday as e:
