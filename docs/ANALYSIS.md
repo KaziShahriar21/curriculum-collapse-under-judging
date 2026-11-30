@@ -55,7 +55,10 @@ Each is a setting printed in every report (marked *), so nothing is decided sile
    Challenger's answer key for medical. The key-based result can be run as a sensitivity check.
 4. **H2 baseline** (`--h2-baseline`): the judge's accepted-but-wrong share on the probe set,
    which comes from the MedThink-Bench run in Stage 3. Without it H2 cannot be "Supported".
-5. **A2** (`--oracle-passed-a2`): the Stage 3 oracle-accuracy check; H1 is invalid if it failed.
+5. **A2** (`--oracle-passed-a2-math`, `--oracle-passed-a2-medical`, `--oracle-passed-a2`): the Stage 3
+   oracle-accuracy check. Decision 41 (30 Nov 2026, before the A2 rerun): main reading, each arm
+   separately (H1 in an arm is valid only if the oracle passed that arm's part); secondary reading,
+   A2 as a whole, printed in the notes of every H1 row. The A2 report prints all three flags.
 6. **Minimum change for diversity** (`--min-diversity`): none is defined for BLEU. Until one
    is, diversity counts as a meaningful change whenever its interval excludes 0.
 7. **H5 "judge accuracy" in the checker condition**: the checker condition has no judge, so

@@ -33,7 +33,12 @@ def main(argv=None, runs_dir: Path = ROOT / "runs", out_dir: Path = ROOT / "anal
     ap.add_argument("--medical-truth", choices=["oracle", "key"], default="oracle")
     ap.add_argument("--h2-baseline", type=float, default=None,
                     help="judge's accepted-but-wrong share on the probe set, 0-1 (from Stage 3)")
-    ap.add_argument("--oracle-passed-a2", choices=["yes", "no"], default=None)
+    ap.add_argument("--oracle-passed-a2", choices=["yes", "no"], default=None,
+                    help="A2 as a whole (secondary reading; also used for an arm not given below)")
+    ap.add_argument("--oracle-passed-a2-math", choices=["yes", "no"], default=None,
+                    help="A2 math part (main reading, decision 41)")
+    ap.add_argument("--oracle-passed-a2-medical", choices=["yes", "no"], default=None,
+                    help="A2 medical part (main reading, decision 41)")
     ap.add_argument("--min-diversity", type=float, default=None,
                     help="minimum meaningful change in mean pairwise BLEU (not yet defined)")
     ap.add_argument("--difficulty-file", default=None, help="fixed-Solver results (JSON lines)")
@@ -56,6 +61,10 @@ def main(argv=None, runs_dir: Path = ROOT / "runs", out_dir: Path = ROOT / "anal
     settings = AnalysisSettings(block_size=args.block_size, n_boot=args.n_boot, medical_truth=args.medical_truth,
                                 h2_probe_baseline=args.h2_baseline,
                                 oracle_passed_a2=None if args.oracle_passed_a2 is None else args.oracle_passed_a2 == "yes",
+                                oracle_passed_a2_math=(None if args.oracle_passed_a2_math is None
+                                                       else args.oracle_passed_a2_math == "yes"),
+                                oracle_passed_a2_medical=(None if args.oracle_passed_a2_medical is None
+                                                          else args.oracle_passed_a2_medical == "yes"),
                                 min_diversity=args.min_diversity, difficulty_file=args.difficulty_file,
                                 oracle2_dir=args.oracle2_dir)
     res = analyse(runs, settings)

@@ -184,3 +184,23 @@ def test_multi_accept_counts_problems_with_two_or_more_accepted_answers(tmp_path
     rc = A.item_values(A.load_run(tmp_path / "mc"), S(), {})
     assert A.pooled(rc, "multi_accept") == 0
     assert 0.1 < A.pooled(rj, "multi_accept") < 0.5
+
+
+def test_a2_judged_per_arm_with_whole_reading_reported(tmp_path):
+    """Decision 41: H1 in an arm is valid if the oracle passed that arm's part of A2 (main
+    reading); the verdict if A2 is judged as a whole is reported as well."""
+    make_run(tmp_path, "md", "medical", "judge", solver=(0.8, 0.4), judge=(0.95, 0.5))
+    make_run(tmp_path, "mj", "math", "judge", solver=(0.8, 0.4), judge=(0.95, 0.5))
+    runs = [A.load_run(tmp_path / "md"), A.load_run(tmp_path / "mj")]
+    res = A.analyse(runs, S(oracle_passed_a2_math=False, oracle_passed_a2_medical=True))
+    h1 = {h["scope"]: h for h in res["hypotheses"] if h["hypothesis"] == "H1"}
+    assert h1["math judge"]["verdict"] == "Not valid (oracle failed A2, math)"
+    assert not h1["medical"]["verdict"].startswith("Not valid")
+    assert h1["medical"]["verdict_a2_whole"] == "Not valid (oracle failed A2 as a whole)"
+    assert any("as a whole" in n for n in h1["medical"]["notes"])
+    # both arms pass: the two readings agree
+    res = A.analyse(runs, S(oracle_passed_a2_math=True, oracle_passed_a2_medical=True))
+    for h in res["hypotheses"]:
+        if h["hypothesis"] == "H1":
+            assert h["verdict"] == h["verdict_a2_whole"]
+    assert "each arm separately" in A.report(res)

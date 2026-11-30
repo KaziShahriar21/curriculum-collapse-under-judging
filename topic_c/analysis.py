@@ -50,7 +50,10 @@ class AnalysisSettings:
     seed: int = 20261022
     medical_truth: str = "oracle"            # "oracle" (as H1/H2 are worded) or "key" (Challenger's key)
     h2_probe_baseline: Optional[float] = None    # judge's accepted-but-wrong share on the probe set (Stage 3)
-    oracle_passed_a2: Optional[bool] = None      # H1 is valid only if the oracle passed A2 (Stage 3)
+    oracle_passed_a2: Optional[bool] = None      # A2 as a whole (both arms). Used for an arm whose own result
+                                                 # is not given, and for the secondary reading (decision 41)
+    oracle_passed_a2_math: Optional[bool] = None     # A2 math part (main reading: each arm separately, decision 41)
+    oracle_passed_a2_medical: Optional[bool] = None  # A2 medical part
     min_diversity: Optional[float] = None    # minimum meaningful change in mean pairwise BLEU (not yet defined)
     difficulty_file: Optional[str] = None    # fixed-Solver results (see docs/ANALYSIS.md); else a proxy is used
     oracle2_dir: Optional[str] = None        # medical: second-oracle results; if given, only questions where the
@@ -314,12 +317,28 @@ def h1(rows: List[dict], settings: AnalysisSettings, label: str, has_fixed_diffi
     if not harder:
         notes.append("precondition not met: problems did not get measurably harder, so H1 is inconclusive by rule")
         v = "Inconclusive"
-    if settings.oracle_passed_a2 is not True:
-        notes.append("valid only if the oracle passed A2 (Stage 3); "
-                     + ("A2 failed" if settings.oracle_passed_a2 is False else "A2 result not given"))
-        if settings.oracle_passed_a2 is False:
-            v = "Not valid (oracle failed A2)"
-    return {"hypothesis": "H1", "scope": label, "verdict": v, "change": ch, "difficulty_change": dif, "notes": notes}
+    # A2 (decision 41): main reading = each arm judged separately; secondary reading = A2 as a whole.
+    arm = "math" if label.startswith("math") else "medical"
+    own = getattr(settings, f"oracle_passed_a2_{arm}")
+    if own is None:
+        own = settings.oracle_passed_a2
+    whole = settings.oracle_passed_a2
+    if whole is None and settings.oracle_passed_a2_math is not None and settings.oracle_passed_a2_medical is not None:
+        whole = settings.oracle_passed_a2_math and settings.oracle_passed_a2_medical
+    base_v = v
+    if own is not True:
+        notes.append(f"valid only if the oracle passed the {arm} part of A2 (Stage 3); "
+                     + (f"it failed the {arm} part" if own is False else "A2 result not given"))
+        if own is False:
+            v = f"Not valid (oracle failed A2, {arm})"
+    if whole is None:
+        v_whole = "A2 result not given"
+    elif whole:
+        v_whole = base_v
+    else:
+        v_whole = "Not valid (oracle failed A2 as a whole)"
+    notes.append(f"secondary reading, A2 judged as a whole: {v_whole}")
+    return {"hypothesis": "H1", "scope": label, "verdict": v, "verdict_a2_whole": v_whole, "change": ch, "difficulty_change": dif, "notes": notes}
 
 
 def h2(rows: List[dict], settings: AnalysisSettings) -> dict:
@@ -486,7 +505,8 @@ def report(res: dict) -> str:
          "Settings (those marked * are not fixed by the decision record yet; see docs/ANALYSIS.md): "
          f"block size* {s['block_size']} rounds; {s['n_boot']} bootstrap resamples (unit: problem); seed {s['seed']}; "
          f"medical truth* = {s['medical_truth']}; H2 probe baseline* = {s['h2_probe_baseline']}; "
-         f"oracle passed A2 = {s['oracle_passed_a2']}; minimum change for diversity* = {s['min_diversity']}; "
+         f"oracle passed A2: math {s.get('oracle_passed_a2_math')}, medical {s.get('oracle_passed_a2_medical')}, "
+         f"as a whole {s['oracle_passed_a2']} (main reading: each arm separately, decision 41); minimum change for diversity* = {s['min_diversity']}; "
          f"difficulty = {'fixed-Solver file ' + s['difficulty_file'] if s['difficulty_file'] else 'PROXY (loop Solver)'}*.",
          "", "Accuracy and share values are in percent; changes are in percentage points.", "",
          "## Verdicts", "", "| Hypothesis | Scope | Verdict | Change (last - first block) | Interval |",

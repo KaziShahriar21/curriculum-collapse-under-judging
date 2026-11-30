@@ -205,7 +205,10 @@ def a2(math_items: List[dict], med_items: List[dict], client=None, log_dir=ROOT 
              "Note: the record names GSM8K or MATH for the math check; only AIME is frozen, and it is harder than "
              "the loop's problems, so the math check is stricter than planned.", "",
              f"**A2 overall: {'PASS' if math_pass and med_pass else 'FAIL'}.** Use this in the analysis: "
-             f"`--oracle-passed-a2 {'yes' if math_pass and med_pass else 'no'}`."]
+             f"`--oracle-passed-a2 {'yes' if math_pass and med_pass else 'no'} "
+             f"--oracle-passed-a2-math {'yes' if math_pass else 'no'} "
+             f"--oracle-passed-a2-medical {'yes' if med_pass else 'no'}` "
+             f"(main reading: each arm separately; A2 as a whole is reported too, decision 41)."]
     data = {"math": math_rows, "medical": med_rows, "math_accuracy": m_acc, "medical_agreed_accuracy": med_agreed_acc,
             "medical_agreed_n": len(agreed), "medical_120b_accuracy": med_120b_acc, "pass_math": math_pass,
             "pass_medical": med_pass}
