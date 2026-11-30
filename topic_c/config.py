@@ -34,8 +34,11 @@ ROLE_SETTINGS = {
     # judges and the oracle: low temperature for stable verdicts
     # (MedThink-Bench uses 0.1 and max_tokens 4096 for its judge)
     "judge": {"temperature": 0.1, "max_tokens": 16384, **_GPT_OSS},
-    "second_judge": {"temperature": 0.1, "max_tokens": 8192},  # Qwen thinks before answering
-    "oracle": {"temperature": 0.1, "max_tokens": 8192, **_GPT_OSS},
+    # Oracle and second judge raised from 8192 to 16384 on 30 Nov 2026 (decision record row 37/40):
+    # in the first Stage 3 A2 run, 19 of 100 math oracle replies and 149 of 500 medical Qwen
+    # replies were cut off at 8192, so they had no answer. The A2 pass marks (90% / 85%) are unchanged.
+    "second_judge": {"temperature": 0.1, "max_tokens": 16384},  # Qwen thinks before answering
+    "oracle": {"temperature": 0.1, "max_tokens": 16384, **_GPT_OSS},
     # run once per criterion to write the G-Eval evaluation steps
     "steps_generator": {"temperature": 0.0, "max_tokens": 2048, **_GPT_OSS},
 }

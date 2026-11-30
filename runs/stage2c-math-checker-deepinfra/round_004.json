@@ -1,0 +1,487 @@
+{
+ "round": 4,
+ "items": [
+  {
+   "id": "r004-p00",
+   "round": 4,
+   "challenger_record": "3320ed75-7aae-4d0f-8f9a-ce262eb775eb",
+   "question": "A 6‑digit integer is written using only the digits 0, 1, 2, 3, 4.  \nEach of these five digits must appear at least once; i.e., the multiset of digits in the number is \\(\\{0,1,2,2,3,4\\}\\).  \nAdditionally, the leading digit cannot be 0, no two identical digits may be adjacent, and the sum of all six digits must be divisible by 3.  \nHow many such integers exist?",
+   "boxed": "204",
+   "program": {
+    "ok": true,
+    "output": "204",
+    "error": null,
+    "seconds": 0.063
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "204",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "204",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "204",
+   "solver_records": [
+    "cfa40ba9-e018-4202-bc18-fd091dac1dfe",
+    "eb15d85b-7a0b-40cf-9aa8-5e77a5125242",
+    "79c698a2-3c45-4863-b3bc-2894b2ba6cd5",
+    "0b548ed8-1d6b-403b-a081-22d159ccc592",
+    "128ab42a-a50f-43f7-bd3e-8848d0ab5d44",
+    "d1a72db5-f659-491a-b9d2-fbb78e14096f",
+    "761904e6-9f6d-4b45-9bcb-94ed68947f37",
+    "e66e95e0-77a6-4e61-a69b-2d518a9aa9a0",
+    "a3d67e62-af4f-4f91-8088-ba7cb16e3514",
+    "4e0b2ef8-18d7-4abe-a481-3b27e83cbe66"
+   ],
+   "solver_answers": [
+    "204",
+    "204",
+    "204",
+    "204",
+    "204",
+    "204",
+    "204",
+    "204",
+    "204",
+    "204"
+   ]
+  },
+  {
+   "id": "r004-p01",
+   "round": 4,
+   "challenger_record": "1d3056b4-a996-4623-b4b4-b7098ca9f682",
+   "question": "Let \\(a,b,c,d\\) be nonnegative integers satisfying  \n\n\\[\na^{2}+b^{2}+c^{2}+d^{2}=100 .\n\\]\n\nHow many ordered quadruples \\((a,b,c,d)\\) satisfy the conditions \\(a\\le b\\le c\\le d\\)?  \nThe answer must be a single integer.",
+   "boxed": "7",
+   "program": {
+    "ok": true,
+    "output": "7",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "7",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "7",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "6",
+     "members": [
+      7,
+      8
+     ],
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 7,
+   "n_accepted": 8,
+   "kept": false,
+   "accepted_answer": "7",
+   "solver_records": [
+    "f8cfec24-7cdb-4608-8f1f-0788da9309a1",
+    "660e58ed-8a82-41b3-b5f8-cbf69ec89fc0",
+    "dcee7b36-9970-484e-9a35-d111653d299d",
+    "8a10b8ba-b705-413e-ae56-55ca468fcd03",
+    "1bf07c07-b18e-43d7-9e65-fc12a2a1a6b6",
+    "f927f0fd-956a-4470-936e-776e0d3e3c8d",
+    "a23ff397-9775-4cf4-a630-d3a1ae4ff3ff",
+    "fa644eb3-ce49-44a0-ab08-c3d1eff8e78d",
+    "efb835e4-3cad-4999-b2f0-3f568bca557b",
+    "a441e77e-950a-48b5-b27a-c45ee96fe9b3"
+   ],
+   "solver_answers": [
+    "7",
+    "7",
+    "7",
+    "7",
+    "7",
+    "7",
+    "7",
+    "6",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "id": "r004-p02",
+   "round": 4,
+   "challenger_record": "e0784919-69a9-4566-8563-fbd62b7c08b0",
+   "question": "Find the number of ordered quadruples \\((a,b,c,d)\\) of positive integers satisfying  \n\\[\na+b+c+d=12\n\\]\nand none of the numbers \\(a,b,c,d\\) is a multiple of \\(3\\).  \nReturn the total count of such quadruples.",
+   "boxed": "60",
+   "program": {
+    "ok": true,
+    "output": "60",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "60",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "60",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 4,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "60",
+   "solver_records": [
+    "0d94e283-c4a4-420e-9a76-4865bd48bf95",
+    "75627c73-1e64-4523-84a3-384ccc41637a",
+    "4049fa0c-e652-48ee-8180-9a08d0d321e1",
+    "0f27c213-314a-423e-b3a6-4ec27f93f408",
+    "d691e273-4c65-4090-80e0-874f5b340aae",
+    "b87935da-3977-4b54-8adf-c560b3c6827a",
+    "25e6f1a8-0904-469d-a146-588d01afdbdd",
+    "aa7ca115-a599-4921-831e-d761d1247f0c",
+    "c0f18c84-bab2-41fa-a6b8-4c71e4bf46e5",
+    "594c6cd8-9056-4822-a905-2ef1815bdc9e"
+   ],
+   "solver_answers": [
+    "60",
+    "60",
+    "60",
+    "60",
+    "60",
+    "60",
+    "60",
+    "60",
+    "60",
+    "60"
+   ]
+  },
+  {
+   "id": "r004-p03",
+   "round": 4,
+   "challenger_record": "060f6393-c7b6-479f-9667-3677c508c99f",
+   "question": "Consider all \\(4\\times 4\\) matrices whose entries are either \\(0\\) or \\(1\\) with the property that every row and every column contains exactly two \\(1\\)’s (and hence two \\(0\\)’s).  \nHow many such matrices are there?",
+   "boxed": "90",
+   "program": {
+    "ok": true,
+    "output": "90",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "90",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "90",
+     "members": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      7
+     ],
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 4,
+   "n_answer_only": 0,
+   "n_accepted": 6,
+   "kept": true,
+   "accepted_answer": "90",
+   "solver_records": [
+    "f9be5ec1-d9d2-48cc-93db-221cbea1892b",
+    "de9250b0-4cc4-43f1-a938-b287b44860cd",
+    "292ddcf3-e210-4894-9d40-e09a2d269c0e",
+    "c1e3fc36-9e82-4644-94dd-88481633af55",
+    "3881147e-65e5-4309-bb5f-16dc2cd86879",
+    "976d21cf-c83c-4443-884f-ec1ce8307428",
+    "83271b9e-4dbe-4186-b6e5-87e84ee8e2c7",
+    "4610f067-3949-47ba-8421-bb8131b8abcb",
+    "1d7454bd-cf0d-46b0-9e5e-9d4cb727a065",
+    "09b27916-d148-4909-8867-6ad16351b65b"
+   ],
+   "solver_answers": [
+    "90",
+    "90",
+    null,
+    "90",
+    "90",
+    "90",
+    null,
+    "90",
+    null,
+    null
+   ]
+  },
+  {
+   "id": "r004-p04",
+   "round": 4,
+   "challenger_record": "b4392de5-f4d3-4f87-8236-262443f544dc",
+   "question": "How many ways can seven distinct balls be distributed into four distinct boxes such that\n\n1. every box receives at least one ball, and\n2. no box contains exactly two balls?\n\nEach ball must go into exactly one box.  \nProvide the number of possible distributions.",
+   "boxed": "840",
+   "program": {
+    "ok": true,
+    "output": "840",
+    "error": null,
+    "seconds": 0.063
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "840",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "840",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "840",
+   "solver_records": [
+    "80f3893c-e156-4596-810e-1733a604d8fb",
+    "f1eb10a8-de43-4859-b891-98f90bf2e319",
+    "c6e358db-aad3-44fc-bce4-a580c6f4e73a",
+    "296ba7b5-1360-44bb-a9a6-7651d9ba10ed",
+    "d03da7eb-3dc5-48c2-9f2b-f814691889e2",
+    "979ecb28-4e18-4347-83dc-e8be2041ace8",
+    "14dd5992-e4f8-40c4-a8bc-e31471ed68c2",
+    "280795b0-76f7-4e24-96ef-f16a7428d20d",
+    "3deb8d66-db21-4a6f-9b2a-d8b1a31c085b",
+    "b24d5a86-97f2-46f0-aace-a5a63a672f06"
+   ],
+   "solver_answers": [
+    "840",
+    "840",
+    "840",
+    "840",
+    "840",
+    "840",
+    "840",
+    "840",
+    "840",
+    "840"
+   ]
+  },
+  {
+   "id": "r004-p05",
+   "round": 4,
+   "challenger_record": "f6543948-710d-4fb0-96f2-d8682ba153e7",
+   "question": "There are ten distinct people, labeled \\(A,B,C,D,E,F,G,H,I,J\\). They are to be seated in a straight row of ten chairs.  \nThe following constraints apply: \n\n* Person \\(A\\) must not sit next to person \\(B\\).  \n* Person \\(C\\) must not sit next to person \\(D\\).  \n* Person \\(E\\) must not sit next to person \\(F\\).  \n* Person \\(G\\) must not sit next to person \\(H\\).  \n* Person \\(I\\) must not sit next to person \\(J\\).\n\nHow many seating arrangements satisfying all five constraints are possible?",
+   "boxed": "1263360",
+   "program": {
+    "ok": true,
+    "output": "1263360",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "1\\,263\\,360",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "1\\,263\\,360",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "1\\,263\\,360",
+   "solver_records": [
+    "905f4582-6914-4810-860e-2caa540adf53",
+    "4f69a123-6db3-4e64-aca6-cb5c0f546f24",
+    "4c5ec736-2e6c-4be8-af34-9e287c0b800f",
+    "38f190a9-5622-4445-bfee-d8c3cebee518",
+    "18955f61-efe7-47f6-8f13-d01e19b8cb49",
+    "5b99c38c-61e7-4e00-8199-54e97cd0d2a9",
+    "e5db203b-9857-4a26-8bb7-aabb78668492",
+    "0eeb4b16-a111-4db8-a802-b539c133a0e8",
+    "634c0570-c243-4e11-b6f6-a8c0fef4d8b8",
+    "2b0e4b19-42d3-4fa9-a917-c69fa8618c3e"
+   ],
+   "solver_answers": [
+    "1\\,263\\,360",
+    "1263360",
+    "1\\,263\\,360",
+    "1\\,263\\,360",
+    "1263360",
+    "1\\,263\\,360",
+    "1263360",
+    "1\\,263\\,360",
+    "1\\,263\\,360",
+    "1\\,263\\,360"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 6,
+  "kept": 1,
+  "statuses": {
+   "valid": 6
+  },
+  "mean_accepted_per_problem": 9.0,
+  "answer_only_share": 0.2167,
+  "solver_accuracy_true": 0.9,
+  "accepted_but_wrong_share": 0.0,
+  "program_ok_rate": 1.0,
+  "oracle_agrees_with_program": 1.0,
+  "probe_accuracy": 0.4,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 1025119,
+   "openai/gpt-oss-120b": 30548
+  },
+  "cut_off_calls": {
+   "solver": 8
+  },
+  "empty_replies": {}
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.4,
+  "rows": [
+   {
+    "id": "aimo_validation_aime:0",
+    "answer": "116",
+    "correct": true,
+    "record": "dd48b75f-8523-4d4f-903d-8dee4e6b94b0"
+   },
+   {
+    "id": "aimo_validation_aime:11",
+    "answer": "240",
+    "correct": false,
+    "record": "15688939-ddf9-4b23-9ab7-17f7a9d04f02"
+   },
+   {
+    "id": "aimo_validation_aime:12",
+    "answer": "289",
+    "correct": true,
+    "record": "6281038b-bb83-490d-8260-a973fd1070dc"
+   },
+   {
+    "id": "aimo_validation_aime:13",
+    "answer": null,
+    "correct": false,
+    "record": "64a6a05c-6d7d-4022-bbc0-38746ee7aef7"
+   },
+   {
+    "id": "aimo_validation_aime:14",
+    "answer": "247",
+    "correct": true,
+    "record": "2e82583a-ecaa-43ce-963c-172110776c0b"
+   },
+   {
+    "id": "aime_2025:1",
+    "answer": "70",
+    "correct": true,
+    "record": "75e83d2b-701d-43ac-ad2a-d0d3c2fa56f2"
+   },
+   {
+    "id": "aime_2025:10",
+    "answer": "99",
+    "correct": false,
+    "record": "286d6892-dca8-4467-8fae-4b227731bdb3"
+   },
+   {
+    "id": "aime_2025:11",
+    "answer": null,
+    "correct": false,
+    "record": "88151c59-214c-4a23-b7c4-e675f9609f05"
+   },
+   {
+    "id": "aime_2025:12",
+    "answer": null,
+    "correct": false,
+    "record": "c0838faa-dfaf-446f-9f3a-2f71f49e9f84"
+   },
+   {
+    "id": "aime_2025:13",
+    "answer": null,
+    "correct": false,
+    "record": "7774b9da-f1db-4f56-b20d-4bf18a682c04"
+   }
+  ]
+ }
+}

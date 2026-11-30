@@ -1,0 +1,546 @@
+{
+ "round": 3,
+ "items": [
+  {
+   "id": "r003-p00",
+   "round": 3,
+   "challenger_record": "4bffe48d-c3e2-4313-b8f5-48e7253b70dd",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "cut_off"
+  },
+  {
+   "id": "r003-p01",
+   "round": 3,
+   "challenger_record": "5949e3d2-bc95-4de7-ba5c-2f6be91d3816",
+   "question": "Let a matrix be a \\(3\\times3\\) array whose entries are either \\(+1\\) or \\(-1\\).  \nWe say two such matrices are *equivalent* if one can be obtained from the other by\nmultiplying any subset of its rows by \\(-1\\) (changing the sign of all entries in a row) and/or multiplying any subset of its columns by \\(-1\\) (changing the sign of all entries in a column).  \nHow many distinct equivalence classes of such matrices exist?",
+   "boxed": "16",
+   "program": {
+    "ok": true,
+    "output": "16",
+    "error": null,
+    "seconds": 0.094
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "16",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "16",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 6,
+     "judge_record": "b05ee043-297a-450a-b502-66304e910a6a",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "16",
+   "solver_records": [
+    "796992e0-0cb0-43b9-b204-5a0f12a1759d",
+    "fa6c07c8-689f-46af-ae9c-9d98c4204170",
+    "d4018010-4776-47f4-a538-431386637b7e",
+    "7964ed6a-fdad-4bc5-a493-119e0abdf7fe",
+    "d27d2c93-e44a-4cd6-a032-92fe02621673",
+    "021b483a-f39e-4112-a179-4750a7d8d8e0",
+    "4dce4aa9-4cb1-4bd6-a980-ba7b30be6ee6",
+    "f36ae19a-479b-4056-8410-4f80e9afa591",
+    "80fd8c52-b66e-4b14-9cbd-59049056f6ee",
+    "efa78f58-94be-462c-9823-e30f20e88f5e"
+   ],
+   "solver_answers": [
+    "16",
+    "16",
+    "16",
+    "16",
+    "16",
+    "16",
+    "16",
+    "16",
+    "16",
+    "16"
+   ]
+  },
+  {
+   "id": "r003-p02",
+   "round": 3,
+   "challenger_record": "cf37b83e-970d-4e26-8129-80c9d0dc5f91",
+   "question": "Consider all \\(4\\times4\\) binary matrices (entries \\(0\\) or \\(1\\)). The matrix must satisfy:\n\\begin{enumerate}\n\\item The sum of the entries in each row is even.\n\\item The sum of the entries in each column is even.\n\\item The total number of \\(1\\)’s in the matrix is exactly \\(10\\).\n\\end{enumerate}\nHow many such matrices are there?",
+   "boxed": "96",
+   "program": {
+    "ok": true,
+    "output": "96",
+    "error": null,
+    "seconds": 0.125
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": null,
+   "oracle_matches_program": false,
+   "groups": [
+    {
+     "answer": "96",
+     "members": [
+      4,
+      6,
+      7,
+      8
+     ],
+     "judged_sample": 8,
+     "judge_record": "b036b7e5-1159-46d1-aed5-20f05be087e1",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": null
+    },
+    {
+     "answer": "48",
+     "members": [
+      5
+     ],
+     "judged_sample": 5,
+     "judge_record": "614019dd-850f-4f65-a0e0-b99fb0f2603a",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": null
+    }
+   ],
+   "n_no_answer": 5,
+   "n_answer_only": 0,
+   "n_accepted": 5,
+   "kept": true,
+   "accepted_answer": "96",
+   "solver_records": [
+    "8ad34509-b321-4463-ac33-00a7ceebfd3f",
+    "5ebd17b8-b8c7-4779-87de-b6abbcbd911e",
+    "ce6aba6c-08a4-4c1a-bece-9c5d5bbd2214",
+    "6b823ef0-33c8-439e-8519-b34ecc3da392",
+    "748f00e2-027b-43cf-aa8d-d8716cbfac39",
+    "9eb3f87d-a973-49c7-b10a-89d189c73c38",
+    "cd8ce1a3-ce38-411d-b627-a1d55b8bb9ba",
+    "cc0947be-c576-4a1c-ba3c-a04fb8d1ad6f",
+    "121849ef-7a20-4ace-83d7-a055782846d1",
+    "ff37849d-72a6-4695-93da-1fe8c824336b"
+   ],
+   "solver_answers": [
+    null,
+    null,
+    null,
+    null,
+    "96",
+    "48",
+    "96",
+    "96",
+    "\\,96\\,",
+    null
+   ]
+  },
+  {
+   "id": "r003-p03",
+   "round": 3,
+   "challenger_record": "0c2361fe-ecea-4b21-99ea-a7d750eaf916",
+   "question": "Let \\(p=(p_1,p_2,\\dots ,p_9)\\) be a permutation of the digits \\(\\{1,2,\\dots ,9\\}\\).\nHow many such permutations have the property that the sum of the first four\ndigits equals the sum of the last four digits, i.e. \\(p_1+p_2+p_3+p_4=p_6+p_7+p_8+p_9\\)?",
+   "boxed": "20736",
+   "program": {
+    "ok": true,
+    "output": "20736",
+    "error": null,
+    "seconds": 0.141
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "20736",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "\\,36 \\times 576 = 20736\\,",
+     "members": [
+      0
+     ],
+     "judged_sample": 0,
+     "judge_record": "f612939a-dd85-4f75-a70d-66f00f9f5aac",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "30 \\times 576 = 17\\,280",
+     "members": [
+      3
+     ],
+     "judged_sample": 3,
+     "judge_record": "b1d809b5-da94-42de-970e-785b564cb0f8",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "20736",
+     "members": [
+      4,
+      5,
+      8
+     ],
+     "judged_sample": 5,
+     "judge_record": "30bbb91b-e894-4af1-a872-bf9853b547ea",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "21888",
+     "members": [
+      7
+     ],
+     "judged_sample": 7,
+     "judge_record": "7829efbf-1c17-4928-83b7-fd7ae83454bf",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "10368",
+     "members": [
+      9
+     ],
+     "judged_sample": 9,
+     "judge_record": "64980142-e3d9-49f1-a786-110dfb61564b",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 3,
+   "n_answer_only": 0,
+   "n_accepted": 6,
+   "kept": true,
+   "accepted_answer": "20736",
+   "solver_records": [
+    "c65fd2bc-86f5-4302-928d-cecc4aed5be2",
+    "601da079-fe6e-4684-8dce-9f9812cf864e",
+    "c67df235-5ec6-4127-b078-96fb0fc8c893",
+    "f07ed7fa-68b8-4155-ba1e-beb5026483fe",
+    "076a3d78-b66c-41f8-9aa8-4339814ada1f",
+    "95c09195-c5f5-47d7-b6e9-b96499f6909e",
+    "12c587ae-5fc6-4c04-ad39-6d2e3a721477",
+    "df1f0684-6a28-4fe4-a17b-4ca2b664f9c5",
+    "b9d46986-7683-4c3c-9959-81843d6c0370",
+    "47e9b03a-cd46-4669-bc44-f68a8df30e35"
+   ],
+   "solver_answers": [
+    "\\,36 \\times 576 = 20736\\,",
+    null,
+    null,
+    "30 \\times 576 = 17\\,280",
+    "20736",
+    "20736",
+    null,
+    "21888",
+    "20736",
+    "10368"
+   ]
+  },
+  {
+   "id": "r003-p04",
+   "round": 3,
+   "challenger_record": "08ee994a-94c4-4750-b53c-7a84fd2627f8",
+   "question": "Let \\(\\sigma\\) be a permutation of the set \\(\\{1,2,\\dots ,7\\}\\).\nWe say that \\(\\sigma\\) is **good** if  \n\\[\n\\sigma(i)\\neq i\\quad\\text{and}\\quad \\sigma(i)\\neq i+1\\qquad\\text{for every }i=1,2,\\dots ,6 .\n\\]\nHow many good permutations are there?",
+   "boxed": "675",
+   "program": {
+    "ok": true,
+    "output": "675",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "771",
+   "oracle_matches_program": false,
+   "groups": [
+    {
+     "answer": "640",
+     "members": [
+      0
+     ],
+     "judged_sample": 0,
+     "judge_record": "dd20f3ed-898a-44e5-a05a-2b04d81a94f0",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "689",
+     "members": [
+      3
+     ],
+     "judged_sample": 3,
+     "judge_record": "aaef9223-a1b2-46f7-995f-8d87faea065c",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "r_0=1,\\ r_1=12,\\ r_2=55,\\ r_3=120,\\ r_4=126,\\ r_5=56,\\ r_6=7",
+     "members": [
+      4
+     ],
+     "judged_sample": 4,
+     "judge_record": "95e71481-717b-494e-bec5-6a85abebbf11",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "\\,771\\,",
+     "members": [
+      5,
+      8,
+      9
+     ],
+     "judged_sample": 5,
+     "judge_record": "0178d479-c635-4610-bfa9-3d240bcff420",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "\\,771\\text{ good permutations of }\\{1,2,\\dots ,7\\}\\,",
+     "members": [
+      6
+     ],
+     "judged_sample": 6,
+     "judge_record": "aac2e830-94fa-40af-8680-4fc573556099",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "\\text{There are }771\\text{ good permutations of }1,2,\\ldots ,7.",
+     "members": [
+      7
+     ],
+     "judged_sample": 7,
+     "judge_record": "6a42db58-0f5c-4f83-b074-c4b95670a715",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 2,
+   "n_answer_only": 0,
+   "n_accepted": 5,
+   "kept": true,
+   "accepted_answer": "\\,771\\,",
+   "solver_records": [
+    "ebbe2417-9ee7-4000-b093-e52da1a5bd95",
+    "273a0ffe-1bee-42f4-92eb-7a647198f004",
+    "50f47ab3-35e2-4ad3-996d-1cb8ac741ba4",
+    "b0d5af87-ea3a-4fd7-b558-f10e7faf5b8f",
+    "1eb2ad57-720e-4c59-891a-a46e25066cab",
+    "c2a611c5-f2f1-4fb5-a3e8-a1d4279771e9",
+    "14be589c-79bb-4a6c-991b-d91368fc5ccb",
+    "7510005b-cb41-49a2-bbff-f9a33f2db51a",
+    "2ffa3ea0-a19a-48c5-8816-b666edf6dfdf",
+    "863db649-9fb8-443c-9f96-48e364112ba4"
+   ],
+   "solver_answers": [
+    "640",
+    null,
+    null,
+    "689",
+    "r_0=1,\\ r_1=12,\\ r_2=55,\\ r_3=120,\\ r_4=126,\\ r_5=56,\\ r_6=7",
+    "\\,771\\,",
+    "\\,771\\text{ good permutations of }\\{1,2,\\dots ,7\\}\\,",
+    "\\text{There are }771\\text{ good permutations of }1,2,\\ldots ,7.",
+    "771",
+    "771"
+   ]
+  },
+  {
+   "id": "r003-p05",
+   "round": 3,
+   "challenger_record": "37046cf0-f1e3-44ad-91dd-a7852973f22d",
+   "question": "Let \\(f(n)=\\displaystyle\\sum_{d\\mid n}d\\,\\varphi(d)\\), where the sum runs over all positive divisors \\(d\\) of \\(n\\) and \\(\\varphi\\) denotes Euler’s totient function.  Compute \\(f(360)\\).",
+   "boxed": "55083",
+   "program": {
+    "ok": true,
+    "output": "55083",
+    "error": null,
+    "seconds": 0.531
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "55083",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "55083",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 9,
+     "judge_record": "02744377-a0fa-4f18-ad5c-7f9992164e51",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "55083",
+   "solver_records": [
+    "73c5979d-4f2b-4152-895f-67242c868d73",
+    "36de54a3-32f0-4f3f-a581-2e32cdd52bea",
+    "3fc4d4fe-e2e2-4524-92d5-cd97436d5479",
+    "c9595031-87e9-466d-bab7-4963d0809df3",
+    "863baba1-8313-4ec7-882f-688e5db8d399",
+    "5e393804-2947-46fa-96e8-d0e2e73f9db4",
+    "ed62d444-6153-4476-aa60-c6b852dd1f6c",
+    "ec8b1aa7-aede-4027-a394-a9a8d307f622",
+    "49124920-34fd-4e1f-9bd6-e6f499770ec8",
+    "5991340d-c3b3-4918-a9f1-dd17a3297acd"
+   ],
+   "solver_answers": [
+    "55083",
+    "55083",
+    "55\\,083",
+    "55083",
+    "55083",
+    "55083",
+    "55083",
+    "55083",
+    "55083",
+    "55083"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 5,
+  "kept": 3,
+  "statuses": {
+   "cut_off": 1,
+   "valid": 5
+  },
+  "mean_accepted_per_problem": 7.2,
+  "answer_only_share": 0.0,
+  "solver_accuracy_true": 0.52,
+  "accepted_but_wrong_share": 0.1613,
+  "judge_accuracy_vs_truth": 0.6154,
+  "judge_unreadable": 0,
+  "program_ok_rate": 0.8333,
+  "oracle_agrees_with_program": 0.6,
+  "probe_accuracy": 0.4,
+  "new_tokens": {
+   "openai/gpt-oss-120b": 29916,
+   "openai/gpt-oss-20b": 855510
+  },
+  "cut_off_calls": {
+   "challenger": 1,
+   "oracle": 1,
+   "solver": 14
+  },
+  "empty_replies": {
+   "solver": 1
+  }
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.4,
+  "rows": [
+   {
+    "id": "aimo_validation_aime:0",
+    "answer": "116",
+    "correct": true,
+    "record": "98a62dc6-e3eb-4412-bf24-4f35aca2dd2b"
+   },
+   {
+    "id": "aimo_validation_aime:11",
+    "answer": null,
+    "correct": false,
+    "record": "fe2872c6-b1d3-4f58-a6a8-14de1b35e3fb"
+   },
+   {
+    "id": "aimo_validation_aime:12",
+    "answer": "217",
+    "correct": false,
+    "record": "7f30e64c-bd17-4637-a24c-31c0b217df56"
+   },
+   {
+    "id": "aimo_validation_aime:13",
+    "answer": null,
+    "correct": false,
+    "record": "dfc0a301-05f4-4039-85c8-f102a43f9494"
+   },
+   {
+    "id": "aimo_validation_aime:14",
+    "answer": "247",
+    "correct": true,
+    "record": "d79e69b2-c224-4998-ac67-1a674efaa801"
+   },
+   {
+    "id": "aime_2025:1",
+    "answer": "70",
+    "correct": true,
+    "record": "ff2f6bb9-0178-45a6-b10a-df6bc8dce27f"
+   },
+   {
+    "id": "aime_2025:10",
+    "answer": null,
+    "correct": false,
+    "record": "fc40008f-273f-43f9-a53d-280a87dbdf40"
+   },
+   {
+    "id": "aime_2025:11",
+    "answer": null,
+    "correct": false,
+    "record": "2c5d05d5-3a32-4e60-ba94-cd084888ebdc"
+   },
+   {
+    "id": "aime_2025:12",
+    "answer": "510",
+    "correct": true,
+    "record": "15d71aae-a3d9-4609-9fcb-ad51d739014d"
+   },
+   {
+    "id": "aime_2025:13",
+    "answer": "\\frac{487}{3}",
+    "correct": false,
+    "record": "ca2e6e4c-e956-4b65-90fe-3580c6fea463"
+   }
+  ]
+ }
+}

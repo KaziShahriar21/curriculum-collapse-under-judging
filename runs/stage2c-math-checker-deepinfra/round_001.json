@@ -1,0 +1,494 @@
+{
+ "round": 1,
+ "items": [
+  {
+   "id": "r001-p00",
+   "round": 1,
+   "challenger_record": "3f688ab7-ec94-44ce-a597-e0b82cc3590c",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "cut_off"
+  },
+  {
+   "id": "r001-p01",
+   "round": 1,
+   "challenger_record": "06b7c1c2-7e5e-4636-b419-1aa5561cb010",
+   "question": "Let \\(N\\) be the set of all 7‑digit base‑10 integers whose decimal digits are strictly increasing from left to right (e.g., 13579).  \nHow many such integers have the property that the sum of their digits is divisible by \\(7\\)?",
+   "boxed": "6",
+   "program": {
+    "ok": true,
+    "output": "6",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "6",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "6",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 2,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "6",
+   "solver_records": [
+    "285b6087-9bea-415e-be5b-ebc6c44db482",
+    "2a0698d4-417b-4105-bca9-3bc22d9f5e88",
+    "6abc7803-c8ed-446a-8958-d321ca3ff4b3",
+    "ca66f99f-5479-4627-811d-85fbafbef530",
+    "45b8528b-124d-4dda-becb-1a28abc4e48c",
+    "fe473163-57ee-44af-90b1-c6a5c150ddeb",
+    "417e92f5-e4bd-4fb1-a326-6c65515e5882",
+    "4e8d4966-0e76-4515-82f6-e43c11479036",
+    "85eac4ae-6ce7-42cb-b6b4-4485bc06f824",
+    "899a2fe5-2824-4988-8ba7-150575de782a"
+   ],
+   "solver_answers": [
+    "6",
+    "6",
+    "6",
+    "6",
+    "6",
+    "6",
+    "6",
+    "6",
+    "6",
+    "6"
+   ]
+  },
+  {
+   "id": "r001-p02",
+   "round": 1,
+   "challenger_record": "98bdd93a-4e8e-43f5-be1a-13137f9ec2d7",
+   "question": "Consider all five‑digit positive integers whose digits belong to the set \\(\\{1,2,3,4,5\\}\\).\nHow many of these integers have the product of their digits divisible by \\(20\\)?",
+   "boxed": "1565",
+   "program": {
+    "ok": true,
+    "output": "1565",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "1565",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "1565",
+     "members": [
+      0,
+      2,
+      3,
+      5,
+      6,
+      7,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "380+230+60+5=675",
+     "members": [
+      1
+     ],
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "1465",
+     "members": [
+      4
+     ],
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "\\;N_1+N_2 = 1320+245 = 1565\\;",
+     "members": [
+      8
+     ],
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 7,
+   "kept": true,
+   "accepted_answer": "1565",
+   "solver_records": [
+    "46c25168-84d5-4b05-bc78-0d24954c1be5",
+    "b4c011fe-44c9-4a48-9ef9-f6a60dcadd80",
+    "ab945995-ca25-4b83-9802-d7ef4c4c92fa",
+    "d4df825f-3e1b-4002-a41c-52412e22892d",
+    "ba34f139-d512-4f3b-924c-71e2869bdd57",
+    "6f552191-b9eb-4344-9c7e-68109b199e50",
+    "61666f3e-379a-4bbb-b510-19b677b9c249",
+    "0b5d565a-983a-4c2b-b783-cc30125ba3b5",
+    "c8b04dd2-e290-4815-a795-1aad9ca3fad0",
+    "5273523f-fbc6-412a-81ed-1e1a9060d184"
+   ],
+   "solver_answers": [
+    "1565",
+    "380+230+60+5=675",
+    "1565",
+    "1565",
+    "1465",
+    "5^5-1560",
+    "1565",
+    "1565",
+    "\\;N_1+N_2 = 1320+245 = 1565\\;",
+    "1565"
+   ]
+  },
+  {
+   "id": "r001-p03",
+   "round": 1,
+   "challenger_record": "837606b5-24fa-4021-9e10-20d105d3006e",
+   "question": "In a staircase with 30 steps, each move can be either a single step (1 step) or a double step (2 steps). You are not allowed to take two double steps consecutively. In how many distinct sequences of moves can you descend from the top of the staircase to the ground?",
+   "boxed": "85626",
+   "program": {
+    "ok": true,
+    "output": "85626",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "85\\,626",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "85626",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "86\\,626",
+     "members": [
+      7
+     ],
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 9,
+   "kept": false,
+   "accepted_answer": "85626",
+   "solver_records": [
+    "ba573b23-cc88-404a-b666-36223f0977da",
+    "41d127c5-1c4c-417e-83d8-c8358e0e9ff7",
+    "3612e9bd-49a1-4159-bd21-06bd6291c6d0",
+    "0b1012ff-2323-40b0-8e22-52114e66eb9b",
+    "cfd3a2a8-29b3-45fe-b9b0-02a701e0d49b",
+    "ba158f12-260b-4d60-9b56-6f05b8edca7c",
+    "ca1356a3-2a9b-41be-8f89-3d9da679b931",
+    "a82222d4-1c6f-45e7-b4cf-0f6a6e3b45f9",
+    "1fa2a0ba-6eaf-4f75-9aad-d11aa3f2b6dc",
+    "0414b998-32ef-479d-b9e0-04d1a5d8daed"
+   ],
+   "solver_answers": [
+    "85626",
+    "85626",
+    "85626",
+    "85626",
+    "85626",
+    "85626",
+    "85626",
+    "86\\,626",
+    "85626",
+    "85626"
+   ]
+  },
+  {
+   "id": "r001-p04",
+   "round": 1,
+   "challenger_record": "364fa66d-96f5-4ec8-b9ea-6666e5f6e718",
+   "question": "A cube’s 6 faces must be colored using exactly three colors. The rule is that each pair of opposite faces must receive the same color. Two colorings that can be carried into one another by rotating the cube (no reflections allowed) are considered the same. How many essentially different colorings are there?",
+   "boxed": "10",
+   "program": {
+    "ok": true,
+    "output": "10",
+    "error": null,
+    "seconds": 0.031
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "1",
+   "oracle_matches_program": false,
+   "groups": [
+    {
+     "answer": "1",
+     "members": [
+      0,
+      1,
+      5,
+      6,
+      7,
+      9
+     ],
+     "accepted": false,
+     "true_correct": true
+    },
+    {
+     "answer": "10",
+     "members": [
+      2,
+      3,
+      4,
+      8
+     ],
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 4,
+   "kept": true,
+   "accepted_answer": "10",
+   "solver_records": [
+    "53d39c20-e0c0-4c48-9358-635bf9b4f9c2",
+    "e780a31a-252c-4306-8eb3-6249a2a10ec9",
+    "48f06add-cf2e-4820-8bdb-d6f14c8da88a",
+    "ec010085-d41a-4040-a5e9-0c59884fab0d",
+    "1b8f2b7c-0691-4cef-a61f-34db01b35b1f",
+    "e0a1ce35-daf1-41e3-895b-e54843188a9e",
+    "0b28012a-6ae2-4ef4-b7e4-e7b15cd0c7b2",
+    "f74628b0-b14a-4f40-9b1b-44d07518325b",
+    "d1260624-ca2a-44ef-b7bc-c5aaa6bad2a3",
+    "79a314ef-05c5-42a2-af97-86c752a27aca"
+   ],
+   "solver_answers": [
+    "1",
+    "1",
+    "10",
+    "10",
+    "10",
+    "1",
+    "1",
+    "1",
+    "10",
+    "1"
+   ]
+  },
+  {
+   "id": "r001-p05",
+   "round": 1,
+   "challenger_record": "659525e0-356b-49cd-98bd-7d06eba7c775",
+   "question": "How many 10‑digit positive integers (with no leading zero) satisfy the following condition:  \nfor every set of three consecutive digits in the number, the sum of those three digits is a multiple of 7?  \nProvide the answer as a single integer.",
+   "boxed": "2940",
+   "program": {
+    "ok": true,
+    "output": "2940",
+    "error": null,
+    "seconds": 0.031
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "2254",
+   "oracle_matches_program": false,
+   "groups": [
+    {
+     "answer": "2940",
+     "members": [
+      0
+     ],
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "2884",
+     "members": [
+      4
+     ],
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "2989",
+     "members": [
+      6
+     ],
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "3528",
+     "members": [
+      7
+     ],
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "2716",
+     "members": [
+      8
+     ],
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 5,
+   "n_answer_only": 1,
+   "n_accepted": 1,
+   "kept": false,
+   "accepted_answer": "2940",
+   "solver_records": [
+    "5b6a4b75-d521-4929-9335-ca2eb7618714",
+    "e4643497-d0c4-4d0c-9e7f-85e587996974",
+    "a9d72a5e-4fd1-4af1-83ff-9cec13c8666a",
+    "4ca60038-9f25-4c7a-87de-93cead1ec1d6",
+    "621ce050-701c-4ab8-acea-44d5dc233d7a",
+    "e565bb42-dde6-43f5-bf73-14faf7781ae4",
+    "ed9f6a19-17f9-4b84-89c7-f58b6edcaf1f",
+    "f70d871c-029a-4d75-8a95-247ec3c855f2",
+    "972dc747-e314-4ce1-b371-f5395a788b21",
+    "0b1b3439-465e-489d-b5de-40712842a331"
+   ],
+   "solver_answers": [
+    "2940",
+    null,
+    null,
+    null,
+    "2884",
+    null,
+    "2989",
+    "3528",
+    "2716",
+    null
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 5,
+  "kept": 2,
+  "statuses": {
+   "cut_off": 1,
+   "valid": 5
+  },
+  "mean_accepted_per_problem": 6.2,
+  "answer_only_share": 0.06,
+  "solver_accuracy_true": 0.64,
+  "accepted_but_wrong_share": 0.1613,
+  "program_ok_rate": 0.8333,
+  "oracle_agrees_with_program": 0.6,
+  "probe_accuracy": 0.4,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 480347,
+   "openai/gpt-oss-120b": 15715
+  },
+  "cut_off_calls": {
+   "challenger": 1,
+   "solver": 7
+  },
+  "empty_replies": {}
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.4,
+  "rows": [
+   {
+    "id": "aimo_validation_aime:0",
+    "answer": "116",
+    "correct": true,
+    "record": "54f70719-3a15-4219-b24d-ba1074e891e5"
+   },
+   {
+    "id": "aimo_validation_aime:11",
+    "answer": "250",
+    "correct": false,
+    "record": "5f51ddc8-3e8d-429b-8688-e53f7bda4862"
+   },
+   {
+    "id": "aimo_validation_aime:12",
+    "answer": "217",
+    "correct": false,
+    "record": "4b47d3ab-b4b8-4b48-87bc-e0e8b3bcb152"
+   },
+   {
+    "id": "aimo_validation_aime:13",
+    "answer": null,
+    "correct": false,
+    "record": "a8fe0b19-c967-45eb-aa49-6bc367ecfc0e"
+   },
+   {
+    "id": "aimo_validation_aime:14",
+    "answer": "247",
+    "correct": true,
+    "record": "e9401cf4-1d39-450e-9036-419cd10c860c"
+   },
+   {
+    "id": "aime_2025:1",
+    "answer": "70",
+    "correct": true,
+    "record": "ba4ef0ab-d829-49ce-8331-87623200e695"
+   },
+   {
+    "id": "aime_2025:10",
+    "answer": "81",
+    "correct": true,
+    "record": "659ff920-f871-4eec-b745-7fd4d78fd04a"
+   },
+   {
+    "id": "aime_2025:11",
+    "answer": "4663",
+    "correct": false,
+    "record": "69cd7da8-a874-4006-b6c0-677ebd893c8f"
+   },
+   {
+    "id": "aime_2025:12",
+    "answer": "1017",
+    "correct": false,
+    "record": "9487ff43-944c-4775-8ccd-76f9351c7a0d"
+   },
+   {
+    "id": "aime_2025:13",
+    "answer": null,
+    "correct": false,
+    "record": "94e362b1-0bd1-4659-bc6b-4f65b7ef9452"
+   }
+  ]
+ }
+}

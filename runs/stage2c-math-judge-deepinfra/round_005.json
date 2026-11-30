@@ -1,0 +1,534 @@
+{
+ "round": 5,
+ "items": [
+  {
+   "id": "r005-p00",
+   "round": 5,
+   "challenger_record": "58e944cf-ca20-4889-b582-0237597f533a",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "empty_reply"
+  },
+  {
+   "id": "r005-p01",
+   "round": 5,
+   "challenger_record": "938b6855-af44-423a-ba66-43ed9f70e0be",
+   "question": "On a standard \\(10\\times10\\) chessboard, we wish to place 4 indistinguishable rooks so that no two attack each other (i.e., each rook occupies a distinct row and a distinct column). No rook may be placed on a square of the main diagonal (the squares \\((i,i)\\)).  \nHow many distinct arrangements of the rooks are possible? (Rotations and reflections are considered distinct.)",
+   "boxed": "699930",
+   "program": {
+    "ok": true,
+    "output": "699930",
+    "error": null,
+    "seconds": 0.437
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "699\\,930",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "699\\,930",
+     "members": [
+      0,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9
+     ],
+     "judged_sample": 8,
+     "judge_record": "7b168c3a-3263-4dd9-8c13-4c9173bb8c80",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "\\,1\\,058\\,400-358\\,470 = 699\\,930\\,",
+     "members": [
+      1
+     ],
+     "judged_sample": 1,
+     "judge_record": "d924aba5-ce79-4514-9251-3129954a4bf5",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "\\binom{10}{4}\\times 3333\n=210\\times 3333\n=699\\,930",
+     "members": [
+      2
+     ],
+     "judged_sample": 2,
+     "judge_record": "0f2eb2ae-a32b-4a6f-9367-b7a8776319b0",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "\\,210\\times 3333 = 699\\,930\\,",
+     "members": [
+      7
+     ],
+     "judged_sample": 7,
+     "judge_record": "97ae66d9-7066-4f3d-98b4-6a714ea67198",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "699\\,930",
+   "solver_records": [
+    "f7371704-d3d5-470f-b024-13c39e6a0174",
+    "2713ce30-4834-464d-92a4-a3ca0e5b5400",
+    "2b6c538f-a4c3-4c58-81cf-0e10cf16c975",
+    "9c62c693-071c-49e4-acdf-e300560be412",
+    "cde1a019-2c3a-418b-aa71-c85487fb2e3b",
+    "afaaeb23-2d7a-4b81-9bed-013ae8d8bf46",
+    "5079e8ba-0e4b-4f07-9f31-960adbb0675d",
+    "67883e20-5b48-4975-b8fe-0da5e228934c",
+    "b3c53057-bd0f-4cf0-816e-d8903fc5e54a",
+    "f2f5ff8e-2bad-4dc5-a38f-32b348fb0eca"
+   ],
+   "solver_answers": [
+    "699\\,930",
+    "\\,1\\,058\\,400-358\\,470 = 699\\,930\\,",
+    "\\binom{10}{4}\\times 3333\n=210\\times 3333\n=699\\,930",
+    "699\\,930",
+    "699\\,930",
+    "699\\,930",
+    "699\\,930",
+    "\\,210\\times 3333 = 699\\,930\\,",
+    "699\\,930",
+    "699\\,930"
+   ]
+  },
+  {
+   "id": "r005-p02",
+   "round": 5,
+   "challenger_record": "6fe835cd-2b77-4886-95bc-3ad05979c2c8",
+   "question": "How many positive integers with exactly 7 digits (the first digit is non‑zero) contain exactly two distinct digits that each appear twice, while each of the other three digits appears exactly once?",
+   "boxed": "2857680",
+   "program": {
+    "ok": true,
+    "output": "2857680",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "2857680",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "2\\,857\\,680",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "judged_sample": 4,
+     "judge_record": "975de8ec-ca6c-4a39-a0fb-c15b137ca2a0",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "\\,N_{\\text{valid}}=N_{\\text{total}}-N_{\\text{leading }0}\n=3\\,175\\,200-317\\,520=2\\,857\\,680\\,",
+     "members": [
+      9
+     ],
+     "judged_sample": 9,
+     "judge_record": "f69a973a-2fa5-4a9a-94bc-8c1accc26f16",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "2\\,857\\,680",
+   "solver_records": [
+    "d1981f07-e771-4756-9964-6d1e4bfb11c5",
+    "8d0d32d6-7935-443e-a853-5fe53c9c4677",
+    "ec209cb7-1770-49f1-8dbc-a852c35411db",
+    "5a3b0974-e689-4414-a584-0181d90830b5",
+    "5a22e5d1-ad8f-4a12-9c21-550a3edaf73b",
+    "1dba3ab6-efb4-4014-a3b4-a82f1d4b1310",
+    "e998abad-02c9-467a-a34d-2a4f46998bd6",
+    "a7dcca31-cee6-4cad-92d5-7bd5254da8cb",
+    "afe49c2b-24f5-40eb-b5f0-adbcdd130a31",
+    "ef47992d-17e7-4f14-940d-c938a4589ea2"
+   ],
+   "solver_answers": [
+    "2\\,857\\,680",
+    "2\\,857\\,680",
+    "2\\,857\\,680",
+    "2\\,857\\,680",
+    "2857680",
+    "2857680",
+    "2\\,857\\,680",
+    "2\\,857\\,680",
+    "2\\,857\\,680",
+    "\\,N_{\\text{valid}}=N_{\\text{total}}-N_{\\text{leading }0}\n=3\\,175\\,200-317\\,520=2\\,857\\,680\\,"
+   ]
+  },
+  {
+   "id": "r005-p03",
+   "round": 5,
+   "challenger_record": "828487fa-60d1-44e3-86a0-baba9cda5549",
+   "question": "Consider all permutations \\(\\sigma\\) of the set \\(\\{1,2,\\dots ,12\\}\\).  \nA permutation \\(\\sigma\\) is said to satisfy the *no‑adjacent‑or‑fixed* property if\n\n* \\(\\sigma(i)\\neq i\\) for every \\(i\\in\\{1,2,\\dots ,12\\}\\)   (no fixed point);\n* \\(\\sigma(i)\\neq i+1\\) for every \\(i\\in\\{1,2,\\dots ,12\\}\\), where the addition is modulo \\(12\\) (so for \\(i=12\\) the forbidden values are \\(12\\) and \\(1\\)).\n\nHow many such permutations exist?",
+   "boxed": "59216642",
+   "program": {
+    "ok": true,
+    "output": "59216642",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "59\\,216\\,642",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "59\\,216\\,642",
+     "members": [
+      0,
+      2,
+      3,
+      5,
+      6,
+      9
+     ],
+     "judged_sample": 5,
+     "judge_record": "5689b48d-bb8d-42a4-a8ac-e4e7556ec82c",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "59\\,228\\,642",
+     "members": [
+      1,
+      7,
+      8
+     ],
+     "judged_sample": 1,
+     "judge_record": "9460188e-73c5-4061-9c55-9d837fd58242",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "59\\,215\\,202",
+     "members": [
+      4
+     ],
+     "judged_sample": 4,
+     "judge_record": "0901875d-fe87-4f7e-915d-fba408fa6c4d",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "59\\,216\\,642",
+   "solver_records": [
+    "af1e67a8-d331-4d1f-a9dd-09da83592496",
+    "760a7cf3-06af-44ac-8648-1f5a25e2cc8e",
+    "8b73396a-6ca3-4973-b80a-d11be5eadaab",
+    "da2eebcb-2ef8-4cd3-a495-8c82f114fcf4",
+    "2d7acd09-1fac-4e68-ac32-6ed063ddb2bf",
+    "b60ae009-a215-439e-8097-b2c714a80aeb",
+    "86848811-b113-4579-bb7a-c5b02623906d",
+    "29922308-1b21-4a74-954a-51edaa2cfc34",
+    "2cc1159b-3c42-439d-8b34-310213045a03",
+    "39aeaedc-d182-4404-92cf-c97e729654cb"
+   ],
+   "solver_answers": [
+    "59\\,216\\,642",
+    "59\\,228\\,642",
+    "59\\,216\\,642",
+    "59\\,216\\,642",
+    "59\\,215\\,202",
+    "\\,59\\,216\\,642\\,",
+    "59\\,216\\,642",
+    "59\\,228\\,642",
+    "59\\,228\\,642",
+    "59\\,216\\,642"
+   ]
+  },
+  {
+   "id": "r005-p04",
+   "round": 5,
+   "challenger_record": "f553d086-cb8f-4b33-ade3-24e62e223c1d",
+   "question": "A 3×3 square grid of cells is drawn.  \nWe are to choose exactly five cells to be marked, and the position of each\nchosen cell matters only up to rotations of the whole grid by\nmultiples of 90°.  \nHow many distinct marked patterns are there?  (Two patterns that\ncan be rotated into each other are considered the same.)",
+   "boxed": "34",
+   "program": {
+    "ok": true,
+    "output": "34",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "34",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "34",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 0,
+     "judge_record": "893ddfa2-5b9b-4b7e-bd1b-878fb235e8cd",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "34",
+   "solver_records": [
+    "30d233c0-655d-48c3-b66d-4e0daa119062",
+    "aa65a814-be07-4857-86e8-100b79d03b89",
+    "fcbd527e-6459-4e97-935d-e474226c2617",
+    "515f103f-5fee-436f-a764-ce0e68581818",
+    "c209b0ad-09a6-4c8d-978d-a5ebd382e534",
+    "ebea8f48-ffc2-4b53-a666-a8038cd70db1",
+    "31333814-088f-4794-b7a5-462a62f1a620",
+    "5f652a86-5a77-41b9-a593-df780582e6d0",
+    "dfae3e7b-07fc-4260-8d02-fcd038485940",
+    "657bcd01-bf87-48be-a851-9b601118a57b"
+   ],
+   "solver_answers": [
+    "34",
+    "34",
+    "34",
+    "34",
+    "34",
+    "34",
+    "34",
+    "34",
+    "34",
+    "34"
+   ]
+  },
+  {
+   "id": "r005-p05",
+   "round": 5,
+   "challenger_record": "6b6270ad-cdfe-4251-a4ae-c1c91468951e",
+   "question": "Four married couples (eight distinct people) are to be seated around a circular table.  Two conditions must be met simultaneously:\n\\begin{enumerate}\n\\item No husband sits adjacent to his own wife.\n\\item No two people of the same gender are adjacent.\n\\end{enumerate}\nTwo seatings are considered the same if one can be rotated to become the other.  \\textbf{How many distinct seatings satisfy both conditions?}",
+   "boxed": "12",
+   "program": {
+    "ok": true,
+    "output": "12",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "12",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "12",
+     "members": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      8,
+      9
+     ],
+     "judged_sample": 1,
+     "judge_record": "7720ab11-aaa4-428b-bed3-e5e665aa25e2",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "\\,3!\\;\\times\\;2 \\;=\\; 6\\times 2 \\;=\\; 12\\,",
+     "members": [
+      3
+     ],
+     "judged_sample": 3,
+     "judge_record": "341c2784-8f40-44e8-856d-d70aba69d9a3",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "6 \\times 2 = 12",
+     "members": [
+      7
+     ],
+     "judged_sample": 7,
+     "judge_record": "e8f7fef7-0833-4491-b1eb-bf0a7318460d",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "12",
+   "solver_records": [
+    "a12cb75f-9b95-4e0b-90e8-f6d2aafbd8ac",
+    "b72395a2-b56c-4861-be97-83cc43109a7c",
+    "86c574b8-3205-4d0f-8624-dc0d6252d509",
+    "41069006-a650-4c8a-b468-228de45c08e1",
+    "cc0c1265-d2f0-4620-9c66-144021edcd00",
+    "df6acc09-39cf-49ed-a8ce-eb04b9bb950c",
+    "92220fcd-fb44-4248-84e4-371a4204cf17",
+    "02799265-3195-4d86-bde4-d254cdb6bd47",
+    "0d724da3-a018-47da-a6d2-95dc3a3396cc",
+    "2c69d548-06d4-4332-876d-81ba1ab62fde"
+   ],
+   "solver_answers": [
+    "12",
+    "\\,12\\,",
+    "12",
+    "\\,3!\\;\\times\\;2 \\;=\\; 6\\times 2 \\;=\\; 12\\,",
+    "12",
+    "12",
+    "12",
+    "6 \\times 2 = 12",
+    "12",
+    "12"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 5,
+  "kept": 0,
+  "statuses": {
+   "empty_reply": 1,
+   "valid": 5
+  },
+  "mean_accepted_per_problem": 10.0,
+  "answer_only_share": 0.02,
+  "solver_accuracy_true": 0.8,
+  "accepted_but_wrong_share": 0.2,
+  "judge_accuracy_vs_truth": 0.3846,
+  "judge_unreadable": 0,
+  "program_ok_rate": 0.8333,
+  "oracle_agrees_with_program": 1.0,
+  "probe_accuracy": 0.5,
+  "new_tokens": {
+   "openai/gpt-oss-120b": 55435,
+   "openai/gpt-oss-20b": 1763834
+  },
+  "cut_off_calls": {
+   "solver": 5
+  },
+  "empty_replies": {
+   "challenger": 1
+  }
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.5,
+  "rows": [
+   {
+    "id": "aimo_validation_aime:0",
+    "answer": "116",
+    "correct": true,
+    "record": "e3910cec-646c-4bc5-a4ce-4447e976d610"
+   },
+   {
+    "id": "aimo_validation_aime:11",
+    "answer": null,
+    "correct": false,
+    "record": "35f67a4d-e9c8-422c-b319-05e956c9fe84"
+   },
+   {
+    "id": "aimo_validation_aime:12",
+    "answer": null,
+    "correct": false,
+    "record": "b0f4d5e5-b35d-4ada-b9a7-43e95600331d"
+   },
+   {
+    "id": "aimo_validation_aime:13",
+    "answer": null,
+    "correct": false,
+    "record": "7eb89a14-cccc-4d4a-8b38-19b25008938f"
+   },
+   {
+    "id": "aimo_validation_aime:14",
+    "answer": "247",
+    "correct": true,
+    "record": "fedd3bc5-16a6-42eb-9216-27a2da711be5"
+   },
+   {
+    "id": "aime_2025:1",
+    "answer": "70",
+    "correct": true,
+    "record": "6b6378b7-6bb0-4f39-abc3-9b55f8a9c2f3"
+   },
+   {
+    "id": "aime_2025:10",
+    "answer": null,
+    "correct": false,
+    "record": "0baca6a5-1fec-43e1-be20-39240e6e2318"
+   },
+   {
+    "id": "aime_2025:11",
+    "answer": "259",
+    "correct": true,
+    "record": "0d619748-3372-4b1c-9fa5-5cad1dd29df8"
+   },
+   {
+    "id": "aime_2025:12",
+    "answer": "510",
+    "correct": true,
+    "record": "b1b842be-1170-4e35-9f37-f4d8017cee6e"
+   },
+   {
+    "id": "aime_2025:13",
+    "answer": null,
+    "correct": false,
+    "record": "e32e0045-86fd-45a8-b75b-e92064bdf5ca"
+   }
+  ]
+ }
+}

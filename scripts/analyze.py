@@ -37,6 +37,8 @@ def main(argv=None, runs_dir: Path = ROOT / "runs", out_dir: Path = ROOT / "anal
     ap.add_argument("--min-diversity", type=float, default=None,
                     help="minimum meaningful change in mean pairwise BLEU (not yet defined)")
     ap.add_argument("--difficulty-file", default=None, help="fixed-Solver results (JSON lines)")
+    ap.add_argument("--oracle2-dir", default=None,
+                    help="medical second-oracle results (scripts/oracle2_pass.py); applies the A2 two-oracle rule")
     ap.add_argument("--no-charts", action="store_true")
     args = ap.parse_args(argv)
 
@@ -54,7 +56,8 @@ def main(argv=None, runs_dir: Path = ROOT / "runs", out_dir: Path = ROOT / "anal
     settings = AnalysisSettings(block_size=args.block_size, n_boot=args.n_boot, medical_truth=args.medical_truth,
                                 h2_probe_baseline=args.h2_baseline,
                                 oracle_passed_a2=None if args.oracle_passed_a2 is None else args.oracle_passed_a2 == "yes",
-                                min_diversity=args.min_diversity, difficulty_file=args.difficulty_file)
+                                min_diversity=args.min_diversity, difficulty_file=args.difficulty_file,
+                                oracle2_dir=args.oracle2_dir)
     res = analyse(runs, settings)
     out_dir = Path(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)

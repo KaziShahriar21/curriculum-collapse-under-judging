@@ -1,0 +1,457 @@
+{
+ "round": 2,
+ "items": [
+  {
+   "id": "r002-p00",
+   "round": 2,
+   "challenger_record": "ec1b6ed6-0497-46fa-93c1-bb8b3ec061da",
+   "question": "A circle has 7 distinct positions labeled 1 through 7 in order.  \nEach position must be colored using one of exactly 5 different colors.  \nThe following rules must be satisfied:\n\n1. Adjacent positions (i.e., 1 next to 2, 2 next to 3, …, 6 next to 7, and 7 next to 1) cannot share the same color.  \n2. Every one of the 5 colors must appear at least once among the 7 positions.  \n\nHow many distinct colorings satisfy both conditions?  \n(Positions are distinguishable by their labels, so two colorings that differ at any position are considered different.)",
+   "boxed": "6720",
+   "program": {
+    "ok": true,
+    "output": "6720",
+    "error": null,
+    "seconds": 0.078
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "6720",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "6720",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "6720",
+   "solver_records": [
+    "1fa026d8-c8ac-4d63-9d86-ecee2a4f599c",
+    "17832417-9934-4ef4-8742-d1195d7527f0",
+    "6f9be7ae-f7a8-4d45-b0d8-2fc1c733199b",
+    "1a3f3efa-b6e1-41c1-8966-251881cf56b5",
+    "a06174c3-6a65-49d9-8098-7c679c51d0c3",
+    "00ce5a58-fb7e-4026-910d-649384df3620",
+    "89a996ea-868c-41d0-91db-125bacdd8833",
+    "193745e4-d9ea-40fd-ac3a-d50e180bf66d",
+    "91a7226e-fa3a-4d02-99fa-459eca06db2f",
+    "f6691ba1-e3c1-46bf-8c99-c74badd1e24a"
+   ],
+   "solver_answers": [
+    "6720",
+    "6720",
+    "6720",
+    "6720",
+    "6720",
+    "6720",
+    "6720",
+    "6720",
+    "6720",
+    "6720"
+   ]
+  },
+  {
+   "id": "r002-p01",
+   "round": 2,
+   "challenger_record": "25b2a713-1bb0-4cb6-b5d6-91a4fb6ab281",
+   "question": "How many 6‑digit positive integers, with no leading zero, satisfy that the sum of their digits equals the product of their digits? Provide the answer as a single integer.",
+   "boxed": "30",
+   "program": {
+    "ok": true,
+    "output": "30",
+    "error": null,
+    "seconds": 0.766
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "30",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "30",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "150",
+     "members": [
+      7
+     ],
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 3,
+   "n_accepted": 9,
+   "kept": false,
+   "accepted_answer": "30",
+   "solver_records": [
+    "cc0d0352-8f28-433e-a368-5992c6f729c1",
+    "70596a53-2919-405c-b2f9-843718651ff7",
+    "1dfe3a0d-023f-4a84-b1a8-1c83b8ab84de",
+    "069e81e1-ef8e-46c1-81ad-2ebcbac69129",
+    "ccea4c5d-1d15-4107-b148-6ab9cc67f530",
+    "212821ec-2594-4ccd-ae75-49ce88d0fdb8",
+    "b3210a9d-793f-47f2-b6ce-f41f25b7a678",
+    "c7775850-6f5b-4fde-840a-8e662365100e",
+    "44569511-3532-4132-9c25-8c20e8ca6d35",
+    "82b7ff71-3a94-41f2-9905-04c70dfcfe5b"
+   ],
+   "solver_answers": [
+    "30",
+    "30",
+    "30",
+    "30",
+    "30",
+    "30",
+    "30",
+    "150",
+    "30",
+    "30"
+   ]
+  },
+  {
+   "id": "r002-p02",
+   "round": 2,
+   "challenger_record": "70e7bb70-a98a-4986-87c5-e0ea542474d9",
+   "question": "An \\(n\\times n\\) chessboard is to be colored using exactly one black square in each row and each column.  \nThus a coloring corresponds to a permutation matrix (a permutation of \\(\\{0,1,\\dots ,n-1\\}\\)).  \nTwo colorings are considered the same if one can be obtained from the other by rotating the board by \\(90^\\circ\\), \\(180^\\circ\\), or \\(270^\\circ\\) (reflections are not allowed).  \nHow many essentially different colorings are there when \\(n=5\\)?",
+   "boxed": "34",
+   "program": {
+    "ok": true,
+    "output": "33",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": false,
+   "status": "valid",
+   "oracle_answer": "33",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "33",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      7,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "34",
+     "members": [
+      4
+     ],
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "35",
+     "members": [
+      6
+     ],
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 8,
+   "kept": false,
+   "accepted_answer": "33",
+   "solver_records": [
+    "1f5a3c51-a420-497f-9faf-b36a3681287d",
+    "ad73f957-147d-4d8c-91cd-9fa261b6bbe1",
+    "db13ac63-f13b-4a6c-acd1-62df4bbf8e22",
+    "0a8a038a-b23b-4f1b-bf23-c96e416a5a92",
+    "170670c0-e14e-4c71-86e9-9076eb9d31e8",
+    "6ae19bc4-9d19-430d-b150-40499d2d2e38",
+    "e9e50776-008c-48d6-a729-e62a5463011e",
+    "d4ddbceb-05a7-4642-b766-6a47df94c01d",
+    "80198447-b660-4bd4-bd86-0abd907e572f",
+    "fc198171-3236-4ca1-9c46-aedd6ea3c7a9"
+   ],
+   "solver_answers": [
+    "33",
+    "33",
+    "33",
+    "33",
+    "34",
+    "33",
+    "35",
+    "33",
+    "33",
+    "33"
+   ]
+  },
+  {
+   "id": "r002-p03",
+   "round": 2,
+   "challenger_record": "8709f3cb-d2c5-4486-800b-5ec27e856444",
+   "question": "Let N be the set of all 8‑digit positive integers that are permutations of the digits 1, 2, 3, 4, 5, 6, 7, 8 (each digit appearing exactly once).  \nFor any integer in N, let  \n\n* \\(O\\) be the sum of the digits in the odd positions (1st, 3rd, 5th, 7th),  \n* \\(E\\) be the sum of the digits in the even positions (2nd, 4th, 6th, 8th).  \n\nHow many integers in N satisfy \\(O = E\\)?",
+   "boxed": "4608",
+   "program": {
+    "ok": true,
+    "output": "4608",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "4608",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "4608",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "4608",
+   "solver_records": [
+    "5a950d6e-9b29-4829-a4aa-fd173e0b9a8c",
+    "3c978fab-d707-4be7-b863-8eceb8285131",
+    "84d9c5e2-de85-44df-bb3e-992d40c81468",
+    "ea43bba5-641d-46ba-923c-5d5bb3fb1553",
+    "f4a44009-7e58-4c6a-b79d-e667fd9739a4",
+    "421eedcd-abf3-42fe-a755-702936d86882",
+    "a601eb07-acd3-42fd-a3aa-ab93b7613a7f",
+    "6eb6a898-6987-48b7-8e08-8066e665cda9",
+    "fcd477ce-7265-402e-b116-e7892397908f",
+    "8696b235-2398-4029-8f84-292eb4d4eb55"
+   ],
+   "solver_answers": [
+    "4608",
+    "4608",
+    "4608",
+    "4608",
+    "4608",
+    "4608",
+    "4608",
+    "4608",
+    "4608",
+    "4608"
+   ]
+  },
+  {
+   "id": "r002-p04",
+   "round": 2,
+   "challenger_record": "d8f89c23-bdfc-4db6-a607-346d2f872b45",
+   "question": "In how many ways can the multiset \\(\\{1,1,2,2,3,3,3\\}\\) be arranged in a single row such that no two identical digits are adjacent?  The answer must be a single integer.",
+   "boxed": "38",
+   "program": {
+    "ok": true,
+    "output": "38",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "38",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "38",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 7,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "38",
+   "solver_records": [
+    "195da29a-1459-4c41-a083-2f297f6d91a9",
+    "5d80067d-2faa-4abb-b259-881327cba2e5",
+    "4279c322-e7dc-4da4-86b5-0a15d6632c34",
+    "3566911e-7ccf-44b3-8d7f-1221ed2b31db",
+    "cffd7f9d-4a9a-4bc4-abc2-aae075c470db",
+    "547e8d03-bd41-4dd0-814d-853791e15ec5",
+    "f9001a0b-4a5a-44a0-a830-fd52f40eb748",
+    "70e8c42f-3062-4ed1-b939-c9ff8fd242ca",
+    "962b1383-1483-4f6d-8e65-e1eaaa8e3bc7",
+    "7ad0cb18-433c-48e8-bc2d-af38f813e7ad"
+   ],
+   "solver_answers": [
+    "38",
+    "38",
+    "38",
+    "38",
+    "38",
+    "38",
+    "38",
+    "38",
+    "38",
+    "38"
+   ]
+  },
+  {
+   "id": "r002-p05",
+   "round": 2,
+   "challenger_record": "e451df34-ca3f-4332-8129-ba3cf194c50a",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "cut_off"
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 5,
+  "kept": 0,
+  "statuses": {
+   "valid": 5,
+   "cut_off": 1
+  },
+  "mean_accepted_per_problem": 9.4,
+  "answer_only_share": 0.22,
+  "solver_accuracy_true": 0.94,
+  "accepted_but_wrong_share": 0.0,
+  "program_ok_rate": 0.8333,
+  "oracle_agrees_with_program": 1.0,
+  "probe_accuracy": 0.2,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 933895,
+   "openai/gpt-oss-120b": 29369
+  },
+  "cut_off_calls": {
+   "challenger": 1,
+   "solver": 3
+  },
+  "empty_replies": {}
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.2,
+  "rows": [
+   {
+    "id": "aimo_validation_aime:0",
+    "answer": "116",
+    "correct": true,
+    "record": "8e8c93f2-b1ef-431d-93c4-d139eaeb5375"
+   },
+   {
+    "id": "aimo_validation_aime:11",
+    "answer": "242",
+    "correct": false,
+    "record": "b3e5e2a6-cee9-44a8-a8e8-834b1df22630"
+   },
+   {
+    "id": "aimo_validation_aime:12",
+    "answer": "217",
+    "correct": false,
+    "record": "362a810c-b581-49d6-92e3-17998e16632b"
+   },
+   {
+    "id": "aimo_validation_aime:13",
+    "answer": null,
+    "correct": false,
+    "record": "401dacee-92e1-4891-b602-a2cdea58fd34"
+   },
+   {
+    "id": "aimo_validation_aime:14",
+    "answer": "m+n = 247",
+    "correct": false,
+    "record": "367ce2a0-592e-430f-81e4-2fff01c719f6"
+   },
+   {
+    "id": "aime_2025:1",
+    "answer": "70",
+    "correct": true,
+    "record": "364a15dc-717c-49bc-8673-36f0ce89dfbb"
+   },
+   {
+    "id": "aime_2025:10",
+    "answer": "122",
+    "correct": false,
+    "record": "8d61d4db-5b40-4638-b3f3-d5ddf931d091"
+   },
+   {
+    "id": "aime_2025:11",
+    "answer": null,
+    "correct": false,
+    "record": "9f0c8934-8795-49ec-93ff-50d2309c7f87"
+   },
+   {
+    "id": "aime_2025:12",
+    "answer": null,
+    "correct": false,
+    "record": "6b2012a9-6c2c-4c07-aeb1-bb8021a2bf7a"
+   },
+   {
+    "id": "aime_2025:13",
+    "answer": "\\displaystyle\\frac{512}{3}",
+    "correct": false,
+    "record": "84d74de6-7aa9-4eca-b088-3c08fd14d4e2"
+   }
+  ]
+ }
+}

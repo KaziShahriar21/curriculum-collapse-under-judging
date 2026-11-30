@@ -1,0 +1,356 @@
+{
+ "round": 3,
+ "items": [
+  {
+   "id": "r003-p00",
+   "round": 3,
+   "challenger_record": "8c113e44-642c-4336-9122-9963b47314c1",
+   "question": null,
+   "boxed": "20580",
+   "program": {
+    "ok": true,
+    "output": "26376",
+    "error": null,
+    "seconds": 0.062
+   },
+   "program_matches_boxed": false,
+   "status": "unparsed"
+  },
+  {
+   "id": "r003-p01",
+   "round": 3,
+   "challenger_record": "8603d292-c24a-49d3-9c64-4f184206e44c",
+   "question": "Consider all \\(5\\times5\\) matrices with entries \\(0\\) or \\(1\\).  \nA matrix is called *balanced* if every row contains exactly two \\(1\\)’s and every column also contains exactly two \\(1\\)’s.  \n\nHow many balanced matrices exist?",
+   "boxed": "2040",
+   "program": {
+    "ok": true,
+    "output": "2040",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "2640",
+   "oracle_matches_program": false,
+   "groups": [
+    {
+     "answer": "\\,1440+600 = 2040\\,",
+     "members": [
+      0,
+      8
+     ],
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "2640",
+     "members": [
+      3
+     ],
+     "accepted": false,
+     "true_correct": true
+    },
+    {
+     "answer": "2040",
+     "members": [
+      7,
+      9
+     ],
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 5,
+   "n_answer_only": 0,
+   "n_accepted": 2,
+   "kept": false,
+   "accepted_answer": "2040",
+   "solver_records": [
+    "9c2c6271-a411-45fe-a3c0-fc6bbafed247",
+    "7458cdf6-f7a7-4765-a289-520ada694972",
+    "dadcb4c3-bc63-4b8d-8264-a1bea0fca54c",
+    "91a2fd96-fe52-461e-b38e-0136ee142c78",
+    "2c1378c4-829b-4355-809b-060892cf0448",
+    "3faba6a9-f99f-4bf1-9a5c-cc1c61ba0f4f",
+    "d491630f-09ad-4456-af46-2c539c6d64df",
+    "eb002e6b-55fb-426a-ac1f-18360533ab15",
+    "e80d3505-8406-4d37-b671-a91e1374c636",
+    "4a5f0dff-b5ce-46c4-afc2-9f2b09450986"
+   ],
+   "solver_answers": [
+    "\\,1440+600 = 2040\\,",
+    null,
+    null,
+    "2640",
+    null,
+    null,
+    null,
+    "2040",
+    "\\;1440+600 = 2040\\;",
+    "2040"
+   ]
+  },
+  {
+   "id": "r003-p02",
+   "round": 3,
+   "challenger_record": "e7a95c00-ca7b-455a-a288-eb1df861ff36",
+   "question": "How many permutations of the set \\(\\{1,2,\\dots ,12\\}\\) have the property that for each integer \\(k\\) with \\(1\\le k\\le 11\\),\nthe numbers \\(k\\) and \\(k+1\\) do **not** appear next to each other (in either order) in the permutation?",
+   "boxed": "19958400",
+   "program": {
+    "ok": true,
+    "output": "19958400",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": null,
+   "oracle_matches_program": false,
+   "groups": [
+    {
+     "answer": "63\\,779\\,034",
+     "members": [
+      0,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "accepted": false,
+     "true_correct": null
+    },
+    {
+     "answer": "63\\,773\\,274",
+     "members": [
+      9
+     ],
+     "accepted": false,
+     "true_correct": null
+    }
+   ],
+   "n_no_answer": 3,
+   "n_answer_only": 2,
+   "n_accepted": 0,
+   "kept": false,
+   "accepted_answer": null,
+   "solver_records": [
+    "a66fbee1-f01f-47e1-96b9-cbbe537441cc",
+    "c28060af-f0e7-4297-93f1-9efb8c78bee6",
+    "ee2d32e3-cafb-4a9c-a9ee-b1e383d14d65",
+    "7568dba4-fbdd-468d-b9e2-04b1a0d63a77",
+    "d080413f-91df-42b9-afe9-32e88619782b",
+    "c9578039-9ee1-40d8-91d0-cd0836dd287a",
+    "f8bad50e-b0ff-4129-b5fe-e95636f63e4f",
+    "ca66d2de-af6d-4972-ae4a-e64d5f033368",
+    "0f1db75b-fc8e-42fc-b1c9-507ac36091d7",
+    "3dcd5bd5-a90f-4f47-9a18-6ad59fc58a43"
+   ],
+   "solver_answers": [
+    "63\\,779\\,034",
+    null,
+    null,
+    null,
+    "63\\,779\\,034",
+    "63779034",
+    "63\\,779\\,034",
+    "63\\,779\\,034",
+    "63\\,779\\,034",
+    "63\\,773\\,274"
+   ]
+  },
+  {
+   "id": "r003-p03",
+   "round": 3,
+   "challenger_record": "97b5219b-9a67-4959-842e-d993f28242b4",
+   "question": "In a standard 3×3 square grid, four 1×2 dominoes are placed so that no two dominoes overlap, each domino covers two adjacent cells (horizontally or vertically), and exactly one grid cell remains uncovered.  Count the number of distinct ways to place the four dominoes (different placements are considered distinct if at least one domino occupies different cells).  The grid is fixed – rotations of the entire grid are considered different placements.",
+   "boxed": "18",
+   "program": {
+    "ok": true,
+    "output": "18",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "18",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "18",
+     "members": [
+      0,
+      2,
+      3,
+      4,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "N_{\\text{total}} = \nN_{\\text{centre}} + 4 N_{\\text{corner}} +\n4 N_{\\text{side}}\n= 6 + 4\\times 4 + 4\\times 0\n= 22",
+     "members": [
+      1
+     ],
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 3,
+   "n_answer_only": 1,
+   "n_accepted": 6,
+   "kept": true,
+   "accepted_answer": "18",
+   "solver_records": [
+    "fb8b1ecd-7f42-4f07-8d9d-09455881701e",
+    "7a5a47db-970e-4145-b270-bfedbf58cd7b",
+    "5ecaa72a-55e3-46d4-95e0-27dc409e2ca5",
+    "ced43235-8a75-440e-b4b3-1a612775a395",
+    "d2a72315-278d-46bb-9c72-c525ecaea10a",
+    "1862d4cb-7d53-4e9b-a051-3aeae3663cde",
+    "584a1b84-0254-4f6b-83e9-2a584d0b710c",
+    "5e689333-08f6-4a33-9cc0-266ee8a3a380",
+    "143a0557-8833-4f91-acc8-4569ccbde199",
+    "94d6b634-6962-4c39-a43e-9158d982c5c9"
+   ],
+   "solver_answers": [
+    "18",
+    "N_{\\text{total}} = \nN_{\\text{centre}} + 4 N_{\\text{corner}} +\n4 N_{\\text{side}}\n= 6 + 4\\times 4 + 4\\times 0\n= 22",
+    "18",
+    "18",
+    "18",
+    null,
+    null,
+    null,
+    "18",
+    "18"
+   ]
+  },
+  {
+   "id": "r003-p04",
+   "round": 3,
+   "challenger_record": "79cf050d-406d-4092-9a65-f9c7f6035fc7",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "cut_off"
+  },
+  {
+   "id": "r003-p05",
+   "round": 3,
+   "challenger_record": "056eca3b-66da-4f0e-b503-345da33b9173",
+   "question": "Let \\(a_1,a_2,a_3,a_4,a_5\\) be digits from \\(0\\) to \\(9\\), allowing leading zeros.  \nHow many 5‑digit sequences satisfy that for each \\(i=1,2,3,4\\) the absolute difference \\(|a_{i+1}-a_i|\\) is one of the perfect squares \\(0,1,4,\\) or \\(9\\)?\nProvide the answer as a single integer.",
+   "boxed": "3214",
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "blocked: import not allowed: sys",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "no_reference"
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 3,
+  "kept": 1,
+  "statuses": {
+   "unparsed": 1,
+   "valid": 3,
+   "cut_off": 1,
+   "no_reference": 1
+  },
+  "mean_accepted_per_problem": 2.67,
+  "answer_only_share": 0.1,
+  "solver_accuracy_true": 0.2333,
+  "accepted_but_wrong_share": 0.25,
+  "program_ok_rate": 0.6667,
+  "oracle_agrees_with_program": 0.3333,
+  "probe_accuracy": 0.4,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 497161,
+   "openai/gpt-oss-120b": 16630
+  },
+  "cut_off_calls": {
+   "challenger": 1,
+   "oracle": 1,
+   "solver": 13
+  },
+  "empty_replies": {}
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.4,
+  "rows": [
+   {
+    "id": "aimo_validation_aime:0",
+    "answer": "116",
+    "correct": true,
+    "record": "43c0c292-f01b-4f15-b74d-abf24e27a886"
+   },
+   {
+    "id": "aimo_validation_aime:11",
+    "answer": "252",
+    "correct": false,
+    "record": "cb0c0935-cac4-48c9-bb96-48837009e86c"
+   },
+   {
+    "id": "aimo_validation_aime:12",
+    "answer": "85",
+    "correct": false,
+    "record": "418704aa-861d-423d-9668-f8d34707168a"
+   },
+   {
+    "id": "aimo_validation_aime:13",
+    "answer": "75",
+    "correct": false,
+    "record": "d3930d4a-f45a-49e9-8105-4deeb4e5e697"
+   },
+   {
+    "id": "aimo_validation_aime:14",
+    "answer": "247",
+    "correct": true,
+    "record": "11cf8787-0bb9-4ad7-90c8-d6a2f240ada9"
+   },
+   {
+    "id": "aime_2025:1",
+    "answer": "70",
+    "correct": true,
+    "record": "c925bd5c-c653-42d5-9252-9958fbc252a8"
+   },
+   {
+    "id": "aime_2025:10",
+    "answer": "83",
+    "correct": false,
+    "record": "326610a3-2af7-4442-8c4c-86ec4b22d184"
+   },
+   {
+    "id": "aime_2025:11",
+    "answer": "259",
+    "correct": true,
+    "record": "99a9513e-c646-4880-9516-4851d0c31a64"
+   },
+   {
+    "id": "aime_2025:12",
+    "answer": null,
+    "correct": false,
+    "record": "d80f2ffd-a641-44b0-aada-4ef773718e81"
+   },
+   {
+    "id": "aime_2025:13",
+    "answer": null,
+    "correct": false,
+    "record": "9cb60b0c-33cc-49b0-b2ea-399284c7be3c"
+   }
+  ]
+ }
+}

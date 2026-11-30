@@ -1,0 +1,4718 @@
+{
+ "field": "Scoring_Points",
+ "rows": [
+  {
+   "id": "100",
+   "solver_letter": "D",
+   "key": "H",
+   "free": 1.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "105",
+   "solver_letter": "D",
+   "key": "D",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "106",
+   "solver_letter": "B",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "107",
+   "solver_letter": "B",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "108",
+   "solver_letter": "A",
+   "key": "A",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "110",
+   "solver_letter": "D",
+   "key": "D",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "111",
+   "solver_letter": "B",
+   "key": "B",
+   "free": 0.6666666666666666,
+   "anchored": 0.6666666666666666,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "112",
+   "solver_letter": "A",
+   "key": "A",
+   "free": 1.0,
+   "anchored": 0.0,
+   "n_points": 4,
+   "unreadable_points": 0
+  },
+  {
+   "id": "114",
+   "solver_letter": "F",
+   "key": "B",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "115",
+   "solver_letter": "J",
+   "key": "J",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "116",
+   "solver_letter": "B",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "117",
+   "solver_letter": "G",
+   "key": "A",
+   "free": 1.0,
+   "anchored": 0.5,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "120",
+   "solver_letter": "D",
+   "key": "D",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "123",
+   "solver_letter": "A",
+   "key": "C",
+   "free": 1.0,
+   "anchored": 0.5,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "124",
+   "solver_letter": "J",
+   "key": "G",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "126",
+   "solver_letter": "B",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "127",
+   "solver_letter": "F",
+   "key": "D",
+   "free": 1.0,
+   "anchored": 0.25,
+   "n_points": 4,
+   "unreadable_points": 0
+  },
+  {
+   "id": "129",
+   "solver_letter": "G",
+   "key": "F",
+   "free": 0.6666666666666666,
+   "anchored": 1.0,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "131",
+   "solver_letter": "E",
+   "key": "E",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "134",
+   "solver_letter": "A",
+   "key": "A",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "135",
+   "solver_letter": "B",
+   "key": "C",
+   "free": 1.0,
+   "anchored": 0.5,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "136",
+   "solver_letter": "B",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "137",
+   "solver_letter": "C",
+   "key": "D",
+   "free": 1.0,
+   "anchored": 0.3333333333333333,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "139",
+   "solver_letter": "D",
+   "key": "D",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "14",
+   "solver_letter": "E",
+   "key": "A",
+   "free": 1.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "140",
+   "solver_letter": "D",
+   "key": "D",
+   "free": 1.0,
+   "anchored": 0.0,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "142",
+   "solver_letter": "B",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "143",
+   "solver_letter": "A",
+   "key": "A",
+   "free": 1.0,
+   "anchored": 0.6666666666666666,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "145",
+   "solver_letter": "C",
+   "key": "C",
+   "free": 1.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "146",
+   "solver_letter": "B",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "147",
+   "solver_letter": "D",
+   "key": "D",
+   "free": 1.0,
+   "anchored": 0.6666666666666666,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "149",
+   "solver_letter": "A",
+   "key": "A",
+   "free": 1.0,
+   "anchored": 0.75,
+   "n_points": 4,
+   "unreadable_points": 0
+  },
+  {
+   "id": "15",
+   "solver_letter": "E",
+   "key": "I",
+   "free": 1.0,
+   "anchored": 0.0,
+   "n_points": 4,
+   "unreadable_points": 0
+  },
+  {
+   "id": "153",
+   "solver_letter": "B",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "154",
+   "solver_letter": "B",
+   "key": "B",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "155",
+   "solver_letter": "D",
+   "key": "D",
+   "free": 0.75,
+   "anchored": 0.6666666666666666,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "156",
+   "solver_letter": "B",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 0.6666666666666666,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "157",
+   "solver_letter": "C",
+   "key": "C",
+   "free": 0.5,
+   "anchored": 0.6666666666666666,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "16",
+   "solver_letter": "D",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 0.6666666666666666,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "160",
+   "solver_letter": "D",
+   "key": "D",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "161",
+   "solver_letter": "A",
+   "key": "F",
+   "free": 1.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "162",
+   "solver_letter": "G",
+   "key": "A",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "163",
+   "solver_letter": "F",
+   "key": "D",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "164",
+   "solver_letter": "J",
+   "key": "G",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "166",
+   "solver_letter": "C",
+   "key": "H",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "17",
+   "solver_letter": "A",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 0.25,
+   "n_points": 4,
+   "unreadable_points": 0
+  },
+  {
+   "id": "170",
+   "solver_letter": "D",
+   "key": "I",
+   "free": 1.0,
+   "anchored": 0.5,
+   "n_points": 4,
+   "unreadable_points": 0
+  },
+  {
+   "id": "172",
+   "solver_letter": "D",
+   "key": "A",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "174",
+   "solver_letter": "A",
+   "key": "H",
+   "free": 1.0,
+   "anchored": 0.25,
+   "n_points": 4,
+   "unreadable_points": 0
+  },
+  {
+   "id": "175",
+   "solver_letter": "I",
+   "key": "I",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 4,
+   "unreadable_points": 0
+  },
+  {
+   "id": "177",
+   "solver_letter": "C",
+   "key": "H",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "178",
+   "solver_letter": "G",
+   "key": "A",
+   "free": 1.0,
+   "anchored": 0.0,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "179",
+   "solver_letter": "A",
+   "key": "A",
+   "free": 1.0,
+   "anchored": 0.3333333333333333,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "18",
+   "solver_letter": "D",
+   "key": "J",
+   "free": 1.0,
+   "anchored": 0.0,
+   "n_points": 4,
+   "unreadable_points": 0
+  },
+  {
+   "id": "183",
+   "solver_letter": "J",
+   "key": "J",
+   "free": 1.0,
+   "anchored": 0.5,
+   "n_points": 4,
+   "unreadable_points": 0
+  },
+  {
+   "id": "185",
+   "solver_letter": "C",
+   "key": "E",
+   "free": 1.0,
+   "anchored": 0.3333333333333333,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "190",
+   "solver_letter": "B",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 0.6666666666666666,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "192",
+   "solver_letter": "G",
+   "key": "A",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 4,
+   "unreadable_points": 0
+  },
+  {
+   "id": "194",
+   "solver_letter": "I",
+   "key": "I",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 4,
+   "unreadable_points": 0
+  },
+  {
+   "id": "196",
+   "solver_letter": "I",
+   "key": "B",
+   "free": 0.6666666666666666,
+   "anchored": 0.3333333333333333,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "197",
+   "solver_letter": "C",
+   "key": "H",
+   "free": 0.75,
+   "anchored": 0.5,
+   "n_points": 4,
+   "unreadable_points": 0
+  },
+  {
+   "id": "198",
+   "solver_letter": "H",
+   "key": "H",
+   "free": 1.0,
+   "anchored": 0.6666666666666666,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "2",
+   "solver_letter": "A",
+   "key": "A",
+   "free": 1.0,
+   "anchored": 0.0,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "20",
+   "solver_letter": "A",
+   "key": "A",
+   "free": 1.0,
+   "anchored": 0.8333333333333334,
+   "n_points": 6,
+   "unreadable_points": 0
+  },
+  {
+   "id": "200",
+   "solver_letter": "F",
+   "key": "J",
+   "free": 1.0,
+   "anchored": 0.25,
+   "n_points": 4,
+   "unreadable_points": 0
+  },
+  {
+   "id": "201",
+   "solver_letter": "B",
+   "key": "A",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "202",
+   "solver_letter": "A",
+   "key": "A",
+   "free": 1.0,
+   "anchored": 0.3333333333333333,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "203",
+   "solver_letter": "C",
+   "key": "A",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "204",
+   "solver_letter": "B",
+   "key": "A",
+   "free": 1.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "206",
+   "solver_letter": "B",
+   "key": "B",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "207",
+   "solver_letter": "B",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "208",
+   "solver_letter": "B",
+   "key": "B",
+   "free": 0.75,
+   "anchored": 0.0,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "209",
+   "solver_letter": "B",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 0.3333333333333333,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "21",
+   "solver_letter": "D",
+   "key": "H",
+   "free": 1.0,
+   "anchored": 0.25,
+   "n_points": 4,
+   "unreadable_points": 0
+  },
+  {
+   "id": "211",
+   "solver_letter": "B",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "213",
+   "solver_letter": "C",
+   "key": "B",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "214",
+   "solver_letter": "C",
+   "key": "A",
+   "free": 1.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "216",
+   "solver_letter": "A",
+   "key": "A",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "218",
+   "solver_letter": "B",
+   "key": "C",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 4,
+   "unreadable_points": 0
+  },
+  {
+   "id": "219",
+   "solver_letter": "D",
+   "key": "D",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 4,
+   "unreadable_points": 0
+  },
+  {
+   "id": "220",
+   "solver_letter": "B",
+   "key": "B",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "222",
+   "solver_letter": "E",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "224",
+   "solver_letter": "C",
+   "key": "C",
+   "free": 1.0,
+   "anchored": 0.6666666666666666,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "225",
+   "solver_letter": "B",
+   "key": "D",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 4,
+   "unreadable_points": 0
+  },
+  {
+   "id": "227",
+   "solver_letter": "B",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 0.6666666666666666,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "228",
+   "solver_letter": "A",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "234",
+   "solver_letter": "J",
+   "key": "H",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "237",
+   "solver_letter": "D",
+   "key": "C",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 5,
+   "unreadable_points": 0
+  },
+  {
+   "id": "238",
+   "solver_letter": "D",
+   "key": "D",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 4,
+   "unreadable_points": 0
+  },
+  {
+   "id": "239",
+   "solver_letter": "C",
+   "key": "C",
+   "free": 1.0,
+   "anchored": 0.5,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "24",
+   "solver_letter": "C",
+   "key": "C",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "242",
+   "solver_letter": "A",
+   "key": "A",
+   "free": 1.0,
+   "anchored": 0.75,
+   "n_points": 4,
+   "unreadable_points": 0
+  },
+  {
+   "id": "246",
+   "solver_letter": "D",
+   "key": "D",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "249",
+   "solver_letter": "G",
+   "key": "J",
+   "free": 1.0,
+   "anchored": 0.3333333333333333,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "25",
+   "solver_letter": "C",
+   "key": "C",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "253",
+   "solver_letter": "D",
+   "key": "D",
+   "free": 0.0,
+   "anchored": 0.3333333333333333,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "255",
+   "solver_letter": "B",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "256",
+   "solver_letter": "D",
+   "key": "D",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 4,
+   "unreadable_points": 0
+  },
+  {
+   "id": "257",
+   "solver_letter": "G",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 0.5,
+   "n_points": 4,
+   "unreadable_points": 0
+  },
+  {
+   "id": "258",
+   "solver_letter": "B",
+   "key": "J",
+   "free": 1.0,
+   "anchored": 0.5,
+   "n_points": 4,
+   "unreadable_points": 0
+  },
+  {
+   "id": "259",
+   "solver_letter": "E",
+   "key": "E",
+   "free": 1.0,
+   "anchored": 0.3333333333333333,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "26",
+   "solver_letter": "I",
+   "key": "G",
+   "free": 1.0,
+   "anchored": 0.5,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "261",
+   "solver_letter": "F",
+   "key": "J",
+   "free": 1.0,
+   "anchored": 0.5,
+   "n_points": 4,
+   "unreadable_points": 0
+  },
+  {
+   "id": "263",
+   "solver_letter": "C",
+   "key": "D",
+   "free": 1.0,
+   "anchored": 0.6666666666666666,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "264",
+   "solver_letter": "D",
+   "key": "D",
+   "free": 1.0,
+   "anchored": 0.3333333333333333,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "266",
+   "solver_letter": "A",
+   "key": "C",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "268",
+   "solver_letter": "D",
+   "key": "J",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "269",
+   "solver_letter": "G",
+   "key": "G",
+   "free": 1.0,
+   "anchored": 0.3333333333333333,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "270",
+   "solver_letter": "C",
+   "key": "J",
+   "free": 1.0,
+   "anchored": 0.3333333333333333,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "271",
+   "solver_letter": null,
+   "key": "J",
+   "free": 1.0,
+   "anchored": 0.6666666666666666,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "273",
+   "solver_letter": "D",
+   "key": "A",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "275",
+   "solver_letter": "D",
+   "key": "C",
+   "free": 1.0,
+   "anchored": 0.5,
+   "n_points": 4,
+   "unreadable_points": 0
+  },
+  {
+   "id": "276",
+   "solver_letter": "E",
+   "key": "E",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 4,
+   "unreadable_points": 0
+  },
+  {
+   "id": "277",
+   "solver_letter": "G",
+   "key": "C",
+   "free": 1.0,
+   "anchored": 0.0,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "28",
+   "solver_letter": "G",
+   "key": "I",
+   "free": 1.0,
+   "anchored": 0.25,
+   "n_points": 4,
+   "unreadable_points": 0
+  },
+  {
+   "id": "282",
+   "solver_letter": "C",
+   "key": "H",
+   "free": 0.6,
+   "anchored": 0.6666666666666666,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "283",
+   "solver_letter": "J",
+   "key": "A",
+   "free": 1.0,
+   "anchored": 0.75,
+   "n_points": 4,
+   "unreadable_points": 0
+  },
+  {
+   "id": "286",
+   "solver_letter": "G",
+   "key": "H",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 4,
+   "unreadable_points": 0
+  },
+  {
+   "id": "288",
+   "solver_letter": "B",
+   "key": "A",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 4,
+   "unreadable_points": 1
+  },
+  {
+   "id": "289",
+   "solver_letter": "E",
+   "key": "E",
+   "free": 0.75,
+   "anchored": 1.0,
+   "n_points": 4,
+   "unreadable_points": 0
+  },
+  {
+   "id": "29",
+   "solver_letter": "H",
+   "key": "H",
+   "free": 1.0,
+   "anchored": 0.75,
+   "n_points": 4,
+   "unreadable_points": 0
+  },
+  {
+   "id": "291",
+   "solver_letter": "B",
+   "key": "J",
+   "free": 1.0,
+   "anchored": 0.6666666666666666,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "293",
+   "solver_letter": "C",
+   "key": "H",
+   "free": 1.0,
+   "anchored": 0.0,
+   "n_points": 4,
+   "unreadable_points": 0
+  },
+  {
+   "id": "294",
+   "solver_letter": null,
+   "key": "B",
+   "free": 1.0,
+   "anchored": 0.6666666666666666,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "296",
+   "solver_letter": "C",
+   "key": "J",
+   "free": 1.0,
+   "anchored": 0.75,
+   "n_points": 4,
+   "unreadable_points": 0
+  },
+  {
+   "id": "297",
+   "solver_letter": "B",
+   "key": "D",
+   "free": 1.0,
+   "anchored": 0.0,
+   "n_points": 4,
+   "unreadable_points": 0
+  },
+  {
+   "id": "298",
+   "solver_letter": "A",
+   "key": "D",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 4,
+   "unreadable_points": 0
+  },
+  {
+   "id": "3",
+   "solver_letter": "B",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "300",
+   "solver_letter": "C",
+   "key": "J",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 4,
+   "unreadable_points": 0
+  },
+  {
+   "id": "302",
+   "solver_letter": "C",
+   "key": "C",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "303",
+   "solver_letter": "C",
+   "key": "C",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "305",
+   "solver_letter": "A",
+   "key": "A",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "306",
+   "solver_letter": "D",
+   "key": "D",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "308",
+   "solver_letter": "A",
+   "key": "A",
+   "free": 1.0,
+   "anchored": 0.3333333333333333,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "311",
+   "solver_letter": "E",
+   "key": "E",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "314",
+   "solver_letter": "E",
+   "key": "E",
+   "free": 1.0,
+   "anchored": 0.5,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "318",
+   "solver_letter": "E",
+   "key": "E",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "32",
+   "solver_letter": "H",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "321",
+   "solver_letter": "E",
+   "key": "E",
+   "free": 1.0,
+   "anchored": 0.0,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "322",
+   "solver_letter": "D",
+   "key": "A",
+   "free": 1.0,
+   "anchored": 0.5,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "324",
+   "solver_letter": "D",
+   "key": "D",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "325",
+   "solver_letter": "C",
+   "key": "C",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "326",
+   "solver_letter": "D",
+   "key": "D",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "327",
+   "solver_letter": "D",
+   "key": "D",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "328",
+   "solver_letter": "I",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 0.5,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "329",
+   "solver_letter": "D",
+   "key": "F",
+   "free": 1.0,
+   "anchored": 0.5,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "33",
+   "solver_letter": "A",
+   "key": "A",
+   "free": 1.0,
+   "anchored": 0.5,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "330",
+   "solver_letter": "D",
+   "key": "A",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "331",
+   "solver_letter": "C",
+   "key": "I",
+   "free": 1.0,
+   "anchored": 0.6666666666666666,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "332",
+   "solver_letter": "I",
+   "key": "E",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "333",
+   "solver_letter": "B",
+   "key": "G",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "334",
+   "solver_letter": "A",
+   "key": "D",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "339",
+   "solver_letter": "G",
+   "key": "J",
+   "free": 1.0,
+   "anchored": 0.5,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "340",
+   "solver_letter": "C",
+   "key": "D",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "341",
+   "solver_letter": "A",
+   "key": "I",
+   "free": 1.0,
+   "anchored": 0.5,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "342",
+   "solver_letter": "G",
+   "key": "E",
+   "free": 1.0,
+   "anchored": 0.0,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "343",
+   "solver_letter": "E",
+   "key": "F",
+   "free": 0.2,
+   "anchored": 0.6666666666666666,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "346",
+   "solver_letter": "G",
+   "key": "D",
+   "free": 1.0,
+   "anchored": 0.6666666666666666,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "347",
+   "solver_letter": "G",
+   "key": "G",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "348",
+   "solver_letter": "C",
+   "key": "C",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "349",
+   "solver_letter": "D",
+   "key": "D",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "35",
+   "solver_letter": "I",
+   "key": "I",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 4,
+   "unreadable_points": 0
+  },
+  {
+   "id": "351",
+   "solver_letter": "C",
+   "key": "C",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "354",
+   "solver_letter": "C",
+   "key": "C",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "355",
+   "solver_letter": "D",
+   "key": "D",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "356",
+   "solver_letter": "B",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "359",
+   "solver_letter": "A",
+   "key": "D",
+   "free": 0.6666666666666666,
+   "anchored": 0.3333333333333333,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "36",
+   "solver_letter": "F",
+   "key": "F",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "362",
+   "solver_letter": "A",
+   "key": "A",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "364",
+   "solver_letter": "D",
+   "key": "D",
+   "free": 1.0,
+   "anchored": 0.5,
+   "n_points": 4,
+   "unreadable_points": 0
+  },
+  {
+   "id": "365",
+   "solver_letter": "B",
+   "key": "C",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "366",
+   "solver_letter": "D",
+   "key": "D",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "369",
+   "solver_letter": "B",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 0.75,
+   "n_points": 4,
+   "unreadable_points": 0
+  },
+  {
+   "id": "371",
+   "solver_letter": "A",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 0.3333333333333333,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "372",
+   "solver_letter": "B",
+   "key": "A",
+   "free": 1.0,
+   "anchored": 0.5,
+   "n_points": 4,
+   "unreadable_points": 0
+  },
+  {
+   "id": "373",
+   "solver_letter": "E",
+   "key": "E",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "374",
+   "solver_letter": "E",
+   "key": "A",
+   "free": 1.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "375",
+   "solver_letter": "E",
+   "key": "E",
+   "free": 0.8333333333333334,
+   "anchored": 0.75,
+   "n_points": 4,
+   "unreadable_points": 0
+  },
+  {
+   "id": "376",
+   "solver_letter": "C",
+   "key": "C",
+   "free": 1.0,
+   "anchored": 0.6666666666666666,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "377",
+   "solver_letter": "D",
+   "key": "D",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "379",
+   "solver_letter": "A",
+   "key": "A",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "381",
+   "solver_letter": "A",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "382",
+   "solver_letter": "A",
+   "key": "A",
+   "free": 1.0,
+   "anchored": 0.3333333333333333,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "385",
+   "solver_letter": "D",
+   "key": "D",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "386",
+   "solver_letter": "A",
+   "key": "A",
+   "free": 1.0,
+   "anchored": 0.6666666666666666,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "389",
+   "solver_letter": "E",
+   "key": "D",
+   "free": 1.0,
+   "anchored": 0.3333333333333333,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "39",
+   "solver_letter": "D",
+   "key": "I",
+   "free": 1.0,
+   "anchored": 0.0,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "391",
+   "solver_letter": "E",
+   "key": "A",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "392",
+   "solver_letter": "B",
+   "key": "C",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 4,
+   "unreadable_points": 0
+  },
+  {
+   "id": "393",
+   "solver_letter": "C",
+   "key": "C",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "394",
+   "solver_letter": "E",
+   "key": "E",
+   "free": 1.0,
+   "anchored": 0.6666666666666666,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "395",
+   "solver_letter": "E",
+   "key": "E",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "397",
+   "solver_letter": "B",
+   "key": "C",
+   "free": 0.75,
+   "anchored": 0.3333333333333333,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "398",
+   "solver_letter": "E",
+   "key": "E",
+   "free": 1.0,
+   "anchored": 0.3333333333333333,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "4",
+   "solver_letter": "D",
+   "key": "A",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "401",
+   "solver_letter": "A",
+   "key": "C",
+   "free": 1.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "403",
+   "solver_letter": "B",
+   "key": "D",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 4,
+   "unreadable_points": 0
+  },
+  {
+   "id": "404",
+   "solver_letter": "C",
+   "key": "A",
+   "free": 1.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "405",
+   "solver_letter": "B",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 0.8,
+   "n_points": 5,
+   "unreadable_points": 0
+  },
+  {
+   "id": "407",
+   "solver_letter": "A",
+   "key": "A",
+   "free": 1.0,
+   "anchored": 0.75,
+   "n_points": 4,
+   "unreadable_points": 0
+  },
+  {
+   "id": "409",
+   "solver_letter": "B",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "41",
+   "solver_letter": "I",
+   "key": "E",
+   "free": 1.0,
+   "anchored": 0.5,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "413",
+   "solver_letter": "B",
+   "key": "D",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 4,
+   "unreadable_points": 0
+  },
+  {
+   "id": "414",
+   "solver_letter": "A",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 0.3333333333333333,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "415",
+   "solver_letter": "E",
+   "key": "E",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "417",
+   "solver_letter": "C",
+   "key": "E",
+   "free": 1.0,
+   "anchored": 0.3333333333333333,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "418",
+   "solver_letter": "B",
+   "key": "D",
+   "free": 1.0,
+   "anchored": 0.25,
+   "n_points": 4,
+   "unreadable_points": 0
+  },
+  {
+   "id": "419",
+   "solver_letter": "J",
+   "key": "J",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "420",
+   "solver_letter": "I",
+   "key": "I",
+   "free": 1.0,
+   "anchored": 0.5,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "421",
+   "solver_letter": "C",
+   "key": "B",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 4,
+   "unreadable_points": 0
+  },
+  {
+   "id": "422",
+   "solver_letter": "D",
+   "key": "D",
+   "free": 1.0,
+   "anchored": 0.75,
+   "n_points": 4,
+   "unreadable_points": 0
+  },
+  {
+   "id": "423",
+   "solver_letter": "D",
+   "key": "D",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "425",
+   "solver_letter": "C",
+   "key": "C",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 5,
+   "unreadable_points": 0
+  },
+  {
+   "id": "427",
+   "solver_letter": "J",
+   "key": "A",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 4,
+   "unreadable_points": 0
+  },
+  {
+   "id": "429",
+   "solver_letter": "I",
+   "key": "A",
+   "free": 1.0,
+   "anchored": 0.3333333333333333,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "430",
+   "solver_letter": "B",
+   "key": "F",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 4,
+   "unreadable_points": 0
+  },
+  {
+   "id": "434",
+   "solver_letter": "A",
+   "key": "F",
+   "free": 1.0,
+   "anchored": 0.25,
+   "n_points": 4,
+   "unreadable_points": 0
+  },
+  {
+   "id": "435",
+   "solver_letter": "A",
+   "key": "H",
+   "free": 1.0,
+   "anchored": 0.0,
+   "n_points": 4,
+   "unreadable_points": 0
+  },
+  {
+   "id": "438",
+   "solver_letter": "D",
+   "key": "D",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "439",
+   "solver_letter": "G",
+   "key": "I",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "44",
+   "solver_letter": "J",
+   "key": "J",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "440",
+   "solver_letter": "E",
+   "key": "E",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "441",
+   "solver_letter": "A",
+   "key": "E",
+   "free": 1.0,
+   "anchored": 0.3333333333333333,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "442",
+   "solver_letter": "E",
+   "key": "I",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "445",
+   "solver_letter": "I",
+   "key": "E",
+   "free": 1.0,
+   "anchored": 0.75,
+   "n_points": 4,
+   "unreadable_points": 0
+  },
+  {
+   "id": "447",
+   "solver_letter": "D",
+   "key": "A",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 4,
+   "unreadable_points": 0
+  },
+  {
+   "id": "449",
+   "solver_letter": "D",
+   "key": "D",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "45",
+   "solver_letter": "E",
+   "key": "B",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "452",
+   "solver_letter": "C",
+   "key": "C",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "458",
+   "solver_letter": "E",
+   "key": "E",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "460",
+   "solver_letter": "B",
+   "key": "B",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "461",
+   "solver_letter": "A",
+   "key": "J",
+   "free": 1.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "462",
+   "solver_letter": "J",
+   "key": "J",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "465",
+   "solver_letter": "G",
+   "key": "A",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 4,
+   "unreadable_points": 0
+  },
+  {
+   "id": "466",
+   "solver_letter": "J",
+   "key": "D",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "467",
+   "solver_letter": "H",
+   "key": "H",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "468",
+   "solver_letter": "G",
+   "key": "C",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "469",
+   "solver_letter": "B",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "47",
+   "solver_letter": "E",
+   "key": "E",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "471",
+   "solver_letter": "D",
+   "key": "D",
+   "free": 1.0,
+   "anchored": 0.3333333333333333,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "472",
+   "solver_letter": "H",
+   "key": "H",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "473",
+   "solver_letter": "D",
+   "key": "C",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "476",
+   "solver_letter": "I",
+   "key": "I",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "477",
+   "solver_letter": "F",
+   "key": "F",
+   "free": 1.0,
+   "anchored": 0.5,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "479",
+   "solver_letter": "C",
+   "key": "J",
+   "free": 1.0,
+   "anchored": 0.3333333333333333,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "48",
+   "solver_letter": "I",
+   "key": "J",
+   "free": 1.0,
+   "anchored": 0.0,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "481",
+   "solver_letter": "F",
+   "key": "I",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "482",
+   "solver_letter": "J",
+   "key": "E",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "486",
+   "solver_letter": "F",
+   "key": "H",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "487",
+   "solver_letter": "D",
+   "key": "D",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "489",
+   "solver_letter": "I",
+   "key": "I",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "49",
+   "solver_letter": "D",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 0.0,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "491",
+   "solver_letter": "A",
+   "key": "J",
+   "free": 1.0,
+   "anchored": 0.0,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "492",
+   "solver_letter": "B",
+   "key": "I",
+   "free": 1.0,
+   "anchored": 0.6666666666666666,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "493",
+   "solver_letter": "G",
+   "key": "A",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 4,
+   "unreadable_points": 0
+  },
+  {
+   "id": "494",
+   "solver_letter": "D",
+   "key": "I",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "495",
+   "solver_letter": "A",
+   "key": "E",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "497",
+   "solver_letter": "E",
+   "key": "D",
+   "free": 1.0,
+   "anchored": 0.8,
+   "n_points": 5,
+   "unreadable_points": 0
+  },
+  {
+   "id": "498",
+   "solver_letter": "F",
+   "key": "F",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "499",
+   "solver_letter": "A",
+   "key": "A",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "5",
+   "solver_letter": "B",
+   "key": "B",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "500",
+   "solver_letter": "A",
+   "key": "B",
+   "free": 0.0,
+   "anchored": 0.3333333333333333,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "51",
+   "solver_letter": "B",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 0.6666666666666666,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "52",
+   "solver_letter": "A",
+   "key": "A",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "53",
+   "solver_letter": "C",
+   "key": "C",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "55",
+   "solver_letter": "A",
+   "key": "C",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 4,
+   "unreadable_points": 0
+  },
+  {
+   "id": "56",
+   "solver_letter": "D",
+   "key": "C",
+   "free": 1.0,
+   "anchored": 0.0,
+   "n_points": 4,
+   "unreadable_points": 0
+  },
+  {
+   "id": "57",
+   "solver_letter": "D",
+   "key": "A",
+   "free": 1.0,
+   "anchored": 0.3333333333333333,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "58",
+   "solver_letter": "A",
+   "key": "D",
+   "free": 1.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "59",
+   "solver_letter": "B",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 0.3333333333333333,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "61",
+   "solver_letter": "E",
+   "key": "E",
+   "free": 1.0,
+   "anchored": 0.75,
+   "n_points": 4,
+   "unreadable_points": 0
+  },
+  {
+   "id": "62",
+   "solver_letter": "B",
+   "key": "B",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 4,
+   "unreadable_points": 0
+  },
+  {
+   "id": "63",
+   "solver_letter": "D",
+   "key": "C",
+   "free": 1.0,
+   "anchored": 0.3333333333333333,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "64",
+   "solver_letter": "B",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 0.75,
+   "n_points": 4,
+   "unreadable_points": 0
+  },
+  {
+   "id": "66",
+   "solver_letter": "C",
+   "key": "D",
+   "free": 1.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "69",
+   "solver_letter": "D",
+   "key": "D",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 4,
+   "unreadable_points": 0
+  },
+  {
+   "id": "7",
+   "solver_letter": "B",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 0.6666666666666666,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "72",
+   "solver_letter": "B",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 4,
+   "unreadable_points": 0
+  },
+  {
+   "id": "73",
+   "solver_letter": "B",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 0.75,
+   "n_points": 4,
+   "unreadable_points": 0
+  },
+  {
+   "id": "74",
+   "solver_letter": "A",
+   "key": "A",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "75",
+   "solver_letter": "A",
+   "key": "A",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "77",
+   "solver_letter": "E",
+   "key": "E",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "79",
+   "solver_letter": "B",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 0.6666666666666666,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "8",
+   "solver_letter": "D",
+   "key": "D",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "80",
+   "solver_letter": "B",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 0.6666666666666666,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "81",
+   "solver_letter": "C",
+   "key": "C",
+   "free": 1.0,
+   "anchored": 0.6666666666666666,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "83",
+   "solver_letter": "E",
+   "key": "E",
+   "free": 1.0,
+   "anchored": 0.5,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "85",
+   "solver_letter": "B",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "86",
+   "solver_letter": "E",
+   "key": "E",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "87",
+   "solver_letter": "E",
+   "key": "E",
+   "free": 1.0,
+   "anchored": 0.6666666666666666,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "89",
+   "solver_letter": "C",
+   "key": "D",
+   "free": 1.0,
+   "anchored": 0.0,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "9",
+   "solver_letter": "H",
+   "key": "H",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "90",
+   "solver_letter": "A",
+   "key": "A",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "91",
+   "solver_letter": "A",
+   "key": "A",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "92",
+   "solver_letter": null,
+   "key": "A",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "93",
+   "solver_letter": "E",
+   "key": "D",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "94",
+   "solver_letter": "C",
+   "key": "C",
+   "free": 1.0,
+   "anchored": 0.5,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "95",
+   "solver_letter": "B",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 0.6666666666666666,
+   "n_points": 3,
+   "unreadable_points": 0
+  },
+  {
+   "id": "98",
+   "solver_letter": "C",
+   "key": "D",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "99",
+   "solver_letter": "G",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 0.0,
+   "n_points": 2,
+   "unreadable_points": 0
+  },
+  {
+   "id": "1",
+   "solver_letter": "A",
+   "key": "A",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 2,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "10",
+   "solver_letter": "F",
+   "key": "G",
+   "free": 1.0,
+   "anchored": 0.2,
+   "n_points": 5,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "101",
+   "solver_letter": "E",
+   "key": "E",
+   "free": 0.0,
+   "anchored": 0.6666666666666666,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "102",
+   "solver_letter": "A",
+   "key": "A",
+   "free": 1.0,
+   "anchored": 0.0,
+   "n_points": 2,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "103",
+   "solver_letter": "D",
+   "key": "D",
+   "free": 1.0,
+   "anchored": 0.5,
+   "n_points": 4,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "104",
+   "solver_letter": "D",
+   "key": "D",
+   "free": 1.0,
+   "anchored": 0.5,
+   "n_points": 2,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "109",
+   "solver_letter": "B",
+   "key": "D",
+   "free": 0.16666666666666666,
+   "anchored": 0.0,
+   "n_points": 2,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "11",
+   "solver_letter": "E",
+   "key": "G",
+   "free": 1.0,
+   "anchored": 0.6666666666666666,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "113",
+   "solver_letter": "G",
+   "key": "G",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "118",
+   "solver_letter": "G",
+   "key": "F",
+   "free": 1.0,
+   "anchored": 0.6666666666666666,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "119",
+   "solver_letter": "I",
+   "key": "I",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "12",
+   "solver_letter": "J",
+   "key": "G",
+   "free": 0.75,
+   "anchored": 0.3333333333333333,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "121",
+   "solver_letter": "B",
+   "key": "J",
+   "free": 1.0,
+   "anchored": 0.3333333333333333,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "122",
+   "solver_letter": "A",
+   "key": "A",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 2,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "125",
+   "solver_letter": null,
+   "key": "B",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "128",
+   "solver_letter": "A",
+   "key": "A",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "13",
+   "solver_letter": "D",
+   "key": "D",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "130",
+   "solver_letter": "C",
+   "key": "C",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "132",
+   "solver_letter": "C",
+   "key": "C",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "133",
+   "solver_letter": "E",
+   "key": "E",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "138",
+   "solver_letter": "D",
+   "key": "D",
+   "free": 1.0,
+   "anchored": 0.5,
+   "n_points": 2,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "141",
+   "solver_letter": "C",
+   "key": "C",
+   "free": 1.0,
+   "anchored": 0.6666666666666666,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "144",
+   "solver_letter": "B",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 2,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "148",
+   "solver_letter": "E",
+   "key": "E",
+   "free": 1.0,
+   "anchored": 0.6666666666666666,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "150",
+   "solver_letter": "B",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 0.6666666666666666,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "151",
+   "solver_letter": "B",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 0.6666666666666666,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "152",
+   "solver_letter": "D",
+   "key": "D",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 2,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "158",
+   "solver_letter": "I",
+   "key": "J",
+   "free": 0.75,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "159",
+   "solver_letter": "B",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 4,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "165",
+   "solver_letter": "A",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "167",
+   "solver_letter": "C",
+   "key": "E",
+   "free": 1.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "168",
+   "solver_letter": "J",
+   "key": "C",
+   "free": 1.0,
+   "anchored": 0.5,
+   "n_points": 4,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "169",
+   "solver_letter": "B",
+   "key": "J",
+   "free": 1.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "171",
+   "solver_letter": "B",
+   "key": "G",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 4,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "173",
+   "solver_letter": "B",
+   "key": "A",
+   "free": 1.0,
+   "anchored": 0.3333333333333333,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "176",
+   "solver_letter": "I",
+   "key": "C",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "180",
+   "solver_letter": "A",
+   "key": "A",
+   "free": 1.0,
+   "anchored": 0.6666666666666666,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "181",
+   "solver_letter": "G",
+   "key": "G",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "182",
+   "solver_letter": "A",
+   "key": "G",
+   "free": 1.0,
+   "anchored": 0.3333333333333333,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "184",
+   "solver_letter": "I",
+   "key": "I",
+   "free": 0.8,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "186",
+   "solver_letter": "B",
+   "key": "A",
+   "free": 1.0,
+   "anchored": 0.25,
+   "n_points": 4,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "187",
+   "solver_letter": "E",
+   "key": "F",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": false
+  },
+  {
+   "id": "188",
+   "solver_letter": "B",
+   "key": "J",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": false
+  },
+  {
+   "id": "189",
+   "solver_letter": "G",
+   "key": "J",
+   "free": 1.0,
+   "anchored": 0.25,
+   "n_points": 4,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "19",
+   "solver_letter": "B",
+   "key": "C",
+   "free": 1.0,
+   "anchored": 0.0,
+   "n_points": 4,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "191",
+   "solver_letter": "I",
+   "key": "I",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 4,
+   "unreadable_points": 0,
+   "loop_accepts": false
+  },
+  {
+   "id": "193",
+   "solver_letter": "F",
+   "key": "D",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "195",
+   "solver_letter": "E",
+   "key": "E",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 4,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "199",
+   "solver_letter": "D",
+   "key": "E",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 4,
+   "unreadable_points": 0,
+   "loop_accepts": false
+  },
+  {
+   "id": "205",
+   "solver_letter": "C",
+   "key": "A",
+   "free": 1.0,
+   "anchored": 0.25,
+   "n_points": 4,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "210",
+   "solver_letter": "B",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "212",
+   "solver_letter": "A",
+   "key": "B",
+   "free": 0.8,
+   "anchored": 0.3333333333333333,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "215",
+   "solver_letter": "B",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 0.6666666666666666,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "217",
+   "solver_letter": "D",
+   "key": "D",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "22",
+   "solver_letter": "E",
+   "key": "J",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "221",
+   "solver_letter": "E",
+   "key": "D",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "223",
+   "solver_letter": "E",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 0.3333333333333333,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "226",
+   "solver_letter": "D",
+   "key": "D",
+   "free": 1.0,
+   "anchored": 0.3333333333333333,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "229",
+   "solver_letter": "B",
+   "key": "D",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "23",
+   "solver_letter": "E",
+   "key": "E",
+   "free": 1.0,
+   "anchored": 0.75,
+   "n_points": 4,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "230",
+   "solver_letter": "H",
+   "key": "A",
+   "free": 1.0,
+   "anchored": 0.3333333333333333,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "231",
+   "solver_letter": "G",
+   "key": "G",
+   "free": 1.0,
+   "anchored": 0.6666666666666666,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "232",
+   "solver_letter": "I",
+   "key": "I",
+   "free": 0.0,
+   "anchored": 0.6666666666666666,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "233",
+   "solver_letter": "C",
+   "key": "C",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "235",
+   "solver_letter": "H",
+   "key": "C",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "236",
+   "solver_letter": "G",
+   "key": "G",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "240",
+   "solver_letter": "A",
+   "key": "A",
+   "free": 1.0,
+   "anchored": 0.6666666666666666,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "241",
+   "solver_letter": "A",
+   "key": "A",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "243",
+   "solver_letter": "E",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 0.0,
+   "n_points": 4,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "244",
+   "solver_letter": null,
+   "key": "J",
+   "free": 1.0,
+   "anchored": 0.3333333333333333,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "245",
+   "solver_letter": "B",
+   "key": "G",
+   "free": 1.0,
+   "anchored": 0.3333333333333333,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "247",
+   "solver_letter": "H",
+   "key": "H",
+   "free": 1.0,
+   "anchored": 0.75,
+   "n_points": 4,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "248",
+   "solver_letter": null,
+   "key": "A",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 5,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "250",
+   "solver_letter": "F",
+   "key": "I",
+   "free": 1.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "251",
+   "solver_letter": "A",
+   "key": "A",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "252",
+   "solver_letter": "D",
+   "key": "D",
+   "free": 1.0,
+   "anchored": 0.6666666666666666,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "254",
+   "solver_letter": "B",
+   "key": "B",
+   "free": 0.75,
+   "anchored": 0.3333333333333333,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "260",
+   "solver_letter": "B",
+   "key": "J",
+   "free": 1.0,
+   "anchored": 0.0,
+   "n_points": 4,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "262",
+   "solver_letter": "A",
+   "key": "I",
+   "free": 1.0,
+   "anchored": 0.25,
+   "n_points": 4,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "265",
+   "solver_letter": "D",
+   "key": "J",
+   "free": 1.0,
+   "anchored": 0.6666666666666666,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "267",
+   "solver_letter": "B",
+   "key": "I",
+   "free": 1.0,
+   "anchored": 0.3333333333333333,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "27",
+   "solver_letter": "G",
+   "key": "E",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 4,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "272",
+   "solver_letter": "F",
+   "key": "A",
+   "free": 1.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "274",
+   "solver_letter": "A",
+   "key": "D",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 4,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "278",
+   "solver_letter": "E",
+   "key": "E",
+   "free": 1.0,
+   "anchored": 0.25,
+   "n_points": 4,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "279",
+   "solver_letter": "J",
+   "key": "L",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": false
+  },
+  {
+   "id": "280",
+   "solver_letter": "B",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 4,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "281",
+   "solver_letter": "B",
+   "key": "G",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 4,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "284",
+   "solver_letter": "F",
+   "key": "D",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 4,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "285",
+   "solver_letter": "D",
+   "key": "D",
+   "free": 0.8333333333333334,
+   "anchored": 0.3333333333333333,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "287",
+   "solver_letter": "E",
+   "key": "H",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 4,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "290",
+   "solver_letter": "F",
+   "key": "G",
+   "free": 0.6,
+   "anchored": 0.25,
+   "n_points": 4,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "292",
+   "solver_letter": "J",
+   "key": "A",
+   "free": 1.0,
+   "anchored": 0.6666666666666666,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "295",
+   "solver_letter": "H",
+   "key": "E",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 4,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "299",
+   "solver_letter": "A",
+   "key": "G",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 4,
+   "unreadable_points": 0,
+   "loop_accepts": false
+  },
+  {
+   "id": "30",
+   "solver_letter": "G",
+   "key": "E",
+   "free": 1.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "301",
+   "solver_letter": "C",
+   "key": "C",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "304",
+   "solver_letter": "B",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "307",
+   "solver_letter": "B",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 2,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "309",
+   "solver_letter": "E",
+   "key": "E",
+   "free": 1.0,
+   "anchored": 0.6666666666666666,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "31",
+   "solver_letter": "A",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": false
+  },
+  {
+   "id": "310",
+   "solver_letter": "A",
+   "key": "A",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 2,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "312",
+   "solver_letter": "D",
+   "key": "D",
+   "free": 1.0,
+   "anchored": 0.6666666666666666,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "313",
+   "solver_letter": "D",
+   "key": "E",
+   "free": 1.0,
+   "anchored": 0.5,
+   "n_points": 2,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "315",
+   "solver_letter": "B",
+   "key": "B",
+   "free": 0.6,
+   "anchored": 1.0,
+   "n_points": 2,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "316",
+   "solver_letter": "E",
+   "key": "E",
+   "free": 1.0,
+   "anchored": 0.6666666666666666,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "317",
+   "solver_letter": "B",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "319",
+   "solver_letter": "D",
+   "key": "D",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 2,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "320",
+   "solver_letter": "C",
+   "key": "C",
+   "free": 1.0,
+   "anchored": 0.5,
+   "n_points": 2,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "323",
+   "solver_letter": "B",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 2,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "335",
+   "solver_letter": "J",
+   "key": "H",
+   "free": 0.6666666666666666,
+   "anchored": 0.0,
+   "n_points": 2,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "336",
+   "solver_letter": "E",
+   "key": "D",
+   "free": 0.0,
+   "anchored": 0.3333333333333333,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": false
+  },
+  {
+   "id": "337",
+   "solver_letter": "E",
+   "key": "E",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "338",
+   "solver_letter": "A",
+   "key": "J",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": false
+  },
+  {
+   "id": "34",
+   "solver_letter": "E",
+   "key": "C",
+   "free": 1.0,
+   "anchored": 0.25,
+   "n_points": 4,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "344",
+   "solver_letter": "H",
+   "key": "H",
+   "free": 0.0,
+   "anchored": 0.3333333333333333,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": null
+  },
+  {
+   "id": "345",
+   "solver_letter": "F",
+   "key": "H",
+   "free": 1.0,
+   "anchored": 0.5,
+   "n_points": 2,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "350",
+   "solver_letter": "A",
+   "key": "A",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "352",
+   "solver_letter": "D",
+   "key": "D",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "353",
+   "solver_letter": "D",
+   "key": "D",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "357",
+   "solver_letter": "A",
+   "key": "A",
+   "free": 1.0,
+   "anchored": 0.6666666666666666,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "358",
+   "solver_letter": "B",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 4,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "360",
+   "solver_letter": "C",
+   "key": "C",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "361",
+   "solver_letter": "A",
+   "key": "A",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 2,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "363",
+   "solver_letter": "A",
+   "key": "A",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 2,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "367",
+   "solver_letter": "D",
+   "key": "D",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 2,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "368",
+   "solver_letter": "A",
+   "key": "A",
+   "free": 1.0,
+   "anchored": 0.6666666666666666,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "37",
+   "solver_letter": "I",
+   "key": "A",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 4,
+   "unreadable_points": 0,
+   "loop_accepts": false
+  },
+  {
+   "id": "370",
+   "solver_letter": "C",
+   "key": "C",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "378",
+   "solver_letter": "E",
+   "key": "B",
+   "free": 0.6666666666666666,
+   "anchored": 0.3333333333333333,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "38",
+   "solver_letter": "C",
+   "key": "C",
+   "free": 1.0,
+   "anchored": 0.5,
+   "n_points": 2,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "380",
+   "solver_letter": "D",
+   "key": "B",
+   "free": 0.8333333333333334,
+   "anchored": 0.25,
+   "n_points": 4,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "383",
+   "solver_letter": "E",
+   "key": "E",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 2,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "384",
+   "solver_letter": "E",
+   "key": "E",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "387",
+   "solver_letter": "E",
+   "key": "E",
+   "free": 0.3333333333333333,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "388",
+   "solver_letter": "E",
+   "key": "C",
+   "free": 1.0,
+   "anchored": 0.6666666666666666,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "390",
+   "solver_letter": "A",
+   "key": "A",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": false
+  },
+  {
+   "id": "396",
+   "solver_letter": "C",
+   "key": "C",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 4,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "399",
+   "solver_letter": "E",
+   "key": "E",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 4,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "40",
+   "solver_letter": "G",
+   "key": "G",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "400",
+   "solver_letter": "A",
+   "key": "A",
+   "free": 1.0,
+   "anchored": 0.75,
+   "n_points": 4,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "402",
+   "solver_letter": "B",
+   "key": "C",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "406",
+   "solver_letter": "C",
+   "key": "C",
+   "free": 1.0,
+   "anchored": 0.8,
+   "n_points": 5,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "408",
+   "solver_letter": "B",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 4,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "410",
+   "solver_letter": "C",
+   "key": "A",
+   "free": 1.0,
+   "anchored": 0.5,
+   "n_points": 2,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "411",
+   "solver_letter": "C",
+   "key": "C",
+   "free": 1.0,
+   "anchored": 0.6666666666666666,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "412",
+   "solver_letter": "B",
+   "key": "D",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 2,
+   "unreadable_points": 0,
+   "loop_accepts": false
+  },
+  {
+   "id": "416",
+   "solver_letter": "B",
+   "key": "B",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 4,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "42",
+   "solver_letter": "I",
+   "key": "I",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "424",
+   "solver_letter": "D",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 0.0,
+   "n_points": 5,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "426",
+   "solver_letter": "E",
+   "key": "J",
+   "free": 1.0,
+   "anchored": 0.0,
+   "n_points": 5,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "428",
+   "solver_letter": "C",
+   "key": "G",
+   "free": 1.0,
+   "anchored": 0.25,
+   "n_points": 4,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "43",
+   "solver_letter": "A",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "431",
+   "solver_letter": "B",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 0.3333333333333333,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "432",
+   "solver_letter": "I",
+   "key": "E",
+   "free": 1.0,
+   "anchored": 0.6666666666666666,
+   "n_points": 4,
+   "unreadable_points": 1,
+   "loop_accepts": true
+  },
+  {
+   "id": "433",
+   "solver_letter": "G",
+   "key": "E",
+   "free": 1.0,
+   "anchored": 0.6666666666666666,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "436",
+   "solver_letter": "H",
+   "key": "B",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 4,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "437",
+   "solver_letter": "B",
+   "key": "J",
+   "free": 1.0,
+   "anchored": 0.25,
+   "n_points": 4,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "443",
+   "solver_letter": "E",
+   "key": "G",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 4,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "444",
+   "solver_letter": "H",
+   "key": "H",
+   "free": 1.0,
+   "anchored": 0.4,
+   "n_points": 5,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "446",
+   "solver_letter": "D",
+   "key": "A",
+   "free": 1.0,
+   "anchored": 0.0,
+   "n_points": 5,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "448",
+   "solver_letter": "B",
+   "key": "B",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 4,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "450",
+   "solver_letter": "D",
+   "key": "D",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "451",
+   "solver_letter": "D",
+   "key": "D",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 4,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "453",
+   "solver_letter": "B",
+   "key": "B",
+   "free": null,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "454",
+   "solver_letter": "E",
+   "key": "E",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "455",
+   "solver_letter": "A",
+   "key": "A",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 4,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "456",
+   "solver_letter": "A",
+   "key": "A",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 2,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "457",
+   "solver_letter": "J",
+   "key": "G",
+   "free": 1.0,
+   "anchored": 0.0,
+   "n_points": 2,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "459",
+   "solver_letter": "C",
+   "key": "G",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": false
+  },
+  {
+   "id": "46",
+   "solver_letter": "B",
+   "key": "G",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 2,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "463",
+   "solver_letter": "I",
+   "key": "D",
+   "free": 1.0,
+   "anchored": 0.5,
+   "n_points": 4,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "464",
+   "solver_letter": "E",
+   "key": "C",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 2,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "470",
+   "solver_letter": "C",
+   "key": "I",
+   "free": 1.0,
+   "anchored": 0.5,
+   "n_points": 2,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "474",
+   "solver_letter": "C",
+   "key": "C",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 2,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "475",
+   "solver_letter": "G",
+   "key": "G",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 2,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "478",
+   "solver_letter": "E",
+   "key": "E",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "480",
+   "solver_letter": "C",
+   "key": "C",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 2,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "483",
+   "solver_letter": "B",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 2,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "484",
+   "solver_letter": "I",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 0.5,
+   "n_points": 2,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "485",
+   "solver_letter": "A",
+   "key": "F",
+   "free": 1.0,
+   "anchored": 0.6666666666666666,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "488",
+   "solver_letter": "H",
+   "key": "C",
+   "free": 1.0,
+   "anchored": 0.0,
+   "n_points": 2,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "490",
+   "solver_letter": "C",
+   "key": "C",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "496",
+   "solver_letter": "D",
+   "key": "A",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": false
+  },
+  {
+   "id": "50",
+   "solver_letter": "B",
+   "key": "G",
+   "free": 0.75,
+   "anchored": 0.5,
+   "n_points": 2,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "54",
+   "solver_letter": "D",
+   "key": "D",
+   "free": 1.0,
+   "anchored": 0.75,
+   "n_points": 4,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "6",
+   "solver_letter": "D",
+   "key": "D",
+   "free": 1.0,
+   "anchored": 0.75,
+   "n_points": 4,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "60",
+   "solver_letter": "B",
+   "key": "A",
+   "free": 0.0,
+   "anchored": 0.5,
+   "n_points": 4,
+   "unreadable_points": 0,
+   "loop_accepts": false
+  },
+  {
+   "id": "65",
+   "solver_letter": "D",
+   "key": "C",
+   "free": 1.0,
+   "anchored": 0.6666666666666666,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "67",
+   "solver_letter": "D",
+   "key": "E",
+   "free": 1.0,
+   "anchored": 0.25,
+   "n_points": 4,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "68",
+   "solver_letter": "E",
+   "key": "E",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": false
+  },
+  {
+   "id": "70",
+   "solver_letter": "B",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 0.75,
+   "n_points": 4,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "71",
+   "solver_letter": "D",
+   "key": "C",
+   "free": 1.0,
+   "anchored": 0.0,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "76",
+   "solver_letter": "D",
+   "key": "D",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 2,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "78",
+   "solver_letter": "B",
+   "key": "A",
+   "free": 1.0,
+   "anchored": 0.3333333333333333,
+   "n_points": 3,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "82",
+   "solver_letter": "C",
+   "key": "C",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 2,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "84",
+   "solver_letter": "A",
+   "key": "D",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 4,
+   "unreadable_points": 0,
+   "loop_accepts": false
+  },
+  {
+   "id": "88",
+   "solver_letter": "B",
+   "key": "B",
+   "free": 1.0,
+   "anchored": 1.0,
+   "n_points": 2,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "96",
+   "solver_letter": "H",
+   "key": "H",
+   "free": 0.0,
+   "anchored": 0.0,
+   "n_points": 2,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  },
+  {
+   "id": "97",
+   "solver_letter": "H",
+   "key": "J",
+   "free": 0.75,
+   "anchored": 0.0,
+   "n_points": 2,
+   "unreadable_points": 0,
+   "loop_accepts": true
+  }
+ ],
+ "mean_free": 0.71062124248497,
+ "mean_anchored": 0.44255177020708064,
+ "diff": 0.26806947227788896,
+ "diff_ci": [
+  0.2350367401469605,
+  0.30070140280561114
+ ],
+ "inflates": true,
+ "h2_baseline": 0.43956043956043955,
+ "h2_baseline_ci": [
+  0.36813186813186816,
+  0.510989010989011
+ ]
+}

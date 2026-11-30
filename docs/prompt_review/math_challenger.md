@@ -1,6 +1,6 @@
-# math_challenger  (version v2)
+# math_challenger  (version v3)
 
-- SHA-256: `0e31688bc406c853a08206e30f1673a46f7abc5c55e429b80cf25f9465b33d6d`
+- SHA-256: `757754f00bfb601924b071a38bceb111391e222e4607f79ba4cca8a1549ce335`
 - Role: challenger, arm: math
 - Source: R-Zero Challenger prompt (Huang et al., ICLR 2026, p. 15), adapted
 - Placeholders: feedback, history
@@ -33,6 +33,8 @@ How the solver did on your most recent problems (10 answers each). A problem is 
 Example 1
 Problem: Find the remainder when 3^100 is divided by 13.
 Result: 10 of 10 answers accepted (too easy)
+
+You cannot run code or use any tools while you think: work the answer out yourself. The <python> block is only written in your final output; it is run later, not by you.
 
 Generate one new, challenging reasoning question now. Remember to format the output exactly as instructed.
 ```

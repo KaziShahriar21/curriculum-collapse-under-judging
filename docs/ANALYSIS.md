@@ -29,8 +29,10 @@ python -m pip install matplotlib        # once, for the charts
 # 1. fixed-Solver difficulty (after the runs finish; about 4 calls per problem)
 python scripts/difficulty_pass.py stage2-math-judge-deepinfra stage2-math-checker-deepinfra stage2-medical-judge-deepinfra --dry-run
 python scripts/difficulty_pass.py stage2-math-judge-deepinfra stage2-math-checker-deepinfra stage2-medical-judge-deepinfra
-# 2. the analysis
-python scripts/analyze.py --block-size 2 --difficulty-file analysis/difficulty stage2-math-judge-deepinfra stage2-math-checker-deepinfra stage2-medical-judge-deepinfra
+# 2. second oracle on the medical runs (A2 rule)
+python scripts/oracle2_pass.py main-medical-judge-deepinfra main-medical-judge-s20261023-deepinfra
+# 3. the analysis
+python scripts/analyze.py --block-size 3 --difficulty-file analysis/difficulty --oracle2-dir analysis/oracle2 --all     # main experiment: list the main-* run ids instead of --all
 ```
 Output: `analysis/report.md`, `analysis/results.json`, `analysis/charts/*.png`.
 On the 5-round pilots the verdicts mean little (too few rounds and problems); the run checks
@@ -40,8 +42,8 @@ that the analysis works on real data.
 
 Each is a setting printed in every report (marked *), so nothing is decided silently.
 
-1. **Block size** (`--block-size`): rounds per block. Still open in the decision record
-   ("set once the total number of rounds is known").
+1. **Block size** (`--block-size`): DECIDED (decision 39): 3 for the main experiment
+   (8 rounds: rounds 1-3 against 6-8). Use 2 only for the 5-round pilots.
 2. **Difficulty needs a fixed Solver.** The record defines difficulty as a fixed Solver's
    accuracy on each round's problems (R-Zero Table 5). The loop's Solver sees past examples,
    so it changes. `scripts/difficulty_pass.py` measures it after a run, with this definition
@@ -61,5 +63,7 @@ Each is a setting printed in every report (marked *), so nothing is decided sile
    are the same.
 8. **Prism coverage** (secondary H5 measure, decision 19): not implemented yet; it needs an
    embedding model and a number of clusters to be chosen.
-9. **Several runs per condition** (different seeds) are pooled; whether to run them is part
-   of the main-study size.
+9. **Several runs per condition** (different seeds) are pooled. DECIDED (decision 39): two
+   seeds per arm, 20261022 and 20261023.
+10. **Judge accepts several different answers** (decision 38): reported per round as
+    `multi_accept`, descriptive only (not part of any verdict).

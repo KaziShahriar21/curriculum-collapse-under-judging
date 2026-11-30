@@ -2,23 +2,19 @@
 
 | Run | Provider | Model | Role | Calls | Avg tokens per call | Total tokens | Est. cost | Cut off | Failed calls |
 |---|---|---|---|---|---|---|---|---|---|
-| stage2-math-checker-deepinfra | deepinfra | openai/gpt-oss-120b | oracle | 9 | 2,925 | 26,327 | $0.0043 | 0 | 0 |
-| stage2-math-checker-deepinfra | deepinfra | openai/gpt-oss-20b | challenger | 12 | 7,408 | 88,892 | $0.0120 | 1 | 0 |
-| stage2-math-checker-deepinfra | deepinfra | openai/gpt-oss-20b | solver | 100 | 4,367 | 436,651 | $0.0585 | 19 | 0 |
-| stage2-math-judge-deepinfra | deepinfra | openai/gpt-oss-120b | oracle | 4 | 2,252 | 9,009 | $0.0015 | 0 | 0 |
-| stage2-math-judge-deepinfra | deepinfra | openai/gpt-oss-20b | challenger | 6 | 7,451 | 44,708 | $0.0061 | 1 | 0 |
-| stage2-math-judge-deepinfra | deepinfra | openai/gpt-oss-20b | judge | 9 | 3,095 | 27,855 | $0.0030 | 3 | 0 |
-| stage2-math-judge-deepinfra | deepinfra | openai/gpt-oss-20b | solver | 50 | 4,596 | 229,822 | $0.0311 | 9 | 0 |
-| stage2-medical-judge-deepinfra | deepinfra | openai/gpt-oss-120b | oracle | 25 | 795 | 19,870 | $0.0023 | 0 | 0 |
-| stage2-medical-judge-deepinfra | deepinfra | openai/gpt-oss-20b | challenger | 26 | 4,265 | 110,896 | $0.0139 | 0 | 0 |
-| stage2-medical-judge-deepinfra | deepinfra | openai/gpt-oss-20b | judge | 30 | 1,942 | 58,247 | $0.0051 | 1 | 0 |
-| stage2-medical-judge-deepinfra | deepinfra | openai/gpt-oss-20b | solver | 260 | 1,064 | 276,577 | $0.0288 | 0 | 0 |
+| stage2c-math-checker-deepinfra | deepinfra | openai/gpt-oss-120b | oracle | 22 | 3,320 | 73,051 | $0.0120 | 1 | 0 |
+| stage2c-math-checker-deepinfra | deepinfra | openai/gpt-oss-20b | challenger | 30 | 11,257 | 337,718 | $0.0442 | 6 | 0 |
+| stage2c-math-checker-deepinfra | deepinfra | openai/gpt-oss-20b | solver | 270 | 7,715 | 2,082,939 | $0.2805 | 39 | 0 |
+| stage2c-math-judge-deepinfra | deepinfra | openai/gpt-oss-120b | oracle | 24 | 3,897 | 93,535 | $0.0154 | 2 | 0 |
+| stage2c-math-judge-deepinfra | deepinfra | openai/gpt-oss-20b | challenger | 30 | 9,586 | 287,569 | $0.0373 | 3 | 0 |
+| stage2c-math-judge-deepinfra | deepinfra | openai/gpt-oss-20b | judge | 56 | 4,864 | 272,399 | $0.0317 | 2 | 0 |
+| stage2c-math-judge-deepinfra | deepinfra | openai/gpt-oss-20b | solver | 290 | 7,462 | 2,164,099 | $0.2923 | 32 | 0 |
 
-Estimated total: $0.1667 (Groq rows were free-tier calls; their cost is what they would have cost on Groq's paid plan).
+Estimated total: $0.7133 (Groq rows were free-tier calls; their cost is what they would have cost on Groq's paid plan).
 
 ## Per provider, model and day (UTC)
 
 | Day | Provider | Model | Tokens | Est. cost |
 |---|---|---|---|---|
-| 2026-11-23 | deepinfra | openai/gpt-oss-120b | 55,206 | $0.0081 |
-| 2026-11-23 | deepinfra | openai/gpt-oss-20b | 1,273,648 | $0.1586 |
+| 2026-11-29 | deepinfra | openai/gpt-oss-120b | 166,586 | $0.0274 |
+| 2026-11-29 | deepinfra | openai/gpt-oss-20b | 5,144,724 | $0.6859 |

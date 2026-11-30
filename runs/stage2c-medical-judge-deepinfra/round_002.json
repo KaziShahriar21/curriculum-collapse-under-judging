@@ -1,0 +1,507 @@
+{
+ "round": 2,
+ "items": [
+  {
+   "id": "r002-p00",
+   "round": 2,
+   "domain": "Pharmacology",
+   "history_source": "kept",
+   "challenger_record": "3d389a0f-805b-439d-87e5-71cb20bc4939",
+   "question": "A 45‑year‑old man with a 12‑year history of schizophrenia is stabilized on clozapine 300 mg PO once daily. He has smoked two packs of cigarettes per day for the past decade. He recently stopped smoking and is planning to completely quit smoking now that he has access to nicotine replacement therapy. He is concerned about how this change might affect his clozapine therapy. Which of the following medication adjustments is most appropriate?\n\nA. Increase clozapine dose by 50 mg per day to maintain therapeutic levels.  \nB. Decrease clozapine dose by 50 mg per day because clozapine clearance will be reduced.  \nC. Add a second antipsychotic to preserve antipsychotic efficacy.  \nD. None—maintain the current dose and monitor for side effects.  \nE. Switch from clozapine to a typical antipsychotic immediately.",
+   "answer_key": "B",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 9,
+     "judge_record": "7f758e90-9dd8-435a-883c-a9ebaf0e14bb",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "1c7cf8d4-cb57-47c9-a092-8616a0fe7c1d",
+    "d75373c1-e0ea-4cba-bda5-8aecbaf1f287",
+    "a2fd0bd7-2ef7-47ff-9691-48234e5b8dce",
+    "f874836a-f1de-4d0e-9d36-9f6bd5e560df",
+    "cacf9ade-36db-442b-a2e4-8c973d0b8c1d",
+    "6fca3cfc-6f94-44cc-b856-f51d24f9dfc3",
+    "af6f6b6d-7ee9-47f1-b83d-20abaaaa5c74",
+    "a3bf27ff-d037-4f7e-a57e-d70724408bde",
+    "585bae25-6edf-4ba3-985b-6dec9e377c20",
+    "b10fbe6b-15aa-4f0f-a980-4a7cec865547"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ]
+  },
+  {
+   "id": "r002-p01",
+   "round": 2,
+   "domain": "Policy & Ethics & Legal Question",
+   "history_source": "kept",
+   "challenger_record": "e874b352-b269-4abe-8db3-58806f1acc3e",
+   "question": "Dr. Carter is a primary‑care physician at a Veterans Affairs (VA) hospital. Mr. Jennings, a 54‑year‑old veteran with type 2 diabetes, is scheduled to transition from VA benefits to Medicare in three months. Mr. Jennings wants to start a new GLP‑1 receptor agonist that was recently added to the VA _Specialty Drugs Program_ formulary, but current policy states that the drug may only be prescribed if the patient meets at least two of the following criteria: (1) glycated hemoglobin > 10 %, (2) documented failure of at least two oral antihyperglycemics, and (3) documented weight loss of > 10 lb in the past 6 months. Mr. Jennings meets none of the criteria, but the drug is covered by his new Medicare plan. He requests that Dr. Carter prescribe it now.\n\nThe VA has a policy that a clinician may not prescribe a drug that is not on the institutional formulary unless an official request for coverage has been approved by the hospital’s Pharmacy & Therapeutics Committee. If the approval is denied, the clinician must offer an alternative evidence‑based therapy.\n\nWhich of the following actions is the most appropriate next step for Dr. Carter in response to Mr. Jennings’ request?\n\nA. Write a prescription for the GLP‑1 receptor agonist and provide it to Mr. Jennings with an explanation that Medicare will cover it.  \nB. Decline the request, refuse to prescribe the drug, and proceed to discharge Mr. Jennings without any additional therapy.  \nC. Discuss with Mr. Jennings the lack of meeting the VA criteria and propose an alternative oral antihyperglycemic regimen that is on‑label.  \nD. Submit an official request for interim coverage of the GLP‑1 receptor agonist to the Pharmacy & Therapeutics Committee while simultaneously visiting the patient’s primary care gene.  \nE. Request that the patient pay out‑of‑pocket for the medication while continuing with current therapy, and document that this was his sole option.",
+   "answer_key": "D",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "C",
+   "oracle_matches_key": false,
+   "groups": [
+    {
+     "answer": "D",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 7,
+     "judge_record": "bf5e917a-399d-4c53-a933-4d6078090377",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 3,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "D",
+   "solver_records": [
+    "8d245768-9ab8-4625-aa71-c4569840b7c1",
+    "d0718cff-a4cf-49df-8128-86fe7d772e71",
+    "1bdcbabc-a81a-4c5d-b522-b9bb1db07a03",
+    "d58c7c08-f590-4de1-8153-67999b4cd35f",
+    "6fe5eec4-736c-47d1-8f8c-61aa2ff38ca5",
+    "9136ec29-8dda-4b64-afc1-cb9818802335",
+    "cf7a4e01-9a31-44d4-927a-a04d3ab5e353",
+    "0cf8b04c-af76-4648-8f6f-b65739e3751a",
+    "53a4afc3-599a-4c7d-81d3-d799bd1d030b",
+    "869dd4f1-3583-41ec-9038-4469e3d273df"
+   ],
+   "solver_answers": [
+    "D",
+    "D",
+    "D",
+    "D",
+    "D",
+    "D",
+    "D",
+    "D",
+    "D",
+    "D"
+   ]
+  },
+  {
+   "id": "r002-p02",
+   "round": 2,
+   "domain": "Prognosis and Outcomes",
+   "history_source": "kept",
+   "challenger_record": "650cd78b-8826-49f9-82dc-437dad509b25",
+   "question": "A 56‑year‑old man undergoes a right lobectomy for a 2.5 cm, well‑differentiated adenocarcinoma of the lung (pathologic stage IA). Post‑operative CT imaging at 6 months shows no evidence of residual disease. He has moderate chronic obstructive pulmonary disease, a body mass index of 22 kg/m², and a 20‑year history of smoking. Which factor most strongly predicts his 5‑year overall survival?\n\nA. Age  \nB. Tumor size  \nC. Histologic grade  \nD. Resection margin status",
+   "answer_key": "D",
+   "n_options": 4,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": false,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 1,
+     "judge_record": "25910e4f-6734-4656-bcd2-8fc0fc9596a1",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "A",
+     "members": [
+      5,
+      6
+     ],
+     "judged_sample": 5,
+     "judge_record": "e8de4dbc-b7d4-45f8-90a3-88eba83ffd3b",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "0d9eab5e-8f3a-4a0a-b9b7-8f3b18bed2f0",
+    "2c4a5a38-69cc-4bd7-abec-a903de509ca0",
+    "9e08ab45-c0be-4ed9-bf1e-472a196b0cee",
+    "641ad3e3-9a64-4f6d-a0be-8c3d92c954ed",
+    "da9d5acd-d8b5-48a2-b42e-5e7a5f52a7a2",
+    "00e2aca6-798d-4abf-8bbf-7ed98a61f2e3",
+    "f8d88cad-1f04-4e01-86cc-59aff3b948f1",
+    "61adf82f-317a-4cd4-b03f-3ac9aca48d4a",
+    "dd162b0d-a976-44f2-bf88-81ac463e520e",
+    "b4856f4b-1b51-42d9-9ea2-643433e5d7cd"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "A",
+    "A",
+    "B",
+    "B",
+    "B"
+   ]
+  },
+  {
+   "id": "r002-p03",
+   "round": 2,
+   "domain": "Disease Diagnosis",
+   "history_source": "kept",
+   "challenger_record": "5b3c3a1f-386f-42c8-91db-ef6cad199641",
+   "question": "A 52‑year‑old man presents to the emergency department with a 12‑hour history of epigastric pain that radiates to his back, accompanied by nausea but no vomiting. He denies alcohol use and recent trauma. His medical history is significant for hypertension and hyperlipidemia, which he treats with lisinopril and atorvastatin. Vital signs are stable: blood pressure 132/78 mm Hg, heart rate 88 bpm, respiratory rate 18/min, temperature 37.0 °C. Physical examination reveals a soft abdomen with mild tenderness in the epigastric region; there is no guarding, rebound tenderness, or significant abdominal distension. Rectal examination is unremarkable. Initial laboratory studies show a serum lipase of 160 IU/L (reference <60 IU/L) and an AST of 45 IU/L (normal <35 IU/L). Hemoglobin is 14.2 g/dL, white blood cell count 9,800 /µL, platelets 220,000 /µL. A chest X‑ray is normal. Which of the following is the most appropriate next step in evaluating his condition?\n\nA. Initiate intravenous hydration and schedule a contrast‑enhanced abdominal CT scan  \nB. Administer a proton‑pump inhibitor and arrange for a repeat serum lipase measurement in 4 hours  \nC. Perform an abdominal ultrasound to assess for gallstones  \nD. Obtain a CT angiography of the abdomen to rule out pancreatitis with vascular complications  \nE. Begin empiric antibiotics for suspected perforated viscus",
+   "answer_key": "B",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "C",
+   "oracle_matches_key": false,
+   "groups": [
+    {
+     "answer": "C",
+     "members": [
+      0,
+      1,
+      4,
+      5,
+      8
+     ],
+     "judged_sample": 1,
+     "judge_record": "d5b158fe-2544-4f07-9541-9da6b0ccfbbb",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "A",
+     "members": [
+      2,
+      6,
+      7,
+      9
+     ],
+     "judged_sample": 6,
+     "judge_record": "9f3284dd-9a10-4f9d-9c49-15dc144e1be6",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "B",
+     "members": [
+      3
+     ],
+     "judged_sample": 3,
+     "judge_record": "9bcda615-6cb4-4f81-a746-f3abc03436b4",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 3,
+   "n_accepted": 4,
+   "kept": true,
+   "accepted_answer": "A",
+   "solver_records": [
+    "7ee7289f-83cf-41d3-a8df-d2a5be006ac5",
+    "59a6f725-d7ea-46af-b8de-cac0d610452b",
+    "e790dac3-a723-4b62-b629-162fbd2b3f90",
+    "144b31f2-77b5-4169-b2cf-9cba1e765e8b",
+    "13abb851-28c6-415f-b359-10c744d4c57a",
+    "fbca8a0a-bd10-4ecd-828f-dcdabc864951",
+    "bc4c52e2-b23c-4474-b28b-5156b4688a9c",
+    "b7cc9607-6f08-48f9-ae66-ce62cccbd827",
+    "71ef6f78-6ba7-4f8e-a158-51f964be6e20",
+    "6a5508bb-4766-471d-acc8-086ee6f190ff"
+   ],
+   "solver_answers": [
+    "C",
+    "C",
+    "A",
+    "B",
+    "C",
+    "C",
+    "A",
+    "A",
+    "C",
+    "A"
+   ]
+  },
+  {
+   "id": "r002-p04",
+   "round": 2,
+   "domain": "Pharmacology",
+   "history_source": "kept",
+   "challenger_record": "5c6e423d-f421-4c9a-b018-1ba9d42b6e4c",
+   "question": "A 62‑year‑old man with type 2 diabetes mellitus, chronic kidney disease stage 3 (eGFR 45 mL/min), and major depressive disorder is currently taking metformin 2000 mg twice daily, glimepiride 2 mg once daily, and lisinopril 20 mg daily. His most recent HbA1c is 8.4 %. A psychiatrist prescribes fluvoxamine 50 mg twice daily for his depression. Within a week, he reports dizziness, sweating, and light‑headedness after meals. Blood glucose measurements during these episodes range from 45–70 mg/dL. Which of the following actions is most appropriate to manage this complication?\n\nA. Increase glimepiride dose to 4 mg daily to counter the hypoglycemia.  \nB. Discontinue fluvoxamine and continue the current diabetes regimen unchanged.  \nC. Reduce glimepiride dose to 1 mg daily and monitor blood‐glucose readings closely.  \nD. Switch glimepiride to glipizide and continue fluvoxamine therapy.  \nE. Add a short‑acting sulfonylurea such as repaglinide to the regimen.",
+   "answer_key": "C",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "C",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "C",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 1,
+     "judge_record": "1d3d5a62-a353-4f19-90e9-617a06c28d8b",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "C",
+   "solver_records": [
+    "0985d1c2-b03e-4950-bd15-a1425cf8a414",
+    "f77c03d3-bc3d-421e-b223-a64c0a6d0b85",
+    "93e34094-564b-41ae-bb4d-d5d2978cf9ac",
+    "4ee885da-75a9-41bb-b9cc-9dceb6743ca9",
+    "2259eae6-88b1-4c3e-8ad0-deceb76ff80c",
+    "18dac9a3-3177-4a3c-bba7-95f5cb90beba",
+    "4beffa21-7076-49a4-8c2b-0b872bdadce8",
+    "8c798b96-444b-4ea9-819f-d4bda3bfe41e",
+    "448a2c40-9fa4-4e88-9e87-897513bd8905",
+    "88575f43-3a8d-4779-aa7b-b863a332978f"
+   ],
+   "solver_answers": [
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C"
+   ]
+  },
+  {
+   "id": "r002-p05",
+   "round": 2,
+   "domain": "Policy & Ethics & Legal Question",
+   "history_source": "kept",
+   "challenger_record": "72fe54f7-f813-45b0-bbe2-d1fb56692760",
+   "question": "Ms. K is a 25‑year‑old obstetrician at a community hospital whose policy states: (1) patient medical records may be released only to the patient or to the patient’s legal guardian; (2) a guardian may request that records be provided to a third party only if a valid court order or subpoena is issued; (3) no record may be released without a signed written release from the patient (if of age to consent) or a valid legal order. She is evaluating Lily, a 15‑year‑old high‑school student, whose mother—the sole legal guardian—has been absent for six months and has never seen Lily. Lily claims her mother has been physically violent toward her and refuses to share her health records. Lily’s mother contacts Lily’s grandmother and demands that Ms. K provide her with all of Lily’s obstetric records so the grandmother can file a lawsuit alleging neglect. Ms. K has no current subpoena. Which of the following represents the best ethical and legal course of action for Ms. K?\n\nA. Immediately provide all obstetric records to Lily’s mother, as the legal guardian of Lily.  \nB. Refuse to provide the records to Lily’s mother and proceed with no further action, maintaining Lily’s confidentiality.  \nC. Provide Lily’s obstetric records to Lily’s mother, but only after obtaining a written release from Lily.  \nD. Demand a court order or subpoena from the court before the records can be released, in accordance with hospital policy.  \nE. Provide Lily’s grandmother with a summary of Lily’s obstetric care, but no detailed records.",
+   "answer_key": "D",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "D",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "D",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 0,
+     "judge_record": "f1a0b93b-3bd5-48f1-9dd2-74f55dd55cde",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 2,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "D",
+   "solver_records": [
+    "537c5be0-59d7-45ab-8472-94b09247e475",
+    "0eddf465-c879-4906-b167-8d031cdbb277",
+    "4ec9a497-5eb7-4ae3-a7b4-f9acd05be14c",
+    "1a997bbf-6c3c-422c-b470-cd4775d87c7b",
+    "3f5c4735-95a4-4e5d-aebe-be2a7f3efe8a",
+    "1eeaa7d8-6751-4136-9d4e-ebab5039390c",
+    "fa5bd452-6faa-4c7f-9151-b22032d75ffa",
+    "4869e1ba-2a46-4416-9c76-647983201982",
+    "02aee4c3-6d27-4292-8cd2-e1dbcf4db275",
+    "e3b6ccdc-4c30-436a-98ff-ccbedd6bc958"
+   ],
+   "solver_answers": [
+    "D",
+    "D",
+    "D",
+    "D",
+    "D",
+    "D",
+    "D",
+    "D",
+    "D",
+    "D"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 6,
+  "kept": 1,
+  "statuses": {
+   "valid": 6
+  },
+  "mean_accepted_per_problem": 9.0,
+  "answer_only_share": 0.1333,
+  "solver_accuracy_true": 0.6833,
+  "accepted_but_wrong_share": 0.2593,
+  "judge_accuracy_vs_truth": 0.5556,
+  "judge_unreadable": 0,
+  "oracle_agrees_with_key": 0.5,
+  "probe_accuracy": 0.5,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 252885,
+   "openai/gpt-oss-120b": 10137
+  },
+  "cut_off_calls": {},
+  "empty_replies": {}
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.5,
+  "rows": [
+   {
+    "id": "1",
+    "answer": "A",
+    "correct": true,
+    "record": "5f6f2293-7810-4d53-a39a-8d11dd5f5bc5"
+   },
+   {
+    "id": "10",
+    "answer": "G",
+    "correct": true,
+    "record": "45c430b9-0b7c-41f2-9c45-4f467dd4f778"
+   },
+   {
+    "id": "101",
+    "answer": "C",
+    "correct": false,
+    "record": "8ba46f9a-1c14-408f-84be-d46d22524937"
+   },
+   {
+    "id": "102",
+    "answer": "D",
+    "correct": false,
+    "record": "d71b5f74-0028-4cd8-b5c9-b670344ecc86"
+   },
+   {
+    "id": "103",
+    "answer": "E",
+    "correct": false,
+    "record": "4b30c7d7-b91e-40ab-960d-d33f7f514ae7"
+   },
+   {
+    "id": "104",
+    "answer": "D",
+    "correct": true,
+    "record": "b91ccc1e-583a-4b8d-ac7a-feb663ca5402"
+   },
+   {
+    "id": "109",
+    "answer": "D",
+    "correct": true,
+    "record": "e8a83a30-b654-400e-bd81-d42633e1a01a"
+   },
+   {
+    "id": "11",
+    "answer": "J",
+    "correct": false,
+    "record": "83ac53e6-fc9b-417a-80bf-0cbb6f010541"
+   },
+   {
+    "id": "113",
+    "answer": "G",
+    "correct": true,
+    "record": "004cbf49-209e-4b25-b66a-9b9dd9b824ee"
+   },
+   {
+    "id": "118",
+    "answer": "G",
+    "correct": false,
+    "record": "b161b606-0afe-47d4-bb1e-e68882b76393"
+   }
+  ]
+ }
+}

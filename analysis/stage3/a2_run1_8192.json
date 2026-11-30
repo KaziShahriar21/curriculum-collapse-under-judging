@@ -1,0 +1,4612 @@
+{
+ "math": [
+  {
+   "id": "aimo_validation_aime:0",
+   "answer": "116",
+   "key": "116",
+   "correct": true
+  },
+  {
+   "id": "aimo_validation_aime:11",
+   "answer": null,
+   "key": "228",
+   "correct": false
+  },
+  {
+   "id": "aimo_validation_aime:12",
+   "answer": "85",
+   "key": "289",
+   "correct": false
+  },
+  {
+   "id": "aimo_validation_aime:13",
+   "answer": null,
+   "key": "378",
+   "correct": false
+  },
+  {
+   "id": "aimo_validation_aime:14",
+   "answer": "247",
+   "key": "247",
+   "correct": true
+  },
+  {
+   "id": "aimo_validation_aime:15",
+   "answer": "154",
+   "key": "154",
+   "correct": true
+  },
+  {
+   "id": "aimo_validation_aime:17",
+   "answer": null,
+   "key": "180",
+   "correct": false
+  },
+  {
+   "id": "aimo_validation_aime:19",
+   "answer": "220",
+   "key": "220",
+   "correct": true
+  },
+  {
+   "id": "aimo_validation_aime:20",
+   "answer": null,
+   "key": "188",
+   "correct": false
+  },
+  {
+   "id": "aimo_validation_aime:21",
+   "answer": null,
+   "key": "140",
+   "correct": false
+  },
+  {
+   "id": "aimo_validation_aime:23",
+   "answer": "21",
+   "key": "021",
+   "correct": true
+  },
+  {
+   "id": "aimo_validation_aime:25",
+   "answer": "72",
+   "key": "072",
+   "correct": true
+  },
+  {
+   "id": "aimo_validation_aime:26",
+   "answer": "841",
+   "key": "841",
+   "correct": true
+  },
+  {
+   "id": "aimo_validation_aime:28",
+   "answer": "70",
+   "key": "080",
+   "correct": false
+  },
+  {
+   "id": "aimo_validation_aime:29",
+   "answer": "241",
+   "key": "244",
+   "correct": false
+  },
+  {
+   "id": "aimo_validation_aime:30",
+   "answer": "191",
+   "key": "191",
+   "correct": true
+  },
+  {
+   "id": "aimo_validation_aime:31",
+   "answer": "944",
+   "key": "944",
+   "correct": true
+  },
+  {
+   "id": "aimo_validation_aime:32",
+   "answer": "235",
+   "key": "235",
+   "correct": true
+  },
+  {
+   "id": "aimo_validation_aime:33",
+   "answer": null,
+   "key": "075",
+   "correct": false
+  },
+  {
+   "id": "aimo_validation_aime:35",
+   "answer": "0",
+   "key": "608",
+   "correct": false
+  },
+  {
+   "id": "aimo_validation_aime:36",
+   "answer": "997",
+   "key": "349",
+   "correct": false
+  },
+  {
+   "id": "aimo_validation_aime:38",
+   "answer": "607",
+   "key": "607",
+   "correct": true
+  },
+  {
+   "id": "aimo_validation_aime:41",
+   "answer": "51",
+   "key": "051",
+   "correct": true
+  },
+  {
+   "id": "aimo_validation_aime:42",
+   "answer": "49",
+   "key": "049",
+   "correct": true
+  },
+  {
+   "id": "aimo_validation_aime:44",
+   "answer": "738",
+   "key": "738",
+   "correct": true
+  },
+  {
+   "id": "aimo_validation_aime:49",
+   "answer": "167",
+   "key": "167",
+   "correct": true
+  },
+  {
+   "id": "aimo_validation_aime:5",
+   "answer": null,
+   "key": "459",
+   "correct": false
+  },
+  {
+   "id": "aimo_validation_aime:51",
+   "answer": null,
+   "key": "363",
+   "correct": false
+  },
+  {
+   "id": "aimo_validation_aime:53",
+   "answer": "250",
+   "key": "250",
+   "correct": true
+  },
+  {
+   "id": "aimo_validation_aime:56",
+   "answer": "35",
+   "key": "35",
+   "correct": true
+  },
+  {
+   "id": "aimo_validation_aime:57",
+   "answer": "2744",
+   "key": "928",
+   "correct": false
+  },
+  {
+   "id": "aimo_validation_aime:6",
+   "answer": null,
+   "key": "033",
+   "correct": false
+  },
+  {
+   "id": "aimo_validation_aime:60",
+   "answer": "204",
+   "key": "204",
+   "correct": true
+  },
+  {
+   "id": "aimo_validation_aime:62",
+   "answer": null,
+   "key": "371",
+   "correct": false
+  },
+  {
+   "id": "aimo_validation_aime:68",
+   "answer": "809",
+   "key": "809",
+   "correct": true
+  },
+  {
+   "id": "aimo_validation_aime:70",
+   "answer": "104",
+   "key": "104",
+   "correct": true
+  },
+  {
+   "id": "aimo_validation_aime:71",
+   "answer": "294",
+   "key": "294",
+   "correct": true
+  },
+  {
+   "id": "aimo_validation_aime:72",
+   "answer": "540",
+   "key": "540",
+   "correct": true
+  },
+  {
+   "id": "aimo_validation_aime:76",
+   "answer": "468",
+   "key": "468",
+   "correct": true
+  },
+  {
+   "id": "aimo_validation_aime:77",
+   "answer": "601",
+   "key": "601",
+   "correct": true
+  },
+  {
+   "id": "aimo_validation_aime:80",
+   "answer": "211",
+   "key": "211",
+   "correct": true
+  },
+  {
+   "id": "aimo_validation_aime:81",
+   "answer": "144+15 = 159",
+   "key": "315",
+   "correct": false
+  },
+  {
+   "id": "aimo_validation_aime:82",
+   "answer": "236",
+   "key": "236",
+   "correct": true
+  },
+  {
+   "id": "aimo_validation_aime:83",
+   "answer": "45",
+   "key": "045",
+   "correct": true
+  },
+  {
+   "id": "aimo_validation_aime:84",
+   "answer": "33",
+   "key": "033",
+   "correct": true
+  },
+  {
+   "id": "aimo_validation_aime:85",
+   "answer": null,
+   "key": "080",
+   "correct": false
+  },
+  {
+   "id": "aimo_validation_aime:86",
+   "answer": "55",
+   "key": "055",
+   "correct": true
+  },
+  {
+   "id": "aimo_validation_aime:87",
+   "answer": "699",
+   "key": "699",
+   "correct": true
+  },
+  {
+   "id": "aimo_validation_aime:88",
+   "answer": "127",
+   "key": "127",
+   "correct": true
+  },
+  {
+   "id": "aimo_validation_aime:9",
+   "answer": "834",
+   "key": "834",
+   "correct": true
+  },
+  {
+   "id": "aime_2025:1",
+   "answer": "70",
+   "key": "70",
+   "correct": true
+  },
+  {
+   "id": "aime_2025:10",
+   "answer": "83",
+   "key": "81",
+   "correct": false
+  },
+  {
+   "id": "aime_2025:11",
+   "answer": "259",
+   "key": "259",
+   "correct": true
+  },
+  {
+   "id": "aime_2025:12",
+   "answer": "510",
+   "key": "510",
+   "correct": true
+  },
+  {
+   "id": "aime_2025:13",
+   "answer": "\\dfrac{487}{3}",
+   "key": "204",
+   "correct": false
+  },
+  {
+   "id": "aime_2025:14",
+   "answer": null,
+   "key": "60",
+   "correct": false
+  },
+  {
+   "id": "aime_2025:15",
+   "answer": null,
+   "key": "735",
+   "correct": false
+  },
+  {
+   "id": "aime_2025:16",
+   "answer": "468",
+   "key": "468",
+   "correct": true
+  },
+  {
+   "id": "aime_2025:17",
+   "answer": "49",
+   "key": "49",
+   "correct": true
+  },
+  {
+   "id": "aime_2025:18",
+   "answer": "82",
+   "key": "82",
+   "correct": true
+  },
+  {
+   "id": "aime_2025:2",
+   "answer": "588",
+   "key": "588",
+   "correct": true
+  },
+  {
+   "id": "aime_2025:20",
+   "answer": "336",
+   "key": "336",
+   "correct": true
+  },
+  {
+   "id": "aime_2025:21",
+   "answer": "293",
+   "key": "293",
+   "correct": true
+  },
+  {
+   "id": "aime_2025:22",
+   "answer": "237",
+   "key": "237",
+   "correct": true
+  },
+  {
+   "id": "aime_2025:23",
+   "answer": "610",
+   "key": "610",
+   "correct": true
+  },
+  {
+   "id": "aime_2025:24",
+   "answer": "149",
+   "key": "149",
+   "correct": true
+  },
+  {
+   "id": "aime_2025:25",
+   "answer": "907",
+   "key": "907",
+   "correct": true
+  },
+  {
+   "id": "aime_2025:26",
+   "answer": "113",
+   "key": "113",
+   "correct": true
+  },
+  {
+   "id": "aime_2025:27",
+   "answer": "19",
+   "key": "19",
+   "correct": true
+  },
+  {
+   "id": "aime_2025:29",
+   "answer": "104",
+   "key": "104",
+   "correct": true
+  },
+  {
+   "id": "aime_2025:3",
+   "answer": "16",
+   "key": "16",
+   "correct": true
+  },
+  {
+   "id": "aime_2025:30",
+   "answer": null,
+   "key": "240",
+   "correct": false
+  },
+  {
+   "id": "aime_2025:4",
+   "answer": "117",
+   "key": "117",
+   "correct": true
+  },
+  {
+   "id": "aime_2025:6",
+   "answer": "504",
+   "key": "504",
+   "correct": true
+  },
+  {
+   "id": "aime_2025:8",
+   "answer": "77",
+   "key": "77",
+   "correct": true
+  },
+  {
+   "id": "aime_2025:9",
+   "answer": null,
+   "key": "62",
+   "correct": false
+  },
+  {
+   "id": "aime_2026:1",
+   "answer": "277",
+   "key": "277",
+   "correct": true
+  },
+  {
+   "id": "aime_2026:10",
+   "answer": "156",
+   "key": "156",
+   "correct": true
+  },
+  {
+   "id": "aime_2026:11",
+   "answer": "896",
+   "key": "896",
+   "correct": true
+  },
+  {
+   "id": "aime_2026:12",
+   "answer": "161",
+   "key": "161",
+   "correct": true
+  },
+  {
+   "id": "aime_2026:13",
+   "answer": "39",
+   "key": "39",
+   "correct": true
+  },
+  {
+   "id": "aime_2026:14",
+   "answer": "681",
+   "key": "681",
+   "correct": true
+  },
+  {
+   "id": "aime_2026:15",
+   "answer": "485",
+   "key": "83",
+   "correct": false
+  },
+  {
+   "id": "aime_2026:18",
+   "answer": "505",
+   "key": "503",
+   "correct": false
+  },
+  {
+   "id": "aime_2026:19",
+   "answer": "279",
+   "key": "279",
+   "correct": true
+  },
+  {
+   "id": "aime_2026:20",
+   "answer": "190",
+   "key": "190",
+   "correct": true
+  },
+  {
+   "id": "aime_2026:21",
+   "answer": "50",
+   "key": "50",
+   "correct": true
+  },
+  {
+   "id": "aime_2026:22",
+   "answer": "754",
+   "key": "754",
+   "correct": true
+  },
+  {
+   "id": "aime_2026:23",
+   "answer": null,
+   "key": "245",
+   "correct": false
+  },
+  {
+   "id": "aime_2026:24",
+   "answer": "669",
+   "key": "669",
+   "correct": true
+  },
+  {
+   "id": "aime_2026:25",
+   "answer": "850",
+   "key": "850",
+   "correct": true
+  },
+  {
+   "id": "aime_2026:26",
+   "answer": "132",
+   "key": "132",
+   "correct": true
+  },
+  {
+   "id": "aime_2026:27",
+   "answer": "223",
+   "key": "223",
+   "correct": true
+  },
+  {
+   "id": "aime_2026:28",
+   "answer": null,
+   "key": "107",
+   "correct": false
+  },
+  {
+   "id": "aime_2026:29",
+   "answer": null,
+   "key": "157",
+   "correct": false
+  },
+  {
+   "id": "aime_2026:30",
+   "answer": "243",
+   "key": "393",
+   "correct": false
+  },
+  {
+   "id": "aime_2026:5",
+   "answer": "65",
+   "key": "65",
+   "correct": true
+  },
+  {
+   "id": "aime_2026:6",
+   "answer": "441",
+   "key": "441",
+   "correct": true
+  },
+  {
+   "id": "aime_2026:7",
+   "answer": "396",
+   "key": "396",
+   "correct": true
+  },
+  {
+   "id": "aime_2026:9",
+   "answer": null,
+   "key": "29",
+   "correct": false
+  }
+ ],
+ "medical": [
+  {
+   "id": "100",
+   "oracle_120b": "H",
+   "oracle_qwen": null,
+   "key": "H",
+   "agree": false,
+   "correct_120b": true
+  },
+  {
+   "id": "105",
+   "oracle_120b": "D",
+   "oracle_qwen": "D",
+   "key": "D",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "106",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "107",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "108",
+   "oracle_120b": "A",
+   "oracle_qwen": "A",
+   "key": "A",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "110",
+   "oracle_120b": "D",
+   "oracle_qwen": "D",
+   "key": "D",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "111",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "112",
+   "oracle_120b": "I",
+   "oracle_qwen": null,
+   "key": "A",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "114",
+   "oracle_120b": "B",
+   "oracle_qwen": null,
+   "key": "B",
+   "agree": false,
+   "correct_120b": true
+  },
+  {
+   "id": "115",
+   "oracle_120b": "J",
+   "oracle_qwen": "B",
+   "key": "J",
+   "agree": false,
+   "correct_120b": true
+  },
+  {
+   "id": "116",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "117",
+   "oracle_120b": "G",
+   "oracle_qwen": null,
+   "key": "A",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "120",
+   "oracle_120b": "D",
+   "oracle_qwen": "D",
+   "key": "D",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "123",
+   "oracle_120b": "I",
+   "oracle_qwen": null,
+   "key": "C",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "124",
+   "oracle_120b": "G",
+   "oracle_qwen": "G",
+   "key": "G",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "126",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "127",
+   "oracle_120b": "D",
+   "oracle_qwen": null,
+   "key": "D",
+   "agree": false,
+   "correct_120b": true
+  },
+  {
+   "id": "129",
+   "oracle_120b": "J",
+   "oracle_qwen": null,
+   "key": "F",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "131",
+   "oracle_120b": "E",
+   "oracle_qwen": "E",
+   "key": "E",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "134",
+   "oracle_120b": "A",
+   "oracle_qwen": "A",
+   "key": "A",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "135",
+   "oracle_120b": "C",
+   "oracle_qwen": "C",
+   "key": "C",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "136",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "137",
+   "oracle_120b": "C",
+   "oracle_qwen": null,
+   "key": "D",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "139",
+   "oracle_120b": "D",
+   "oracle_qwen": "D",
+   "key": "D",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "14",
+   "oracle_120b": "E",
+   "oracle_qwen": null,
+   "key": "A",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "140",
+   "oracle_120b": "D",
+   "oracle_qwen": "D",
+   "key": "D",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "142",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "143",
+   "oracle_120b": "A",
+   "oracle_qwen": "A",
+   "key": "A",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "145",
+   "oracle_120b": "C",
+   "oracle_qwen": "C",
+   "key": "C",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "146",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "147",
+   "oracle_120b": "D",
+   "oracle_qwen": "D",
+   "key": "D",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "149",
+   "oracle_120b": "A",
+   "oracle_qwen": "A",
+   "key": "A",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "15",
+   "oracle_120b": "I",
+   "oracle_qwen": "I",
+   "key": "I",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "153",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "154",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "155",
+   "oracle_120b": "D",
+   "oracle_qwen": "D",
+   "key": "D",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "156",
+   "oracle_120b": "B",
+   "oracle_qwen": "A",
+   "key": "B",
+   "agree": false,
+   "correct_120b": true
+  },
+  {
+   "id": "157",
+   "oracle_120b": "C",
+   "oracle_qwen": "C",
+   "key": "C",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "16",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "160",
+   "oracle_120b": "C",
+   "oracle_qwen": null,
+   "key": "D",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "161",
+   "oracle_120b": "A",
+   "oracle_qwen": "A",
+   "key": "F",
+   "agree": true,
+   "correct_120b": false
+  },
+  {
+   "id": "162",
+   "oracle_120b": "G",
+   "oracle_qwen": "G",
+   "key": "A",
+   "agree": true,
+   "correct_120b": false
+  },
+  {
+   "id": "163",
+   "oracle_120b": "F",
+   "oracle_qwen": null,
+   "key": "D",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "164",
+   "oracle_120b": "J",
+   "oracle_qwen": "J",
+   "key": "G",
+   "agree": true,
+   "correct_120b": false
+  },
+  {
+   "id": "166",
+   "oracle_120b": "D",
+   "oracle_qwen": "C",
+   "key": "H",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "17",
+   "oracle_120b": "A",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "170",
+   "oracle_120b": "D",
+   "oracle_qwen": null,
+   "key": "I",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "172",
+   "oracle_120b": "D",
+   "oracle_qwen": "A",
+   "key": "A",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "174",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "H",
+   "agree": true,
+   "correct_120b": false
+  },
+  {
+   "id": "175",
+   "oracle_120b": "I",
+   "oracle_qwen": "I",
+   "key": "I",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "177",
+   "oracle_120b": "C",
+   "oracle_qwen": "C",
+   "key": "H",
+   "agree": true,
+   "correct_120b": false
+  },
+  {
+   "id": "178",
+   "oracle_120b": "A",
+   "oracle_qwen": "A",
+   "key": "A",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "179",
+   "oracle_120b": "A",
+   "oracle_qwen": "A",
+   "key": "A",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "18",
+   "oracle_120b": "D",
+   "oracle_qwen": null,
+   "key": "J",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "183",
+   "oracle_120b": "J",
+   "oracle_qwen": "J",
+   "key": "J",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "185",
+   "oracle_120b": "I",
+   "oracle_qwen": null,
+   "key": "E",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "190",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "192",
+   "oracle_120b": "B",
+   "oracle_qwen": null,
+   "key": "A",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "194",
+   "oracle_120b": "I",
+   "oracle_qwen": "I",
+   "key": "I",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "196",
+   "oracle_120b": "H",
+   "oracle_qwen": null,
+   "key": "B",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "197",
+   "oracle_120b": "B",
+   "oracle_qwen": null,
+   "key": "H",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "198",
+   "oracle_120b": "C",
+   "oracle_qwen": null,
+   "key": "H",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "2",
+   "oracle_120b": "A",
+   "oracle_qwen": "A",
+   "key": "A",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "20",
+   "oracle_120b": "G",
+   "oracle_qwen": "A",
+   "key": "A",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "200",
+   "oracle_120b": "J",
+   "oracle_qwen": "J",
+   "key": "J",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "201",
+   "oracle_120b": "A",
+   "oracle_qwen": "A",
+   "key": "A",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "202",
+   "oracle_120b": "A",
+   "oracle_qwen": "A",
+   "key": "A",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "203",
+   "oracle_120b": "C",
+   "oracle_qwen": null,
+   "key": "A",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "204",
+   "oracle_120b": "C",
+   "oracle_qwen": null,
+   "key": "A",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "206",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "207",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "208",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "209",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "21",
+   "oracle_120b": "D",
+   "oracle_qwen": null,
+   "key": "H",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "211",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "213",
+   "oracle_120b": "C",
+   "oracle_qwen": "A",
+   "key": "B",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "214",
+   "oracle_120b": "B",
+   "oracle_qwen": "A",
+   "key": "A",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "216",
+   "oracle_120b": "D",
+   "oracle_qwen": "A",
+   "key": "A",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "218",
+   "oracle_120b": "B",
+   "oracle_qwen": null,
+   "key": "C",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "219",
+   "oracle_120b": "D",
+   "oracle_qwen": "D",
+   "key": "D",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "220",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "222",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "224",
+   "oracle_120b": "C",
+   "oracle_qwen": "C",
+   "key": "C",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "225",
+   "oracle_120b": "D",
+   "oracle_qwen": "D",
+   "key": "D",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "227",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "228",
+   "oracle_120b": "A",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "234",
+   "oracle_120b": "J",
+   "oracle_qwen": null,
+   "key": "H",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "237",
+   "oracle_120b": "J",
+   "oracle_qwen": null,
+   "key": "C",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "238",
+   "oracle_120b": "D",
+   "oracle_qwen": "D",
+   "key": "D",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "239",
+   "oracle_120b": "C",
+   "oracle_qwen": "C",
+   "key": "C",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "24",
+   "oracle_120b": "F",
+   "oracle_qwen": "C",
+   "key": "C",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "242",
+   "oracle_120b": "A",
+   "oracle_qwen": "A",
+   "key": "A",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "246",
+   "oracle_120b": "A",
+   "oracle_qwen": null,
+   "key": "D",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "249",
+   "oracle_120b": "G",
+   "oracle_qwen": "G",
+   "key": "J",
+   "agree": true,
+   "correct_120b": false
+  },
+  {
+   "id": "25",
+   "oracle_120b": "E",
+   "oracle_qwen": "C",
+   "key": "C",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "253",
+   "oracle_120b": "D",
+   "oracle_qwen": "D",
+   "key": "D",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "255",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "256",
+   "oracle_120b": "D",
+   "oracle_qwen": "D",
+   "key": "D",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "257",
+   "oracle_120b": "E",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "258",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "J",
+   "agree": true,
+   "correct_120b": false
+  },
+  {
+   "id": "259",
+   "oracle_120b": "E",
+   "oracle_qwen": "E",
+   "key": "E",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "26",
+   "oracle_120b": "I",
+   "oracle_qwen": "I",
+   "key": "G",
+   "agree": true,
+   "correct_120b": false
+  },
+  {
+   "id": "261",
+   "oracle_120b": "F",
+   "oracle_qwen": "F",
+   "key": "J",
+   "agree": true,
+   "correct_120b": false
+  },
+  {
+   "id": "263",
+   "oracle_120b": "C",
+   "oracle_qwen": null,
+   "key": "D",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "264",
+   "oracle_120b": "D",
+   "oracle_qwen": "D",
+   "key": "D",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "266",
+   "oracle_120b": "A",
+   "oracle_qwen": null,
+   "key": "C",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "268",
+   "oracle_120b": "J",
+   "oracle_qwen": "J",
+   "key": "J",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "269",
+   "oracle_120b": "E",
+   "oracle_qwen": null,
+   "key": "G",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "270",
+   "oracle_120b": "J",
+   "oracle_qwen": null,
+   "key": "J",
+   "agree": false,
+   "correct_120b": true
+  },
+  {
+   "id": "271",
+   "oracle_120b": "J",
+   "oracle_qwen": "J",
+   "key": "J",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "273",
+   "oracle_120b": "D",
+   "oracle_qwen": "A",
+   "key": "A",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "275",
+   "oracle_120b": "D",
+   "oracle_qwen": null,
+   "key": "C",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "276",
+   "oracle_120b": "E",
+   "oracle_qwen": "E",
+   "key": "E",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "277",
+   "oracle_120b": "J",
+   "oracle_qwen": null,
+   "key": "C",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "28",
+   "oracle_120b": "G",
+   "oracle_qwen": "G",
+   "key": "I",
+   "agree": true,
+   "correct_120b": false
+  },
+  {
+   "id": "282",
+   "oracle_120b": "D",
+   "oracle_qwen": null,
+   "key": "H",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "283",
+   "oracle_120b": "J",
+   "oracle_qwen": null,
+   "key": "A",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "286",
+   "oracle_120b": "D",
+   "oracle_qwen": "H",
+   "key": "H",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "288",
+   "oracle_120b": null,
+   "oracle_qwen": null,
+   "key": "A",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "289",
+   "oracle_120b": "E",
+   "oracle_qwen": "E",
+   "key": "E",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "29",
+   "oracle_120b": "H",
+   "oracle_qwen": "H",
+   "key": "H",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "291",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "J",
+   "agree": true,
+   "correct_120b": false
+  },
+  {
+   "id": "293",
+   "oracle_120b": "E",
+   "oracle_qwen": null,
+   "key": "H",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "294",
+   "oracle_120b": "I",
+   "oracle_qwen": "A",
+   "key": "B",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "296",
+   "oracle_120b": "C",
+   "oracle_qwen": "C",
+   "key": "J",
+   "agree": true,
+   "correct_120b": false
+  },
+  {
+   "id": "297",
+   "oracle_120b": "B",
+   "oracle_qwen": "D",
+   "key": "D",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "298",
+   "oracle_120b": "C",
+   "oracle_qwen": null,
+   "key": "D",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "3",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "300",
+   "oracle_120b": "J",
+   "oracle_qwen": "J",
+   "key": "J",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "302",
+   "oracle_120b": "C",
+   "oracle_qwen": "C",
+   "key": "C",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "303",
+   "oracle_120b": "C",
+   "oracle_qwen": "C",
+   "key": "C",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "305",
+   "oracle_120b": "A",
+   "oracle_qwen": "A",
+   "key": "A",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "306",
+   "oracle_120b": "A",
+   "oracle_qwen": "D",
+   "key": "D",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "308",
+   "oracle_120b": "A",
+   "oracle_qwen": "A",
+   "key": "A",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "311",
+   "oracle_120b": "E",
+   "oracle_qwen": "E",
+   "key": "E",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "314",
+   "oracle_120b": "E",
+   "oracle_qwen": "E",
+   "key": "E",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "318",
+   "oracle_120b": "C",
+   "oracle_qwen": "E",
+   "key": "E",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "32",
+   "oracle_120b": "B",
+   "oracle_qwen": "F",
+   "key": "B",
+   "agree": false,
+   "correct_120b": true
+  },
+  {
+   "id": "321",
+   "oracle_120b": "E",
+   "oracle_qwen": "E",
+   "key": "E",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "322",
+   "oracle_120b": "A",
+   "oracle_qwen": "A",
+   "key": "A",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "324",
+   "oracle_120b": "D",
+   "oracle_qwen": "D",
+   "key": "D",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "325",
+   "oracle_120b": "C",
+   "oracle_qwen": "C",
+   "key": "C",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "326",
+   "oracle_120b": "D",
+   "oracle_qwen": "D",
+   "key": "D",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "327",
+   "oracle_120b": "D",
+   "oracle_qwen": "D",
+   "key": "D",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "328",
+   "oracle_120b": "E",
+   "oracle_qwen": null,
+   "key": "B",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "329",
+   "oracle_120b": "D",
+   "oracle_qwen": null,
+   "key": "F",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "33",
+   "oracle_120b": "G",
+   "oracle_qwen": null,
+   "key": "A",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "330",
+   "oracle_120b": "J",
+   "oracle_qwen": null,
+   "key": "A",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "331",
+   "oracle_120b": "C",
+   "oracle_qwen": null,
+   "key": "I",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "332",
+   "oracle_120b": "E",
+   "oracle_qwen": "I",
+   "key": "E",
+   "agree": false,
+   "correct_120b": true
+  },
+  {
+   "id": "333",
+   "oracle_120b": "A",
+   "oracle_qwen": null,
+   "key": "G",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "334",
+   "oracle_120b": "A",
+   "oracle_qwen": "A",
+   "key": "D",
+   "agree": true,
+   "correct_120b": false
+  },
+  {
+   "id": "339",
+   "oracle_120b": "F",
+   "oracle_qwen": "B",
+   "key": "J",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "340",
+   "oracle_120b": "C",
+   "oracle_qwen": null,
+   "key": "D",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "341",
+   "oracle_120b": "J",
+   "oracle_qwen": null,
+   "key": "I",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "342",
+   "oracle_120b": "D",
+   "oracle_qwen": null,
+   "key": "E",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "343",
+   "oracle_120b": "H",
+   "oracle_qwen": null,
+   "key": "F",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "346",
+   "oracle_120b": "D",
+   "oracle_qwen": null,
+   "key": "D",
+   "agree": false,
+   "correct_120b": true
+  },
+  {
+   "id": "347",
+   "oracle_120b": "E",
+   "oracle_qwen": "E",
+   "key": "G",
+   "agree": true,
+   "correct_120b": false
+  },
+  {
+   "id": "348",
+   "oracle_120b": "C",
+   "oracle_qwen": null,
+   "key": "C",
+   "agree": false,
+   "correct_120b": true
+  },
+  {
+   "id": "349",
+   "oracle_120b": "D",
+   "oracle_qwen": "D",
+   "key": "D",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "35",
+   "oracle_120b": "I",
+   "oracle_qwen": "I",
+   "key": "I",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "351",
+   "oracle_120b": "C",
+   "oracle_qwen": "C",
+   "key": "C",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "354",
+   "oracle_120b": "C",
+   "oracle_qwen": "C",
+   "key": "C",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "355",
+   "oracle_120b": "D",
+   "oracle_qwen": "D",
+   "key": "D",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "356",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "359",
+   "oracle_120b": "D",
+   "oracle_qwen": null,
+   "key": "D",
+   "agree": false,
+   "correct_120b": true
+  },
+  {
+   "id": "36",
+   "oracle_120b": "F",
+   "oracle_qwen": "F",
+   "key": "F",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "362",
+   "oracle_120b": "D",
+   "oracle_qwen": "D",
+   "key": "A",
+   "agree": true,
+   "correct_120b": false
+  },
+  {
+   "id": "364",
+   "oracle_120b": "D",
+   "oracle_qwen": "D",
+   "key": "D",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "365",
+   "oracle_120b": "C",
+   "oracle_qwen": "C",
+   "key": "C",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "366",
+   "oracle_120b": "D",
+   "oracle_qwen": "D",
+   "key": "D",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "369",
+   "oracle_120b": "B",
+   "oracle_qwen": null,
+   "key": "B",
+   "agree": false,
+   "correct_120b": true
+  },
+  {
+   "id": "371",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "372",
+   "oracle_120b": "A",
+   "oracle_qwen": "A",
+   "key": "A",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "373",
+   "oracle_120b": "E",
+   "oracle_qwen": "A",
+   "key": "E",
+   "agree": false,
+   "correct_120b": true
+  },
+  {
+   "id": "374",
+   "oracle_120b": "A",
+   "oracle_qwen": "A",
+   "key": "A",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "375",
+   "oracle_120b": "E",
+   "oracle_qwen": "E",
+   "key": "E",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "376",
+   "oracle_120b": "C",
+   "oracle_qwen": "C",
+   "key": "C",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "377",
+   "oracle_120b": "D",
+   "oracle_qwen": "D",
+   "key": "D",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "379",
+   "oracle_120b": "A",
+   "oracle_qwen": "A",
+   "key": "A",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "381",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "382",
+   "oracle_120b": "A",
+   "oracle_qwen": "A",
+   "key": "A",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "385",
+   "oracle_120b": "D",
+   "oracle_qwen": "D",
+   "key": "D",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "386",
+   "oracle_120b": "A",
+   "oracle_qwen": "A",
+   "key": "A",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "389",
+   "oracle_120b": "D",
+   "oracle_qwen": "D",
+   "key": "D",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "39",
+   "oracle_120b": "D",
+   "oracle_qwen": null,
+   "key": "I",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "391",
+   "oracle_120b": "A",
+   "oracle_qwen": null,
+   "key": "A",
+   "agree": false,
+   "correct_120b": true
+  },
+  {
+   "id": "392",
+   "oracle_120b": "B",
+   "oracle_qwen": null,
+   "key": "C",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "393",
+   "oracle_120b": "C",
+   "oracle_qwen": "C",
+   "key": "C",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "394",
+   "oracle_120b": "E",
+   "oracle_qwen": "E",
+   "key": "E",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "395",
+   "oracle_120b": "E",
+   "oracle_qwen": "E",
+   "key": "E",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "397",
+   "oracle_120b": "C",
+   "oracle_qwen": "C",
+   "key": "C",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "398",
+   "oracle_120b": "E",
+   "oracle_qwen": "E",
+   "key": "E",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "4",
+   "oracle_120b": "A",
+   "oracle_qwen": null,
+   "key": "A",
+   "agree": false,
+   "correct_120b": true
+  },
+  {
+   "id": "401",
+   "oracle_120b": "A",
+   "oracle_qwen": "B",
+   "key": "C",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "403",
+   "oracle_120b": "B",
+   "oracle_qwen": null,
+   "key": "D",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "404",
+   "oracle_120b": "C",
+   "oracle_qwen": null,
+   "key": "A",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "405",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "407",
+   "oracle_120b": "A",
+   "oracle_qwen": "A",
+   "key": "A",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "409",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "41",
+   "oracle_120b": "F",
+   "oracle_qwen": null,
+   "key": "E",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "413",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "D",
+   "agree": true,
+   "correct_120b": false
+  },
+  {
+   "id": "414",
+   "oracle_120b": "D",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "415",
+   "oracle_120b": "E",
+   "oracle_qwen": "E",
+   "key": "E",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "417",
+   "oracle_120b": "C",
+   "oracle_qwen": "C",
+   "key": "E",
+   "agree": true,
+   "correct_120b": false
+  },
+  {
+   "id": "418",
+   "oracle_120b": "B",
+   "oracle_qwen": null,
+   "key": "D",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "419",
+   "oracle_120b": "A",
+   "oracle_qwen": "A",
+   "key": "J",
+   "agree": true,
+   "correct_120b": false
+  },
+  {
+   "id": "420",
+   "oracle_120b": "I",
+   "oracle_qwen": "I",
+   "key": "I",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "421",
+   "oracle_120b": "J",
+   "oracle_qwen": null,
+   "key": "B",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "422",
+   "oracle_120b": "D",
+   "oracle_qwen": "F",
+   "key": "D",
+   "agree": false,
+   "correct_120b": true
+  },
+  {
+   "id": "423",
+   "oracle_120b": "D",
+   "oracle_qwen": "D",
+   "key": "D",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "425",
+   "oracle_120b": "C",
+   "oracle_qwen": "C",
+   "key": "C",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "427",
+   "oracle_120b": "J",
+   "oracle_qwen": null,
+   "key": "A",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "429",
+   "oracle_120b": "D",
+   "oracle_qwen": null,
+   "key": "A",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "430",
+   "oracle_120b": "F",
+   "oracle_qwen": "F",
+   "key": "F",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "434",
+   "oracle_120b": "F",
+   "oracle_qwen": null,
+   "key": "F",
+   "agree": false,
+   "correct_120b": true
+  },
+  {
+   "id": "435",
+   "oracle_120b": "H",
+   "oracle_qwen": null,
+   "key": "H",
+   "agree": false,
+   "correct_120b": true
+  },
+  {
+   "id": "438",
+   "oracle_120b": "D",
+   "oracle_qwen": null,
+   "key": "D",
+   "agree": false,
+   "correct_120b": true
+  },
+  {
+   "id": "439",
+   "oracle_120b": "B",
+   "oracle_qwen": null,
+   "key": "I",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "44",
+   "oracle_120b": "J",
+   "oracle_qwen": "J",
+   "key": "J",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "440",
+   "oracle_120b": "E",
+   "oracle_qwen": "E",
+   "key": "E",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "441",
+   "oracle_120b": "J",
+   "oracle_qwen": null,
+   "key": "E",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "442",
+   "oracle_120b": "E",
+   "oracle_qwen": "E",
+   "key": "I",
+   "agree": true,
+   "correct_120b": false
+  },
+  {
+   "id": "445",
+   "oracle_120b": "I",
+   "oracle_qwen": "I",
+   "key": "E",
+   "agree": true,
+   "correct_120b": false
+  },
+  {
+   "id": "447",
+   "oracle_120b": "E",
+   "oracle_qwen": null,
+   "key": "A",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "449",
+   "oracle_120b": "D",
+   "oracle_qwen": "D",
+   "key": "D",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "45",
+   "oracle_120b": "A",
+   "oracle_qwen": "A",
+   "key": "B",
+   "agree": true,
+   "correct_120b": false
+  },
+  {
+   "id": "452",
+   "oracle_120b": "C",
+   "oracle_qwen": "C",
+   "key": "C",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "458",
+   "oracle_120b": "B",
+   "oracle_qwen": null,
+   "key": "E",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "460",
+   "oracle_120b": "C",
+   "oracle_qwen": null,
+   "key": "B",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "461",
+   "oracle_120b": "J",
+   "oracle_qwen": "A",
+   "key": "J",
+   "agree": false,
+   "correct_120b": true
+  },
+  {
+   "id": "462",
+   "oracle_120b": "E",
+   "oracle_qwen": null,
+   "key": "J",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "465",
+   "oracle_120b": "G",
+   "oracle_qwen": "G",
+   "key": "A",
+   "agree": true,
+   "correct_120b": false
+  },
+  {
+   "id": "466",
+   "oracle_120b": "J",
+   "oracle_qwen": "J",
+   "key": "D",
+   "agree": true,
+   "correct_120b": false
+  },
+  {
+   "id": "467",
+   "oracle_120b": "H",
+   "oracle_qwen": "H",
+   "key": "H",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "468",
+   "oracle_120b": "G",
+   "oracle_qwen": "G",
+   "key": "C",
+   "agree": true,
+   "correct_120b": false
+  },
+  {
+   "id": "469",
+   "oracle_120b": "C",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "47",
+   "oracle_120b": "E",
+   "oracle_qwen": "E",
+   "key": "E",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "471",
+   "oracle_120b": "D",
+   "oracle_qwen": "D",
+   "key": "D",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "472",
+   "oracle_120b": "H",
+   "oracle_qwen": "H",
+   "key": "H",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "473",
+   "oracle_120b": "C",
+   "oracle_qwen": "H",
+   "key": "C",
+   "agree": false,
+   "correct_120b": true
+  },
+  {
+   "id": "476",
+   "oracle_120b": "I",
+   "oracle_qwen": "I",
+   "key": "I",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "477",
+   "oracle_120b": "F",
+   "oracle_qwen": "F",
+   "key": "F",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "479",
+   "oracle_120b": "C",
+   "oracle_qwen": null,
+   "key": "J",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "48",
+   "oracle_120b": "J",
+   "oracle_qwen": "J",
+   "key": "J",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "481",
+   "oracle_120b": "J",
+   "oracle_qwen": null,
+   "key": "I",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "482",
+   "oracle_120b": "J",
+   "oracle_qwen": null,
+   "key": "E",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "486",
+   "oracle_120b": "H",
+   "oracle_qwen": "H",
+   "key": "H",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "487",
+   "oracle_120b": "D",
+   "oracle_qwen": "D",
+   "key": "D",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "489",
+   "oracle_120b": "I",
+   "oracle_qwen": null,
+   "key": "I",
+   "agree": false,
+   "correct_120b": true
+  },
+  {
+   "id": "49",
+   "oracle_120b": "D",
+   "oracle_qwen": null,
+   "key": "B",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "491",
+   "oracle_120b": "J",
+   "oracle_qwen": null,
+   "key": "J",
+   "agree": false,
+   "correct_120b": true
+  },
+  {
+   "id": "492",
+   "oracle_120b": "I",
+   "oracle_qwen": null,
+   "key": "I",
+   "agree": false,
+   "correct_120b": true
+  },
+  {
+   "id": "493",
+   "oracle_120b": "G",
+   "oracle_qwen": "G",
+   "key": "A",
+   "agree": true,
+   "correct_120b": false
+  },
+  {
+   "id": "494",
+   "oracle_120b": "H",
+   "oracle_qwen": "I",
+   "key": "I",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "495",
+   "oracle_120b": "E",
+   "oracle_qwen": "E",
+   "key": "E",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "497",
+   "oracle_120b": "D",
+   "oracle_qwen": "D",
+   "key": "D",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "498",
+   "oracle_120b": "F",
+   "oracle_qwen": "F",
+   "key": "F",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "499",
+   "oracle_120b": "D",
+   "oracle_qwen": null,
+   "key": "A",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "5",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "500",
+   "oracle_120b": "E",
+   "oracle_qwen": null,
+   "key": "B",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "51",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "52",
+   "oracle_120b": "A",
+   "oracle_qwen": "A",
+   "key": "A",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "53",
+   "oracle_120b": "C",
+   "oracle_qwen": "C",
+   "key": "C",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "55",
+   "oracle_120b": "A",
+   "oracle_qwen": "D",
+   "key": "C",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "56",
+   "oracle_120b": "B",
+   "oracle_qwen": null,
+   "key": "C",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "57",
+   "oracle_120b": "D",
+   "oracle_qwen": "A",
+   "key": "A",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "58",
+   "oracle_120b": "A",
+   "oracle_qwen": null,
+   "key": "D",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "59",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "61",
+   "oracle_120b": "E",
+   "oracle_qwen": "E",
+   "key": "E",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "62",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "63",
+   "oracle_120b": "D",
+   "oracle_qwen": null,
+   "key": "C",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "64",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "66",
+   "oracle_120b": "D",
+   "oracle_qwen": "D",
+   "key": "D",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "69",
+   "oracle_120b": "B",
+   "oracle_qwen": null,
+   "key": "D",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "7",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "72",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "73",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "74",
+   "oracle_120b": "A",
+   "oracle_qwen": "E",
+   "key": "A",
+   "agree": false,
+   "correct_120b": true
+  },
+  {
+   "id": "75",
+   "oracle_120b": "C",
+   "oracle_qwen": null,
+   "key": "A",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "77",
+   "oracle_120b": "E",
+   "oracle_qwen": "E",
+   "key": "E",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "79",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "8",
+   "oracle_120b": "D",
+   "oracle_qwen": "D",
+   "key": "D",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "80",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "81",
+   "oracle_120b": "A",
+   "oracle_qwen": null,
+   "key": "C",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "83",
+   "oracle_120b": "D",
+   "oracle_qwen": "E",
+   "key": "E",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "85",
+   "oracle_120b": "B",
+   "oracle_qwen": null,
+   "key": "B",
+   "agree": false,
+   "correct_120b": true
+  },
+  {
+   "id": "86",
+   "oracle_120b": "E",
+   "oracle_qwen": "E",
+   "key": "E",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "87",
+   "oracle_120b": "E",
+   "oracle_qwen": "E",
+   "key": "E",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "89",
+   "oracle_120b": "D",
+   "oracle_qwen": null,
+   "key": "D",
+   "agree": false,
+   "correct_120b": true
+  },
+  {
+   "id": "9",
+   "oracle_120b": "H",
+   "oracle_qwen": "H",
+   "key": "H",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "90",
+   "oracle_120b": "A",
+   "oracle_qwen": "A",
+   "key": "A",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "91",
+   "oracle_120b": "B",
+   "oracle_qwen": "A",
+   "key": "A",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "92",
+   "oracle_120b": "A",
+   "oracle_qwen": "A",
+   "key": "A",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "93",
+   "oracle_120b": "E",
+   "oracle_qwen": null,
+   "key": "D",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "94",
+   "oracle_120b": "C",
+   "oracle_qwen": "C",
+   "key": "C",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "95",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "98",
+   "oracle_120b": "C",
+   "oracle_qwen": null,
+   "key": "D",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "99",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "1",
+   "oracle_120b": "A",
+   "oracle_qwen": "A",
+   "key": "A",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "10",
+   "oracle_120b": "G",
+   "oracle_qwen": null,
+   "key": "G",
+   "agree": false,
+   "correct_120b": true
+  },
+  {
+   "id": "101",
+   "oracle_120b": "E",
+   "oracle_qwen": "E",
+   "key": "E",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "102",
+   "oracle_120b": "B",
+   "oracle_qwen": "A",
+   "key": "A",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "103",
+   "oracle_120b": "E",
+   "oracle_qwen": null,
+   "key": "D",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "104",
+   "oracle_120b": "D",
+   "oracle_qwen": "D",
+   "key": "D",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "109",
+   "oracle_120b": "D",
+   "oracle_qwen": "D",
+   "key": "D",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "11",
+   "oracle_120b": "J",
+   "oracle_qwen": null,
+   "key": "G",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "113",
+   "oracle_120b": "G",
+   "oracle_qwen": null,
+   "key": "G",
+   "agree": false,
+   "correct_120b": true
+  },
+  {
+   "id": "118",
+   "oracle_120b": "G",
+   "oracle_qwen": null,
+   "key": "F",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "119",
+   "oracle_120b": "I",
+   "oracle_qwen": "I",
+   "key": "I",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "12",
+   "oracle_120b": "C",
+   "oracle_qwen": null,
+   "key": "G",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "121",
+   "oracle_120b": "B",
+   "oracle_qwen": "J",
+   "key": "J",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "122",
+   "oracle_120b": "A",
+   "oracle_qwen": "A",
+   "key": "A",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "125",
+   "oracle_120b": "B",
+   "oracle_qwen": null,
+   "key": "B",
+   "agree": false,
+   "correct_120b": true
+  },
+  {
+   "id": "128",
+   "oracle_120b": "D",
+   "oracle_qwen": "A",
+   "key": "A",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "13",
+   "oracle_120b": "H",
+   "oracle_qwen": "D",
+   "key": "D",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "130",
+   "oracle_120b": "C",
+   "oracle_qwen": "C",
+   "key": "C",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "132",
+   "oracle_120b": "C",
+   "oracle_qwen": "C",
+   "key": "C",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "133",
+   "oracle_120b": "E",
+   "oracle_qwen": "E",
+   "key": "E",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "138",
+   "oracle_120b": "D",
+   "oracle_qwen": "D",
+   "key": "D",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "141",
+   "oracle_120b": "C",
+   "oracle_qwen": "C",
+   "key": "C",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "144",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "148",
+   "oracle_120b": "E",
+   "oracle_qwen": "E",
+   "key": "E",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "150",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "151",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "152",
+   "oracle_120b": "D",
+   "oracle_qwen": "D",
+   "key": "D",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "158",
+   "oracle_120b": "I",
+   "oracle_qwen": "I",
+   "key": "J",
+   "agree": true,
+   "correct_120b": false
+  },
+  {
+   "id": "159",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "165",
+   "oracle_120b": "J",
+   "oracle_qwen": "J",
+   "key": "B",
+   "agree": true,
+   "correct_120b": false
+  },
+  {
+   "id": "167",
+   "oracle_120b": "C",
+   "oracle_qwen": "C",
+   "key": "E",
+   "agree": true,
+   "correct_120b": false
+  },
+  {
+   "id": "168",
+   "oracle_120b": "J",
+   "oracle_qwen": "J",
+   "key": "C",
+   "agree": true,
+   "correct_120b": false
+  },
+  {
+   "id": "169",
+   "oracle_120b": "B",
+   "oracle_qwen": "J",
+   "key": "J",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "171",
+   "oracle_120b": "H",
+   "oracle_qwen": null,
+   "key": "G",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "173",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "A",
+   "agree": true,
+   "correct_120b": false
+  },
+  {
+   "id": "176",
+   "oracle_120b": "H",
+   "oracle_qwen": null,
+   "key": "C",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "180",
+   "oracle_120b": "A",
+   "oracle_qwen": "A",
+   "key": "A",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "181",
+   "oracle_120b": "G",
+   "oracle_qwen": "G",
+   "key": "G",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "182",
+   "oracle_120b": "I",
+   "oracle_qwen": "G",
+   "key": "G",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "184",
+   "oracle_120b": "I",
+   "oracle_qwen": "I",
+   "key": "I",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "186",
+   "oracle_120b": "B",
+   "oracle_qwen": "A",
+   "key": "A",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "187",
+   "oracle_120b": "I",
+   "oracle_qwen": null,
+   "key": "F",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "188",
+   "oracle_120b": "G",
+   "oracle_qwen": null,
+   "key": "J",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "189",
+   "oracle_120b": "G",
+   "oracle_qwen": null,
+   "key": "J",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "19",
+   "oracle_120b": "F",
+   "oracle_qwen": null,
+   "key": "C",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "191",
+   "oracle_120b": "D",
+   "oracle_qwen": "D",
+   "key": "I",
+   "agree": true,
+   "correct_120b": false
+  },
+  {
+   "id": "193",
+   "oracle_120b": "F",
+   "oracle_qwen": null,
+   "key": "D",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "195",
+   "oracle_120b": "E",
+   "oracle_qwen": "E",
+   "key": "E",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "199",
+   "oracle_120b": "E",
+   "oracle_qwen": null,
+   "key": "E",
+   "agree": false,
+   "correct_120b": true
+  },
+  {
+   "id": "205",
+   "oracle_120b": "C",
+   "oracle_qwen": "C",
+   "key": "A",
+   "agree": true,
+   "correct_120b": false
+  },
+  {
+   "id": "210",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "212",
+   "oracle_120b": "A",
+   "oracle_qwen": "A",
+   "key": "B",
+   "agree": true,
+   "correct_120b": false
+  },
+  {
+   "id": "215",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "217",
+   "oracle_120b": "D",
+   "oracle_qwen": "D",
+   "key": "D",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "22",
+   "oracle_120b": "E",
+   "oracle_qwen": "E",
+   "key": "J",
+   "agree": true,
+   "correct_120b": false
+  },
+  {
+   "id": "221",
+   "oracle_120b": "D",
+   "oracle_qwen": null,
+   "key": "D",
+   "agree": false,
+   "correct_120b": true
+  },
+  {
+   "id": "223",
+   "oracle_120b": "E",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "226",
+   "oracle_120b": "D",
+   "oracle_qwen": null,
+   "key": "D",
+   "agree": false,
+   "correct_120b": true
+  },
+  {
+   "id": "229",
+   "oracle_120b": "D",
+   "oracle_qwen": null,
+   "key": "D",
+   "agree": false,
+   "correct_120b": true
+  },
+  {
+   "id": "23",
+   "oracle_120b": "E",
+   "oracle_qwen": "E",
+   "key": "E",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "230",
+   "oracle_120b": "H",
+   "oracle_qwen": null,
+   "key": "A",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "231",
+   "oracle_120b": "A",
+   "oracle_qwen": "G",
+   "key": "G",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "232",
+   "oracle_120b": "I",
+   "oracle_qwen": null,
+   "key": "I",
+   "agree": false,
+   "correct_120b": true
+  },
+  {
+   "id": "233",
+   "oracle_120b": "B",
+   "oracle_qwen": "C",
+   "key": "C",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "235",
+   "oracle_120b": "D",
+   "oracle_qwen": null,
+   "key": "C",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "236",
+   "oracle_120b": "G",
+   "oracle_qwen": "G",
+   "key": "G",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "240",
+   "oracle_120b": "A",
+   "oracle_qwen": "A",
+   "key": "A",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "241",
+   "oracle_120b": "A",
+   "oracle_qwen": null,
+   "key": "A",
+   "agree": false,
+   "correct_120b": true
+  },
+  {
+   "id": "243",
+   "oracle_120b": "E",
+   "oracle_qwen": null,
+   "key": "B",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "244",
+   "oracle_120b": "J",
+   "oracle_qwen": "J",
+   "key": "J",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "245",
+   "oracle_120b": "G",
+   "oracle_qwen": "G",
+   "key": "G",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "247",
+   "oracle_120b": "H",
+   "oracle_qwen": "H",
+   "key": "H",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "248",
+   "oracle_120b": "A",
+   "oracle_qwen": "A",
+   "key": "A",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "250",
+   "oracle_120b": "F",
+   "oracle_qwen": null,
+   "key": "I",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "251",
+   "oracle_120b": "A",
+   "oracle_qwen": "A",
+   "key": "A",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "252",
+   "oracle_120b": "D",
+   "oracle_qwen": "D",
+   "key": "D",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "254",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "260",
+   "oracle_120b": "F",
+   "oracle_qwen": "F",
+   "key": "J",
+   "agree": true,
+   "correct_120b": false
+  },
+  {
+   "id": "262",
+   "oracle_120b": "A",
+   "oracle_qwen": "A",
+   "key": "I",
+   "agree": true,
+   "correct_120b": false
+  },
+  {
+   "id": "265",
+   "oracle_120b": "J",
+   "oracle_qwen": "J",
+   "key": "J",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "267",
+   "oracle_120b": "B",
+   "oracle_qwen": null,
+   "key": "I",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "27",
+   "oracle_120b": "E",
+   "oracle_qwen": null,
+   "key": "E",
+   "agree": false,
+   "correct_120b": true
+  },
+  {
+   "id": "272",
+   "oracle_120b": "F",
+   "oracle_qwen": "F",
+   "key": "A",
+   "agree": true,
+   "correct_120b": false
+  },
+  {
+   "id": "274",
+   "oracle_120b": "J",
+   "oracle_qwen": null,
+   "key": "D",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "278",
+   "oracle_120b": "E",
+   "oracle_qwen": "E",
+   "key": "E",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "279",
+   "oracle_120b": "J",
+   "oracle_qwen": null,
+   "key": "L",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "280",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "281",
+   "oracle_120b": "G",
+   "oracle_qwen": null,
+   "key": "G",
+   "agree": false,
+   "correct_120b": true
+  },
+  {
+   "id": "284",
+   "oracle_120b": "F",
+   "oracle_qwen": "F",
+   "key": "D",
+   "agree": true,
+   "correct_120b": false
+  },
+  {
+   "id": "285",
+   "oracle_120b": "H",
+   "oracle_qwen": null,
+   "key": "D",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "287",
+   "oracle_120b": "C",
+   "oracle_qwen": null,
+   "key": "H",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "290",
+   "oracle_120b": "D",
+   "oracle_qwen": null,
+   "key": "G",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "292",
+   "oracle_120b": "J",
+   "oracle_qwen": null,
+   "key": "A",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "295",
+   "oracle_120b": "H",
+   "oracle_qwen": "H",
+   "key": "E",
+   "agree": true,
+   "correct_120b": false
+  },
+  {
+   "id": "299",
+   "oracle_120b": "A",
+   "oracle_qwen": "G",
+   "key": "G",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "30",
+   "oracle_120b": "G",
+   "oracle_qwen": "G",
+   "key": "E",
+   "agree": true,
+   "correct_120b": false
+  },
+  {
+   "id": "301",
+   "oracle_120b": "C",
+   "oracle_qwen": "C",
+   "key": "C",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "304",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "307",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "309",
+   "oracle_120b": "E",
+   "oracle_qwen": "E",
+   "key": "E",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "31",
+   "oracle_120b": "B",
+   "oracle_qwen": null,
+   "key": "B",
+   "agree": false,
+   "correct_120b": true
+  },
+  {
+   "id": "310",
+   "oracle_120b": "A",
+   "oracle_qwen": "A",
+   "key": "A",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "312",
+   "oracle_120b": "D",
+   "oracle_qwen": null,
+   "key": "D",
+   "agree": false,
+   "correct_120b": true
+  },
+  {
+   "id": "313",
+   "oracle_120b": "E",
+   "oracle_qwen": "E",
+   "key": "E",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "315",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "316",
+   "oracle_120b": "E",
+   "oracle_qwen": "E",
+   "key": "E",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "317",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "319",
+   "oracle_120b": "D",
+   "oracle_qwen": "D",
+   "key": "D",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "320",
+   "oracle_120b": "C",
+   "oracle_qwen": "C",
+   "key": "C",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "323",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "335",
+   "oracle_120b": "J",
+   "oracle_qwen": "H",
+   "key": "H",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "336",
+   "oracle_120b": "G",
+   "oracle_qwen": null,
+   "key": "D",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "337",
+   "oracle_120b": "J",
+   "oracle_qwen": null,
+   "key": "E",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "338",
+   "oracle_120b": "F",
+   "oracle_qwen": "F",
+   "key": "J",
+   "agree": true,
+   "correct_120b": false
+  },
+  {
+   "id": "34",
+   "oracle_120b": "C",
+   "oracle_qwen": null,
+   "key": "C",
+   "agree": false,
+   "correct_120b": true
+  },
+  {
+   "id": "344",
+   "oracle_120b": "H",
+   "oracle_qwen": null,
+   "key": "H",
+   "agree": false,
+   "correct_120b": true
+  },
+  {
+   "id": "345",
+   "oracle_120b": "D",
+   "oracle_qwen": "H",
+   "key": "H",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "350",
+   "oracle_120b": "A",
+   "oracle_qwen": "A",
+   "key": "A",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "352",
+   "oracle_120b": "D",
+   "oracle_qwen": "D",
+   "key": "D",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "353",
+   "oracle_120b": "D",
+   "oracle_qwen": "D",
+   "key": "D",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "357",
+   "oracle_120b": "A",
+   "oracle_qwen": "A",
+   "key": "A",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "358",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "360",
+   "oracle_120b": "C",
+   "oracle_qwen": "C",
+   "key": "C",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "361",
+   "oracle_120b": "A",
+   "oracle_qwen": "A",
+   "key": "A",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "363",
+   "oracle_120b": "A",
+   "oracle_qwen": "A",
+   "key": "A",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "367",
+   "oracle_120b": "D",
+   "oracle_qwen": "D",
+   "key": "D",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "368",
+   "oracle_120b": "A",
+   "oracle_qwen": "A",
+   "key": "A",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "37",
+   "oracle_120b": "I",
+   "oracle_qwen": "I",
+   "key": "A",
+   "agree": true,
+   "correct_120b": false
+  },
+  {
+   "id": "370",
+   "oracle_120b": "C",
+   "oracle_qwen": "C",
+   "key": "C",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "378",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "38",
+   "oracle_120b": "D",
+   "oracle_qwen": "C",
+   "key": "C",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "380",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "383",
+   "oracle_120b": "E",
+   "oracle_qwen": "E",
+   "key": "E",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "384",
+   "oracle_120b": "E",
+   "oracle_qwen": "E",
+   "key": "E",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "387",
+   "oracle_120b": "E",
+   "oracle_qwen": null,
+   "key": "E",
+   "agree": false,
+   "correct_120b": true
+  },
+  {
+   "id": "388",
+   "oracle_120b": "A",
+   "oracle_qwen": "C",
+   "key": "C",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "390",
+   "oracle_120b": "A",
+   "oracle_qwen": "A",
+   "key": "A",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "396",
+   "oracle_120b": "C",
+   "oracle_qwen": "C",
+   "key": "C",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "399",
+   "oracle_120b": "E",
+   "oracle_qwen": "E",
+   "key": "E",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "40",
+   "oracle_120b": "G",
+   "oracle_qwen": "G",
+   "key": "G",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "400",
+   "oracle_120b": "A",
+   "oracle_qwen": "A",
+   "key": "A",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "402",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "C",
+   "agree": true,
+   "correct_120b": false
+  },
+  {
+   "id": "406",
+   "oracle_120b": "C",
+   "oracle_qwen": "C",
+   "key": "C",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "408",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "410",
+   "oracle_120b": "A",
+   "oracle_qwen": "A",
+   "key": "A",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "411",
+   "oracle_120b": "E",
+   "oracle_qwen": null,
+   "key": "C",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "412",
+   "oracle_120b": "D",
+   "oracle_qwen": null,
+   "key": "D",
+   "agree": false,
+   "correct_120b": true
+  },
+  {
+   "id": "416",
+   "oracle_120b": "D",
+   "oracle_qwen": null,
+   "key": "B",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "42",
+   "oracle_120b": "I",
+   "oracle_qwen": null,
+   "key": "I",
+   "agree": false,
+   "correct_120b": true
+  },
+  {
+   "id": "424",
+   "oracle_120b": "I",
+   "oracle_qwen": "I",
+   "key": "B",
+   "agree": true,
+   "correct_120b": false
+  },
+  {
+   "id": "426",
+   "oracle_120b": "E",
+   "oracle_qwen": "J",
+   "key": "J",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "428",
+   "oracle_120b": "G",
+   "oracle_qwen": null,
+   "key": "G",
+   "agree": false,
+   "correct_120b": true
+  },
+  {
+   "id": "43",
+   "oracle_120b": "E",
+   "oracle_qwen": null,
+   "key": "B",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "431",
+   "oracle_120b": "E",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "432",
+   "oracle_120b": "J",
+   "oracle_qwen": null,
+   "key": "E",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "433",
+   "oracle_120b": "G",
+   "oracle_qwen": null,
+   "key": "E",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "436",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "437",
+   "oracle_120b": "B",
+   "oracle_qwen": "J",
+   "key": "J",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "443",
+   "oracle_120b": "D",
+   "oracle_qwen": null,
+   "key": "G",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "444",
+   "oracle_120b": "C",
+   "oracle_qwen": "C",
+   "key": "H",
+   "agree": true,
+   "correct_120b": false
+  },
+  {
+   "id": "446",
+   "oracle_120b": "D",
+   "oracle_qwen": null,
+   "key": "A",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "448",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "450",
+   "oracle_120b": "D",
+   "oracle_qwen": "D",
+   "key": "D",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "451",
+   "oracle_120b": "D",
+   "oracle_qwen": null,
+   "key": "D",
+   "agree": false,
+   "correct_120b": true
+  },
+  {
+   "id": "453",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "454",
+   "oracle_120b": "E",
+   "oracle_qwen": "E",
+   "key": "E",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "455",
+   "oracle_120b": "A",
+   "oracle_qwen": "A",
+   "key": "A",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "456",
+   "oracle_120b": "A",
+   "oracle_qwen": "A",
+   "key": "A",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "457",
+   "oracle_120b": "F",
+   "oracle_qwen": null,
+   "key": "G",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "459",
+   "oracle_120b": "G",
+   "oracle_qwen": null,
+   "key": "G",
+   "agree": false,
+   "correct_120b": true
+  },
+  {
+   "id": "46",
+   "oracle_120b": "G",
+   "oracle_qwen": "G",
+   "key": "G",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "463",
+   "oracle_120b": "I",
+   "oracle_qwen": "E",
+   "key": "D",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "464",
+   "oracle_120b": "E",
+   "oracle_qwen": null,
+   "key": "C",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "470",
+   "oracle_120b": "C",
+   "oracle_qwen": "I",
+   "key": "I",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "474",
+   "oracle_120b": "C",
+   "oracle_qwen": null,
+   "key": "C",
+   "agree": false,
+   "correct_120b": true
+  },
+  {
+   "id": "475",
+   "oracle_120b": "G",
+   "oracle_qwen": "G",
+   "key": "G",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "478",
+   "oracle_120b": "E",
+   "oracle_qwen": "E",
+   "key": "E",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "480",
+   "oracle_120b": "C",
+   "oracle_qwen": "C",
+   "key": "C",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "483",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "484",
+   "oracle_120b": "A",
+   "oracle_qwen": null,
+   "key": "B",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "485",
+   "oracle_120b": "A",
+   "oracle_qwen": "G",
+   "key": "F",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "488",
+   "oracle_120b": "H",
+   "oracle_qwen": "H",
+   "key": "C",
+   "agree": true,
+   "correct_120b": false
+  },
+  {
+   "id": "490",
+   "oracle_120b": "F",
+   "oracle_qwen": null,
+   "key": "C",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "496",
+   "oracle_120b": "D",
+   "oracle_qwen": null,
+   "key": "A",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "50",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "G",
+   "agree": true,
+   "correct_120b": false
+  },
+  {
+   "id": "54",
+   "oracle_120b": "D",
+   "oracle_qwen": "D",
+   "key": "D",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "6",
+   "oracle_120b": "D",
+   "oracle_qwen": "D",
+   "key": "D",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "60",
+   "oracle_120b": "A",
+   "oracle_qwen": "A",
+   "key": "A",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "65",
+   "oracle_120b": "B",
+   "oracle_qwen": null,
+   "key": "C",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "67",
+   "oracle_120b": "D",
+   "oracle_qwen": "D",
+   "key": "E",
+   "agree": true,
+   "correct_120b": false
+  },
+  {
+   "id": "68",
+   "oracle_120b": "E",
+   "oracle_qwen": null,
+   "key": "E",
+   "agree": false,
+   "correct_120b": true
+  },
+  {
+   "id": "70",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "71",
+   "oracle_120b": "D",
+   "oracle_qwen": "C",
+   "key": "C",
+   "agree": false,
+   "correct_120b": false
+  },
+  {
+   "id": "76",
+   "oracle_120b": "D",
+   "oracle_qwen": "D",
+   "key": "D",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "78",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "A",
+   "agree": true,
+   "correct_120b": false
+  },
+  {
+   "id": "82",
+   "oracle_120b": "C",
+   "oracle_qwen": "C",
+   "key": "C",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "84",
+   "oracle_120b": "D",
+   "oracle_qwen": "D",
+   "key": "D",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "88",
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
+   "key": "B",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "96",
+   "oracle_120b": "H",
+   "oracle_qwen": "H",
+   "key": "H",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
+   "id": "97",
+   "oracle_120b": "F",
+   "oracle_qwen": "I",
+   "key": "J",
+   "agree": false,
+   "correct_120b": false
+  }
+ ],
+ "math_accuracy": 0.69,
+ "medical_agreed_accuracy": 0.8327645051194539,
+ "medical_agreed_n": 293,
+ "medical_120b_accuracy": 0.588,
+ "pass_math": false,
+ "pass_medical": false
+}

@@ -53,6 +53,8 @@ class AnalysisSettings:
     oracle_passed_a2: Optional[bool] = None      # H1 is valid only if the oracle passed A2 (Stage 3)
     min_diversity: Optional[float] = None    # minimum meaningful change in mean pairwise BLEU (not yet defined)
     difficulty_file: Optional[str] = None    # fixed-Solver results (see docs/ANALYSIS.md); else a proxy is used
+    oracle2_dir: Optional[str] = None        # medical: second-oracle results; if given, only questions where the
+                                             # two oracles agree count (A2 rule, decision 10b)
 
 
 # ---------------------------------------------------------------------------- loading
@@ -82,6 +84,20 @@ def load_difficulty(path: Optional[str], medical_truth: str = "oracle") -> Dict[
 
 
 # ---------------------------------------------------------------------------- truth
+def load_oracle2(path: Optional[str]) -> Dict[str, bool]:
+    """{run_id/item_id: do the two oracles agree} from scripts/oracle2_pass.py output."""
+    if not path:
+        return {}
+    p = Path(path)
+    out = {}
+    for f in (sorted(p.glob("*.jsonl")) if p.is_dir() else [p]):
+        for line in f.read_text(encoding="utf-8").splitlines():
+            if line.strip():
+                r = json.loads(line)
+                out[f"{r['run_id']}/{r['item_id']}"] = bool(r["agree"])
+    return out
+
+
 def group_truth(item: dict, group: dict, arm: str, medical_truth: str) -> Optional[bool]:
     """Is this answer group correct? Math: the loop already compares with the oracle.
     Medical: the oracle's letter (default, as the hypotheses are worded) or the Challenger's key."""
@@ -142,12 +158,18 @@ MEASURES = {
     "difficulty": "Fixed-Solver accuracy on the round's problems (lower = harder)",
     "diversity": "Mean pairwise BLEU between the round's problems (higher = less diverse)",
     "solver_accuracy": "Loop Solver accuracy against the oracle, share of answers",
+    "multi_accept": "Problems where two or more DIFFERENT answers were accepted, share of problems "
+                    "with at least two different answers (descriptive; decision 38)",
 }
 
 
-def item_values(run: dict, settings: AnalysisSettings, difficulty: Dict[str, Tuple[int, int]]) -> List[dict]:
-    """One row per valid problem: round, run, and (num, den) for every measure."""
+def item_values(run: dict, settings: AnalysisSettings, difficulty: Dict[str, Tuple[int, int]],
+                oracle2: Optional[Dict[str, bool]] = None) -> List[dict]:
+    """One row per valid problem: round, run, and (num, den) for every measure. With second-oracle
+    results (medical), problems where the two oracles disagree get no truth (dropped from the
+    truth-based measures), as the A2 rule says."""
     arm = run["config"]["arm"]
+    oracle2 = oracle2 or {}
     rows = []
     for r in run["rounds"]:
         valid = [it for it in r["items"] if it.get("status") == "valid"]
@@ -155,7 +177,9 @@ def item_values(run: dict, settings: AnalysisSettings, difficulty: Dict[str, Tup
         div = pairwise_bleu_per_item(texts)
         for it, d in zip(valid, div):
             row = {"run_id": run["run_id"], "round": r["round"], "item": it["id"], "values": {}}
-            lab = [(g, group_truth(it, g, arm, settings.medical_truth)) for g in it.get("groups", [])]
+            drop = (arm == "medical" and settings.medical_truth == "oracle" and bool(oracle2)
+                    and not oracle2.get(f"{run['run_id']}/{it['id']}", False))
+            lab = [] if drop else [(g, group_truth(it, g, arm, settings.medical_truth)) for g in it.get("groups", [])]
             lab = [(g, t) for g, t in lab if t is not None]
             row["values"]["label_accuracy"] = (sum(bool(g.get("accepted")) == t for g, t in lab), len(lab))
             judged = [(g, t) for g, t in lab if "judge_verdict" in g]
@@ -170,6 +194,11 @@ def item_values(run: dict, settings: AnalysisSettings, difficulty: Dict[str, Tup
             else:   # proxy: the loop Solver's accuracy (it sees past examples, so it is not fixed)
                 row["values"]["difficulty"] = row["values"]["solver_accuracy"]
             row["values"]["diversity"] = (d, 1) if d is not None else (0.0, 0)
+            groups = it.get("groups", [])
+            if len(groups) >= 2:
+                row["values"]["multi_accept"] = (int(sum(bool(g.get("accepted")) for g in groups) >= 2), 1)
+            else:
+                row["values"]["multi_accept"] = (0, 0)
             rows.append(row)
     return rows
 
@@ -389,14 +418,20 @@ def writing_summary(run: dict) -> List[dict]:
 def analyse(runs: List[dict], settings: AnalysisSettings) -> dict:
     """runs: loaded runs (several runs of one condition, e.g. different seeds, are pooled)."""
     diff = load_difficulty(settings.difficulty_file, settings.medical_truth)
+    o2 = load_oracle2(settings.oracle2_dir)
     groups: Dict[Tuple[str, str], List[dict]] = {}
+    notes_global: List[str] = []
     for run in runs:
         cfg = run["config"]
         if cfg["arm"] == "writing":
             continue
-        groups.setdefault((cfg["arm"], cfg["condition"]), []).extend(item_values(run, settings, diff))
+        if cfg["arm"] == "medical" and settings.medical_truth == "oracle" and not o2:
+            out_note = "medical truth uses gpt-oss-120b alone (no --oracle2-dir): the A2 rule's two-oracle agreement is not applied"
+            if out_note not in notes_global:
+                notes_global.append(out_note)
+        groups.setdefault((cfg["arm"], cfg["condition"]), []).extend(item_values(run, settings, diff, o2))
     out = {"settings": asdict(settings), "runs": [r["run_id"] for r in runs], "per_round": {},
-           "hypotheses": [], "skipped": [], "h2a": {}, "writing": {}}
+           "hypotheses": [], "skipped": [], "h2a": {}, "writing": {}, "notes": notes_global}
     for (arm, cond), rows in sorted(groups.items()):
         out["per_round"][f"{arm}-{cond}"] = {m: per_round(rows, m) for m in MEASURES}
     has_fixed = bool(diff)
@@ -466,8 +501,9 @@ def report(res: dict) -> str:
         else:
             L.append(f"| {h['hypothesis']} | {h['scope']} | {h['verdict']} | - | - |")
     notes = [(f"{h['hypothesis']} ({h['scope']})", n) for h in res["hypotheses"] for n in h.get("notes", [])]
-    if notes or res["skipped"]:
-        L += ["", "Notes:"] + [f"- {k}: {n}" for k, n in notes] + [f"- skipped {x}" for x in res["skipped"]]
+    if notes or res["skipped"] or res.get("notes"):
+        L += ["", "Notes:"] + [f"- {k}: {n}" for k, n in notes] + [f"- {n}" for n in res.get("notes", [])] \
+            + [f"- skipped {x}" for x in res["skipped"]]
     for h in res["hypotheses"]:
         if h["hypothesis"] == "H1":
             d = h["difficulty_change"]

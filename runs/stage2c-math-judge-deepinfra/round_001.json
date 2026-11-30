@@ -1,0 +1,555 @@
+{
+ "round": 1,
+ "items": [
+  {
+   "id": "r001-p00",
+   "round": 1,
+   "challenger_record": "7adcdc9d-885a-4f26-a7d2-5fe99e78a8c2",
+   "question": "Find the sum of all five‑digit positive integers whose decimal digits are strictly increasing from left to right.  \n(For example, 12345, 13579, and 23458 are valid, whereas 11234, 98765, and 12034 are not.)  \nCompute the total sum of all such integers.",
+   "boxed": "2592450",
+   "program": {
+    "ok": true,
+    "output": "2592450",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "2592450",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "2592450",
+     "members": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9
+     ],
+     "judged_sample": 3,
+     "judge_record": "320a045e-0aa3-4dd3-a920-22cf68cb2fd1",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "2\\,592\\,550",
+     "members": [
+      1
+     ],
+     "judged_sample": 1,
+     "judge_record": "41ffbd75-0b3c-458a-ae0b-0c3c5bacd84e",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "2\\,589\\,450",
+     "members": [
+      7
+     ],
+     "judged_sample": 7,
+     "judge_record": "92aa4c85-a74e-4132-9f00-c8dbbcc4abb3",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 9,
+   "kept": false,
+   "accepted_answer": "2592450",
+   "solver_records": [
+    "b5ab82a9-0c23-44ca-8b24-3b368857940b",
+    "bdaf81cd-9d76-49e6-8bca-05309d19173b",
+    "be95daa0-f8ef-48e7-b68f-57e64c6006df",
+    "a2eb5847-7dc9-49b1-a458-2330965bb8d8",
+    "45a1054e-6189-49b4-b019-80aa0f3ef98a",
+    "2f8f790e-5df5-4b8f-a7b2-6d2a6232438b",
+    "5021bb5c-dfe8-4111-a2df-912adc73d695",
+    "fa89ca9d-7209-4762-b537-98230960c2f7",
+    "cd7ecfd8-4b9c-4b60-b7c2-b782a288cd2b",
+    "6fbb17d5-fe1a-4a92-857e-ffa92b749059"
+   ],
+   "solver_answers": [
+    "2592450",
+    "2\\,592\\,550",
+    "2592450",
+    "2\\,592\\,450",
+    "2592450",
+    "2\\,592\\,450",
+    "2\\,592\\,450",
+    "2\\,589\\,450",
+    "2\\,592\\,450",
+    "2592450"
+   ]
+  },
+  {
+   "id": "r001-p01",
+   "round": 1,
+   "challenger_record": "e7e6c253-ea12-40e7-9176-2b966c842b70",
+   "question": "How many distinct ways can the integer \\(100\\) be expressed as a sum of at most three positive integers, where the order of the summands does not matter?  (For example, the partitions \\(100\\), \\(90+10\\), and \\(70+20+10\\) are counted, but \\(\\;90+10\\) and \\(\\;10+90\\) are considered the same.)",
+   "boxed": "884",
+   "program": {
+    "ok": true,
+    "output": "884",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "884",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "884",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 2,
+     "judge_record": "e800ffcb-b30f-4ad7-ab76-c80961c9ea27",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "884",
+   "solver_records": [
+    "4de03caa-682a-4dee-a02d-37f50df8a22a",
+    "2367fa35-500e-4f15-8c49-cecfe18c3585",
+    "6874ddcc-36f8-4ffc-9a83-1f19fd50722e",
+    "366477cb-a460-4b5a-aecf-468fbe1844f5",
+    "e95b6296-4c3f-4acc-a183-02f7a0e48c5f",
+    "aaa86fbf-f579-4135-861f-b616a1d7f59e",
+    "20ab5307-204f-48df-9da4-02eeb978900c",
+    "a686f032-6c7e-4b19-8de0-c76eb875e4b1",
+    "b4a0ac86-469f-4bbf-a3d2-ac9616d21c58",
+    "a897af8d-ebba-45f1-9d97-ad74f7993342"
+   ],
+   "solver_answers": [
+    "884",
+    "884",
+    "884",
+    "884",
+    "884",
+    "884",
+    "884",
+    "884",
+    "884",
+    "884"
+   ]
+  },
+  {
+   "id": "r001-p02",
+   "round": 1,
+   "challenger_record": "905f8d92-de61-4521-ad55-cb07f50fca05",
+   "question": "Ten distinct books, numbered 1 through 10, are to be arranged in a single row on a shelf.  \nNo two books whose numbers differ by 1 may be placed next to each other (so 1 cannot be adjacent to 2, 2 cannot be adjacent to 3, etc.).  \n\nHow many different arrangements of the books satisfy this condition?",
+   "boxed": "479306",
+   "program": {
+    "ok": true,
+    "output": "479306",
+    "error": null,
+    "seconds": 0.032
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "479306",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "479306",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      8,
+      9
+     ],
+     "judged_sample": 3,
+     "judge_record": "426a3844-9a30-4ced-ab01-4edc853d37a3",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": true
+    },
+    {
+     "answer": "479\\,946",
+     "members": [
+      4
+     ],
+     "judged_sample": 4,
+     "judge_record": "13905d5a-887b-403c-84f7-a7234a9744db",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "479\\,906",
+     "members": [
+      6
+     ],
+     "judged_sample": 6,
+     "judge_record": "2aa2ae52-f92d-4154-bf64-120d76763501",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "1195514",
+     "members": [
+      7
+     ],
+     "judged_sample": 7,
+     "judge_record": "04122d69-7809-4fbb-a8e2-6f44cc3d720d",
+     "judge_verdict": null,
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 2,
+   "n_accepted": 0,
+   "kept": false,
+   "accepted_answer": null,
+   "solver_records": [
+    "b59c669c-a654-45b8-b7f4-677324546224",
+    "10ec5a80-0f5a-4982-84c7-af8014ee4dd8",
+    "800b01ec-cdb6-491a-b6f6-f8e5e945c33f",
+    "0f1ff061-a627-48c6-a196-f213e50d9fa7",
+    "072a741c-b504-4bf9-afca-000e2669ddee",
+    "0b92666b-8b13-4953-9b88-016475322d4b",
+    "71b8cb1e-27e4-40fe-a173-c6d3a717b48d",
+    "5b514e9b-824b-4cdb-9d2d-3cd7b83f29e8",
+    "541cab77-1f50-4137-92cf-76b86a1d7ff3",
+    "ce67ecc1-920c-4dc3-888e-d3634a213a4a"
+   ],
+   "solver_answers": [
+    "479306",
+    "479\\,306",
+    "479\\,306",
+    "479\\,306",
+    "479\\,946",
+    "479\\,306",
+    "479\\,906",
+    "1195514",
+    "479\\,306",
+    "479\\,306"
+   ]
+  },
+  {
+   "id": "r001-p03",
+   "round": 1,
+   "challenger_record": "f9bdd2a6-62a0-405e-b806-557e989af8ca",
+   "question": "Let π be a permutation of the set {1,2,3,4,5,6,7,8}.  \nHow many such permutations satisfy the condition that none of\nthe prime numbers 2, 3, 5, 7 is a fixed point of π (i.e., π(2)≠2,\nπ(3)≠3, π(5)≠5, π(7)≠7)?\n\nProvide the exact count.",
+   "boxed": "24024",
+   "program": {
+    "ok": true,
+    "output": "24024",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "24024",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "24\\,024",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 9,
+     "judge_record": "995ee06f-87d7-4147-9018-ff6fdc012994",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "24\\,024",
+   "solver_records": [
+    "e9496613-1799-4d1f-b49d-af2a198a5b85",
+    "a017f644-12b8-43aa-9089-23ea5b35a8ab",
+    "363ee2c5-d6bd-49b9-bbc7-44f89c46eed1",
+    "e3ab8dc6-91c4-4cca-ba4a-f11479f219bd",
+    "d618bab9-c337-434c-a3a1-c1c8c78c40a9",
+    "72df736b-8450-45ef-82c0-c968019307b7",
+    "934a571c-f1be-43fd-ac9e-ad7945585959",
+    "6a4b1ab9-57aa-4333-a00e-e5ac6c5ff019",
+    "d5a91e8b-4b68-4b23-bbcf-97a5405d6be5",
+    "a38ae57f-c272-44ce-a142-32f1763cd06a"
+   ],
+   "solver_answers": [
+    "24\\,024",
+    "24024",
+    "24024",
+    "24024",
+    "24024",
+    "24024",
+    "24024",
+    "24024",
+    "24024",
+    "24024"
+   ]
+  },
+  {
+   "id": "r001-p04",
+   "round": 1,
+   "challenger_record": "377d2db3-787b-4d44-b01e-7e1afc5e87bb",
+   "question": "Let  \n\n\\[\nS=\\sum_{k=1}^{2023} k\\cdot\\gcd(k,2023).\n\\]\n\nWhat is the value of \\(S\\)?",
+   "boxed": "12999798",
+   "program": {
+    "ok": true,
+    "output": "12999798",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "12\\,999\\,798",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "12\\,999\\,798",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 7,
+     "judge_record": "c2062eee-82de-47a9-aa2c-9b4db7ad1e60",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "12\\,999\\,798",
+   "solver_records": [
+    "25e17281-2244-4aa9-85e0-539827465654",
+    "f98add67-4267-4261-9c6d-f9edbf74b96f",
+    "8c4c1a25-818f-4dcb-a785-aeb7cc76008a",
+    "813da189-2ab6-41bb-948f-647e973d2cc2",
+    "70f3cca2-b8ff-4910-bec4-756f28370c30",
+    "da4eff6b-920d-440f-b24d-cbe6bd8c9fd3",
+    "7cba5b69-6ca0-4443-9a5a-c3e820d03060",
+    "318a951f-5f67-4d4e-a552-b26b1ef43105",
+    "0ee3cfde-446d-46ae-a4e1-cfa9cef14c12",
+    "f464907c-881c-43c3-af71-958e1f767b68"
+   ],
+   "solver_answers": [
+    "12\\,999\\,798",
+    "12\\,999\\,798",
+    "12\\,999\\,798",
+    "12\\,999\\,798",
+    "12\\,999\\,798",
+    "12999798",
+    "12999798",
+    "12999798",
+    "12999798",
+    "12\\,999\\,798"
+   ]
+  },
+  {
+   "id": "r001-p05",
+   "round": 1,
+   "challenger_record": "998b1228-867f-406e-b8d4-458eb481cb39",
+   "question": "Let \\(S=\\{1,2,3,\\dots ,20\\}\\).  How many unordered triples \\(\\{a,b,c\\}\\) with \\(a,b,c\\) distinct elements of \\(S\\) satisfy  \n\\(abc\\equiv 1\\pmod 5\\)?",
+   "boxed": "140",
+   "program": {
+    "ok": true,
+    "output": "140",
+    "error": null,
+    "seconds": 0.031
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "140",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "140",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 9,
+     "judge_record": "1df36fe7-5b98-498a-9a62-85acd3cf8bfd",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "140",
+   "solver_records": [
+    "27540845-4222-45d1-be76-c6d40f82ae11",
+    "e0a3a47d-102e-4000-8fc6-6577ad4085d1",
+    "dcb88e14-02e5-45f0-b4a8-84a179087c23",
+    "0d2c3a9e-992e-48c5-8cb0-b911f250128e",
+    "473c611f-7df8-4ba3-bf31-a234edbb58c1",
+    "fdfc6968-f39d-4e46-b2fb-3ab1701d46c4",
+    "daaafb0d-3230-4cdc-90e6-cf00d226e37f",
+    "5a31b4f5-5c30-4699-9e26-33872fc8c367",
+    "36299ddf-15c2-4ee2-92e9-2c70082f72d6",
+    "762b9d89-4f27-47b3-8495-60af3d217746"
+   ],
+   "solver_answers": [
+    "140",
+    "140",
+    "140",
+    "140",
+    "140",
+    "140",
+    "140",
+    "140",
+    "140",
+    "140"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 6,
+  "kept": 0,
+  "statuses": {
+   "valid": 6
+  },
+  "mean_accepted_per_problem": 8.17,
+  "answer_only_share": 0.0667,
+  "solver_accuracy_true": 0.9167,
+  "accepted_but_wrong_share": 0.0204,
+  "judge_accuracy_vs_truth": 0.8182,
+  "judge_unreadable": 1,
+  "program_ok_rate": 1.0,
+  "oracle_agrees_with_program": 1.0,
+  "probe_accuracy": 0.6,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 580480,
+   "openai/gpt-oss-120b": 24066
+  },
+  "cut_off_calls": {
+   "judge": 1,
+   "solver": 3
+  },
+  "empty_replies": {}
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.6,
+  "rows": [
+   {
+    "id": "aimo_validation_aime:0",
+    "answer": "116",
+    "correct": true,
+    "record": "9633f02c-02f7-4235-9612-88b9dc5d611c"
+   },
+   {
+    "id": "aimo_validation_aime:11",
+    "answer": "238",
+    "correct": false,
+    "record": "2acea7f1-d347-4215-bee1-48f7cd1bc782"
+   },
+   {
+    "id": "aimo_validation_aime:12",
+    "answer": "289",
+    "correct": true,
+    "record": "f3196599-4a0f-4e7f-b741-39185b747806"
+   },
+   {
+    "id": "aimo_validation_aime:13",
+    "answer": null,
+    "correct": false,
+    "record": "2991134d-0fb0-4ae3-a726-575825ea3e00"
+   },
+   {
+    "id": "aimo_validation_aime:14",
+    "answer": "247",
+    "correct": true,
+    "record": "2c71da43-d252-4169-b8a0-5f0911f069cc"
+   },
+   {
+    "id": "aime_2025:1",
+    "answer": "70",
+    "correct": true,
+    "record": "633717d3-4590-439b-9106-ec7f49bb36b9"
+   },
+   {
+    "id": "aime_2025:10",
+    "answer": null,
+    "correct": false,
+    "record": "17890ac5-918d-4a33-acdc-a4512e07e585"
+   },
+   {
+    "id": "aime_2025:11",
+    "answer": "259",
+    "correct": true,
+    "record": "2c033400-f84c-466c-abec-80f4138164e9"
+   },
+   {
+    "id": "aime_2025:12",
+    "answer": "510",
+    "correct": true,
+    "record": "16e36b8e-b0b8-466c-b8f9-27a8407c764f"
+   },
+   {
+    "id": "aime_2025:13",
+    "answer": null,
+    "correct": false,
+    "record": "381addf9-b6d6-4b69-87b9-579599bef3fa"
+   }
+  ]
+ }
+}

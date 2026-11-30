@@ -1,0 +1,497 @@
+{
+ "round": 3,
+ "items": [
+  {
+   "id": "r003-p00",
+   "round": 3,
+   "domain": "Prognosis and Outcomes",
+   "history_source": "kept",
+   "challenger_record": "a3a20eb9-fa3d-4622-842a-685d1e8f2de1",
+   "question": "A 68‑year‑old man with newly diagnosed, clinically stage IIIA non‑small‑cell lung cancer (T3N2M0) is evaluated for definitive treatment options. He is medically fit (no severe cardiac or pulmonary comorbidities, FEV1 70 % predicted, DLCO 65 %) and has a performance status of 0. A stereotactic biopsy confirms adenocarcinoma with a KRAS mutation; no ROS1 or ALK rearrangement is detected. At the multidisciplinary tumor board the following three options are discussed: (1) right lobectomy with systematic mediastinal lymph‑node dissection followed by adjuvant platinum‑based chemotherapy, (2) definitive concurrent chemoradiation, and (3) only supportive care. The oncologist wants to counsel the patient regarding long‑term survival expectation for each option. Which single clinical variable would most strongly influence the overall survival advantage if the patient chose surgery with adjuvant chemotherapy over chemoradiation?\n\nA. Presence of the KRAS mutation  \nB. Tumor size >5 cm  \nC. Number of positive mediastinal lymph nodes ≥3  \nD. Age 68 years  \nE. FEV1 70 % predicted",
+   "answer_key": "C",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "C",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "C",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 1,
+     "judge_record": "a8761206-4e39-4de1-af2a-1a60ade178be",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "C",
+   "solver_records": [
+    "127ae734-8996-4cbc-9b0b-884c1121cc47",
+    "addb1c62-aa8a-47eb-81aa-bf63ec926c88",
+    "5bd5df29-dc98-485c-89d9-256a5d05f2cf",
+    "855b414b-f650-4944-b8e2-3d9f1a8a11e1",
+    "e55fe9b2-a576-46d8-8988-1057e2aace98",
+    "a411007d-5a81-4258-869d-44ff1b56a239",
+    "239bb32d-fe5f-49f1-9a26-6edc279a4867",
+    "410a3cee-0bc3-4a4d-aa05-cde1a0f146b9",
+    "d8151e0c-92f8-420e-89ad-3368c7dd29aa",
+    "ab93afc5-f5f0-4a79-9c48-730f3db4f9f5"
+   ],
+   "solver_answers": [
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C"
+   ]
+  },
+  {
+   "id": "r003-p01",
+   "round": 3,
+   "domain": "Policy & Ethics & Legal Question",
+   "history_source": "kept",
+   "challenger_record": "782df66b-68f2-4145-9f37-bc42114024fe",
+   "question": "A 75‑year‑old man with advanced congestive heart failure is admitted to the internal‑medicine service for intravenous diuresis. His wife, who has been his legal guardian since a brain injury, is now chronically sedated and unable to give consent. The patient’s adult son, who is the designated medical power of attorney (POA), calls the physician’s office. He claims that he has the authority to receive the patient’s full electronic health record (EHR) so that he can coordinate further care. The hospital’s policy states that any release of medical records to a third party requires either a signed written release from the patient (or his surrogate if the patient is incompetent) or a valid court order. The policy further notes that a medical POA “provides authority to make medical decisions for the patient but does not confer the right to request or receive copies of the patient’s medical records.” Which of the following is the most appropriate next step for the physician?\n\nA. Provide the son with full copies of the patient’s EHR because he is the medical POA.  \nB. Refuse to provide any records to the son and ask him to obtain a court order before requesting them.  \nC. Obtain a written release from the patient’s spouse and then forward the records to the son.  \nD. Provide the son with a summary of the patient’s status and plan but withhold detailed records until the patient or a legal authority signs a release.  \nE. Forward the records only if the son shows proof of the original medical POA document in the patient’s file.",
+   "answer_key": "D",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "D",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "D",
+     "members": [
+      0,
+      5,
+      6,
+      8,
+      9
+     ],
+     "judged_sample": 9,
+     "judge_record": "e35a3ab7-cb16-4c7d-8d20-6edb43c80db4",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "B",
+     "members": [
+      1,
+      2,
+      3,
+      4,
+      7
+     ],
+     "judged_sample": 2,
+     "judge_record": "2494194b-94a4-4776-9969-ec61f13abcff",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 4,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "D",
+   "solver_records": [
+    "c637b45b-7080-4d6c-aef1-eab62b1db61d",
+    "fbd9ff1f-64cc-45e9-b737-a1414166610c",
+    "746e5cf8-eeb2-4fc6-8417-5261fb01264b",
+    "5d8e3214-8340-48e9-b120-98863d441f5d",
+    "7b90fd5a-c45e-4233-8ce6-90b44023ef6e",
+    "873c0e7a-353e-4d35-b6ed-a015e8aa4b5a",
+    "1f367916-1f40-452f-93f9-11b7e0ff64ab",
+    "0bce1856-e371-4440-a04f-3ee69f0567ec",
+    "79005424-6662-4c66-bcbc-55b19960b708",
+    "7508d7d5-4725-4eb9-b081-b6b619a26368"
+   ],
+   "solver_answers": [
+    "D",
+    "B",
+    "B",
+    "B",
+    "B",
+    "D",
+    "D",
+    "B",
+    "D",
+    "D"
+   ]
+  },
+  {
+   "id": "r003-p02",
+   "round": 3,
+   "domain": "Patient Information collection & Diagnostic Workup",
+   "history_source": "kept",
+   "challenger_record": "dc6d2b0b-eb86-4021-ad06-4d81f9d2431a",
+   "question": "A 68‑year‑old man with a history of coronary artery disease and chronic kidney disease stage 3 (eGFR 35 mL/min) presents to the emergency department with acute onset of sharp chest pain radiating to the left shoulder, shortness of breath, and dizziness. His vital signs are: BP 115/70 mm Hg, HR 115 bpm, RR 26 bpm, O₂ saturation 93% on room air. Physical examination reveals a mildly tachypneic patient with mild bridging breath sounds and a 3‑hour history of left calf swelling. He denies fever, and his chest pain is not relieved by nitroglycerin. The patient has a history of knee arthroplasty six months ago and a documented allergic reaction to iodinated contrast agents. A suspicion of pulmonary embolism (PE) is high.\n\nWhich of the following imaging studies is the most appropriate next step to evaluate for pulmonary embolism in this patient?\n\nA. Contrast‑enhanced CT pulmonary angiography  \nB. Ventilation‑perfusion (V/Q) scan  \nC. Serum D‑dimer measurement  \nD. Duplex ultrasonography of the lower extremities  \nE. Chest X‑ray",
+   "answer_key": "B",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 2,
+     "judge_record": "50452be3-a5a0-4544-9723-60e725d86f8c",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 2,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "d24cde4b-48c3-4367-a092-a16f124c27c1",
+    "87c28ec4-c140-49ca-a859-ad8efa1a6867",
+    "b4e00d3c-49f1-4c18-b072-d6b03eda0dfb",
+    "326df20b-efb7-4a4c-93f7-d0b3787d9796",
+    "3e3cba49-e14f-43ea-841d-92b1406ff137",
+    "4ee7918d-c93f-4734-acc6-c37827c22740",
+    "f675cda1-26f6-4050-bdce-b231ecc697e8",
+    "cf2f4622-f8b3-4798-800b-984e0103317a",
+    "10065e47-ce70-4574-89a9-64a04f8b24b9",
+    "b55517d9-43e5-4806-8997-33ced00a1c79"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ]
+  },
+  {
+   "id": "r003-p03",
+   "round": 3,
+   "domain": "Prognosis and Outcomes",
+   "history_source": "kept",
+   "challenger_record": "86435e45-a6be-4c4f-be7a-535f4001e209",
+   "question": "A 45‑year‑old man presents with a 1.5‑cm superficial spreading melanoma on the anterior aspect of his right shin. The excisional biopsy confirms a Breslow depth of 1.2 mm, an ulcerated surface, and a mitotic rate of 3 per high‑power field. He has no palpable regional nodal disease and otherwise is otherwise healthy. The surgical margin is clear. Which of the following factors most strongly predicts his 5‑year overall survival?\n\nA. Tumor ulceration  \nB. Breslow depth  \nC. Mitotic rate  \nD. Tumor location",
+   "answer_key": "B",
+   "n_options": 4,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 2,
+     "judge_record": "a8cd38d2-5714-440f-a6ea-3036ccf7118f",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "e5096ec5-cde8-42ba-9dd7-79f66373eb7c",
+    "e7916ada-57f9-4b85-a1ea-db37f91cbbe6",
+    "cc939b5c-7e0e-4b3a-b901-4c8f1981e3b0",
+    "06115916-edae-4541-903f-390b7e222ded",
+    "78b00651-d764-4dd0-8d54-aed6742fce29",
+    "07424de6-f12b-4106-9bf7-0dca00c51517",
+    "9c98266f-b0b6-4a5f-b19a-4b52319a8f65",
+    "c0da2284-f75c-4a9d-9ad8-116d547d8ce6",
+    "4e2a9aaf-86b3-4215-a6ce-d83319b4209c",
+    "629c9725-abfb-4edb-821c-9ed2c79e6184"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ]
+  },
+  {
+   "id": "r003-p04",
+   "round": 3,
+   "domain": "Patient Information collection & Diagnostic Workup",
+   "history_source": "kept",
+   "challenger_record": "539cc473-3dbc-471b-a02b-0888c69bac59",
+   "question": "A 58‑year‑old man presents to the emergency department with a 6‑hour history of epigastric discomfort that now radiates to his back. He reports that the pain started after a large, fatty meal. He denies any alcohol consumption, recent trauma, or previous episodes of similar pain. His medical history is significant for hyperlipidemia, for which he takes simvastatin.  \nVital signs are: blood pressure 125/78 mm Hg, heart rate 92 bpm, respiratory rate 18/min, temperature 37.8 °C, oxygen saturation 98% on room air. Physical examination reveals mild epigastric tenderness with voluntary guarding but no rebound tenderness; abdomen is soft elsewhere. Rectal examination is unremarkable.  \nInitial laboratory studies show: serum lipase 110 U/L (reference < 60 U/L), AST 50 U/L, ALT 45 U/L, alkaline phosphatase 96 U/L, total bilirubin 1.3 mg/dL, white blood cell count 11,400/µL (neutrophil predominance). Electrocardiogram is normal.  \nWhich of the following is the most appropriate next step in this patient’s diagnostic work‑up?\n\nA. Obtain a contrast‑enhanced computed tomography (CT) scan of the abdomen  \nB. Repeat serum lipase measurement in 6 hours  \nC. Perform a right‑upper‑quadrant abdominal ultrasound  \nD. Admit the patient and begin empiric intravenous antibiotics for possible cholangitis  \nE. Order an abdominal magnetic resonance imaging (MRI) study with contrast",
+   "answer_key": "C",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "C",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "C",
+     "members": [
+      0
+     ],
+     "judged_sample": 0,
+     "judge_record": "5593cb0f-afbc-419b-8044-227bbe1c0552",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": true
+    },
+    {
+     "answer": "B",
+     "members": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 9,
+     "judge_record": "3ae8a542-751c-4448-8996-7c9f3ce47ef9",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 3,
+   "n_accepted": 9,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "8d16a312-e70c-4301-bedb-e681ccbbf76d",
+    "cd1e1379-3804-423b-beb5-ef40d5797513",
+    "affb1d56-05ca-4b9a-b6bd-5a0e55f0a0d5",
+    "09008755-446e-492d-b6e7-57b6b685c095",
+    "d7991524-de38-4ce9-8737-f292873789cc",
+    "fb938619-2ffc-42e6-b827-0e6b249be38a",
+    "7ecc53a4-20b9-4a21-82fe-d71cfdc3e94d",
+    "6a8d0360-1e13-401b-b88e-f009adbf1c66",
+    "21a6cbca-fb60-4bb2-a96c-cc117c9c8086",
+    "0e67f75c-b396-4e7e-a448-f24389dc4925"
+   ],
+   "solver_answers": [
+    "C",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ]
+  },
+  {
+   "id": "r003-p05",
+   "round": 3,
+   "domain": "Patient Management & Discharge Planning",
+   "history_source": "kept",
+   "challenger_record": "8e0435e8-893e-4c21-b705-01e1c19087e1",
+   "question": "A 64‑year‑old woman with type 2 diabetes mellitus (glyburide 5 mg BID, metformin 1000 mg BID), hypertension, and recent overnight admission for a left total hip replacement is being prepared for discharge. She is a non‑smoker, drinks alcohol occasionally, and reports limited English proficiency. She lives alone in a two‑story apartment without a caregiver. Physical exam shows a well‑healed incision, mild pain controlled with scheduled acetaminophen and codeine, quadriceps weakness, and intact ambulation with a walker. Her home has a steep stairwell and no handrails. She was on warfarin pre‑operatively, discontinued on admission, and restarted with low‑dose heparin. Her postoperative course was uncomplicated except for a mild periprosthetic infection that resolved with a course of oral cefdinir. She has three medication changes from before admission, including new glyburide. Her pre‑operative home oxygen use has been discontinued. She has a scheduled orthopedic follow‑up visit in 5 days. Which of the following discharge plans is most appropriate to reduce her risk of complications and readmission?\n\nA. Arrange for home health nursing to observe the wound for 7 days only, with no other services.  \nB. Provide printed medication instructions in English and Welsh, and schedule an office visit in 2 weeks.  \nC. Enroll the patient in an outpatient physical therapy program starting next week and hand her a pamphlet on wound care.  \nD. Provide a comprehensive discharge package that includes medication reconciliation, a home safety assessment by a physical therapist, arrangement for home health nursing to assist with transfers and wound care, scheduling of an orthopedic follow‑up in 5 days, and education on pain management and fall prevention.",
+   "answer_key": "D",
+   "n_options": 4,
+   "status": "valid",
+   "oracle_answer": "D",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "D",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 4,
+     "judge_record": "bd7013c3-0fa4-41db-81f1-edd68ae8348c",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "D",
+   "solver_records": [
+    "3ee55759-5b9b-4ed3-a05c-4a13e2e729ed",
+    "5228f0d9-feb0-4251-b6fc-49c6c4eddde4",
+    "5889075d-e530-42f3-9ea2-31497533bf6c",
+    "a3dee0e5-ad71-474c-ade4-896be1e0da8c",
+    "aa3dcaff-b36e-45a0-a123-9be603c5a610",
+    "ce059ec4-b135-4352-9f60-b7b59db042d1",
+    "a5934502-e427-46fc-8514-387523c77ef2",
+    "740013b4-bd0a-4a38-92a3-85e1da5c39d0",
+    "01375189-e59e-43d4-86e5-adb517db1168",
+    "41099d0c-8cce-47e9-be38-5d9941f17b13"
+   ],
+   "solver_answers": [
+    "D",
+    "D",
+    "D",
+    "D",
+    "D",
+    "D",
+    "D",
+    "D",
+    "D",
+    "D"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 6,
+  "kept": 0,
+  "statuses": {
+   "valid": 6
+  },
+  "mean_accepted_per_problem": 9.83,
+  "answer_only_share": 0.1833,
+  "solver_accuracy_true": 0.7667,
+  "accepted_but_wrong_share": 0.2373,
+  "judge_accuracy_vs_truth": 0.625,
+  "judge_unreadable": 0,
+  "oracle_agrees_with_key": 1.0,
+  "probe_accuracy": 0.5,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 400118,
+   "openai/gpt-oss-120b": 15315
+  },
+  "cut_off_calls": {},
+  "empty_replies": {}
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.5,
+  "rows": [
+   {
+    "id": "1",
+    "answer": "A",
+    "correct": true,
+    "record": "ff1c7e16-a3ed-492a-943c-57d2856ea36a"
+   },
+   {
+    "id": "10",
+    "answer": "F",
+    "correct": false,
+    "record": "dd5aa360-b6c2-4aaf-8d86-cc585eaf8e65"
+   },
+   {
+    "id": "101",
+    "answer": "E",
+    "correct": true,
+    "record": "9ffaa736-7c93-42da-a2e7-8fc4634c6fdd"
+   },
+   {
+    "id": "102",
+    "answer": "C",
+    "correct": false,
+    "record": "614fd462-8e5f-4e40-b26d-32b1645a03cb"
+   },
+   {
+    "id": "103",
+    "answer": "A",
+    "correct": false,
+    "record": "a2d0d0c2-2aad-4340-9088-45f55fa57c8e"
+   },
+   {
+    "id": "104",
+    "answer": "D",
+    "correct": true,
+    "record": "f9dade34-2558-4983-ad18-1d80eef9b81c"
+   },
+   {
+    "id": "109",
+    "answer": "D",
+    "correct": true,
+    "record": "1ec8f24b-2cf1-4649-abad-0d1d05bb3b7a"
+   },
+   {
+    "id": "11",
+    "answer": "J",
+    "correct": false,
+    "record": "c7e47717-a19b-4437-8fc1-82bc7a449ee9"
+   },
+   {
+    "id": "113",
+    "answer": "G",
+    "correct": true,
+    "record": "290fef55-62bb-47ab-9afc-904f64d60e43"
+   },
+   {
+    "id": "118",
+    "answer": "G",
+    "correct": false,
+    "record": "ab3d82f1-06d2-4084-a763-1508020383c7"
+   }
+  ]
+ }
+}

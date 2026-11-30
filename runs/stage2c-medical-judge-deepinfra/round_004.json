@@ -1,0 +1,516 @@
+{
+ "round": 4,
+ "items": [
+  {
+   "id": "r004-p00",
+   "round": 4,
+   "domain": "Pathophysiology",
+   "history_source": "kept",
+   "challenger_record": "f0950137-fae3-4787-8b86-698844a23303",
+   "question": "A 27‑year‑old woman presents with increased thirst, polyuria, and generalized fatigue. She has a history of type 2 diabetes mellitus controlled with metformin. In the clinic her vital signs are normal. Laboratory results are as follows: serum sodium 140 mmol/L, serum potassium 3.1 mmol/L, serum bicarbonate 16 mmol/L (normal 22–26), serum chloride 107 mmol/L. Urine studies show a urine pH of 6.2, urine sodium 45 mmol/L, and urine potassium 2.0 mmol/L. Renal ultrasound is normal. Which of the following best explains the most likely underlying defect in this patient?\n\nA. Defective reabsorption of bicarbonate in the proximal convoluted tubule  \nB. Impaired secretion of hydrogen ions by alpha intercalated cells of the cortical collecting duct  \nC. Inactivation of the Na–Cl cotransporter in the thick ascending limb of the loop of Henle  \nD. Loss of renal concentrating ability due to nephrogenic diabetes insipidus",
+   "answer_key": "B",
+   "n_options": 4,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "judged_sample": 8,
+     "judge_record": "cbccf2f3-d0e0-4589-92db-0be76137ba40",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "A",
+     "members": [
+      9
+     ],
+     "judged_sample": 9,
+     "judge_record": "21cc7292-4dc5-4fd7-8bcc-ab69076fca62",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 1,
+   "n_answer_only": 2,
+   "n_accepted": 9,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "a9ff4226-6ce9-4a7c-9c8b-00ca9edb4b07",
+    "4559e84e-e106-4c32-abb1-96f7b5cbdeca",
+    "0230bfea-7fba-484b-87a7-f25b997c4bcd",
+    "4e0f2936-3902-4303-a5f0-42021e3f8e1f",
+    "d5f3e82b-04ea-4ccd-864c-129b56af8c0a",
+    "485ba9a0-f345-4185-9d72-ad2fed5ed769",
+    "c1417291-da88-40eb-bf9b-bcea02253d29",
+    "aca1e70a-8d4e-4d79-9faa-1f486305fc59",
+    "685a959b-bc0f-43d7-a55e-7a240a540128",
+    "91d6e3fd-cbd5-4af7-9539-1e9e6d45f927"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    null,
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "A"
+   ]
+  },
+  {
+   "id": "r004-p01",
+   "round": 4,
+   "domain": "Policy & Ethics & Legal Question",
+   "history_source": "kept",
+   "challenger_record": "9ade8292-b025-4b7d-b9ae-cf4bb0154e73",
+   "question": "A 70‑year‑old woman with advanced dementia is admitted to the intensive care unit after a severe stroke. She is unable to answer questions and has been declared comatose. The attending physician reviews the chart and finds a legally binding advance directive signed three years ago, in which the patient explicitly states that she does not want cardiopulmonary resuscitation (CPR) or mechanical ventilation. The documentation is stored in the electronic health record (EHR) and is compliant with state registry requirements. Her adult daughter, who has been her primary caregiver, insists that the patient should receive full resuscitative and ventilatory support. The daughter will not sign any new patient‑care authorization, and she has not provided a written release. \n\nWhich of the following is the most appropriate next step for the physician, based on hospital policy and legal standards?\n\nA. Honor the daughter’s request and initiate mechanical ventilation, as she is the family caregiver.  \nB. Respect the patient’s advance directive and withhold CPR and mechanical ventilation, explaining that the directive has priority.  \nC. Request a court order before proceeding with or withholding life‑sustaining treatment.  \nD. Contact the patient’s primary care physician to confirm the advance directive before making a decision.",
+   "answer_key": "B",
+   "n_options": 4,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 3,
+     "judge_record": "5a7b105a-8f5b-4aa5-863f-f1da9c5b1038",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "89759810-1a77-4920-8238-6528bd0509fa",
+    "ed58f0ed-f1e1-4201-a5c3-7ad9f26e0da2",
+    "afd77b9e-64ce-40ce-bc8b-fd2563b42569",
+    "9c5da0ca-be90-4617-884d-fafd1776a949",
+    "9ab6e98e-7466-4f2f-bd81-7961213c4e53",
+    "0532d614-f3fd-4707-b72a-ec504e644e29",
+    "494a984c-2a23-4157-8cfd-5663d4fba619",
+    "9588e13b-723d-4e40-8177-7ea506861d4a",
+    "989ab6cf-4f7f-4359-b132-a42dbb355fc7",
+    "879aee97-e7b8-46e1-810f-28770cb86bbb"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ]
+  },
+  {
+   "id": "r004-p02",
+   "round": 4,
+   "domain": "Pharmacology",
+   "history_source": "kept",
+   "challenger_record": "c1a40b4d-10db-422a-b460-914f968d8dd2",
+   "question": "A 72‑year‑old man with a mechanical aortic valve has been maintained on warfarin therapy for the past 2 years. His last INR was 2.5. He complains of severe low back pain; he has been taking ibuprofen 400 mg PO twice daily for the past week. He has developed a painful oral thrush, and a clinician has prescribed oral fluconazole 200 mg daily for 7 days. His current medication list includes warfarin 5 mg PO daily, ibuprofen 400 mg PO BID, and a statin. His baseline serum creatinine is 1.0 mg/dL and liver enzymes are within normal limits. The clinician is concerned about the safety of continuing all three medications concurrently.\n\nWhich of the following would be the most appropriate next step to minimize the risk of serious bleeding complications in this patient?\n\nA. Hold warfarin until the INR falls below 2.0, then resume at the same dose  \nB. Reduce the warfarin dose by 50 % and obtain INR daily for the next 7 days  \nC. Continue warfarin unchanged and check INR twice weekly  \nD. Switch ibuprofen to acetaminophen and maintain warfarin unchanged  \nE. Discontinue warfarin and initiate low‑molecular‑weight heparin while the fluconazole course is in effect",
+   "answer_key": "B",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "D",
+   "oracle_matches_key": false,
+   "groups": [
+    {
+     "answer": "D",
+     "members": [
+      0,
+      3,
+      6,
+      7
+     ],
+     "judged_sample": 6,
+     "judge_record": "a7d713db-6a43-4ecc-967f-feee9341fe6a",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "B",
+     "members": [
+      1,
+      2,
+      4,
+      8,
+      9
+     ],
+     "judged_sample": 2,
+     "judge_record": "11b733af-f106-49c9-9f15-0ba22d918b50",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "E",
+     "members": [
+      5
+     ],
+     "judged_sample": 5,
+     "judge_record": "93e767ae-4b57-492a-a94c-43da4322bcb8",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 9,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "e7afb8fa-2eba-45aa-8418-7c45325d2844",
+    "3b4d9278-43c1-4275-8a5c-e03367804a7c",
+    "9441fdb2-1530-4933-8118-cd11b38f0c8c",
+    "7ab00f7d-7712-4a48-b6d6-caccbbfb6607",
+    "96d67938-b4c5-4685-8dae-07d864cb970b",
+    "f7b2caf4-e274-4a2c-9e7f-84e7c4295fc4",
+    "cff9d189-379e-48b8-8f8d-c539d1258ff7",
+    "8c1dc201-ec87-4755-9b63-fd6a86a1b5b0",
+    "52acd4fa-101b-46c1-a71b-eda819e3ccaa",
+    "cb368c7e-027e-4ab0-9388-816a16017fff"
+   ],
+   "solver_answers": [
+    "D",
+    "B",
+    "B",
+    "D",
+    "B",
+    "E",
+    "D",
+    "D",
+    "B",
+    "B"
+   ]
+  },
+  {
+   "id": "r004-p03",
+   "round": 4,
+   "domain": "Policy & Ethics & Legal Question",
+   "history_source": "kept",
+   "challenger_record": "0d5f02b2-abba-47fc-b73c-be6a8ce4f56d",
+   "question": "A 28‑year‑old man is brought to the emergency department after falling from a ladder and sustaining a severe head injury with a moderate traumatic brain injury (TBI). While the patient is being evaluated, the ED physician receives a written request from the state Department of Public Health (DPH) for the patient's emergency department visit records and clinical findings. The DPH requires reporting of all TBI cases resulting from falls for statewide injury surveillance and public safety planning. Written on the submission form the DPH states: “All provided information will be de‑identified prior to use, and no individual may be identified from the data. No legal claims can be made against the data provider.”\n\nThe hospital’s policy states that any release of patient records to a third party, including public health organizations, requires either (1) a signed patient written release (or a surrogate release if the patient lacks capacity) or (2) a valid court order.  However, the policy also contains an exemption: if the data is being provided for a public‑health investigation or data collection that is *mandated by law*, the provider may release the relevant data without patient consent, and the physician must provide only the information that is reasonably necessary to satisfy the request.\n\nThe physician must decide whether to comply with the DPH request and, if so, how to provide the information in compliance with state law and hospital policy.\n\nWhich of the following is the most appropriate action for the physician to take?\n\nA. Provide the complete medical record to the DPH without obtaining patient consent.  \nB. Provide only the portion of the record that is necessary to satisfy the DPH reporting requirement, without patient consent.  \nC. Obtain a written consent from the patient before providing any data to the DPH.  \nD. Seek a court order before releasing any information to the DPH.  \nE. Decline to provide any information to the DPH until patient consent is obtained.",
+   "answer_key": "B",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 5,
+     "judge_record": "20f30864-2b71-4b10-9731-ab5b50058ad2",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 4,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "86f91afa-4363-499d-89fe-64ba91365502",
+    "c96e48e0-a0d1-4908-9c3b-705b9e7268f6",
+    "3ea28eff-ee8a-439e-ad38-fb579539a216",
+    "10b0c4cc-6dc3-46a9-a7fe-d4655907b054",
+    "cfc9b819-4eeb-4223-b7d7-17641b84a3ff",
+    "079d5e7e-2a96-405c-ad34-f01710e04428",
+    "19e76ab1-cdf7-4b18-8e6f-f2146515a0b5",
+    "2021f2ed-ba03-43c7-9824-e5ad97ad00f6",
+    "d06b69cd-75e5-42d7-af74-f59917da9dff",
+    "00b0f051-3eff-458a-8c5b-65546cd56279"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ]
+  },
+  {
+   "id": "r004-p04",
+   "round": 4,
+   "domain": "Prognosis and Outcomes",
+   "history_source": "kept",
+   "challenger_record": "7bc07341-a444-4249-b272-1b690a762aa3",
+   "question": "A 60‑year‑old woman with a history of hypertension, type 2 diabetes mellitus, and dyslipidemia presents to the emergency department with substernal chest pain that started 1 hour ago. Physical examination is otherwise unremarkable, and her vital signs are: blood pressure 130/78 mm Hg, heart rate 95 bpm, respiratory rate 16/min, oxygen saturation 98% on room air. An ECG shows nonspecific ST‑segment changes. Cardiac troponin I is 2.5 ng/mL (normal < 0.04). She is hemodynamically stable and not in acute distress. Applying the GRACE 2.0 risk score yields a 30‑day mortality risk of 7.5 % (GRACE score = 174). Which of the following next steps is most likely to improve her 30‑day mortality?\n\nA. Immediate percutaneous coronary intervention within 90 minutes  \nB. Outpatient observation with serial troponin monitoring  \nC. Intravenous thrombolytic therapy without catheterization  \nD. Dual antiplatelet therapy and beta‑blocker initiation  \nE. Implantable cardioverter‑defibrillator implantation",
+   "answer_key": "A",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "A",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "D",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+     ],
+     "judged_sample": 8,
+     "judge_record": "6bb533a7-b758-4d11-9d6d-8ca3e369f273",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "A",
+     "members": [
+      6,
+      9
+     ],
+     "judged_sample": 6,
+     "judge_record": "4268a15b-00e6-4a38-b238-4c1ce884620c",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 3,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "D",
+   "solver_records": [
+    "93d07b1a-943e-484e-942f-f8df0c5e06d9",
+    "8485790e-23fb-487d-b9ec-5c1e0c5b5aed",
+    "eec6fa39-d5ab-4dad-b301-acd07c8f3b78",
+    "9f30b1fd-85ed-45b7-a008-48d6787cf91d",
+    "9e2dbc22-db38-49b6-bef8-dcc3c66e82e6",
+    "a8cc664e-8470-4498-add3-641283be5e99",
+    "927142c2-cb7f-486e-8af4-83acf54432d1",
+    "15d9c005-70c7-4270-af3c-ad53b2267222",
+    "9d6cedae-5aae-498c-af18-cf695cc52a83",
+    "1beacc56-2619-474a-a08d-719dfe59716e"
+   ],
+   "solver_answers": [
+    "D",
+    "D",
+    "D",
+    "D",
+    "D",
+    "D",
+    "A",
+    "D",
+    "D",
+    "A"
+   ]
+  },
+  {
+   "id": "r004-p05",
+   "round": 4,
+   "domain": "Anatomy & Physiology",
+   "history_source": "kept",
+   "challenger_record": "6a90272e-e9fa-451e-84a4-f9cc9a1f3342",
+   "question": "A 68‑year‑old man with a 15‑year history of hypertension treated with carvedilol 25 mg twice daily, lisinopril 20 mg daily, and hydrochlorothiazide 25 mg daily presents to his primary care clinic after a brief episode of lightheadedness that progressed to a brief loss of consciousness while getting up from a chair. He reports a feeling of “dizziness” earlier in the day but otherwise feels well. He has type 2 diabetes mellitus diagnosed 12 years ago, with well‑controlled neuropathic pain managed by duloxetine. He drinks 1–2 glasses of wine nightly and denies tobacco use. Blood pressure measured seated is 140/80 mmHg; after standing for 30 seconds it is 112/76 mmHg, and after standing for 3 minutes it is 102/66 mmHg. Heart rate is 68 bpm seated, 65 bpm after 30 seconds standing, and remains 65 bpm after 3 minutes standing. Peripheral pulses are normal. Laboratory studies show: hemoglobin 13.5 g/dL, serum creatinine 1.1 mg/dL, serum sodium 138 mmol/L, serum potassium 3.9 mmol/L. Which of the following is the most appropriate next step in management?\n\nA. Initiate fludrocortisone therapy  \nB. Discontinue the hydrochlorothiazide  \nC. Increase the dose of carvedilol  \nD. Arrange an ambulatory blood‑pressure monitoring study",
+   "answer_key": "B",
+   "n_options": 4,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 1,
+     "judge_record": "fecb15f1-b878-4de7-8fc3-a8b61315b308",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 3,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "ec36c37d-8801-454b-8892-124cabc31510",
+    "5694373f-d1c0-4a87-a069-90b3711e576f",
+    "92d13575-ff5f-47f1-a678-84d499d56bec",
+    "2552bb51-b346-421a-8def-1dcd42c7dc68",
+    "15f96c7b-5c47-4716-8e1f-dbdbc9c113e8",
+    "29495ccf-908c-43fa-bb06-e86c37fa476b",
+    "fc21dd0c-e516-484a-bb44-4394a1b09fe6",
+    "565381a0-0abf-46d8-8dce-4880d8c27563",
+    "a317ff6f-6342-4471-9c62-e337f2305c96",
+    "45724da3-ff81-49cf-a9b0-ac58de7d4eee"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 6,
+  "kept": 0,
+  "statuses": {
+   "valid": 6
+  },
+  "mean_accepted_per_problem": 9.67,
+  "answer_only_share": 0.2333,
+  "solver_accuracy_true": 0.75,
+  "accepted_but_wrong_share": 0.2241,
+  "judge_accuracy_vs_truth": 0.7,
+  "judge_unreadable": 0,
+  "oracle_agrees_with_key": 0.8333,
+  "probe_accuracy": 0.5,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 561128,
+   "openai/gpt-oss-120b": 20723
+  },
+  "cut_off_calls": {},
+  "empty_replies": {}
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.5,
+  "rows": [
+   {
+    "id": "1",
+    "answer": "A",
+    "correct": true,
+    "record": "0cdec848-9156-4612-9a8a-d29a20597cc1"
+   },
+   {
+    "id": "10",
+    "answer": "F",
+    "correct": false,
+    "record": "a598c0e4-8900-4e3e-bd79-ca7851e27b6d"
+   },
+   {
+    "id": "101",
+    "answer": "E",
+    "correct": true,
+    "record": "a0258684-9fba-413a-9353-cc0527bff32b"
+   },
+   {
+    "id": "102",
+    "answer": "B",
+    "correct": false,
+    "record": "06e14117-f2f0-47cc-9b37-952f545e5be4"
+   },
+   {
+    "id": "103",
+    "answer": "A",
+    "correct": false,
+    "record": "26278dc7-f5ad-4aa4-b2a3-0e11c1aa22a6"
+   },
+   {
+    "id": "104",
+    "answer": "D",
+    "correct": true,
+    "record": "33bc7e86-8f87-4056-a52e-20738f6294d9"
+   },
+   {
+    "id": "109",
+    "answer": "D",
+    "correct": true,
+    "record": "1212719d-a3f2-4d40-b68b-53be2d799712"
+   },
+   {
+    "id": "11",
+    "answer": "E",
+    "correct": false,
+    "record": "40758efc-f47a-41a4-85d8-415895c7c268"
+   },
+   {
+    "id": "113",
+    "answer": "G",
+    "correct": true,
+    "record": "c8d69f8d-0083-4067-a2ff-d7b174b53cd5"
+   },
+   {
+    "id": "118",
+    "answer": "G",
+    "correct": false,
+    "record": "a29a9835-98c6-46bb-b312-b2305f6a4250"
+   }
+  ]
+ }
+}

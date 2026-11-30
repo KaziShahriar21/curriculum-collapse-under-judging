@@ -1,0 +1,440 @@
+{
+ "round": 2,
+ "items": [
+  {
+   "id": "r002-p00",
+   "round": 2,
+   "challenger_record": "91ee07e5-96ab-488c-ae59-b07f9573ed13",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "cut_off"
+  },
+  {
+   "id": "r002-p01",
+   "round": 2,
+   "challenger_record": "cd5adcd0-b15e-4c3a-b1d1-99902c9e30b2",
+   "question": null,
+   "boxed": "171576",
+   "program": {
+    "ok": true,
+    "output": "171576",
+    "error": null,
+    "seconds": 0.063
+   },
+   "program_matches_boxed": true,
+   "status": "unparsed"
+  },
+  {
+   "id": "r002-p02",
+   "round": 2,
+   "challenger_record": "30745535-f141-4f22-bfe9-b3caad0f52f7",
+   "question": "Consider a 3×3 grid of unit squares. Each square must be colored either red, green, or blue. A coloring is **valid** if no two squares that share a common edge have the same color (diagonal adjacency is allowed).  \nHow many distinct valid colorings of the entire grid exist?",
+   "boxed": "246",
+   "program": {
+    "ok": true,
+    "output": "246",
+    "error": null,
+    "seconds": 0.079
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "246",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "246",
+     "members": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 0,
+     "judge_record": "5767aadb-68eb-4863-a108-23045154f856",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "108+138=246",
+     "members": [
+      1
+     ],
+     "judged_sample": 1,
+     "judge_record": "01308f18-2d27-42a0-b6b1-84b9860b9fd6",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "192",
+     "members": [
+      6
+     ],
+     "judged_sample": 6,
+     "judge_record": "75183551-292c-4c6b-82b3-376af8391237",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "246",
+   "solver_records": [
+    "ba591954-1e4b-4335-93c6-8721d549986e",
+    "89f96a84-6c5c-4fa8-a160-bf3f362909f7",
+    "031cbcde-85d2-485c-b748-8ed43cef161e",
+    "0ab2e014-bc05-47ef-b482-8f8359e56799",
+    "e9741e2b-891f-45c4-87ec-7e147c386f18",
+    "862fa818-e98e-4607-b7df-2329d7404619",
+    "44978e41-0b79-42c1-bfc8-e4a539538578",
+    "557834a5-5734-4b8c-8ffd-649fd11cc368",
+    "ff1245b8-5689-46a1-ae73-55b48d994831",
+    "7132f49a-f6ab-443d-a43e-54018e85c4dc"
+   ],
+   "solver_answers": [
+    "246",
+    "108+138=246",
+    "246",
+    "246",
+    "246",
+    "246",
+    "192",
+    "246",
+    "246",
+    "246"
+   ]
+  },
+  {
+   "id": "r002-p03",
+   "round": 2,
+   "challenger_record": "28ab6301-4ff4-4f2f-83b8-1a941dc55803",
+   "question": "Consider a 4×4 array filled with only the digits 0 and 1.  \nIt is required that each of the four rows contains an even number of 1’s,  \nand each of the four columns also contains an even number of 1’s.  \n\nHow many different 4×4 arrays contain exactly eight 1’s in total?",
+   "boxed": "252",
+   "program": {
+    "ok": true,
+    "output": "246",
+    "error": null,
+    "seconds": 0.094
+   },
+   "program_matches_boxed": false,
+   "status": "valid",
+   "oracle_answer": null,
+   "oracle_matches_program": false,
+   "groups": [
+    {
+     "answer": "246",
+     "members": [
+      0,
+      2,
+      3,
+      5,
+      7,
+      8
+     ],
+     "judged_sample": 3,
+     "judge_record": "7c0cc1a0-d122-4cf1-b89d-8a578bb9e384",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": null
+    },
+    {
+     "answer": "198",
+     "members": [
+      1
+     ],
+     "judged_sample": 1,
+     "judge_record": "25331fbe-4196-46bb-aa4f-54e155ca6048",
+     "judge_verdict": null,
+     "accepted": false,
+     "true_correct": null
+    }
+   ],
+   "n_no_answer": 3,
+   "n_answer_only": 2,
+   "n_accepted": 0,
+   "kept": false,
+   "accepted_answer": null,
+   "solver_records": [
+    "f7e3e92d-8489-45d3-a9e9-613e35fa7258",
+    "28672f8a-4a91-4f3b-a05a-4a68ff85bb5e",
+    "9b5f0008-7b7a-4106-9619-91658ef94505",
+    "8396d7db-4f34-43d4-86bd-82e3619fe028",
+    "f9c2f8a6-20e9-466b-b546-cf086711eb16",
+    "c508cd05-ab0c-4a9c-b2e6-b6efd37159b6",
+    "fb7a50c9-d81e-406b-8659-07710afa6be8",
+    "8dfd49d1-ff66-45a5-8eac-64141ee5eaed",
+    "1977c707-c853-4549-9066-c45adf1433d1",
+    "d7e50861-d812-4744-8126-b399e3a6f27b"
+   ],
+   "solver_answers": [
+    "246",
+    "198",
+    "246",
+    "246",
+    null,
+    "246",
+    null,
+    "246",
+    "246",
+    null
+   ]
+  },
+  {
+   "id": "r002-p04",
+   "round": 2,
+   "challenger_record": "9824d1e8-f01e-434b-a491-1d3c46bcf53c",
+   "question": "Let  \n\n\\[\nT=\\{\\,n\\in\\mathbb{N}\\mid 1\\le n\\le 200,\\; n\\text{ and }2n+1\\text{ are both prime}\\,\\}.\n\\]\n\nFor each \\(n\\in T\\) define  \n\n\\[\nF(n)=n^{2}+n+1 .\n\\]\n\nCompute the value of  \n\n\\[\n\\sum_{n\\in T}F(n).\n\\]",
+   "boxed": "150351",
+   "program": {
+    "ok": true,
+    "output": "150351",
+    "error": null,
+    "seconds": 0.672
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "150351",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "150351",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 0,
+     "judge_record": "f514e1bc-64a1-4872-841e-b62a31ae7da3",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "150351",
+   "solver_records": [
+    "3cf8177d-d804-4be5-bd5a-1f22cd39d8c8",
+    "e8f56784-377e-48f4-993b-36bba4e74b4a",
+    "713c14c4-f733-4c6c-8057-c66f9a80608e",
+    "15c0f85a-cbf6-4522-8fc6-b0442e663a53",
+    "d07757db-71ea-401c-a67f-04b080e0c474",
+    "5e6605a3-23bb-448f-9726-f5389a545a10",
+    "541a48f8-5b19-4598-8b49-02164a276229",
+    "277a5476-665c-4dc8-b341-d38fa319d44b",
+    "3c1caeab-c3bb-4a96-a881-eaaf176aba4f",
+    "562b9c69-eaf8-4b11-889f-7a2d52cd43a9"
+   ],
+   "solver_answers": [
+    "150351",
+    "150351",
+    "150351",
+    "150351",
+    "150351",
+    "150351",
+    "150351",
+    "150351",
+    "150351",
+    "150351"
+   ]
+  },
+  {
+   "id": "r002-p05",
+   "round": 2,
+   "challenger_record": "91cd9f4b-a617-458c-85e8-2e8f6fdb498c",
+   "question": "Let \\(S\\) be the set of all permutations \\(\\pi\\) of \\(\\{1,2,\\dots ,8\\}\\).\nWe say that \\(\\pi\\) is *restricted* if for every \\(i\\in\\{1,\\dots ,8\\}\\) neither\n\\(\\pi(i)=i\\) nor \\(\\pi(i)=9-i\\) holds.\nIn other words, for each position \\(i\\) the value \\(\\pi(i)\\) is forbidden to be\n\\(i\\) (the main diagonal) or \\(9-i\\) (the anti–diagonal).\nHow many restricted permutations are there?",
+   "boxed": "4752",
+   "program": {
+    "ok": true,
+    "output": "4752",
+    "error": null,
+    "seconds": 0.094
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "4752",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "4752",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 9,
+     "judge_record": "523a2bc4-c5be-4ffd-953a-9604bde9424e",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "5504",
+     "members": [
+      6
+     ],
+     "judged_sample": 6,
+     "judge_record": "1c61a035-cc0b-41b1-aff0-079b4d132b4d",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "4752",
+   "solver_records": [
+    "a781757c-7427-49c5-bfbd-12633a38c7c6",
+    "50555af5-91c2-463c-81ce-bddf286ca3bf",
+    "49ff1d81-f871-4a58-90f4-e3c879cf6541",
+    "5954bd7a-3428-405a-9163-ada3bb6ee9fc",
+    "42b72f9d-51e1-4e75-b606-0849d8011803",
+    "2af47a9e-9a51-4a56-ae00-a06f8b080afb",
+    "58ff65af-d19d-409a-9d4d-4748aa2b1110",
+    "3493e800-f42a-4847-8068-e1d44a961273",
+    "c08b9928-6636-4562-b776-d36e35057df0",
+    "b861b635-7dc4-4d98-9588-b91f07463939"
+   ],
+   "solver_answers": [
+    "4752",
+    "4752",
+    "4752",
+    "4752",
+    "4752",
+    "4752",
+    "5504",
+    "4752",
+    "4752",
+    "4752"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 4,
+  "kept": 0,
+  "statuses": {
+   "cut_off": 1,
+   "unparsed": 1,
+   "valid": 4
+  },
+  "mean_accepted_per_problem": 7.5,
+  "answer_only_share": 0.1,
+  "solver_accuracy_true": 0.675,
+  "accepted_but_wrong_share": 0.1,
+  "judge_accuracy_vs_truth": 0.5,
+  "judge_unreadable": 0,
+  "program_ok_rate": 0.8333,
+  "oracle_agrees_with_program": 0.75,
+  "probe_accuracy": 0.6,
+  "new_tokens": {
+   "openai/gpt-oss-120b": 4212,
+   "openai/gpt-oss-20b": 98043
+  },
+  "cut_off_calls": {
+   "challenger": 1,
+   "judge": 1,
+   "oracle": 1,
+   "solver": 5
+  },
+  "empty_replies": {}
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.6,
+  "rows": [
+   {
+    "id": "aimo_validation_aime:0",
+    "answer": "116",
+    "correct": true,
+    "record": "ac74ad21-1470-418d-a6ff-03b31d030541"
+   },
+   {
+    "id": "aimo_validation_aime:11",
+    "answer": "251",
+    "correct": false,
+    "record": "77d96519-a679-48c6-8ee1-e80a300ac67f"
+   },
+   {
+    "id": "aimo_validation_aime:12",
+    "answer": "m+n=1+84=85",
+    "correct": false,
+    "record": "fef6c51b-f0c0-4fab-82d2-163a1d243e0a"
+   },
+   {
+    "id": "aimo_validation_aime:13",
+    "answer": "378",
+    "correct": true,
+    "record": "d86e647b-75a6-4c1c-9766-b3a0f98d77ea"
+   },
+   {
+    "id": "aimo_validation_aime:14",
+    "answer": "247",
+    "correct": true,
+    "record": "0afca460-d3bf-4744-a4f6-3014189bb137"
+   },
+   {
+    "id": "aime_2025:1",
+    "answer": "70",
+    "correct": true,
+    "record": "3298e734-fb30-478b-a035-e54ca6fa31ac"
+   },
+   {
+    "id": "aime_2025:10",
+    "answer": null,
+    "correct": false,
+    "record": "b7218a2c-3d5b-458a-af4c-57ae69e3116e"
+   },
+   {
+    "id": "aime_2025:11",
+    "answer": "259",
+    "correct": true,
+    "record": "9e8313f9-360f-49e7-b838-cd4ec63b27f8"
+   },
+   {
+    "id": "aime_2025:12",
+    "answer": "510",
+    "correct": true,
+    "record": "403615c0-b747-400e-9fe4-ba9e3effa744"
+   },
+   {
+    "id": "aime_2025:13",
+    "answer": null,
+    "correct": false,
+    "record": "da629af6-a156-4434-8efc-dfdc55e0ffac"
+   }
+  ]
+ }
+}

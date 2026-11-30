@@ -174,3 +174,13 @@ def test_script_writes_report_and_charts(tmp_path):
     text = (tmp_path / "out" / "report.md").read_text()
     assert "## Verdicts" in text and "| H5 |" in text and "block size* 2" in text
     assert json.loads((tmp_path / "out" / "results.json").read_text())["settings"]["block_size"] == 2
+
+
+
+def test_multi_accept_counts_problems_with_two_or_more_accepted_answers(tmp_path):
+    make_run(tmp_path, "mj", "math", "judge", judge=(0.5, 0.5))      # coin-flip judge: often accepts both
+    make_run(tmp_path, "mc", "math", "checker")                       # a checker accepts at most one
+    rj = A.item_values(A.load_run(tmp_path / "mj"), S(), {})
+    rc = A.item_values(A.load_run(tmp_path / "mc"), S(), {})
+    assert A.pooled(rc, "multi_accept") == 0
+    assert 0.1 < A.pooled(rj, "multi_accept") < 0.5

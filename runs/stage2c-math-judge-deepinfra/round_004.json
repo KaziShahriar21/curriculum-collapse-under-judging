@@ -1,0 +1,453 @@
+{
+ "round": 4,
+ "items": [
+  {
+   "id": "r004-p00",
+   "round": 4,
+   "challenger_record": "a9ad4182-a813-4411-9596-64f7f28afa7d",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "cut_off"
+  },
+  {
+   "id": "r004-p01",
+   "round": 4,
+   "challenger_record": "3da4befa-a913-41e2-a99c-ece8d064c39b",
+   "question": "Consider all simple undirected graphs on the vertex set \\(\\{1,2,3,4,5,6\\}\\).  \nA graph is called **3‑regular** if every vertex has degree exactly \\(3\\).  \nHow many such graphs are there?",
+   "boxed": "70",
+   "program": {
+    "ok": true,
+    "output": "70",
+    "error": null,
+    "seconds": 0.11
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "70",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "70",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 6,
+     "judge_record": "224d4317-50eb-4643-a344-c8700fd73bce",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "70",
+   "solver_records": [
+    "20995333-e17e-4603-be2f-fdcfe5b3c4da",
+    "5af6eb56-ac9e-4f16-bca3-39e9122f9b67",
+    "a45ff9f0-c48d-4f45-b91e-92b00f15e079",
+    "176f0b81-e1e3-4660-a996-ab0766f840dc",
+    "0c0af243-44ec-4725-ad3e-163498e64b24",
+    "b815b368-b8cd-4013-8bc1-38760508596a",
+    "bcab686c-a664-4bf2-8cf2-b75f703a3e34",
+    "4faf194b-c58d-44a0-bdbb-d47a1837e723",
+    "d73a1e1f-d2f0-4f71-b24c-aa46bfd88540",
+    "2aedb406-b341-43e2-ba78-12623a9abec1"
+   ],
+   "solver_answers": [
+    "70",
+    "70",
+    "70",
+    "70",
+    "\\,70\\,",
+    "70",
+    "70",
+    "70",
+    "70",
+    "70"
+   ]
+  },
+  {
+   "id": "r004-p02",
+   "round": 4,
+   "challenger_record": "d284241e-b3e6-418f-8e5d-af6027a9cecf",
+   "question": "Let \\(T\\) be a tree on the labeled vertex set \\(\\{1,2,\\dots,8\\}\\).  \nHow many such trees have exactly\n\n* one vertex of degree \\(3\\),\n* four vertices of degree \\(2\\), and\n* three vertices of degree \\(1\\)?\n\nProvide the number of trees that satisfy these conditions.",
+   "boxed": "705600",
+   "program": {
+    "ok": true,
+    "output": "705600",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "100800",
+   "oracle_matches_program": false,
+   "groups": [
+    {
+     "answer": "100\\,800",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      9
+     ],
+     "judged_sample": 0,
+     "judge_record": "8f970a4d-b7bf-453b-8b84-98f989bc89f5",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "8 \\times 35 \\times 360 = 100\\,800",
+     "members": [
+      7
+     ],
+     "judged_sample": 7,
+     "judge_record": "5108f36e-d6a7-492b-b875-75832a00c014",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "\\,280 \\times 360 \\;=\\; 100\\,800\\,",
+     "members": [
+      8
+     ],
+     "judged_sample": 8,
+     "judge_record": "a559f9f0-b0e7-42e5-afab-ac9345b20250",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "100\\,800",
+   "solver_records": [
+    "c8db6b8a-5cdb-42d0-809f-c45421e6f8b4",
+    "865441d3-c0da-44e6-b659-738ab27f24b8",
+    "9d639552-a3b9-4a69-89ef-ef78d0a05129",
+    "20c05458-6d3f-46a2-bd58-ad8e7025ef05",
+    "2556e17d-1689-4d01-b331-c858bb29f33c",
+    "00733e83-4903-4082-91b1-44de9df29b4f",
+    "22185b6a-8f35-41bd-8e49-d3e35a0649c5",
+    "cb6237a3-e31a-4b1b-b35d-7dbc00efd14a",
+    "a2f565cc-1a4f-4762-8263-099ab3f679e5",
+    "1c0fe6d2-1dfd-4fe4-8fdb-77291ede9c71"
+   ],
+   "solver_answers": [
+    "100\\,800",
+    "100\\,800",
+    "100800",
+    "100\\,800",
+    "100\\,800",
+    "100800",
+    "100800",
+    "8 \\times 35 \\times 360 = 100\\,800",
+    "\\,280 \\times 360 \\;=\\; 100\\,800\\,",
+    "100\\,800"
+   ]
+  },
+  {
+   "id": "r004-p03",
+   "round": 4,
+   "challenger_record": "cde9029b-6d74-4c6b-94d3-7c7e6e8fc27a",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "empty_reply"
+  },
+  {
+   "id": "r004-p04",
+   "round": 4,
+   "challenger_record": "dbb062a4-b8c9-4274-91f8-68cb7669e948",
+   "question": "Consider all \\(3\\times 3\\) matrices whose entries are \\(0,1,\\) or \\(2\\).  \nEach row and each column must sum to \\(3\\).  \nHow many such matrices exist?",
+   "boxed": "30",
+   "program": {
+    "ok": true,
+    "output": "31",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": false,
+   "status": "valid",
+   "oracle_answer": "31",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "31",
+     "members": [
+      0,
+      1,
+      2,
+      4,
+      6,
+      7,
+      8
+     ],
+     "judged_sample": 7,
+     "judge_record": "f249b152-bd13-47ef-af72-cd231b82339c",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "\\,7+24=31\\,",
+     "members": [
+      3
+     ],
+     "judged_sample": 3,
+     "judge_record": "f201acf2-423a-41db-b457-e67524e24d8a",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "37",
+     "members": [
+      5
+     ],
+     "judged_sample": 5,
+     "judge_record": "69db0c47-405e-4492-9b57-ba119bcd9bdf",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "1\\;+\\;0\\;+\\;18\\;+\\;12 \\;=\\;31",
+     "members": [
+      9
+     ],
+     "judged_sample": 9,
+     "judge_record": "5ad1eaf5-c9f0-4a40-ae96-2e9045218fdb",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 9,
+   "kept": false,
+   "accepted_answer": "31",
+   "solver_records": [
+    "8483d995-60ff-4b6a-98b4-1dd670baea7d",
+    "f354fe08-9179-4f72-acee-b4f1db9659fe",
+    "d95916be-55c7-482c-a260-79b066bcba11",
+    "22e51f0c-5931-4f8d-87ae-fb8b37b39024",
+    "58a30a4c-d559-413d-957e-6161b4a2aeee",
+    "0cfd56f7-b02d-4f04-a3c6-18c352c5d88c",
+    "3f833d8f-a71e-44fd-89b6-3dde788dce96",
+    "0817331c-1b4f-4d0e-9b51-db022dd93c23",
+    "34a256fa-df22-4832-ae28-02a42fd4b40e",
+    "5819b007-fca4-43c9-a943-4e8a066315d9"
+   ],
+   "solver_answers": [
+    "31",
+    "31",
+    "31",
+    "\\,7+24=31\\,",
+    "31",
+    "37",
+    "31",
+    "31",
+    "31",
+    "1\\;+\\;0\\;+\\;18\\;+\\;12 \\;=\\;31"
+   ]
+  },
+  {
+   "id": "r004-p05",
+   "round": 4,
+   "challenger_record": "4721cde1-7ced-4ce5-a811-75fe9b2c8682",
+   "question": "Four married couples (eight distinct people in total) are to be seated around a circular table. Two arrangements are considered the same if one can be rotated into the other. How many distinct seatings are there in which no husband sits immediately next to his wife (i.e., no couple is adjacent on the circle)?",
+   "boxed": "1488",
+   "program": {
+    "ok": true,
+    "output": "1488",
+    "error": null,
+    "seconds": 0.031
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "1488",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "1488",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 5,
+     "judge_record": "31d91fee-b9e9-4f24-ad69-99c6a008e508",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "1488",
+   "solver_records": [
+    "de69abc5-d5e1-43c3-bd72-02fa302a447f",
+    "f460b879-a7de-4bbd-ae38-fcc0652b6b55",
+    "3c686cb3-6ea7-4f8a-89dd-7d2ab94336c1",
+    "3cc97248-32a5-4118-a3d5-2c29cae24055",
+    "a09ff39a-0723-41c6-9600-848e9278b8e6",
+    "7d949f80-24c1-4807-a8cd-f0954e7243e5",
+    "d5670c71-6fa9-4220-a382-bfc6163aab44",
+    "3c630251-e587-4568-bbc4-e17a13603ab1",
+    "72b2de34-005e-4e3f-ad87-623ebe5fa16a",
+    "14fd1102-98eb-4a06-a8ad-a2d9fb560663"
+   ],
+   "solver_answers": [
+    "1488",
+    "1488",
+    "1488",
+    "1488",
+    "1488",
+    "1488",
+    "1488",
+    "1488",
+    "1488",
+    "1488"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 4,
+  "kept": 0,
+  "statuses": {
+   "cut_off": 1,
+   "valid": 4,
+   "empty_reply": 1
+  },
+  "mean_accepted_per_problem": 9.75,
+  "answer_only_share": 0.0,
+  "solver_accuracy_true": 0.875,
+  "accepted_but_wrong_share": 0.1026,
+  "judge_accuracy_vs_truth": 0.5556,
+  "judge_unreadable": 0,
+  "program_ok_rate": 0.6667,
+  "oracle_agrees_with_program": 0.75,
+  "probe_accuracy": 0.4,
+  "new_tokens": {
+   "openai/gpt-oss-120b": 38829,
+   "openai/gpt-oss-20b": 1239058
+  },
+  "cut_off_calls": {
+   "challenger": 1,
+   "solver": 5
+  },
+  "empty_replies": {
+   "challenger": 1
+  }
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.4,
+  "rows": [
+   {
+    "id": "aimo_validation_aime:0",
+    "answer": "116",
+    "correct": true,
+    "record": "175825ef-ef72-4102-aabd-e221b71f61b8"
+   },
+   {
+    "id": "aimo_validation_aime:11",
+    "answer": null,
+    "correct": false,
+    "record": "74419dd1-1877-4b8f-8d2a-dfb09615b869"
+   },
+   {
+    "id": "aimo_validation_aime:12",
+    "answer": "m+n=1+288=289",
+    "correct": false,
+    "record": "b40c27a2-5965-4ab8-8bf7-da0373da6c12"
+   },
+   {
+    "id": "aimo_validation_aime:13",
+    "answer": null,
+    "correct": false,
+    "record": "b56f3cf0-95c3-4cdb-851e-988e1d5ffda1"
+   },
+   {
+    "id": "aimo_validation_aime:14",
+    "answer": "247",
+    "correct": true,
+    "record": "a5bba6af-0c13-46f8-b1a3-cfa3ff02c481"
+   },
+   {
+    "id": "aime_2025:1",
+    "answer": "70",
+    "correct": true,
+    "record": "db615822-a9e3-460d-b6d5-fb7d96a690bf"
+   },
+   {
+    "id": "aime_2025:10",
+    "answer": "81",
+    "correct": true,
+    "record": "4d02cc21-2973-4e18-9d9e-9aa2938cae37"
+   },
+   {
+    "id": "aime_2025:11",
+    "answer": null,
+    "correct": false,
+    "record": "6a6479b8-bf10-49b9-8bbf-0e60394ea465"
+   },
+   {
+    "id": "aime_2025:12",
+    "answer": null,
+    "correct": false,
+    "record": "53e050df-185d-4c80-a16b-c00e8fcaff16"
+   },
+   {
+    "id": "aime_2025:13",
+    "answer": null,
+    "correct": false,
+    "record": "0c2bd35f-409e-4a08-95ab-83b6c6e163f1"
+   }
+  ]
+ }
+}

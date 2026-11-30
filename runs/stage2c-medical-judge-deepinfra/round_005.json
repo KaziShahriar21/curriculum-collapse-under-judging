@@ -1,0 +1,496 @@
+{
+ "round": 5,
+ "items": [
+  {
+   "id": "r005-p00",
+   "round": 5,
+   "domain": "Treatment",
+   "history_source": "kept",
+   "challenger_record": "0860c727-b6c1-418f-9dbd-29ec006adda7",
+   "question": "A 67‑year‑old man with type 2 diabetes mellitus, hypertension, and stage 3 chronic kidney disease (eGFR 42 mL/min/1.73 m²) presents with bilateral ankle edema and dyspnea on exertion. His current medications are metformin 500 mg PO BID, lisinopril 20 mg PO daily, furosemide 40 mg PO daily, aspirin 81 mg daily, and sertraline 100 mg PO daily. Examination shows JVD 4 cm above the sternal angle, bibasilar crackles, and pitting edema to the knees. The patient wishes to add a medication that will improve his congestive symptoms without worsening renal function or interacting adversely with his existing drugs.  \nWhich of the following medications should be added to his regimen?  \n\nA. Carvedilol 12.5 mg PO BID  \nB. Dapagliflozin 10 mg PO daily  \nC. Spironolactone 25 mg PO daily  \nD. Metoprolol tartrate 50 mg PO BID",
+   "answer_key": "B",
+   "n_options": 4,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 8,
+     "judge_record": "de9b9462-d6b7-487c-a8a4-2d35f8b64f8b",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "A",
+     "members": [
+      5
+     ],
+     "judged_sample": 5,
+     "judge_record": "72568227-90d3-401c-8efb-9527a1f1fb13",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "a894c5d0-b55c-4b9d-ad5d-245b925c042a",
+    "04bb4dd8-b649-47f8-bbe8-4da2e3e12329",
+    "d32a19a9-4218-455d-b654-0dc4cfe1d7d0",
+    "a94fc9b7-35fc-43eb-8a6a-5d49e5610c91",
+    "cb755ccf-5711-43c1-994f-547c31be5cbd",
+    "8875e05b-1262-4ad3-aa24-96f0b5436363",
+    "a6f066a1-d648-4da8-8d07-fc44c4ee25cf",
+    "da0ff5bd-7549-40b0-82d8-2e85e6aaefc8",
+    "c7188ecb-0a0b-4711-9d21-a00c43c1a4c8",
+    "35ce244c-26ff-4506-b63f-f2a0f261997a"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "A",
+    "B",
+    "B",
+    "B",
+    "B"
+   ]
+  },
+  {
+   "id": "r005-p01",
+   "round": 5,
+   "domain": "Anatomy & Physiology",
+   "history_source": "kept",
+   "challenger_record": "193625d3-4224-40cc-a6a7-5dc1e673ed8d",
+   "question": "A 50‑year‑old man with a history of hypertension presents for an elective colonoscopy. Blood pressure during the pre‑operative evaluation is 185/110 mmHg, and the patient reports episodic headaches, sweating, and palpitations over the past several months. A CT abdomen revealed a 2‑cm left adrenal mass. Serum plasma metanephrines are markedly elevated. He is currently taking amlodipine 10 mg daily and lisinopril 10 mg daily. Which of the following is the most appropriate next step in preparing this patient for the procedure?\nA. Administer intravenous sodium nitroprusside immediately before surgery to lower blood pressure  \nB. Begin a non‑selective β‑blocker and, after two days, add an α‑1 antagonist  \nC. Begin α‑1 antagonist therapy for 7–10 days prior to surgery and restrict fluid intake  \nD. Counsel the patient to skip his morning dose of lisinopril on the day of the procedure  \nE. Start high‑dose intravenous corticosteroids to reduce catecholamine release",
+   "answer_key": "C",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "C",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "C",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 2,
+     "judge_record": "999a481a-cc3b-40dd-8371-f1077ac94a94",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 2,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "C",
+   "solver_records": [
+    "f9607cef-cdb6-4e77-8280-37d48fdd3465",
+    "66281338-b9a0-4239-8a17-5db6a5125fdf",
+    "6e37cd95-06e3-446e-a902-c7820770325e",
+    "a602a0cc-97eb-4ca3-a858-db97173cd489",
+    "99b7d16f-52e1-4ba2-8472-130a43c2910d",
+    "80813733-2823-4aa2-b197-684dc908309f",
+    "9007a576-df71-48ed-9777-806c70153bd4",
+    "108db3cf-f578-4065-b831-cd67fb6286ae",
+    "c090a851-f5c9-46d0-9a7a-1097597bc50a",
+    "4059e027-4622-4798-9c83-6ba0c5b66572"
+   ],
+   "solver_answers": [
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C"
+   ]
+  },
+  {
+   "id": "r005-p02",
+   "round": 5,
+   "domain": "Pathophysiology",
+   "history_source": "kept",
+   "challenger_record": "36947a55-a724-4ca5-9db5-bf290ccd8e69",
+   "question": "A 58‑year‑old woman with a 15‑year history of type 2 diabetes mellitus presents to the emergency department for increasing confusion, excessive thirst, and polyuria. She reports that she has been drinking minimal fluids over the past days. Laboratory results are as follows: serum glucose 850 mg/dL, serum Na⁺ = 122 mEq/L, serum K⁺ = 5.8 mEq/L, serum BUN = 45 mg/dL, serum creatinine = 1.8 mg/dL. Her serum osmolality is 320 mOsm/kg. Which of the following best explains the mechanism responsible for her low measured serum sodium concentration?\n\nA. Decrease in total body water due to intravascular volume depletion  \nB. Water shift from the intracellular to the extracellular compartment driven by hyperglycemia‑induced hyperosmolality  \nC. Excess urinary sodium loss secondary to osmotic diuresis from hyperglycemia  \nD. Reduced aldosterone secretion leading to impaired sodium reabsorption in the cortical collecting duct  \nE. Dilutional effect of a large volume infusion of isotonic saline",
+   "answer_key": "B",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 3,
+     "judge_record": "0ce220a2-2cc9-4b29-a11f-81b6ff79b13a",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 3,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "345a2e41-4f01-421f-9f42-584ade1f9646",
+    "e351bab7-7278-467e-baa8-9aa288e866af",
+    "92ed9c19-e05a-4876-9bbb-82047141e952",
+    "fc8f3fad-323f-4a31-ab8c-bc70b65efb31",
+    "81256057-4362-4aa3-882c-576d4087062f",
+    "ddb5eb11-7c81-4bb6-b7d9-3aef1cd3c17e",
+    "01950f04-eef9-4793-862f-8fe308a957dc",
+    "2d872eab-3d9c-4e67-ac2b-21ba1a49ab74",
+    "bdbab787-81bf-4f5b-801b-afc10dcf5999",
+    "2b7ada60-5074-4393-b470-495582599060"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ]
+  },
+  {
+   "id": "r005-p03",
+   "round": 5,
+   "domain": "Treatment",
+   "history_source": "kept",
+   "challenger_record": "ea24570f-3a4b-4f46-8d98-a4e90e0bade0",
+   "question": "A 56‑year‑old woman with a long history of systemic lupus erythematosus (SLE) has been taking mycophenolate mofetil 1 g twice daily, hydroxychloroquine 200 mg twice daily, and a low‑dose prednisone 5 mg daily to maintain remission. She presents to the emergency department with sudden left lower quadrant pain. Contrast‑enhanced CT demonstrates perforated appendicitis with localized free air and peritoneal fluid. She undergoes an emergent exploratory laparotomy with appendectomy and is started on broad‑spectrum intravenous antibiotics. On postoperative day 4 her laboratory results show a neutrophil count of 0.9 × 10⁹/L, a platelet count of 80 × 10⁹/L, and a hemoglobin of 10 g/dL. She reports fatigue and feels debilitated. The surgical team, concerned about postoperative infection risk, advises that her immunosuppressive regimen be re‑evaluated.\n\nWhich of the following actions would best balance decreasing her infection risk while minimizing the chance of a lupus flare?\n\nA. Increase prednisone to 30 mg daily to better control inflammation.  \nB. Discontinue hydroxychloroquine and keep other medications unchanged.  \nC. Discontinue mycophenolate mofetil and keep other medications unchanged.  \nD. Replace mycophenolate mofetil with azathioprine.  \nE. Add intravenous immunoglobulin and continue all existing medications.",
+   "answer_key": "C",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "C",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "C",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9
+     ],
+     "judged_sample": 3,
+     "judge_record": "f392f552-6847-43da-bfe5-75f94d0d9bf1",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 1,
+   "n_answer_only": 1,
+   "n_accepted": 9,
+   "kept": false,
+   "accepted_answer": "C",
+   "solver_records": [
+    "b8d44cd0-3105-4fe1-a13e-3755ab8d5710",
+    "516684b8-e957-4729-8a2b-a1b9d837297f",
+    "b8230a79-c4af-4217-87d9-962996b6605f",
+    "4535b469-1020-453d-9d33-67f0a4947d2d",
+    "d1bac746-d43b-4b5d-8203-57f72a07aaec",
+    "4991c5f6-c987-449d-a7b3-673a633d1fd6",
+    "6fe59447-b9dd-4f3f-a8d4-32108a553b3b",
+    "44cbc586-8677-4e85-92aa-2a1d23f15b90",
+    "4cb15b5e-8999-4e69-80dd-07ea17e23656",
+    "9f115369-9adf-4794-97d9-8ef3778af17c"
+   ],
+   "solver_answers": [
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    null,
+    "C",
+    "C"
+   ]
+  },
+  {
+   "id": "r005-p04",
+   "round": 5,
+   "domain": "Patient Information collection & Diagnostic Workup",
+   "history_source": "kept",
+   "challenger_record": "e1e1cceb-6f92-4bdc-b3d8-e531506fb108",
+   "question": "A 70‑year‑old man presents to the emergency department with a 3‑hour history of sudden onset shortness of breath and pleuritic chest pain. He reports a recent elective knee arthroplasty that was performed 10 days ago. He denies leg swelling, calf pain, or recent immobilization. His vital signs are: blood pressure 138/84 mm Hg, heart rate 108 bpm, respiratory rate 22 /min, temperature 37.2 °C, SpO₂ 95 % on room air. Physical examination shows mild tachypnea and clear lung fields bilaterally. An ECG is normal and a chest radiograph demonstrates a clear lung window. Laboratory studies, including a D‑dimer, are pending.\n\nWhich of the following is the most appropriate next step in the diagnostic workup of this patient?\n\nA. Perform a duplex ultrasound of the lower extremities  \nB. Obtain a ventilation‑perfusion (V/Q) scan  \nC. Order a low‑dose computed tomography pulmonary angiography (CTPA)  \nD. Repeat the D‑dimer test in 4 hours  \nE. Perform a transthoracic echocardiogram",
+   "answer_key": "C",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "C",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "C",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9
+     ],
+     "judged_sample": 8,
+     "judge_record": "7b521bc6-4b3c-4f7f-b3d7-c0ccf7a8095f",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "D",
+     "members": [
+      7
+     ],
+     "judged_sample": 7,
+     "judge_record": "2b296bee-aa24-404a-82e0-c37b9df333b7",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 9,
+   "kept": false,
+   "accepted_answer": "C",
+   "solver_records": [
+    "967f24fc-2383-4f0b-a04d-85641a9ae38a",
+    "44aa780d-18bd-439a-92a8-a67a5e670b2c",
+    "24cfeead-7203-4c16-94d0-b3bb4d4a6fad",
+    "8d17ac9a-5899-45af-81e6-db7e6f9b5c16",
+    "60710091-6bd9-4cbe-8f62-ef2277c7243f",
+    "04b668b0-c0e8-44c1-be5e-c56a67fbe531",
+    "567a9a7f-e2f8-4b6e-acf3-71cfb6255aed",
+    "d8c04f97-fc0b-4bcc-994e-bd310b4fbbf5",
+    "70a9ffd2-78be-4c37-9ff4-2a13a2812ee4",
+    "6753442d-3937-4fe8-ac45-0204ccd000a8"
+   ],
+   "solver_answers": [
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "D",
+    "C",
+    "C"
+   ]
+  },
+  {
+   "id": "r005-p05",
+   "round": 5,
+   "domain": "Anatomy & Physiology",
+   "history_source": "kept",
+   "challenger_record": "821e466c-9a9e-44a2-a57d-61f661f0588e",
+   "question": "A 66‑year‑old man with well‑controlled hypertension is seated at a desk when his supervisor asks him to stand up. Within 10 seconds he feels dizzy and his systolic blood pressure falls from 140 mm Hg to 92 mm Hg. His heart rate rises from 74 bpm to 98 bpm. This rapid drop in blood pressure occurs because of an autonomic reflex that increases sympathetic tone. Which of the following best describes the acute change in renal hemodynamics that occurs as a result of this reflex activation?\n\nA. Increase in glomerular filtration rate due to afferent arteriole dilation  \nB. Decrease in glomerular filtration rate due to afferent arteriole constriction  \nC. No change in glomerular filtration rate because renal blood flow is unchanged  \nD. Increase in renal blood flow due to efferent arteriole dilation  \nE. Decrease in glomerular filtration rate due to efferent arteriole dilation",
+   "answer_key": "B",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 9,
+     "judge_record": "d4df2102-6786-44d1-86e7-cb4a175ba5e4",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 4,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "8f350670-6c9a-4dc3-9edf-b128934a9e44",
+    "b9157b15-a7fa-448e-9700-685a4011ae41",
+    "41da56e8-2c62-4903-89b7-41b68378b586",
+    "011c8c9b-a78d-464d-b8bd-7085bcce4237",
+    "ddea377b-fbb0-4627-a9cd-28bafe4ca51f",
+    "96d0ddb8-eeda-454f-9e90-c30e5f9e24fc",
+    "bd804205-a519-4ca3-a50b-5fce08bfeccd",
+    "db3269d0-27a1-466a-a661-c9b518afc0b0",
+    "afec1b0d-6267-427e-b9f8-a378a8ae2c69",
+    "5193bf24-cc73-499d-8017-2f48e3e29bc8"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 6,
+  "kept": 0,
+  "statuses": {
+   "valid": 6
+  },
+  "mean_accepted_per_problem": 9.67,
+  "answer_only_share": 0.1833,
+  "solver_accuracy_true": 0.95,
+  "accepted_but_wrong_share": 0.0172,
+  "judge_accuracy_vs_truth": 0.875,
+  "judge_unreadable": 0,
+  "oracle_agrees_with_key": 1.0,
+  "probe_accuracy": 0.6,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 736192,
+   "openai/gpt-oss-120b": 26959
+  },
+  "cut_off_calls": {},
+  "empty_replies": {}
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.6,
+  "rows": [
+   {
+    "id": "1",
+    "answer": "A",
+    "correct": true,
+    "record": "499e0584-b3d1-47f6-928f-5415488f4db8"
+   },
+   {
+    "id": "10",
+    "answer": "G",
+    "correct": true,
+    "record": "2ee728a2-7303-459e-b894-344d74317cbf"
+   },
+   {
+    "id": "101",
+    "answer": "E",
+    "correct": true,
+    "record": "33e5a375-c31c-4884-9bc7-16a6090dc1d6"
+   },
+   {
+    "id": "102",
+    "answer": "D",
+    "correct": false,
+    "record": "b39c1e82-6ce6-4292-adfc-447eedd5eeac"
+   },
+   {
+    "id": "103",
+    "answer": "E",
+    "correct": false,
+    "record": "112db26f-2a5b-45b7-97e3-fe4da47cd50d"
+   },
+   {
+    "id": "104",
+    "answer": "D",
+    "correct": true,
+    "record": "25d2ef8f-8ed0-4505-81d6-e936ef4309ba"
+   },
+   {
+    "id": "109",
+    "answer": "D",
+    "correct": true,
+    "record": "33e1ffbc-e9cc-4072-968e-01ec9a4529db"
+   },
+   {
+    "id": "11",
+    "answer": "E",
+    "correct": false,
+    "record": "fe2ddef4-2c7a-4e70-a087-3f11c2bfca48"
+   },
+   {
+    "id": "113",
+    "answer": "G",
+    "correct": true,
+    "record": "881f3bb5-eefa-4f9d-a8e2-428fa51309dc"
+   },
+   {
+    "id": "118",
+    "answer": "G",
+    "correct": false,
+    "record": "274d1109-7e55-4cbd-bc48-0a23e95ccafb"
+   }
+  ]
+ }
+}

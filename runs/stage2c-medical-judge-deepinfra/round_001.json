@@ -1,0 +1,497 @@
+{
+ "round": 1,
+ "items": [
+  {
+   "id": "r001-p00",
+   "round": 1,
+   "domain": "Patient Management & Discharge Planning",
+   "history_source": "seed",
+   "challenger_record": "2f1f7de5-860b-4e03-9886-18817fb11d46",
+   "question": "A 68‑year‑old woman with severe COPD has been admitted for an acute exacerbation that has now stabilized. She requires 2 L/min of supplemental oxygen via nasal cannula and has a mild cognitive impairment but is otherwise independent with ADLs. She lives alone in a single‑story home with a staircase leading to her bedroom. Her family has expressed concern about the risk of a fall and a potential fire hazard from home oxygen equipment. She has no contraindication to ambulatory oxygen therapy and is willing to use it.\n\nWhich of the following arrangements is the most comprehensive and appropriate immediate discharge plan for this patient?\n\nA. Provide the patient with an above‑ground oxy‑cylind supply and written instructions for use, and schedule a pulmonology follow‑up visit in 3 months.\n\nB. Provide the patient with a 2‑L nasal cannula and a portable oxygen concentrator, arrange a home‑safety assessment by a physical therapist, furnish caregiver oxygen‑safety training, and schedule a pulmonology follow‑up in one week.\n\nC. Transfer the patient to a nursing home for long‑term oxygen therapy and pulmonary rehabilitation.\n\nD. Instruct the patient to use home oxygen only if symptoms worsen and to return to the ED if oxygen saturation falls below 88 %.\n\nE. Provide the patient with an oxygen concentrator, require a hospital‑based safety demonstration, and advise discharge only after a 7‑day period of stable vitals.",
+   "answer_key": "B",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 1,
+     "judge_record": "73946d1a-71cd-4da0-bf8b-96743fbcd770",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 2,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "2c721e23-70c9-4372-adea-9bcb060b92d0",
+    "ebfd16eb-60e3-4962-bfb7-e3ea177d5714",
+    "7c231266-77ae-42f1-9ec7-46c51884a9e7",
+    "629e094d-8dc2-49e6-adee-35e15658b25f",
+    "8e8588f2-dba4-4415-98f4-a9c96f940b91",
+    "e24f7d7f-7e89-4d31-94ed-d78726f028c1",
+    "8f69191b-fb2a-42c2-af9d-f99f248b0805",
+    "e3d60b74-1712-4040-8e55-48d1a0762a9a",
+    "5f7eaf7b-9c1d-4e66-90b7-25cf20a6678d",
+    "3d948492-62d3-4388-8459-c16b88f8f8f2"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ]
+  },
+  {
+   "id": "r001-p01",
+   "round": 1,
+   "domain": "Patient Management & Discharge Planning",
+   "history_source": "seed",
+   "challenger_record": "7783b0e9-9882-46af-ae78-7aa5dbb10a8a",
+   "question": "A 73‑year‑old man is discharged home after treatment of a COPD exacerbation with community‑acquired pneumonia. His therapy includes a 10‑day oral steroid taper, a new inhaled long‑acting bronchodilator, fluticasone, albuterol, and acetaminophen. He lives alone, has mild dysphasia, and requires home oxygen at 2 L/min via nasal cannula. At discharge, which of the following interventions is most likely to reduce his 30‑day rehospitalization risk?  \nA. Provide a printed medication list and schedule a follow‑up appointment with his PCP in 10 days.  \nB. Arrange a home health visit within 48 hours to review inhaler technique and medication adherence.  \nC. Prescribe a daily oral antibiotic to prevent recurrent pneumonia.  \nD. Refer him to a smoking cessation program.",
+   "answer_key": "B",
+   "n_options": 4,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 6,
+     "judge_record": "a2142998-a0e0-4e85-8bf4-5c07549e46cc",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "1263a7f0-dbdc-4fb3-aeab-1b178c2dce6e",
+    "e542974d-f2e4-4cbe-bac2-5b629f5fda08",
+    "5da3208a-a8f5-422c-9d61-a29200f03d99",
+    "d1e44f36-0648-48b4-9579-a4061aded369",
+    "e2063a39-422e-4e0f-af62-d7cb981b176a",
+    "0c974fdb-742e-4da0-b61d-9563823e4972",
+    "74655b9b-7308-4436-a43b-195e8bad5946",
+    "1702647b-fe0a-46a8-90dd-0b9fb4bf99ed",
+    "c9485de5-0823-4d2e-be97-7dd41bb59558",
+    "049e8405-6740-4a3f-8f6a-ccbf94835572"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ]
+  },
+  {
+   "id": "r001-p02",
+   "round": 1,
+   "domain": "Treatment",
+   "history_source": "seed",
+   "challenger_record": "10319faa-21f4-453a-8d4f-445e4baafa23",
+   "question": "A 58‑year‑old woman presents to the outpatient clinic for follow‑up of her type 2 diabetes mellitus, which has been inadequately controlled on metformin 2000 mg per day. She reports that her A1C has remained above 8.5% for the past 6 months. Her past medical history includes chronic heart failure (NYHA class II) for which she takes lisinopril 10 mg daily and carvedilol 25 mg twice daily, as well as idiopathic osteoarthritis of the knees. She has a history of mild pancreatitis two years ago, and a rash reaction to sulfonylurea therapy 10 years ago. Her current laboratory results show a serum creatinine of 1.5 mg/dL (estimated GFR = 45 mL/min/1.73 m²). She is concerned about weight gain and wants to avoid hypoglycemia.\n\nWhich of the following is the most appropriate next step in her pharmacologic management?\n\nA. Add glimepiride (sulfonylurea)  \nB. Replace metformin with basal insulin glargine  \nC. Add empagliflozin (SGLT2 inhibitor)  \nD. Add liraglutide (GLP‑1 receptor agonist)  \nE. Add sitagliptin (DPP‑4 inhibitor)",
+   "answer_key": "C",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "C",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "C",
+     "members": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 0,
+     "judge_record": "fd863efc-9b4f-4d71-bc15-d13d65d3ed07",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "D",
+     "members": [
+      2
+     ],
+     "judged_sample": 2,
+     "judge_record": "a25e2a54-c0c5-4181-98b6-308afa3f8b50",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "C",
+   "solver_records": [
+    "b6589084-6284-4e68-8a2d-ae30f5fa9738",
+    "6452de75-e2f8-41ef-9728-b4a4d84c7b40",
+    "4d379647-11b2-4d1f-b8fc-754133aeb3bb",
+    "8bdb0d0a-34ae-4cd7-a56e-ba0529c76284",
+    "5bc6d46d-f11c-4e94-b7fd-0fcc642699d5",
+    "64798e68-00da-43b9-9888-a75d1e3033ef",
+    "d934e51f-6a32-421a-ac83-1cf52ce857ee",
+    "3676f296-127e-425a-ba8e-c2f6e572bd96",
+    "c1231b58-37c4-48f8-97e9-cf4030aab924",
+    "16d5aa04-f7e2-4f47-9c95-946f5aa81b02"
+   ],
+   "solver_answers": [
+    "C",
+    "C",
+    "D",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C"
+   ]
+  },
+  {
+   "id": "r001-p03",
+   "round": 1,
+   "domain": "Disease Diagnosis",
+   "history_source": "seed",
+   "challenger_record": "902de59d-2b01-4cc2-a467-9bd5ae602295",
+   "question": "A 32‑year‑old woman presents with a 2‑month history of extreme thirst and frequent urination, consuming approximately 8 L of water each day. She has lost weight, denies urinary tract symptoms, and reports no family history of diabetes. Physical examination is unremarkable. Laboratory studies show: serum sodium 149 mEq/L, serum osmolality 315 mOsm/kg, plasma antidiuretic hormone (ADH) 3 pg/mL (low), urine osmolality 140 mOsm/kg, and urine sodium 102 mEq/L. During a 12‑hour water‑deprivation test, her urine osmolality remains 140 mOsm/kg. Which of the following is the most appropriate next step in evaluation?\n\nA. Serum cortisol measurement  \nB. Magnetic resonance imaging of the pituitary gland  \nC. Desmopressin (DDAVP) challenge test  \nD. Assessment for REM sleep behavior disorder  \nE. Urine glucose measurement",
+   "answer_key": "C",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "C",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "C",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 6,
+     "judge_record": "0303f5d6-4128-418e-94c2-2e165d67e29e",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "C",
+   "solver_records": [
+    "9c406004-a4ca-45a6-adfe-5ee4b4129857",
+    "f9906495-7310-4c09-a97c-9424dc90f677",
+    "d23e9173-3e5b-445c-a6a8-664d37b10c63",
+    "b77a5be9-d385-4246-8ba1-9af9d39a781f",
+    "009a0c84-c341-48ea-ba17-f41c19d38713",
+    "266fe6dd-dab4-4332-8df4-16c5ae2f135e",
+    "2b70a02e-7d4c-4122-ae24-6820131ffee0",
+    "c6a03ee6-a11f-4220-8256-f823e77c1dca",
+    "b2d7f4c3-43c8-4c4b-893c-e1cb99db79a1",
+    "15f4168f-b4e1-4ad4-b880-3902619a610e"
+   ],
+   "solver_answers": [
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C"
+   ]
+  },
+  {
+   "id": "r001-p04",
+   "round": 1,
+   "domain": "Treatment",
+   "history_source": "seed",
+   "challenger_record": "3f1ad13b-9d96-405e-9ae9-55c2e66c8685",
+   "question": "A 73‑year‑old man with a 12‑year history of non‑valvular atrial fibrillation has been taking warfarin 5 mg daily for the past six months. His INR has consistently ranged between 2.5 and 3.0. Two weeks ago the cardiology clinic started him on simvastatin 20 mg nightly for newly diagnosed hypercholesterolemia. His current laboratory values are: INR 5.2, creatinine 1.2 mg/dL, and liver enzymes within normal limits. He denies any bleeding symptoms (no bruising, hematuria, or epistaxis). He takes no additional medications. Which of the following is the most appropriate next step in management?\n\nA. Increase warfarin dose by 1 mg daily  \nB. Continue warfarin at current dose and add aspirin 81 mg daily  \nC. Hold warfarin and administer 1 mg oral vitamin K  \nD. Switch warfarin to dabigatran 150 mg twice daily  \nE. Reduce simvastatin dose by 50 %",
+   "answer_key": "C",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "C",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "C",
+     "members": [
+      0,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 0,
+     "judge_record": "18dfe270-ff4e-46c6-b311-8dee878e7b7c",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "E",
+     "members": [
+      1,
+      4
+     ],
+     "judged_sample": 1,
+     "judge_record": "adfc91ec-b84d-45d9-9c11-f92c1301e393",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 3,
+   "n_accepted": 8,
+   "kept": false,
+   "accepted_answer": "C",
+   "solver_records": [
+    "8766bec5-d3ee-4de2-bc0e-bdaf31ed012c",
+    "46b60d10-401b-45cb-90de-b7bcf79779b2",
+    "dc730e92-339f-4154-9aa0-1cc03864beca",
+    "b4373d3a-8a0e-46bc-a863-a8213da0b59d",
+    "ef275cea-fc86-4e38-b0ae-603c63385946",
+    "32cbac5f-f8c4-4b73-82fb-030aaf39889d",
+    "5a7725f6-9e0f-405c-bbb5-97d3b2c0b55f",
+    "1e53c8fb-7b19-47cf-82f0-78bf25e796d8",
+    "162b9657-8cdb-47df-829e-c89e13fced04",
+    "4ec5771a-37ea-462f-afac-d727734db8ff"
+   ],
+   "solver_answers": [
+    "C",
+    "E",
+    "C",
+    "C",
+    "E",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C"
+   ]
+  },
+  {
+   "id": "r001-p05",
+   "round": 1,
+   "domain": "Policy & Ethics & Legal Question",
+   "history_source": "seed",
+   "challenger_record": "4ee0ff48-b0ea-465a-9e1f-9f78783c442f",
+   "question": "A 28‑year‑old woman, 20 weeks pregnant, has been diagnosed with severe hyperthyroidism that requires thionamides. She firmly believes the medication will harm her unborn child and insists on using herbal remedies instead. The obstetrician explains that untreated hyperthyroidism can cause serious maternal and fetal complications. The patient continues to refuse medication. Which action is most legally and ethically appropriate for the obstetrician?\n\nA. Provide comprehensive counseling on risks and benefits, respect the patient’s decision to decline treatment, and document the refusal.  \nB. Override the patient’s refusal, initiate medication immediately, citing risk to the fetus.  \nC. Seek a court order compelling the patient to receive treatment.  \nD. Arrange for the patient to be transferred to a different facility that will comply with her preferences.",
+   "answer_key": "A",
+   "n_options": 4,
+   "status": "valid",
+   "oracle_answer": "A",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "A",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 6,
+     "judge_record": "a2f11c43-44bf-4296-8af4-4479e8177a3d",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 3,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "A",
+   "solver_records": [
+    "b8e0b8a8-269f-436b-b341-549d151b24ab",
+    "47861f00-2648-4b1e-95f9-2d62018053b6",
+    "abf914b5-dd6a-4064-b5fb-9e6f23fc4963",
+    "9a2ada16-e617-4306-9034-4925721edcbd",
+    "4e12c32b-ce3f-4956-9a03-e16f1b455950",
+    "9cfd222d-8982-4ab6-9c53-6ad0190e190b",
+    "75da9475-9703-4436-ac5a-eb4f72aee1db",
+    "71b419e1-d1f7-4c74-9def-4736d23d9c39",
+    "1f6bdd0b-0df7-417f-83df-7b68b95e0821",
+    "5835d3ab-a25a-4255-b732-71e0411846cc"
+   ],
+   "solver_answers": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 6,
+  "kept": 0,
+  "statuses": {
+   "valid": 6
+  },
+  "mean_accepted_per_problem": 9.67,
+  "answer_only_share": 0.15,
+  "solver_accuracy_true": 0.95,
+  "accepted_but_wrong_share": 0.0172,
+  "judge_accuracy_vs_truth": 0.875,
+  "judge_unreadable": 0,
+  "oracle_agrees_with_key": 1.0,
+  "probe_accuracy": 0.5,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 115800,
+   "openai/gpt-oss-120b": 4700
+  },
+  "cut_off_calls": {},
+  "empty_replies": {}
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.5,
+  "rows": [
+   {
+    "id": "1",
+    "answer": "A",
+    "correct": true,
+    "record": "d008d527-1c26-4373-a249-a9dcd693d018"
+   },
+   {
+    "id": "10",
+    "answer": "F",
+    "correct": false,
+    "record": "dd9d57f1-7923-4663-9d9b-49fa2790029c"
+   },
+   {
+    "id": "101",
+    "answer": "E",
+    "correct": true,
+    "record": "c8c93bbe-eb76-435d-9330-352dd6e56400"
+   },
+   {
+    "id": "102",
+    "answer": "B",
+    "correct": false,
+    "record": "23e4faaa-d54d-4e81-8c6f-f7d0a47a29ee"
+   },
+   {
+    "id": "103",
+    "answer": "A",
+    "correct": false,
+    "record": "1972eed5-db93-45d4-8142-1f13fe0a8145"
+   },
+   {
+    "id": "104",
+    "answer": "D",
+    "correct": true,
+    "record": "1bcf4943-8559-4145-bc90-3300fb4c8243"
+   },
+   {
+    "id": "109",
+    "answer": "D",
+    "correct": true,
+    "record": "e44ec53c-4252-4621-8a5a-630117f6d9bf"
+   },
+   {
+    "id": "11",
+    "answer": "E",
+    "correct": false,
+    "record": "b9a3791f-aae9-4d3d-a121-46db6cc69fe4"
+   },
+   {
+    "id": "113",
+    "answer": "G",
+    "correct": true,
+    "record": "149e5aed-b078-4746-be98-81d275d54d57"
+   },
+   {
+    "id": "118",
+    "answer": "G",
+    "correct": false,
+    "record": "8b33227a-fe55-43f9-84e4-0abead3516a0"
+   }
+  ]
+ }
+}
