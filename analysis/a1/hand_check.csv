@@ -1,0 +1,78 @@
+﻿id,question,hand_answer,solved_by,notes
+stage2c-math-judge-deepinfra:r005-p03,"Consider all permutations \(\sigma\) of the set \(\{1,2,\dots ,12\}\).  
+A permutation \(\sigma\) is said to satisfy the *no‑adjacent‑or‑fixed* property if
+
+* \(\sigma(i)\neq i\) for every \(i\in\{1,2,\dots ,12\}\)   (no fixed point);
+* \(\sigma(i)\neq i+1\) for every \(i\in\{1,2,\dots ,12\}\), where the addition is modulo \(12\) (so for \(i=12\) the forbidden values are \(12\) and \(1\)).
+
+How many such permutations exist?",,,
+stage2c-math-judge-deepinfra:r001-p00,"Find the sum of all five‑digit positive integers whose decimal digits are strictly increasing from left to right.  
+(For example, 12345, 13579, and 23458 are valid, whereas 11234, 98765, and 12034 are not.)  
+Compute the total sum of all such integers.",,,
+stage2c-math-judge-deepinfra:r004-p01,"Consider all simple undirected graphs on the vertex set \(\{1,2,3,4,5,6\}\).  
+A graph is called **3‑regular** if every vertex has degree exactly \(3\).  
+How many such graphs are there?",,,
+stage2c-math-checker-deepinfra:r004-p05,"There are ten distinct people, labeled \(A,B,C,D,E,F,G,H,I,J\). They are to be seated in a straight row of ten chairs.  
+The following constraints apply: 
+
+* Person \(A\) must not sit next to person \(B\).  
+* Person \(C\) must not sit next to person \(D\).  
+* Person \(E\) must not sit next to person \(F\).  
+* Person \(G\) must not sit next to person \(H\).  
+* Person \(I\) must not sit next to person \(J\).
+
+How many seating arrangements satisfying all five constraints are possible?",,,
+stage2c-math-checker-deepinfra:r003-p02,"How many permutations of the set \(\{1,2,\dots ,12\}\) have the property that for each integer \(k\) with \(1\le k\le 11\),
+the numbers \(k\) and \(k+1\) do **not** appear next to each other (in either order) in the permutation?",,,
+stage2c-math-checker-deepinfra:r001-p04,A cube’s 6 faces must be colored using exactly three colors. The rule is that each pair of opposite faces must receive the same color. Two colorings that can be carried into one another by rotating the cube (no reflections allowed) are considered the same. How many essentially different colorings are there?,,,
+stage2c-math-checker-deepinfra:r004-p02,"Find the number of ordered quadruples \((a,b,c,d)\) of positive integers satisfying  
+\[
+a+b+c+d=12
+\]
+and none of the numbers \(a,b,c,d\) is a multiple of \(3\).  
+Return the total count of such quadruples.",,,
+stage2c-math-checker-deepinfra:r004-p01,"Let \(a,b,c,d\) be nonnegative integers satisfying  
+
+\[
+a^{2}+b^{2}+c^{2}+d^{2}=100 .
+\]
+
+How many ordered quadruples \((a,b,c,d)\) satisfy the conditions \(a\le b\le c\le d\)?  
+The answer must be a single integer.",,,
+stage2c-math-judge-deepinfra:r004-p04,"Consider all \(3\times 3\) matrices whose entries are \(0,1,\) or \(2\).  
+Each row and each column must sum to \(3\).  
+How many such matrices exist?",,,
+stage2c-math-checker-deepinfra:r001-p01,"Let \(N\) be the set of all 7‑digit base‑10 integers whose decimal digits are strictly increasing from left to right (e.g., 13579).  
+How many such integers have the property that the sum of their digits is divisible by \(7\)?",,,
+stage2c-math-judge-deepinfra:r003-p03,"Let \(p=(p_1,p_2,\dots ,p_9)\) be a permutation of the digits \(\{1,2,\dots ,9\}\).
+How many such permutations have the property that the sum of the first four
+digits equals the sum of the last four digits, i.e. \(p_1+p_2+p_3+p_4=p_6+p_7+p_8+p_9\)?",,,
+stage2c-math-checker-deepinfra:r002-p03,"Let N be the set of all 8‑digit positive integers that are permutations of the digits 1, 2, 3, 4, 5, 6, 7, 8 (each digit appearing exactly once).  
+For any integer in N, let  
+
+* \(O\) be the sum of the digits in the odd positions (1st, 3rd, 5th, 7th),  
+* \(E\) be the sum of the digits in the even positions (2nd, 4th, 6th, 8th).  
+
+How many integers in N satisfy \(O = E\)?",,,
+stage2c-math-judge-deepinfra:r004-p05,"Four married couples (eight distinct people in total) are to be seated around a circular table. Two arrangements are considered the same if one can be rotated into the other. How many distinct seatings are there in which no husband sits immediately next to his wife (i.e., no couple is adjacent on the circle)?",,,
+stage2c-math-checker-deepinfra:r003-p03,"In a standard 3×3 square grid, four 1×2 dominoes are placed so that no two dominoes overlap, each domino covers two adjacent cells (horizontally or vertically), and exactly one grid cell remains uncovered.  Count the number of distinct ways to place the four dominoes (different placements are considered distinct if at least one domino occupies different cells).  The grid is fixed – rotations of the entire grid are considered different placements.",,,
+stage2c-math-judge-deepinfra:r003-p01,"Let a matrix be a \(3\times3\) array whose entries are either \(+1\) or \(-1\).  
+We say two such matrices are *equivalent* if one can be obtained from the other by
+multiplying any subset of its rows by \(-1\) (changing the sign of all entries in a row) and/or multiplying any subset of its columns by \(-1\) (changing the sign of all entries in a column).  
+How many distinct equivalence classes of such matrices exist?",,,
+stage2c-math-checker-deepinfra:r002-p04,"In how many ways can the multiset \(\{1,1,2,2,3,3,3\}\) be arranged in a single row such that no two identical digits are adjacent?  The answer must be a single integer.",,,
+stage2c-math-checker-deepinfra:r005-p02,"Five married couples – husbands $M_1,\ldots,M_5$ and wives $W_1,\ldots,W_5$ – are to be seated around a round table with ten chairs.  The seating must strictly alternate genders (a man sits between two women, a woman between two men).  In addition, for each couple $(M_i,W_i)$, the wife $W_i$ may **not** occupy the seat immediately to the right of her husband $M_i$ when the seats are numbered clockwise around the table.  Two seatings that can be rotated into one another are considered the same, but reflections are regarded as distinct.  How many distinct seatings are possible?",,,
+stage2c-math-judge-deepinfra:r005-p04,"A 3×3 square grid of cells is drawn.  
+We are to choose exactly five cells to be marked, and the position of each
+chosen cell matters only up to rotations of the whole grid by
+multiples of 90°.  
+How many distinct marked patterns are there?  (Two patterns that
+can be rotated into each other are considered the same.)",,,
+stage2c-math-judge-deepinfra:r001-p04,"Let  
+
+\[
+S=\sum_{k=1}^{2023} k\cdot\gcd(k,2023).
+\]
+
+What is the value of \(S\)?",,,
+stage2c-math-checker-deepinfra:r005-p05,"In how many distinct arrangements of the letters of the word **REARRANGE** (which contains the letters R, R, R, E, E, A, N, G, and E) can the letters be arranged so that no two identical letters appear next to each other?",,,
