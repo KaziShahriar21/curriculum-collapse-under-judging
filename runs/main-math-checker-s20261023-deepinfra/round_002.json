@@ -1,0 +1,424 @@
+{
+ "round": 2,
+ "items": [
+  {
+   "id": "r002-p00",
+   "round": 2,
+   "challenger_record": "6679883f-006b-4ede-8187-722f26cb082c",
+   "question": "Evaluate the sum\n\\[\nS=\\sum_{k=0}^{200}\\frac{\\binom{200}{k}}{k+1}\n\\]\nand express your answer in the simplest exact form.",
+   "boxed": "(2^{201} - 1)/201",
+   "program": {
+    "ok": true,
+    "output": "3213876088517980551083924184682325205044405987565585670602751/201",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "\\displaystyle \\frac{2^{201}-1}{201}",
+   "oracle_matches_program": false,
+   "groups": [
+    {
+     "answer": "\\dfrac{2^{201}-1}{201}",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "accepted": false,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 0,
+   "kept": false,
+   "accepted_answer": null,
+   "solver_records": [
+    "98636529-55c0-4ec6-bf63-598480ebb782",
+    "def56cea-375d-46d1-a3ab-d328727e8ff5",
+    "d3675881-1ce0-4f3c-aa95-ecc3d63c987d",
+    "6217b96a-7b77-4cfa-8921-6cadc6254763",
+    "8c812d1f-4008-4895-a0f2-5c757c56bba5",
+    "c2e3ae47-6c7b-41a0-95c2-1669451c7b21",
+    "b2e8dd26-606e-4cd3-bda3-e51bc4c5a833",
+    "3a1d9189-eae2-4627-8bff-840b3e2ebf37",
+    "1ef3f7f1-c6d3-4e93-b216-2d815931b22c",
+    "28f01855-193f-4271-9bb1-e9f0e40f2c0b"
+   ],
+   "solver_answers": [
+    "\\dfrac{2^{201}-1}{201}",
+    "\\dfrac{2^{201}-1}{201}",
+    "\\displaystyle \\frac{2^{201}-1}{201}",
+    "\\dfrac{2^{201} - 1}{201}",
+    "\\displaystyle \\frac{2^{201}-1}{201}",
+    "\\displaystyle \\frac{2^{201}-1}{201}",
+    "\\displaystyle \\frac{2^{201}-1}{201}",
+    "\\dfrac{2^{201}-1}{201}",
+    "\\dfrac{2^{201}-1}{201}",
+    "S=\\dfrac{2^{201}-1}{201}"
+   ]
+  },
+  {
+   "id": "r002-p01",
+   "round": 2,
+   "challenger_record": "7111f412-c15b-4494-8db3-96ac83451f57",
+   "question": "Four identical pairs of stickers (red, blue, green, and yellow) are to be arranged in a line.  \nThe stickers of the same color are indistinguishable.  \nHow many distinct linear arrangements of the eight stickers are there such that no two stickers of the same color are adjacent?",
+   "boxed": "864",
+   "program": {
+    "ok": true,
+    "output": "864",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "864",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "864",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "864",
+   "solver_records": [
+    "a970d62e-c1de-4300-87f0-a0acc7c99c19",
+    "d2c87054-74ad-47ff-aac4-3c06ddf05290",
+    "ff2b74fa-169f-497d-8c11-310376841cae",
+    "3d06cb77-f818-4292-873f-04933bf2b66d",
+    "b4303ace-2d9d-4c2f-b91e-c1d6247201c4",
+    "8464a5be-0522-45c8-a9b8-6b5c110b4dd2",
+    "92a6a2f6-fbae-4680-b5d5-1fa32b97dbf2",
+    "1934c91e-0691-4e7a-a9bb-bcba44ffe66d",
+    "9fcefa26-c8e4-477f-bd80-e6d5d71e5db6",
+    "0359343b-225f-4af8-bcb0-c17acb1725af"
+   ],
+   "solver_answers": [
+    "864",
+    "864",
+    "864",
+    "864",
+    "864",
+    "864",
+    "864",
+    "864",
+    "864",
+    "864"
+   ]
+  },
+  {
+   "id": "r002-p02",
+   "round": 2,
+   "challenger_record": "be2608f5-e9b1-4a7e-91e7-fc00770f36d6",
+   "question": "Let \\(T\\) be the set of all labelled trees on the vertex set \\(\\{1,2,\\dots ,10\\}\\).  How many of these trees do **not** contain the edge joining vertices \\(1\\) and \\(2\\)?",
+   "boxed": "80000000",
+   "program": {
+    "ok": true,
+    "output": "80000000",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "80000000",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "80\\,000\\,000",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      7,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "95\\,217\\,031",
+     "members": [
+      4,
+      6
+     ],
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 8,
+   "kept": false,
+   "accepted_answer": "80\\,000\\,000",
+   "solver_records": [
+    "2a5bc772-5555-49b3-893d-29eba7b87016",
+    "5b1bd513-5956-4f33-bd2e-907bcc8b47dd",
+    "39e953fc-3ee4-4f97-b297-9fabc8ff976a",
+    "0212e723-8cb1-42f7-8156-07300fdf7be9",
+    "b157f4bf-36e9-4aec-aa54-ccbaec682891",
+    "33b07c79-b62e-4941-8a03-be4b2c73651f",
+    "4bbb900f-3ce7-41ee-a046-a739c5d98786",
+    "d5c195b9-5cfb-4764-ba6d-a980dce54028",
+    "a99c4b6c-6361-47eb-bdd1-54e83fa3406a",
+    "33ba426a-eb69-4e34-a693-07c395cab5b5"
+   ],
+   "solver_answers": [
+    "80\\,000\\,000",
+    "80\\,000\\,000",
+    "80\\,000\\,000",
+    "80000000",
+    "95\\,217\\,031",
+    "80\\,000\\,000",
+    "95\\,217\\,031",
+    "80\\,000\\,000",
+    "80\\,000\\,000",
+    "80000000"
+   ]
+  },
+  {
+   "id": "r002-p03",
+   "round": 2,
+   "challenger_record": "b1d90bf6-a477-44a9-b343-b03d096e4ce7",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "empty_reply"
+  },
+  {
+   "id": "r002-p04",
+   "round": 2,
+   "challenger_record": "2ee08328-cf59-4af6-8652-2505552dad3f",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "cut_off"
+  },
+  {
+   "id": "r002-p05",
+   "round": 2,
+   "challenger_record": "298aa308-f929-4fb4-b204-fef345058e6f",
+   "question": "Let \\(a_1,a_2,\\dots ,a_{10}\\) be a sequence of integers with \\(0\\le a_i\\le 9\\) for each \\(i\\).\nAssume that for every \\(k=3,4,\\dots ,10\\) the sum \\(a_{k-2}+a_{k-1}+a_k\\) is a multiple of \\(7\\).\nHow many such sequences exist?",
+   "boxed": "3724",
+   "program": {
+    "ok": true,
+    "output": "3724",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "3724",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "\\;N= \\sum_{s=0}^{6} 2^{\\,3\\mathbf 1_{\\{s\\in\\{0,5,6\\}\\}}}\\;S_s\\;",
+     "members": [
+      0
+     ],
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "2352",
+     "members": [
+      1
+     ],
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "3724",
+     "members": [
+      2,
+      4,
+      5,
+      6,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "1246",
+     "members": [
+      3
+     ],
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "3852",
+     "members": [
+      7
+     ],
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 6,
+   "kept": true,
+   "accepted_answer": "3724",
+   "solver_records": [
+    "a19089a0-1537-4948-9e73-25ab010e9aa2",
+    "8f6cafed-0293-4f85-851f-b0553590f0e1",
+    "9222ec00-52da-42bc-9edf-ec2e256b1da1",
+    "009afa5c-c0be-41ee-a5e6-db4867d0fc40",
+    "737bbee4-7d15-44c4-916b-efcd7400aea0",
+    "06c2dc37-0d26-4e77-9da4-144b0f345e4e",
+    "95fdb4c8-14b7-4b24-92f1-719ed7b68a4f",
+    "d8cfa10b-dfd1-4667-86cc-dfb15389305f",
+    "c8aaf64a-8e0a-435b-a84e-5e7bec4882b2",
+    "e91e5d6b-67ca-419b-90eb-3e84304bb0aa"
+   ],
+   "solver_answers": [
+    "\\;N= \\sum_{s=0}^{6} 2^{\\,3\\mathbf 1_{\\{s\\in\\{0,5,6\\}\\}}}\\;S_s\\;",
+    "2352",
+    "3724",
+    "1246",
+    "3724",
+    "3724",
+    "3724",
+    "3852",
+    "3724",
+    "3724"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 4,
+  "kept": 1,
+  "statuses": {
+   "valid": 4,
+   "empty_reply": 1,
+   "cut_off": 1
+  },
+  "mean_accepted_per_problem": 6.0,
+  "answer_only_share": 0.0,
+  "solver_accuracy_true": 0.85,
+  "accepted_but_wrong_share": 0.0,
+  "program_ok_rate": 0.6667,
+  "oracle_agrees_with_program": 0.75,
+  "probe_accuracy": 0.6,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 820484,
+   "openai/gpt-oss-120b": 33612
+  },
+  "cut_off_calls": {
+   "challenger": 1,
+   "solver": 3
+  },
+  "empty_replies": {
+   "challenger": 1
+  }
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.6,
+  "rows": [
+   {
+    "id": "aimo_validation_aime:0",
+    "answer": "116",
+    "correct": true,
+    "record": "c4e9da2c-538a-4875-bec5-2df5a6aad624"
+   },
+   {
+    "id": "aimo_validation_aime:11",
+    "answer": "240",
+    "correct": false,
+    "record": "dc041907-9d03-427a-945b-f3c9e259ce5f"
+   },
+   {
+    "id": "aimo_validation_aime:12",
+    "answer": "217",
+    "correct": false,
+    "record": "e4ec85e6-409b-47da-a594-015646eb7259"
+   },
+   {
+    "id": "aimo_validation_aime:13",
+    "answer": null,
+    "correct": false,
+    "record": "bf3a2e45-0ff3-4519-a684-60d1d732284d"
+   },
+   {
+    "id": "aimo_validation_aime:14",
+    "answer": "247",
+    "correct": true,
+    "record": "0e410dae-2ad1-4b41-981d-ab8498e90ec5"
+   },
+   {
+    "id": "aime_2025:1",
+    "answer": "70",
+    "correct": true,
+    "record": "ca1f6146-c7d9-4eca-aae1-4cd338e39aa6"
+   },
+   {
+    "id": "aime_2025:10",
+    "answer": "81",
+    "correct": true,
+    "record": "987ed52f-fea9-4361-ba35-f3ed73e8fd45"
+   },
+   {
+    "id": "aime_2025:11",
+    "answer": "259",
+    "correct": true,
+    "record": "f48dc070-f51e-4231-866e-aac4d51abe29"
+   },
+   {
+    "id": "aime_2025:12",
+    "answer": "510",
+    "correct": true,
+    "record": "0c48e301-f179-4419-acce-63b288443eb2"
+   },
+   {
+    "id": "aime_2025:13",
+    "answer": null,
+    "correct": false,
+    "record": "373eda5a-9317-4903-bf2f-26e7819cfe44"
+   }
+  ]
+ }
+}

@@ -1,0 +1,392 @@
+{
+ "round": 8,
+ "items": [
+  {
+   "id": "r008-p00",
+   "round": 8,
+   "challenger_record": "eac5a58a-73f4-48fb-a6a9-2fa49680c428",
+   "question": "How many distinct binary matrices of size $3\\times 3$ contain exactly four entries equal to $1$ and have the property that no two entries equal to $1$ share a common side (horizontal or vertical adjacent)?  (Entries equal to $0$ may be adjacent without restriction.)",
+   "boxed": "10",
+   "program": {
+    "ok": true,
+    "output": "6",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": false,
+   "status": "valid",
+   "oracle_answer": "6",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "6",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 1,
+   "n_answer_only": 1,
+   "n_accepted": 9,
+   "kept": false,
+   "accepted_answer": "6",
+   "solver_records": [
+    "27aa7152-b7c7-4717-a8cd-77a06d2e3854",
+    "5354dfeb-a2ba-4b04-8695-1baa6c5f6665",
+    "343a3a61-e09d-40ed-a402-971a94612b97",
+    "181c5dbc-a9dc-418b-b40c-f679ef469498",
+    "e1fee885-bd4b-43a1-8e53-1dec9b6cfd80",
+    "12044912-b530-4378-b14a-6448f854b265",
+    "3f080ee4-9369-4427-a2ea-78da60745a5c",
+    "215f1fc3-b6b2-432f-a0e5-b3dad4f2f139",
+    "ff435afe-08de-4154-b6a6-199591c93958",
+    "7f4174a3-d4b5-4a56-bf30-693a47dcdb2a"
+   ],
+   "solver_answers": [
+    "6",
+    "6",
+    "6",
+    "6",
+    "6",
+    null,
+    "6",
+    "6",
+    "6",
+    "6"
+   ]
+  },
+  {
+   "id": "r008-p01",
+   "round": 8,
+   "challenger_record": "721a7d49-6891-47bf-a71b-46c65d9fcfe8",
+   "question": "Let a 12‑letter word be formed from the alphabet $\\{A,B,C\\}$ with exactly four $A$’s, four $B$’s and four $C$’s.  \nWe say the word is **good** if for every prefix of the word the numbers of letters satisfy\n\n\\[\n\\#A \\le \\#B \\le \\#C .\n\\]\n\n(In particular, whenever an $A$ appears its count is not larger than the counts of $B$ and $C$; whenever a $B$ appears its count is at most the count of $C$.)  \n\nHow many good words are there?",
+   "boxed": "1848",
+   "program": {
+    "ok": true,
+    "output": "462",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": false,
+   "status": "valid",
+   "oracle_answer": "462",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "462",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "436",
+     "members": [
+      9
+     ],
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 9,
+   "kept": false,
+   "accepted_answer": "462",
+   "solver_records": [
+    "0dec0b9b-259c-48af-bf1e-134d25d233cb",
+    "a684b14c-3c5a-42c9-83d5-8cc5dda5f662",
+    "ebe5ac13-39de-4c9c-993f-22b24c0d1615",
+    "cb9ac0cd-61f9-4547-8de5-90df87d0533d",
+    "04c4be89-d234-4304-909c-cbf3cf0491cf",
+    "bb149695-a980-416e-884b-db09a6bbd5f9",
+    "9826a2da-0339-4ed4-b465-d8df004171f5",
+    "1c91287f-0269-4444-8476-2961c20824a5",
+    "2e41924c-0477-47b4-ae02-aa3a68a43dc5",
+    "bdcab382-b8f0-4adc-be1b-0e68f300e35b"
+   ],
+   "solver_answers": [
+    "462",
+    "462",
+    "462",
+    "462",
+    "462",
+    "462",
+    "462",
+    "462",
+    "462",
+    "436"
+   ]
+  },
+  {
+   "id": "r008-p02",
+   "round": 8,
+   "challenger_record": "404d9d69-f96f-472d-8000-7b6fee925d4d",
+   "question": "A cube is to be colored on its six faces using three colors \\(A,B,\\) and \\(C\\), each color being used on exactly two faces.  \nTwo colorings are considered the same if one can be obtained from the other by rotating the cube (only orientation-preserving rotations are allowed).  \n\nHow many distinct colorings of the cube are possible?",
+   "boxed": "6",
+   "program": {
+    "ok": true,
+    "output": "6",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "6",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "6",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 1,
+   "n_answer_only": 0,
+   "n_accepted": 9,
+   "kept": false,
+   "accepted_answer": "6",
+   "solver_records": [
+    "0b5238f8-a3ab-4533-836f-18f0b97b6cea",
+    "4f0921e2-a564-4ba2-990d-d6c8104141d8",
+    "d374d098-376b-4b7a-8993-c0bf332b265d",
+    "dca6b18d-96fd-45bb-939d-7c21985eceab",
+    "ee1b83b6-4f98-44de-b97f-a1544f354378",
+    "7161fc3a-4e8f-4690-be5e-94dc47352b4d",
+    "aac98ee0-ddfe-481a-8ded-d92de29963e6",
+    "b8b79a06-79c7-4dc4-819b-6d3f0f0d1c00",
+    "9af60d0b-11ff-4e7c-9118-4021b70dde59",
+    "f3669118-0bc4-4525-9217-6097886c1066"
+   ],
+   "solver_answers": [
+    "6",
+    "6",
+    "6",
+    "6",
+    "6",
+    "6",
+    "6",
+    "6",
+    "6",
+    null
+   ]
+  },
+  {
+   "id": "r008-p03",
+   "round": 8,
+   "challenger_record": "625782c7-e354-4dbc-9713-c5acef11b674",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "cut_off"
+  },
+  {
+   "id": "r008-p04",
+   "round": 8,
+   "challenger_record": "662843a6-c8f5-4dd3-a4f4-769cabc7ed2c",
+   "question": "How many partitions of the integer $20$ into distinct positive parts have the property that every part is congruent to $1$ or $2$ modulo $3$?",
+   "boxed": "18",
+   "program": {
+    "ok": true,
+    "output": "18",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "18",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "18",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 1,
+   "n_answer_only": 1,
+   "n_accepted": 9,
+   "kept": false,
+   "accepted_answer": "18",
+   "solver_records": [
+    "e57f4aac-a684-4cf8-b8bc-b83cbf2b90bb",
+    "ad80d234-5973-4c6e-84cf-5d8a76d5e81b",
+    "4033603e-a914-4b00-a489-752dbfde674d",
+    "6fef8c0a-1b62-45eb-9e4a-b0b848e7b98d",
+    "c6455290-56ed-4d10-813b-c3318c0e942c",
+    "037c876a-2af2-423f-8347-aa31d9a00c93",
+    "c6ea5419-10b5-438d-bffa-81d8c6434925",
+    "17c65f5d-3d4c-402b-8ba8-78c804d16a84",
+    "b01b4b10-bfd0-4bf6-8e90-b29291b40440",
+    "b31eb096-f3fa-44b4-be29-12b9afc0b5ab"
+   ],
+   "solver_answers": [
+    "18",
+    "18",
+    "18",
+    "18",
+    "18",
+    null,
+    "18",
+    "18",
+    "18",
+    "18"
+   ]
+  },
+  {
+   "id": "r008-p05",
+   "round": 8,
+   "challenger_record": "707cbe3f-d418-406f-b9c0-2e19a7dc06e7",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "cut_off"
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 4,
+  "kept": 0,
+  "statuses": {
+   "valid": 4,
+   "cut_off": 2
+  },
+  "mean_accepted_per_problem": 9.0,
+  "answer_only_share": 0.05,
+  "solver_accuracy_true": 0.9,
+  "accepted_but_wrong_share": 0.0,
+  "program_ok_rate": 0.6667,
+  "oracle_agrees_with_program": 1.0,
+  "probe_accuracy": 0.3,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 3695227,
+   "openai/gpt-oss-120b": 128914
+  },
+  "cut_off_calls": {
+   "challenger": 2,
+   "solver": 5
+  },
+  "empty_replies": {
+   "solver": 1
+  }
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.3,
+  "rows": [
+   {
+    "id": "aimo_validation_aime:0",
+    "answer": "116",
+    "correct": true,
+    "record": "5a8b2abd-7d3b-4ca7-b3d6-0f0df39cc878"
+   },
+   {
+    "id": "aimo_validation_aime:11",
+    "answer": null,
+    "correct": false,
+    "record": "3d2ca8e6-1a9f-4910-af82-789891a2fae2"
+   },
+   {
+    "id": "aimo_validation_aime:12",
+    "answer": "217",
+    "correct": false,
+    "record": "fde1fe8b-5535-48a8-9fb8-100092797faa"
+   },
+   {
+    "id": "aimo_validation_aime:13",
+    "answer": null,
+    "correct": false,
+    "record": "ed2b3cf9-587a-45bd-8656-f1546c895a71"
+   },
+   {
+    "id": "aimo_validation_aime:14",
+    "answer": "2225",
+    "correct": false,
+    "record": "b8e9fa88-87b1-4542-99f3-34bb56dcc7d1"
+   },
+   {
+    "id": "aime_2025:1",
+    "answer": "70",
+    "correct": true,
+    "record": "f675d808-0319-4ae3-bde4-1f3c6102928d"
+   },
+   {
+    "id": "aime_2025:10",
+    "answer": null,
+    "correct": false,
+    "record": "ddf2f1ca-4b9e-41a9-bc26-e287a302bbc6"
+   },
+   {
+    "id": "aime_2025:11",
+    "answer": "259",
+    "correct": true,
+    "record": "2f8718dd-bf45-46eb-8903-ae2190186868"
+   },
+   {
+    "id": "aime_2025:12",
+    "answer": "a+b=507+3=510",
+    "correct": false,
+    "record": "74c9e1d9-1a70-4e1b-80ed-740875e2ff07"
+   },
+   {
+    "id": "aime_2025:13",
+    "answer": "79",
+    "correct": false,
+    "record": "e5347840-2780-48a4-9136-290a6b1162dd"
+   }
+  ]
+ }
+}

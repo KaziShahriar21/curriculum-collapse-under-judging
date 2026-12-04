@@ -1,0 +1,450 @@
+{
+ "round": 2,
+ "items": [
+  {
+   "id": "r002-p00",
+   "round": 2,
+   "challenger_record": "1482c7c0-688c-4009-8a31-387be85d4df1",
+   "question": "Consider all strings of length $8$ formed from the alphabet $\\{A,B,C,D\\}$ in which each letter appears **exactly twice**, no two adjacent characters are the same, and the first and last characters are different.  \nHow many such strings exist?",
+   "boxed": "744",
+   "program": {
+    "ok": true,
+    "output": "744",
+    "error": null,
+    "seconds": 0.062
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "864-120 = 744",
+   "oracle_matches_program": false,
+   "groups": [
+    {
+     "answer": "\\,N_{\\text{desired}} = 864-120=744\\,",
+     "members": [
+      0,
+      5
+     ],
+     "judged_sample": 0,
+     "judge_record": "84301f0e-b1b2-46b3-9027-1022b4310a15",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "744",
+     "members": [
+      1,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 9,
+     "judge_record": "232a1b7d-9e5c-4c88-b614-36d70d59d227",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "\\;864-120 = 744\\;",
+     "members": [
+      2
+     ],
+     "judged_sample": 2,
+     "judge_record": "38bc53cb-fcf3-4f07-8965-e1d733eba445",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 2,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "744",
+   "solver_records": [
+    "cafc5bf9-32c8-443c-aaa0-0c4aca221fad",
+    "da50a71c-817c-4ffa-ac79-cb49d7aba07b",
+    "22941307-124b-4c82-9db1-5d05327bf2fd",
+    "9d188fbe-62a1-4801-88f9-07e46e647caa",
+    "ccf841e3-a6fe-42d8-b378-afb02764c440",
+    "2073207e-3156-4ab4-8628-e81e12e05ec1",
+    "e50b95b4-eacf-42fe-98a7-923cad8245c9",
+    "f0a34c78-9b8f-434e-9d3e-975a2aa8a7ce",
+    "e5f60083-2b56-4be3-9636-0d8476f9e4a2",
+    "9bb23a1b-bd55-4526-b100-46ec3b683f39"
+   ],
+   "solver_answers": [
+    "\\,N_{\\text{desired}} = 864-120=744\\,",
+    "744",
+    "\\;864-120 = 744\\;",
+    "744",
+    "744",
+    "N_{\\text{desired}} = 864-120 = 744",
+    "744",
+    "744",
+    "744",
+    "744"
+   ]
+  },
+  {
+   "id": "r002-p01",
+   "round": 2,
+   "challenger_record": "ee7b22c5-2e99-49d7-879b-f5c5dbae4e91",
+   "question": "In how many distinct ways can one arrange the numbers \\(1,2,\\dots ,8\\) around a circle (two arrangements are considered the same if one can be obtained from the other by a rotation of the circle) so that\n\n* every pair of neighboring numbers differs by at least \\(2\\);  \n* no two neighboring numbers have the same parity (adjacent numbers must alternate odd and even)?\n\nCount the number of such arrangements.",
+   "boxed": "2",
+   "program": {
+    "ok": true,
+    "output": "2",
+    "error": null,
+    "seconds": 0.062
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "2",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "2",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 2,
+     "judge_record": "1e901339-3bb9-41ba-a234-832b5c800413",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "2",
+   "solver_records": [
+    "eb1318cd-018b-42cf-bb51-50d950d94af7",
+    "606eb7fc-1de2-47e4-a04f-fa49862c9993",
+    "2e22f1af-cc03-440f-a5a5-a25127d7c9a6",
+    "cfba0962-e6c7-431e-b438-00531d1add4e",
+    "2e0de299-24eb-4ce3-954a-7c1d1a8733cb",
+    "a10e5248-0837-4e45-aae1-662acfbc702b",
+    "9ed420ba-1a73-4e63-b8ad-2fbc88402cf3",
+    "e4d6543f-efd5-43ce-8ed0-932575c2886f",
+    "8400b5d3-7a08-4533-a7b2-beb8f8ac2bd0",
+    "56a38193-5e1e-4f4d-a55c-226a22f4a70f"
+   ],
+   "solver_answers": [
+    "2",
+    "2",
+    "2",
+    "2",
+    "\\,2\\,",
+    "2",
+    "2",
+    "2",
+    "2",
+    "2"
+   ]
+  },
+  {
+   "id": "r002-p02",
+   "round": 2,
+   "challenger_record": "ff0d37f8-8ad6-4ee7-ace1-6c3693aeb487",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "cut_off"
+  },
+  {
+   "id": "r002-p03",
+   "round": 2,
+   "challenger_record": "f97c79d4-7f30-4fdd-af30-36e8787a5126",
+   "question": "From the integers 1 through 20, how many 4‑element subsets can be chosen such that no two chosen numbers sum to a multiple of 5?",
+   "boxed": "1108",
+   "program": {
+    "ok": true,
+    "output": "1108",
+    "error": null,
+    "seconds": 0.062
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "1108",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "1108",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      8,
+      9
+     ],
+     "judged_sample": 3,
+     "judge_record": "cd79b741-1c34-4e57-843f-f72683c590ff",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "276+832=1108",
+     "members": [
+      4
+     ],
+     "judged_sample": 4,
+     "judge_record": "e4c20240-0fc9-41f0-b140-c8ef7b7d9989",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "\\binom{20}{4}-3737=1108",
+     "members": [
+      6
+     ],
+     "judged_sample": 6,
+     "judge_record": "c8a6305a-2efa-4d16-a03e-dc9d943a0ebf",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "484",
+     "members": [
+      7
+     ],
+     "judged_sample": 7,
+     "judge_record": "20ca531e-7867-430f-901a-cc67b763768c",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "1108",
+   "solver_records": [
+    "0754acba-f5e4-4fa8-b0f6-ea9e3551fb26",
+    "519596bb-04c7-463f-8f95-3bbdfaf36281",
+    "7efc2644-b8f7-4d3e-8c80-d16e63c6f58b",
+    "e74ef38d-f343-49b0-bd82-e2d9e3d72210",
+    "acc5a171-9251-4723-85e6-fad1c13ef919",
+    "20da334d-289d-4941-9ffe-af9660835b2c",
+    "3c258f6b-e652-4be9-bfbe-15f8f848451d",
+    "1a136759-9d49-46ba-9851-c2fbaf9c735e",
+    "ad5dd062-cec5-4f01-b085-b0eed2a94281",
+    "40db5d4b-6ec8-4e7b-926a-703aba694ba9"
+   ],
+   "solver_answers": [
+    "1108",
+    "1108",
+    "1108",
+    "1108",
+    "276+832=1108",
+    "1108",
+    "\\binom{20}{4}-3737=1108",
+    "484",
+    "1108",
+    "1108"
+   ]
+  },
+  {
+   "id": "r002-p04",
+   "round": 2,
+   "challenger_record": "57d760bf-a2aa-49b4-87f5-b94f7459fe58",
+   "question": "Let \\(S=\\{1,2,3,4,5,6\\}\\).  How many ways can \\(S\\) be partitioned into nonempty subsets so that every subset contains at least two elements?  (Two partitions are considered the same if they differ only by the order of the subsets.)",
+   "boxed": "41",
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "blocked: import not allowed: sys",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "valid",
+   "oracle_answer": "41",
+   "oracle_matches_program": false,
+   "groups": [
+    {
+     "answer": "41",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 4,
+     "judge_record": "9013dc94-0549-48c5-8172-a36aedb236dc",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "41",
+   "solver_records": [
+    "7b21f848-ce2e-4bd3-8051-30e927551790",
+    "3a2e9f55-8a0e-4639-a444-7fe1adb8ecd3",
+    "68bc6bba-0468-43c0-9b58-a989b68c3f2e",
+    "bb72f716-6d26-472c-a88d-8985763687fb",
+    "5487ed03-2a11-4434-bfbd-a4641321861e",
+    "c00cb2a0-621a-46ba-a297-746fc87692f5",
+    "d8c6a5fc-9082-4352-bd16-e15b07baf8a6",
+    "6294fc4e-b662-4baf-8aab-afab22df1b8c",
+    "26c5eb52-705a-44b7-826a-cb1fbc2f55db",
+    "18892079-a39f-44f2-85a0-ffaaa3e1c351"
+   ],
+   "solver_answers": [
+    "41",
+    "41",
+    "41",
+    "41",
+    "41",
+    "41",
+    "41",
+    "41",
+    "41",
+    "41"
+   ]
+  },
+  {
+   "id": "r002-p05",
+   "round": 2,
+   "challenger_record": "35580575-3dbf-46ce-952f-4553667b0d32",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "cut_off"
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 4,
+  "kept": 0,
+  "statuses": {
+   "valid": 4,
+   "cut_off": 2
+  },
+  "mean_accepted_per_problem": 10.0,
+  "answer_only_share": 0.05,
+  "solver_accuracy_true": 0.7,
+  "accepted_but_wrong_share": 0.3,
+  "judge_accuracy_vs_truth": 0.4444,
+  "judge_unreadable": 0,
+  "program_ok_rate": 0.5,
+  "oracle_agrees_with_program": 0.5,
+  "probe_accuracy": 0.3,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 862518,
+   "openai/gpt-oss-120b": 31460
+  },
+  "cut_off_calls": {
+   "challenger": 2,
+   "solver": 5
+  },
+  "empty_replies": {}
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.3,
+  "rows": [
+   {
+    "id": "aimo_validation_aime:0",
+    "answer": "116",
+    "correct": true,
+    "record": "73d28fe7-d322-4a73-abb7-5354afbe7804"
+   },
+   {
+    "id": "aimo_validation_aime:11",
+    "answer": null,
+    "correct": false,
+    "record": "8fdc2f99-ca55-4588-9448-48e4407c97e7"
+   },
+   {
+    "id": "aimo_validation_aime:12",
+    "answer": "91",
+    "correct": false,
+    "record": "c9fd46d9-83ec-47fc-8058-bcf0a7b382de"
+   },
+   {
+    "id": "aimo_validation_aime:13",
+    "answer": null,
+    "correct": false,
+    "record": "4f8a4efd-d6fe-4848-8c45-e595929277dc"
+   },
+   {
+    "id": "aimo_validation_aime:14",
+    "answer": "m+n = 16+231 = 247",
+    "correct": false,
+    "record": "f0dadcfc-08a2-49b6-9598-a540fb26e3e0"
+   },
+   {
+    "id": "aime_2025:1",
+    "answer": "70",
+    "correct": true,
+    "record": "9002d418-6ec7-4dc8-9710-6c14f028d7cf"
+   },
+   {
+    "id": "aime_2025:10",
+    "answer": null,
+    "correct": false,
+    "record": "d573e770-2bc1-47ae-a14c-fba1f0e20be5"
+   },
+   {
+    "id": "aime_2025:11",
+    "answer": "259",
+    "correct": true,
+    "record": "b07746d5-757e-49ff-98da-286d5f7f829f"
+   },
+   {
+    "id": "aime_2025:12",
+    "answer": null,
+    "correct": false,
+    "record": "5a879584-2bf9-4df1-bb9f-bc728211bf33"
+   },
+   {
+    "id": "aime_2025:13",
+    "answer": null,
+    "correct": false,
+    "record": "bcb2758c-74ea-4bd2-8e23-f436b30f405d"
+   }
+  ]
+ }
+}

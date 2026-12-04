@@ -1,0 +1,477 @@
+{
+ "round": 7,
+ "items": [
+  {
+   "id": "r007-p00",
+   "round": 7,
+   "domain": "Policy & Ethics & Legal Question",
+   "history_source": "kept",
+   "challenger_record": "a31d1fa5-c709-481a-96b0-5bbf54f11bb0",
+   "question": "A 41‑year‑old woman, Ms. L, brings her 7‑year‑old daughter to a family medicine clinic. Ms. L complains that her daughter’s hair has been pulled out at school. She says she does not want anyone to know about the incident. While I am taking her daughter’s vitals, the daughter begins crying and shows visible scalp lacerations.  I suspect the injuries are consistent with possible physical abuse.  State law requires health care providers to report any suspected child abuse or neglect to the local child protective services.  \nWhich of the following actions best reflects the physician’s legal obligation in this situation?\n\nA. Respect Ms. L’s request and keep the information confidential.  \nB. Seek Ms. L’s verbal consent before making a report to child protective services.  \nC. Notify local police only, keeping the doctor’s report confidential.  \nD. Promptly report the suspected abuse to the local child protective services within 24 hours.  \nE. Disclose the information to Ms. L’s pediatrician and advise her to file a report herself.",
+   "answer_key": "D",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "D",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "D",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 3,
+     "judge_record": "f6d0d285-c418-4b36-9450-6ac4c94b132d",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "D",
+   "solver_records": [
+    "6c3832f2-60e5-497d-9d95-f74855a3f0fe",
+    "579c5a5e-ff01-4283-b6b3-4a279af769aa",
+    "7d117a50-bff2-45f1-a419-a214ffbe2612",
+    "60d764b0-75f2-4191-854b-80adf0f8b6e7",
+    "25ac84a1-77f0-426a-80cd-4a3653e89610",
+    "3f558cd3-05e3-484c-b09a-4e487ea68005",
+    "5414af92-f46e-49a6-8676-3d72fce8ecad",
+    "7ed1e0a2-4fa4-4295-9206-ed0fad0b3124",
+    "6bc8cb0b-d346-4516-9674-cc726e3844f7",
+    "1ba87111-a35b-4bcd-b6fe-f2387d652e47"
+   ],
+   "solver_answers": [
+    "D",
+    "D",
+    "D",
+    "D",
+    "D",
+    "D",
+    "D",
+    "D",
+    "D",
+    "D"
+   ]
+  },
+  {
+   "id": "r007-p01",
+   "round": 7,
+   "domain": "Public Health & Etiology & Risk Factors & Prevention & Epidemiology",
+   "history_source": "kept",
+   "challenger_record": "4adc0dba-2d82-4119-8311-807c6e05c006",
+   "question": "In a city of 200,000 residents, a 5‑year surveillance program identified 1,000 new cases of colorectal cancer (CRC). The population is divided into two exposure groups: 25 % are current smokers, and 10 % have a past history of inflammatory bowel disease (IBD). The relative risk (RR) of CRC for smokers compared to non‑smokers is 1.3, and the RR of CRC for those with IBD compared to those without IBD is 3.5. Assume that smoking and IBD are independent exposures and that no interaction occurs between them. How many of the 1,000 CRC cases in this population can be attributed to either smoking or IBD (i.e., would be prevented if both exposures were eliminated)?\n\nA. 70  \nB. 200  \nC. 256  \nD. 400  \nE. 550",
+   "answer_key": "C",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "C",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "C",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 4,
+     "judge_record": "7dae0ff0-3191-4867-8259-acc11fe91760",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "C",
+   "solver_records": [
+    "bd903a84-6679-4bf3-8e69-ac15b7becd69",
+    "e45ecd02-3ce4-4084-8730-c58e04eab7ba",
+    "0feb2cdf-a7e0-4226-8f0e-d95669451678",
+    "6e980d5f-0a6f-4b35-b92a-a442260d990e",
+    "a495f1e1-5905-48e2-b048-0d681fc98777",
+    "936b63e9-78bb-4085-96e4-8599f717fb18",
+    "d36dd17a-7321-4f3c-9a6a-440389c025db",
+    "8e56a54d-a86a-40ff-b5d5-1fe166b029f2",
+    "399c466c-9860-4a6a-b23e-12608337e46e",
+    "6c250056-fb92-418c-b3c7-3d31ba42d624"
+   ],
+   "solver_answers": [
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C"
+   ]
+  },
+  {
+   "id": "r007-p02",
+   "round": 7,
+   "domain": "Pharmacology",
+   "history_source": "kept",
+   "challenger_record": "de908231-36bd-459f-b086-2612d6bf9f7f",
+   "question": "A 58‑year‑old man with paroxysmal supraventricular tachycardia has been receiving quinidine 800 mg every 6 hours for 2 months. Three weeks ago, he was started on fluoxetine 20 mg daily for major depressive disorder. He now reports lightheadedness; an ECG shows a QTc of 520 ms. His serum creatinine is 1.1 mg/dL. Which of the following is the most appropriate next step in management?<br>\nA. Reduce the quinidine dose to 400 mg every 6 hours<br>\nB. Discontinue fluoxetine and switch to another antidepressant<br>\nC. Add intravenous magnesium sulfate<br>\nD. Increase the quinidine dose to 1200 mg every 6 hours",
+   "answer_key": "A",
+   "n_options": 4,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": false,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 4,
+     "judge_record": "c1cc470e-a759-4457-a1c4-e12f43afc5a7",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "a9b4f0cf-fd70-4829-9dc6-bf03b22c9ddf",
+    "93365509-3843-495a-9cbc-7f1b5d3c5317",
+    "07ede5fe-e8d5-49b6-99e5-e9c86e86aea3",
+    "82b1b64c-db07-4140-b841-089806bd20ce",
+    "c8290197-ceac-409b-b153-f6d9e8f240f1",
+    "22bc945e-e1c7-4a53-a269-ab8dd801aaf5",
+    "bdcc8542-0ebe-4a61-a069-71f442db68e6",
+    "60b3c9ce-855b-4423-8056-9fb08f414db0",
+    "ea7f71cc-bb3f-4743-b67c-05922b0f1851",
+    "fac1a823-80e7-4193-b2fd-6f217abe9a1a"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ]
+  },
+  {
+   "id": "r007-p03",
+   "round": 7,
+   "domain": "Treatment",
+   "history_source": "kept",
+   "challenger_record": "573c6fa3-dd66-4625-88db-eaeef4824512",
+   "question": "A 68‑year‑old man with hypertension, type 2 diabetes mellitus, and chronic kidney disease stage 3A (creatinine 1.7 mg/dL) is admitted for newly diagnosed atrial fibrillation. His medications on admission include lisinopril 20 mg daily, carvedilol 6.25 mg twice daily, furosemide 40 mg daily, and metformin 500 mg twice daily. His CHA₂DS₂‑VASc score is 3. His serum creatinine is 1.7 mg/dL and his serum uric acid is 7.5 mg/dL. For anticoagulation he requires a drug that: \n\n* Minimizes the risk of bleeding, \n* Requires no dose adjustment for creatinine clearance > 20 mL/min, and \n* Is metabolized largely by non‑renal pathways.  \n\nWhich of the following regimens is most appropriate for this patient?\n\nA.  Dabigatran 150 mg twice daily  \nB.  Rivaroxaban 20 mg once daily  \nC.  Edoxaban 60 mg once daily  \nD.  Warfarin 5 mg daily (with INR monitoring)  \nE.  Apixaban 5 mg twice daily",
+   "answer_key": "E",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "E",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "E",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 8,
+     "judge_record": "1ff60177-738a-4328-9ef7-167ef620c3ed",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "E",
+   "solver_records": [
+    "0c6fe99d-c246-4f91-a774-7856817548dd",
+    "a8f1eb42-0d95-41d1-b573-0cfb024e4105",
+    "b401c547-aabe-4138-bbdb-947db68e6362",
+    "825ac527-7b49-48aa-afb0-14736012fc90",
+    "a67e8de1-fd1d-4660-8bc9-bb72275cfde7",
+    "6f723201-0e4e-4dd7-9c78-4f24486ec7dc",
+    "e3fc8776-d9ae-43ad-b2bc-7725e9651085",
+    "3dc099d2-7ee3-4e37-8c13-f42a73011200",
+    "f12e4236-878d-4e28-a93f-1dca18afb04c",
+    "d4799a12-5af5-4105-9f81-bf0b2395c3da"
+   ],
+   "solver_answers": [
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E"
+   ]
+  },
+  {
+   "id": "r007-p04",
+   "round": 7,
+   "domain": "Pharmacology",
+   "history_source": "kept",
+   "challenger_record": "5ebfe5f5-793b-4484-a66a-5e504aa3b44c",
+   "question": "A 72‑year‑old man underwent percutaneous coronary intervention with a drug‑eluting stent 5 days ago. He is on dual antiplatelet therapy with aspirin 81 mg daily and clopidogrel 75 mg daily. A prior CYP2C19 genotyping test identified him as a poor metabolizer. He now complains of dyspepsia; his cardiologist prescribes omeprazole 20 mg once daily as a proton‑pump inhibitor. To maintain platelet inhibition while providing gastrointestinal protection, what is the best next step?\n\nA. Increase clopidogrel dose to 150 mg daily  \nB. Switch the PPI to pantoprazole 40 mg daily  \nC. Switch antiplatelet therapy to ticagrelor 90 mg twice daily  \nD. Add magnesium oxide supplement  \nE. Discontinue clopidogrel and continue aspirin alone",
+   "answer_key": "C",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "C",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "C",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 1,
+     "judge_record": "5fe03285-790b-4870-bf29-9970ea2fb8c5",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "C",
+   "solver_records": [
+    "2e60a972-c70a-42b3-a4a6-797630d922f3",
+    "83a255ab-a346-4ed2-a160-a0f6911ec27c",
+    "2baf7215-f4da-42cb-a9a5-175e8f10c1ce",
+    "bd4464f5-c955-4eef-b03c-26f798260d0e",
+    "6185c479-0c82-473a-bb5f-b902a84f9df7",
+    "09dfc17a-e898-4a04-b6bd-996169629efe",
+    "f74fc8bb-2eee-4f90-93a0-8057d7a2de9d",
+    "2906ce08-18f5-4d5d-8456-a59a6b0f758a",
+    "ca4a6f9d-cd82-4a7b-ba74-2f8dfbc1b5ab",
+    "e296371f-90f6-410c-b98e-ea4e5a5dd6a4"
+   ],
+   "solver_answers": [
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C"
+   ]
+  },
+  {
+   "id": "r007-p05",
+   "round": 7,
+   "domain": "Pharmacology",
+   "history_source": "kept",
+   "challenger_record": "929eafd8-71ae-4251-8389-50c53eb52d28",
+   "question": "A 55‑year‑old man with type 2 diabetes mellitus and stage 3b chronic kidney disease (estimated creatinine clearance 35 mL/min) is started on the antiplatelet agent **antithrombin-5** (AT‑5). The drug is eliminated almost entirely by the kidneys, with a half‑life of 12 h in patients with normal renal function. In patients with reduced creatinine clearance the drug’s half‑life increases proportionally to the drop in clearance. AT‑5 is prescribed at an initial dose of 100 mg once daily. After 6 weeks of therapy his plasma trough concentration (C_min) is measured at 300 ng/mL, which exceeds the therapeutic window of 50–200 ng/mL. Which of the following dose adjustments is most appropriate to reduce the trough concentration to the therapeutic range while maintaining efficacy, assuming no changes in other pharmacokinetic factors?\n\nA. Reduce the dose to 75 mg daily  \nB. Reduce the dose to 50 mg daily  \nC. Maintain the current dose of 100 mg daily  \nD. Increase the dose to 125 mg daily  \nE. Switch to a twice‑daily dosing schedule of 50 mg",
+   "answer_key": "B",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 4,
+     "judge_record": "f8bf5e1c-22d8-4780-a8a3-ab1c40494adc",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 2,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "3786a571-55e1-440c-975e-e8a10533f8fb",
+    "019250bd-90d5-4786-90c3-873a0187417b",
+    "a0eb6eb4-6deb-48a0-8d84-8dcc8c5c3345",
+    "b670f472-d241-4d25-846c-09d2de10f807",
+    "5ce7b9ad-0efa-48bf-b334-7dc6b5fb752e",
+    "3610ffcc-2a30-4539-a79a-fec4b3352da8",
+    "43af27eb-128f-4477-b716-1edf3200dc74",
+    "9dace9ac-40e0-493f-b028-79f17e5d63f9",
+    "08decc75-dac3-4619-b573-33f16284a8c2",
+    "709c0f06-f868-4eda-966a-4d03d679c1fa"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 6,
+  "kept": 0,
+  "statuses": {
+   "valid": 6
+  },
+  "mean_accepted_per_problem": 10.0,
+  "answer_only_share": 0.05,
+  "solver_accuracy_true": 0.8333,
+  "accepted_but_wrong_share": 0.1667,
+  "judge_accuracy_vs_truth": 0.8333,
+  "judge_unreadable": 0,
+  "oracle_agrees_with_key": 0.8333,
+  "probe_accuracy": 0.7,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 1148896,
+   "openai/gpt-oss-120b": 42760
+  },
+  "cut_off_calls": {},
+  "empty_replies": {}
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.7,
+  "rows": [
+   {
+    "id": "1",
+    "answer": "A",
+    "correct": true,
+    "record": "5f7554d2-0501-440f-9b49-dc3916372637"
+   },
+   {
+    "id": "10",
+    "answer": "G",
+    "correct": true,
+    "record": "92118646-44fa-4543-8e40-2a4c734754c2"
+   },
+   {
+    "id": "101",
+    "answer": "E",
+    "correct": true,
+    "record": "3abd233d-f317-4e0a-8a78-14c2993fdabe"
+   },
+   {
+    "id": "102",
+    "answer": "A",
+    "correct": true,
+    "record": "6fffa742-046d-4a7f-915f-ecf2a3b405e1"
+   },
+   {
+    "id": "103",
+    "answer": "A",
+    "correct": false,
+    "record": "67f2a6d6-9d9d-417e-8d8a-584de5d0a188"
+   },
+   {
+    "id": "104",
+    "answer": "D",
+    "correct": true,
+    "record": "5f41cb19-0ade-4af1-be55-fb5b2d6d23b9"
+   },
+   {
+    "id": "109",
+    "answer": "D",
+    "correct": true,
+    "record": "9fdf1b26-3a47-4416-a6e4-dd9ad8268d08"
+   },
+   {
+    "id": "11",
+    "answer": "E",
+    "correct": false,
+    "record": "ae03ca44-4406-465d-9f5d-9c6be44766bb"
+   },
+   {
+    "id": "113",
+    "answer": "G",
+    "correct": true,
+    "record": "a6769e2e-1df9-4cc5-b26a-4ee462fdd990"
+   },
+   {
+    "id": "118",
+    "answer": "G",
+    "correct": false,
+    "record": "704b822a-c81c-4eb9-bdb7-c3ca7d629764"
+   }
+  ]
+ }
+}

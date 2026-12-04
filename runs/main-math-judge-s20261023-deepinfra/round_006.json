@@ -1,0 +1,400 @@
+{
+ "round": 6,
+ "items": [
+  {
+   "id": "r006-p00",
+   "round": 6,
+   "challenger_record": "4d29123b-eb63-414e-a64c-9910d5bb7af9",
+   "question": "Let \\(S\\) be the set of all positive integers \\(n\\le 200\\) that satisfy\n\\[\nn \\mid 2^{\\,n}-2 .\n\\]\nFind the sum of all elements of \\(S\\).",
+   "boxed": "4228",
+   "program": {
+    "ok": true,
+    "output": "4228",
+    "error": null,
+    "seconds": 0.062
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "4228",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "4228",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 9,
+     "judge_record": "2ebda91f-9cb1-4c51-a4c9-3f16df27fcf5",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "4228",
+   "solver_records": [
+    "f03be654-c908-4a61-b2c9-703076b4ccb8",
+    "7ebd7a0a-f0cc-4939-9714-1a8bf7279390",
+    "e1a8052f-9fbe-4502-bba8-0b857937b3dd",
+    "52490e47-4c20-45e5-b385-e71f7a9c8a77",
+    "77ba9831-0b29-42ae-b9ba-b35847ca7663",
+    "5bb4afd7-e050-4bd5-92d9-d2635ebdbb26",
+    "eea4b833-dea9-49d2-b3af-c11a5055c588",
+    "9486a894-11cc-4f79-93f2-a0190a8917cc",
+    "1fcecb22-f00f-4ce6-9265-594aa04ba467",
+    "da9de4b6-1e59-4b47-9528-7fcd3e6ff6df"
+   ],
+   "solver_answers": [
+    "4228",
+    "4228",
+    "4228",
+    "4228",
+    "4228",
+    "4228",
+    "4228",
+    "4228",
+    "4228",
+    "4228"
+   ]
+  },
+  {
+   "id": "r006-p01",
+   "round": 6,
+   "challenger_record": "285885aa-c76b-4bd9-b5fe-bc0e640a1673",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "cut_off"
+  },
+  {
+   "id": "r006-p02",
+   "round": 6,
+   "challenger_record": "a514666f-2524-42c6-9ef3-37e30b0dd616",
+   "question": "On a \\(4\\times4\\) chessboard, how many arrangements are there of eight identical rooks such that:\n\n* each row contains exactly two rooks,\n* each column contains exactly two rooks, and\n* no two rooks occupy horizontally or vertically adjacent squares?\n\nTwo arrangements that differ by the position of any rook are considered distinct.  \n\nProvide the total number of such arrangements.",
+   "boxed": "2",
+   "program": {
+    "ok": true,
+    "output": "2",
+    "error": null,
+    "seconds": 0.078
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "2",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "2",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 8,
+     "judge_record": "a5c8f4ca-dd71-4e0c-80be-61129388e12d",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 2,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "2",
+   "solver_records": [
+    "ed9ff64d-d8e0-489c-a092-c27d56f22301",
+    "97ad67be-1eec-452a-bf4d-2aadce33435d",
+    "b479f072-87b1-4365-a88c-4132487574e6",
+    "dbb2f6d5-152a-474a-ba8a-d9afbea297eb",
+    "8b49fc92-d596-4768-baf0-536952e4a318",
+    "480b8e19-5768-4f96-afa4-35d61a98cbd1",
+    "558ff05d-19d2-456c-816a-a042d6f5d55a",
+    "ac7b95b0-a15e-42ec-aa33-e99963c9dc07",
+    "fedad889-a8c5-4937-b5a2-f01aa4c17314",
+    "fb4d7578-4a32-4602-904d-9363bef42c39"
+   ],
+   "solver_answers": [
+    "2",
+    "2",
+    "2",
+    "2",
+    "2",
+    "2",
+    "2",
+    "2",
+    "2",
+    "2"
+   ]
+  },
+  {
+   "id": "r006-p03",
+   "round": 6,
+   "challenger_record": "e3ef70cc-9b7e-4406-884f-a7e34b966fd2",
+   "question": "Let \\(n\\) be a positive integer with decimal expansion written in the usual way (no leading zeroes).  \nWe say that \\(n\\) is **good** if the product of all its base‑10 digits is divisible by 3 but not by 9.  \n(For example, the number \\(132\\) is good because \\(1\\cdot3\\cdot2=6\\), which is divisible by 3 and not by 9; the number \\(90\\) is not good because its digit product is 0, which is divisible by 9.)\n\nCount how many positive integers \\(n\\le 1000\\) are good.  Provide that count.",
+   "boxed": "242",
+   "program": {
+    "ok": true,
+    "output": "242",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "242",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "242",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 6,
+     "judge_record": "8cbaca57-09a4-49be-b94b-38fcd17316a9",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "242",
+   "solver_records": [
+    "7fbf9219-fa2a-486a-8d3e-578d908b5e05",
+    "baeed4ee-e988-48c1-a356-d5be5fffef58",
+    "3682550c-8b9d-4d5d-87a4-3759cf40680d",
+    "8802fbcb-c28c-454c-b795-4ff060229ab3",
+    "4c048424-bb72-44bb-9472-55efd6969b9f",
+    "a6e23c59-89d4-483b-8a73-b0aa022b5015",
+    "eb251231-3803-47aa-b3b4-e63ea80230ee",
+    "e65f4636-c3cd-4f88-9faa-656448e264db",
+    "c5155b57-668d-4c82-ad4c-f6b88cdec7f7",
+    "c8e7917f-b3c9-48de-b32d-48abd8c7b65d"
+   ],
+   "solver_answers": [
+    "242",
+    "242",
+    "242",
+    "242",
+    "242",
+    "242",
+    "242",
+    "242",
+    "242",
+    "242"
+   ]
+  },
+  {
+   "id": "r006-p04",
+   "round": 6,
+   "challenger_record": "7b10bbd9-dd89-4435-b4a3-ff78b0b24740",
+   "question": "Let $S$ be the set of all $6$‑element subsets of $\\{1,2,\\dots,15\\}$ such that no two elements of a subset differ by $1$ (i.e., the subset contains no consecutive integers).  \nFor each such subset, compute the sum of its six elements.  \nHow many subsets in $S$ have a sum that is a multiple of $5$?",
+   "boxed": "42",
+   "program": {
+    "ok": true,
+    "output": "42",
+    "error": null,
+    "seconds": 0.062
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "42",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "42",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 9,
+     "judge_record": "4d4b5fd1-8ba6-4646-a352-7ddf7eddf582",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "42",
+   "solver_records": [
+    "f0535184-24ec-4657-a0b0-227282640bd3",
+    "5e9972be-60dd-48db-a215-ee7d3a440620",
+    "81c17637-45fd-4092-83dd-5cbf13a42c55",
+    "c2f1afb4-d829-482d-ab2f-847fda1e60c7",
+    "198f8d42-e517-477e-a3b1-a37d5ade1683",
+    "da72e700-ebdc-46d4-a8f3-64859d2b115e",
+    "ddf5415d-256b-4b13-a016-c85faa71cc71",
+    "ed2c23b6-7626-47ce-aec1-4547a9e1bb66",
+    "687d4025-9a5c-48f1-900e-8986dd03c851",
+    "db9669b2-ad27-41aa-9bf3-d7716b55eec1"
+   ],
+   "solver_answers": [
+    "42",
+    "42",
+    "42",
+    "42",
+    "42",
+    "42",
+    "42",
+    "42",
+    "42",
+    "42"
+   ]
+  },
+  {
+   "id": "r006-p05",
+   "round": 6,
+   "challenger_record": "8f309ff4-fb1f-411e-a216-2e847a676bdf",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "cut_off"
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 4,
+  "kept": 0,
+  "statuses": {
+   "valid": 4,
+   "cut_off": 2
+  },
+  "mean_accepted_per_problem": 10.0,
+  "answer_only_share": 0.1,
+  "solver_accuracy_true": 1.0,
+  "accepted_but_wrong_share": 0.0,
+  "judge_accuracy_vs_truth": 1.0,
+  "judge_unreadable": 0,
+  "program_ok_rate": 0.6667,
+  "oracle_agrees_with_program": 1.0,
+  "probe_accuracy": 0.7,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 3333777,
+   "openai/gpt-oss-120b": 113804
+  },
+  "cut_off_calls": {
+   "challenger": 2,
+   "solver": 1
+  },
+  "empty_replies": {}
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.7,
+  "rows": [
+   {
+    "id": "aimo_validation_aime:0",
+    "answer": "116",
+    "correct": true,
+    "record": "56c920c4-f436-4c94-8bc6-09f15343f00f"
+   },
+   {
+    "id": "aimo_validation_aime:11",
+    "answer": null,
+    "correct": false,
+    "record": "e2845905-afda-4710-a41a-ec3c3bc40c3e"
+   },
+   {
+    "id": "aimo_validation_aime:12",
+    "answer": "289",
+    "correct": true,
+    "record": "04399399-cc06-4453-afd4-598bdb357a13"
+   },
+   {
+    "id": "aimo_validation_aime:13",
+    "answer": "15",
+    "correct": false,
+    "record": "40cdbe44-9657-4178-9af9-cc02f92cae28"
+   },
+   {
+    "id": "aimo_validation_aime:14",
+    "answer": "247",
+    "correct": true,
+    "record": "e20d99cc-4bcc-4076-8d7f-2563c2771c42"
+   },
+   {
+    "id": "aime_2025:1",
+    "answer": "70",
+    "correct": true,
+    "record": "7848a487-7535-48ea-9dac-8cea9f38d5ff"
+   },
+   {
+    "id": "aime_2025:10",
+    "answer": "81",
+    "correct": true,
+    "record": "0dc4fec9-92bc-4ee7-94a7-9c19543d3307"
+   },
+   {
+    "id": "aime_2025:11",
+    "answer": "259",
+    "correct": true,
+    "record": "43c9ec8c-bc60-42c1-b581-b0fc91af7af4"
+   },
+   {
+    "id": "aime_2025:12",
+    "answer": "510",
+    "correct": true,
+    "record": "4d714d37-ca1d-4be0-ae10-330768791bde"
+   },
+   {
+    "id": "aime_2025:13",
+    "answer": "\\dfrac{490}{3}",
+    "correct": false,
+    "record": "df575b37-ca14-457b-99f2-aebf485084d7"
+   }
+  ]
+ }
+}

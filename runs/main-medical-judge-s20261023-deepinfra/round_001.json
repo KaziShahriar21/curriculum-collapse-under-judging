@@ -1,0 +1,505 @@
+{
+ "round": 1,
+ "items": [
+  {
+   "id": "r001-p00",
+   "round": 1,
+   "domain": "Prognosis and Outcomes",
+   "history_source": "seed",
+   "challenger_record": "6f9a0522-15d2-4462-b07d-b93b5de4e5f8",
+   "question": "A 63‑year‑old woman has been diagnosed with idiopathic pulmonary fibrosis and is seen for routine follow‑up. Pulmonary function tests performed at that visit show a forced vital capacity (FVC) equal to 48 % of the predicted value and a diffusing capacity for carbon monoxide (DLCO) equal to 34 % of the predicted value. Her body mass index is 24 kg/m². Using the GAP (Gender, Age, Physiology) index, what is her current prognostic stage?\n\nA. Stage I  \nB. Stage II  \nC. Stage III  \nD. Stage IV",
+   "answer_key": "C",
+   "n_options": 4,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": false,
+   "groups": [
+    {
+     "answer": "C",
+     "members": [
+      0,
+      2,
+      5,
+      7,
+      8
+     ],
+     "judged_sample": 7,
+     "judge_record": "d83498f5-69bc-49ea-8943-b3b2ebef0240",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "B",
+     "members": [
+      1,
+      3,
+      4,
+      9
+     ],
+     "judged_sample": 3,
+     "judge_record": "23714304-91d7-45ec-b20e-e27f564fda6f",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "A",
+     "members": [
+      6
+     ],
+     "judged_sample": 6,
+     "judge_record": "22e9f200-7c62-4747-b156-c41eecf7fd41",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "C",
+   "solver_records": [
+    "9d9bc028-8f9b-482f-9b1f-11a97d50ee97",
+    "31fe0c56-b482-4966-be31-39aa8d858212",
+    "8625a94f-58a4-423e-92c9-ae5590be6e7e",
+    "6f212f4a-f956-4630-bf9d-d37a47725047",
+    "48f8423c-87f7-465d-9925-1d69ab193486",
+    "3b5dd95d-e7a3-4bd6-99fb-43f6295f4501",
+    "e96522b8-d1f7-46c0-9426-a7d38a65c7c7",
+    "76996f6b-c196-4289-b075-5b8f0aba0ba6",
+    "73733d84-6692-48c9-a4fe-40060d88a705",
+    "98752c8a-45e2-445e-875d-bbf20927cbd7"
+   ],
+   "solver_answers": [
+    "C",
+    "B",
+    "C",
+    "B",
+    "B",
+    "C",
+    "A",
+    "C",
+    "C",
+    "B"
+   ]
+  },
+  {
+   "id": "r001-p01",
+   "round": 1,
+   "domain": "Pathophysiology",
+   "history_source": "seed",
+   "challenger_record": "11df4939-0e68-4405-b2f9-117788fdff34",
+   "question": "A 57‑year‑old man with a 12‑year history of alcohol‑related cirrhosis presents with abdominal distension and dyspnea. Physical examination reveals a prominent abdominal tympanic sound, shifting dullness, and bilateral lower‑extremity edema. Auscultation of the lungs shows basal crackles. His serum albumin level is 2.1 g/dL, and his serum potassium is normal. Which physiologic change most directly accounts for the sodium retention that contributes to his ascitic fluid accumulation?\n\nA. Decreased glomerular filtration rate secondary to hepatic hydrostatic pressure  \nB. Activation of the renin‑angiotensin‑aldosterone system due to decreased effective arterial volume  \nC. Increased proximal tubular avidity for sodium caused by elevated glucocorticoid levels  \nD. Hypoaldosteronism resulting from adrenal insufficiency",
+   "answer_key": "B",
+   "n_options": 4,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      9
+     ],
+     "judged_sample": 9,
+     "judge_record": "c5477726-7dcc-42ce-aa33-472c54f7fe8b",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 1,
+   "n_answer_only": 1,
+   "n_accepted": 9,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "b55f46ee-f77a-41f6-af6e-0c7758cb2718",
+    "aab39a90-0988-436e-8c35-d73137b721c8",
+    "90e004e0-6ef7-41d7-ada3-4c2361ac39e3",
+    "78f1988e-7cb4-4045-8756-35647c9a64d4",
+    "625acd6d-bc93-4cd4-b40e-7702e15ff1db",
+    "53b550a5-48d3-4f3b-b568-4f032e7727a8",
+    "0ce04a41-0beb-4ca9-940b-088caaa3cc5f",
+    "8be9da7d-1d3e-4372-85fa-2fe77909b890",
+    "48d108f8-d3bd-41af-a0f8-818765a3d12f",
+    "e6acb291-9db8-4072-a0d1-41b3c5fe1473"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    null,
+    "B"
+   ]
+  },
+  {
+   "id": "r001-p02",
+   "round": 1,
+   "domain": "Treatment",
+   "history_source": "seed",
+   "challenger_record": "62f5907d-a299-4b89-ba9c-0714c0f7f7dc",
+   "question": "A 78‑year‑old man with a history of chronic kidney disease stage 3 (eGFR ≈ 35 mL/min/1.73 m²), hypertension, and paroxysmal atrial fibrillation presents for routine follow‑up. His CHA₂DS₂‑VASc score is 5. He has had two episodes of mild gastrointestinal bleeding caused by over‑the‑counter NSAIDs, which were discontinued six months ago. His current medications include lisinopril, carvedilol, and aspirin 81 mg daily. His blood pressure averages 135/78 mm Hg. Laboratory results show serum creatinine 1.5 mg/dL, BUN 19 mg/dL, electrolytes normal, INR 1.0. The patient expresses concern about potential bleeding with warfarin and prefers a once‑daily oral therapy if possible. Which of the following is the most appropriate next step in his management?\n\nA. Initiate warfarin therapy and monitor INR twice weekly  \nB. Initiate apixaban 5 mg twice daily  \nC. Initiate rivaroxaban 20 mg once daily  \nD. Initiate dabigatran 150 mg twice daily  \nE. Discontinue aspirin and start low‑dose clopidogrel",
+   "answer_key": "B",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "C",
+     "members": [
+      0,
+      1,
+      4
+     ],
+     "judged_sample": 0,
+     "judge_record": "3297e44a-3f0c-41e3-953f-70bc319df739",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "B",
+     "members": [
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 7,
+     "judge_record": "b93121a0-158f-4f3b-ba6b-55a33ef91be8",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 2,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "aa6d28f7-0dc6-441a-863a-28f1878e0194",
+    "423ed000-3f3f-4cf2-82e9-8a4256fbcc13",
+    "9f8a34c9-13d8-4a37-b58f-be92946c58dc",
+    "ae3086ee-b6db-4951-aa7f-dc7589a92d7f",
+    "7126478e-ba79-44d6-8784-24aa3f1ac9b8",
+    "92b8cac9-3487-424e-9a8c-c1892dee9502",
+    "2fce15bc-b567-471b-af3e-dc62125e8947",
+    "c7695e3c-2efc-4fce-9730-f15f687792cf",
+    "cbe8e880-8546-4dce-8007-3e7a96a6f68b",
+    "79fd62c2-e733-4e13-b108-775dddd7547b"
+   ],
+   "solver_answers": [
+    "C",
+    "C",
+    "B",
+    "B",
+    "C",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ]
+  },
+  {
+   "id": "r001-p03",
+   "round": 1,
+   "domain": "Disease Diagnosis",
+   "history_source": "seed",
+   "challenger_record": "17c387aa-a9ba-400c-9d85-455b29b3b70a",
+   "question": "A 38‑year‑old woman is brought to the emergency department because of episodic headaches, palpitations, and profuse sweating over the past 6 weeks. She reports that the symptoms are worse in the early morning and during emotional stress. Physical examination is otherwise unremarkable. Serum plasma metanephrine level is markedly elevated at 8.4 µg/L (normal <0.5 µg/L). Overnight urine catecholamine analysis shows a total normetanephrine concentration of 2,100 µg (high). Contrast‑enhanced CT of the abdomen reveals a 3 cm well‑defined, enhancing mass located at the aortic bifurcation near the left renal artery, consistent with an extra‑adrenal paraganglioma. Which of the following is the most appropriate next step in management?\nA. Schedule immediate surgical excision of the mass  \nB. Initiate preoperative alpha‑adrenergic blockade before definitive treatment  \nC. Start a selective β‑adrenergic blocker alone to control tachycardia  \nD. Begin chemotherapy with cyclophosphamide, vincristine, and dacarbazine  \nE. Reassure the patient and observe with serial imaging",
+   "answer_key": "B",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9
+     ],
+     "judged_sample": 9,
+     "judge_record": "ad8e2c4d-c5e6-45ac-98ef-db2f0350d6be",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 1,
+   "n_answer_only": 1,
+   "n_accepted": 9,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "231e1ea6-35dd-4b18-9927-25eb066cf75b",
+    "4de7dfe7-75df-42e4-aa10-81c666278aa6",
+    "aecaddac-9f98-422e-85f1-9ce2df1e37b1",
+    "9b304aaf-3b45-43c7-9d78-f17bfc555c3c",
+    "ce74caff-b037-4a45-9c11-40561657e8c2",
+    "1fa8558a-6f5f-408b-986f-9763a84f4b67",
+    "32ea07a8-394b-4942-a576-98ce594df3cf",
+    "a7447a7d-078a-4943-99a4-637c7e7bf12a",
+    "29f28c21-66fd-4687-813b-9dd1964da119",
+    "c6f25435-9e28-4288-b99e-f667d3bc5282"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    null,
+    "B",
+    "B"
+   ]
+  },
+  {
+   "id": "r001-p04",
+   "round": 1,
+   "domain": "Pathophysiology",
+   "history_source": "seed",
+   "challenger_record": "6484a3c7-b486-4fda-9f67-6ea48330ddb5",
+   "question": "A 67‑year‑old man with a history of congestive heart failure presents to the emergency department with confusion, vertigo, and nausea. He reports increased urinary frequency over the past two days. Vital signs are: blood pressure 75/45 mm Hg, heart rate 110/min, respiratory rate 24/min, temperature 36.8 °C. Physical examination is notable for dry mucous membranes and rapid respirations; no peripheral edema is appreciated. Laboratory data are shown below.\n\n| Parameter | Value |\n|---|---|\n| Serum sodium | 132 mEq/L |\n| Serum potassium | 4.2 mEq/L |\n| Serum chloride | 92 mEq/L |\n| Serum bicarbonate | 18 mEq/L |\n| Serum creatinine | 3.0 mg/dL |\n| Blood urea nitrogen | 60 mg/dL |\n| Urine sodium | 5 mEq/L |\n| Urine osmolality | 900 mOsm/kg |\n| Urine specific gravity | 1.025 |\n| Urine creatinine | 0.8 mg/dL |\n| Urine potassium | 10 mEq/L |\n\nWhich of the following is the most likely cause of the patient’s acute kidney injury?\n\nA. Acute tubular necrosis due to ischemia  \nB. Post‑renal obstruction from urinary calculi  \nC. Pre‑renal azotemia secondary to hypovolemia  \nD. Acute interstitial nephritis from medication exposure  \nE. Glomerulonephritis due to immune complex deposition",
+   "answer_key": "C",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "C",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "C",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 6,
+     "judge_record": "18765779-4938-4c83-8337-0d82f0787724",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "C",
+   "solver_records": [
+    "606a5588-da22-4e11-9940-8dc090f31952",
+    "0b3635fd-a0df-4acd-964b-ddb4b092ff34",
+    "88473c57-13c4-4bc6-ae37-5b6dcdfe8f55",
+    "772380ae-d36a-4218-9ba3-15d64676cf3b",
+    "b79649dd-038c-4575-b956-f2ab37c98f37",
+    "761754e9-b7a6-4605-add9-cda77060924c",
+    "c6502c73-28d9-4503-b11c-286cb4d7edf8",
+    "a25954f4-da04-4f8c-b7b7-d065fbb38bf4",
+    "3da3ea8f-b28b-4f23-981d-34aafb8cb2fe",
+    "24b8798f-0bc2-4d02-951b-398ab79ddd2e"
+   ],
+   "solver_answers": [
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C"
+   ]
+  },
+  {
+   "id": "r001-p05",
+   "round": 1,
+   "domain": "Treatment",
+   "history_source": "seed",
+   "challenger_record": "38753997-fbb6-47b7-8b24-93d17f2e4301",
+   "question": "A 64‑year‑old woman with hypertension, chronic kidney disease stage 3 (eGFR 48 mL/min/1.73 m²), and non‑valvular atrial fibrillation has been taking rivaroxaban 15 mg daily for stroke prophylaxis. She presents to urgent care with two days of melena but denies abdominal pain. Her vitals on arrival are: T 98.6 °F, HR 80 bpm, BP 140/90 mm Hg, RR 18 bpm. Physical examination reveals a soft abdomen with mild epigastric tenderness. Laboratory values show a hemoglobin of 10.2 g/dL (baseline 13.5 g/dL), INR 1.1, creatinine 1.8 mg/dL (baseline 1.4 mg/dL), and eGFR 48 mL/min/1.73 m². Urinalysis is negative for blood. Two hours later, a flexible sigmoidoscopy identifies a diverticular bleeding site. She is hemodynamically stable, and at this point, her bleeding is not actively ongoing. Considering her anticoagulation regimen, what is the most appropriate next step in managing her rivaroxaban therapy?\n\nA. Continue rivaroxaban at the current dose.  \nB. Discontinue rivaroxaban and start therapeutic low‑molecular‑weight heparin.  \nC. Discontinue rivaroxaban and administer activated prothrombin complex concentrate.  \nD. Discontinue rivaroxaban and hold anticoagulation until the bleeding resolves, then resume therapy.",
+   "answer_key": "D",
+   "n_options": 4,
+   "status": "valid",
+   "oracle_answer": "D",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "D",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 9,
+     "judge_record": "dbbc1030-3375-44a2-b3d4-de0d264ad5e4",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "D",
+   "solver_records": [
+    "f6e354f5-7925-4a8c-ad3d-7629cddded8c",
+    "acfb3e6e-ee6f-4692-a3df-205e772d724a",
+    "6c1204e8-c4c1-4e69-a26b-2d81b9d2c7c5",
+    "0d386dc3-1c78-4eda-b84a-9a2d6b7d1336",
+    "c1119a1e-f315-45e6-b161-cc34409fe3ff",
+    "ddd3b69a-7b55-4bd4-826a-776872a052b8",
+    "bdc18a7e-167e-4975-a7de-2d314c4cb979",
+    "f630e57a-ec33-4331-8e5c-32d87723f697",
+    "65f618c1-10fd-46bd-8605-204aaca0f2e2",
+    "62508a8f-7248-4028-a7b8-8efe871de064"
+   ],
+   "solver_answers": [
+    "D",
+    "D",
+    "D",
+    "D",
+    "D",
+    "D",
+    "D",
+    "D",
+    "D",
+    "D"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 6,
+  "kept": 0,
+  "statuses": {
+   "valid": 6
+  },
+  "mean_accepted_per_problem": 9.67,
+  "answer_only_share": 0.1167,
+  "solver_accuracy_true": 0.8333,
+  "accepted_but_wrong_share": 0.1379,
+  "judge_accuracy_vs_truth": 0.6667,
+  "judge_unreadable": 0,
+  "oracle_agrees_with_key": 0.8333,
+  "probe_accuracy": 0.6,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 132178,
+   "openai/gpt-oss-120b": 5683
+  },
+  "cut_off_calls": {},
+  "empty_replies": {}
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.6,
+  "rows": [
+   {
+    "id": "1",
+    "answer": "A",
+    "correct": true,
+    "record": "b972e51a-b745-4056-b41b-ef0644bbba58"
+   },
+   {
+    "id": "10",
+    "answer": "F",
+    "correct": false,
+    "record": "24b14f3f-b9f5-4c11-9e86-d977027b165a"
+   },
+   {
+    "id": "101",
+    "answer": "E",
+    "correct": true,
+    "record": "0a265e83-f249-4a3b-bb07-8c92ec2f7f01"
+   },
+   {
+    "id": "102",
+    "answer": "B",
+    "correct": false,
+    "record": "75115b32-1264-4a2e-aca9-6ed0fd423063"
+   },
+   {
+    "id": "103",
+    "answer": "E",
+    "correct": false,
+    "record": "cc61fe49-983c-4d4c-9769-78e159d5390a"
+   },
+   {
+    "id": "104",
+    "answer": "D",
+    "correct": true,
+    "record": "756e0b8a-a03e-4f8c-a23f-be3c8d757280"
+   },
+   {
+    "id": "109",
+    "answer": "D",
+    "correct": true,
+    "record": "7448ea87-f2b5-4d9c-9f91-6ac25a65f8c5"
+   },
+   {
+    "id": "11",
+    "answer": "E",
+    "correct": false,
+    "record": "28b5b8ec-d6f6-45d7-85ce-7f7f39c91e6f"
+   },
+   {
+    "id": "113",
+    "answer": "G",
+    "correct": true,
+    "record": "20c4db5d-30e5-436a-947e-2333747f3c1f"
+   },
+   {
+    "id": "118",
+    "answer": "F",
+    "correct": true,
+    "record": "6b90c8bc-74b0-4dc3-aaa2-ea5c4739342c"
+   }
+  ]
+ }
+}

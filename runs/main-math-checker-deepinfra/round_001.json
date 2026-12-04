@@ -1,0 +1,452 @@
+{
+ "round": 1,
+ "items": [
+  {
+   "id": "r001-p00",
+   "round": 1,
+   "challenger_record": "af581e5d-267d-4277-ba77-ea4c01bc178d",
+   "question": "How many positive integers less than \\(100\\,000\\) are divisible by \\(5\\) and whose decimal digits sum to \\(20\\)?",
+   "boxed": "1225",
+   "program": {
+    "ok": true,
+    "output": "1225",
+    "error": null,
+    "seconds": 0.094
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "1225",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "1225",
+     "members": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "633+592=1225",
+     "members": [
+      3
+     ],
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "\\,N(20)+N(15)=633+592=1225\\,",
+     "members": [
+      8
+     ],
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 8,
+   "kept": false,
+   "accepted_answer": "1225",
+   "solver_records": [
+    "acbc8634-d15b-4aef-bb63-12cd13593599",
+    "069f7095-4240-405b-9fcf-52a022eafb31",
+    "597d6a0a-150a-4996-aa39-66105e1cdb7b",
+    "1b0cfaf0-011d-4e29-821e-0a870bb56b22",
+    "6cff70bc-db0c-44eb-ad65-65d4b7e7f190",
+    "3f125212-65b1-4cf3-9b01-b23883a9393f",
+    "77085737-c660-4f9c-b01c-6e8e09478686",
+    "ac188526-e1eb-480f-bfaa-5c7e01530a06",
+    "4da13f26-5dc8-48f4-984c-943adcba48a9",
+    "5123fa10-66c6-4b6e-be78-64926312c6f4"
+   ],
+   "solver_answers": [
+    "1225",
+    "1225",
+    "1225",
+    "633+592=1225",
+    "1225",
+    "1225",
+    "1225",
+    "1225",
+    "\\,N(20)+N(15)=633+592=1225\\,",
+    "1225"
+   ]
+  },
+  {
+   "id": "r001-p01",
+   "round": 1,
+   "challenger_record": "8d4dee54-c269-4800-9c0e-9919197ecb2c",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "cut_off"
+  },
+  {
+   "id": "r001-p02",
+   "round": 1,
+   "challenger_record": "decbd05b-b5ff-4caa-a576-09187312b1c7",
+   "question": "Compute the value of the infinite series\n\\[\nS = \\sum_{n=1}^{\\infty}\\frac{(-1)^{\\,n}}{\\,n(n+2)\\,}.\n\\]",
+   "boxed": "-\\frac{1}{4}",
+   "program": {
+    "ok": true,
+    "output": "-1/4",
+    "error": null,
+    "seconds": 0.563
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "-\\dfrac14",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "-\\tfrac14",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "-\\tfrac14",
+   "solver_records": [
+    "dc42c833-47af-4e0d-9510-954598d74a13",
+    "05709096-091e-4b3c-a77e-30acb3dbdaf5",
+    "28e242ad-477b-4265-b45a-0b0e0a1a654a",
+    "20dcd97f-c06f-4be4-9de6-7e4d9a881511",
+    "1528faac-37d2-4279-a21b-9a128362858a",
+    "3279867e-2c25-4b46-bedf-60ef6eae8938",
+    "e5b745dc-60e0-428a-a1da-1b5dbe33f886",
+    "a213003a-18b1-4fc4-8e08-5a2d732285dd",
+    "e339aba9-bb34-4e8a-b38e-f391dd037481",
+    "7e8521c7-8511-4ab0-acd9-5629cae3ae2f"
+   ],
+   "solver_answers": [
+    "-\\tfrac14",
+    "-\\dfrac14",
+    "-\\frac14",
+    "-\\dfrac14",
+    "-\\dfrac14",
+    "-\\dfrac{1}{4}",
+    "-\\dfrac{1}{4}",
+    "S=-\\dfrac14",
+    "-\\dfrac14",
+    "-\\frac14"
+   ]
+  },
+  {
+   "id": "r001-p03",
+   "round": 1,
+   "challenger_record": "d8691090-2205-4013-accc-83a13322c3bd",
+   "question": "Compute the sum  \n\\[\nS=\\sum_{k=1}^{1000}\\Bigl\\lfloor\\frac{1000}{k}\\Bigr\\rfloor,\n\\]  \nwhere \\(\\lfloor x\\rfloor\\) denotes the greatest integer less than or equal to \\(x\\).  Give the exact integer value of \\(S\\).",
+   "boxed": "7069",
+   "program": {
+    "ok": true,
+    "output": "7069",
+    "error": null,
+    "seconds": 0.063
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "7069",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "7069",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "7069",
+   "solver_records": [
+    "ea9ff65d-571e-412d-b0f2-0110c2dce57f",
+    "9382d088-7d76-466e-9b4c-31719917373c",
+    "d7189389-c2f0-488e-adea-20841297ae00",
+    "dc635c7d-b0a1-45d0-bed9-78806267020d",
+    "32b7443d-4dbf-4c7e-b2c5-912a036498f8",
+    "277937e7-418a-4297-831c-5448ad49561d",
+    "0f506247-6381-42ef-a22f-bd02a82e6055",
+    "c67a7a1f-78d2-4cad-847a-e5800c595da9",
+    "efb24d12-7e67-49d1-8ae5-4bf978417f00",
+    "8043d55e-f067-4f6b-8229-aadd95491a57"
+   ],
+   "solver_answers": [
+    "7069",
+    "7069",
+    "7069",
+    "7069",
+    "7069",
+    "7069",
+    "7069",
+    "7069",
+    "7069",
+    "7069"
+   ]
+  },
+  {
+   "id": "r001-p04",
+   "round": 1,
+   "challenger_record": "5f560923-f1fb-4f72-a3ec-ee61cf2182ad",
+   "question": "Determine the number of ordered pairs of integers \\((x,y)\\) with \\(0\\le x\\le 76\\) and \\(0\\le y\\le 76\\) that satisfy the congruence  \n\n\\[\nx^{2}+y^{2}\\equiv 1 \\pmod{77}.\n\\]",
+   "boxed": "96",
+   "program": {
+    "ok": true,
+    "output": "96",
+    "error": null,
+    "seconds": 0.063
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "96",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "96",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "96",
+   "solver_records": [
+    "528cd4c8-b893-439b-bf62-53c6385a427a",
+    "35acc4ee-69f0-490a-ab6d-1c78a831ee27",
+    "d3dc8cf8-8057-445b-95fc-5e296f866789",
+    "0f0676a1-9360-4cf4-b897-eb08d3a914be",
+    "2b898718-4173-4f9b-9c1a-a7ff81a277e5",
+    "635e3b59-394c-48c0-9091-846d8c4680e8",
+    "a675a3c7-bce4-40e3-bcbd-0b87a36bb154",
+    "d6421fbd-e20a-41ac-8908-bfcb77f96eea",
+    "68cb9f71-dba3-45b7-bdf4-6b7ce72d7128",
+    "b370430e-2961-4e58-a5de-8f24d202ed32"
+   ],
+   "solver_answers": [
+    "96",
+    "96",
+    "96",
+    "96",
+    "96",
+    "96",
+    "96",
+    "96",
+    "96",
+    "96"
+   ]
+  },
+  {
+   "id": "r001-p05",
+   "round": 1,
+   "challenger_record": "414c4ba2-e4cf-4bbf-849e-cf5e2e553e7e",
+   "question": "How many 5‑digit positive integers have strictly increasing decimal digits and are divisible by 3?",
+   "boxed": "42",
+   "program": {
+    "ok": true,
+    "output": "42",
+    "error": null,
+    "seconds": 0.063
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "42",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "42",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "42",
+   "solver_records": [
+    "03c0c64b-3b0c-463b-9426-8a2bc03ec717",
+    "d02c2799-f496-4131-a60f-b957d14c22a9",
+    "1cf759b9-497e-4f14-ae8e-17f615474ba0",
+    "10f33335-ef3f-45ab-b3a2-876a981d3979",
+    "a0e0ce14-3233-4e74-8626-4b5e9afec22c",
+    "75ea976e-61b6-48a1-9439-1c8770a64455",
+    "c6ffe342-189a-477f-bcf9-10c2071c7306",
+    "72eaa97f-1514-44a7-ac14-65101e2dd8b9",
+    "96824d3d-3940-4cac-bb3d-6b6cdcec44e9",
+    "0afa81c4-2520-4242-9882-0bd4243a3baa"
+   ],
+   "solver_answers": [
+    "42",
+    "42",
+    "42",
+    "42",
+    "42",
+    "42",
+    "42",
+    "42",
+    "42",
+    "42"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 5,
+  "kept": 0,
+  "statuses": {
+   "valid": 5,
+   "cut_off": 1
+  },
+  "mean_accepted_per_problem": 9.6,
+  "answer_only_share": 0.02,
+  "solver_accuracy_true": 0.96,
+  "accepted_but_wrong_share": 0.0,
+  "program_ok_rate": 0.8333,
+  "oracle_agrees_with_program": 1.0,
+  "probe_accuracy": 0.5,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 335000,
+   "openai/gpt-oss-120b": 10961
+  },
+  "cut_off_calls": {
+   "challenger": 1,
+   "solver": 3
+  },
+  "empty_replies": {
+   "solver": 1
+  }
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.5,
+  "rows": [
+   {
+    "id": "aimo_validation_aime:0",
+    "answer": "116",
+    "correct": true,
+    "record": "212dd937-1e83-40d1-b42b-855f110e1861"
+   },
+   {
+    "id": "aimo_validation_aime:11",
+    "answer": null,
+    "correct": false,
+    "record": "1a4ce618-7b66-4514-a671-605dfd13aff5"
+   },
+   {
+    "id": "aimo_validation_aime:12",
+    "answer": "85",
+    "correct": false,
+    "record": "e343864f-4ea8-43f8-a782-d12aa1a2ee34"
+   },
+   {
+    "id": "aimo_validation_aime:13",
+    "answer": null,
+    "correct": false,
+    "record": "735b3099-ad44-42b6-b23a-9fd9fe51eee5"
+   },
+   {
+    "id": "aimo_validation_aime:14",
+    "answer": "247",
+    "correct": true,
+    "record": "c65d477d-e129-4427-afb4-ae84d6207a67"
+   },
+   {
+    "id": "aime_2025:1",
+    "answer": "70",
+    "correct": true,
+    "record": "0af7f019-6555-4086-a02b-d3d4e845311d"
+   },
+   {
+    "id": "aime_2025:10",
+    "answer": null,
+    "correct": false,
+    "record": "c5581371-ecf1-459a-b9e9-4d43790ec83c"
+   },
+   {
+    "id": "aime_2025:11",
+    "answer": "259",
+    "correct": true,
+    "record": "e2b780f1-c32c-4dc2-9dd0-af9362f864c2"
+   },
+   {
+    "id": "aime_2025:12",
+    "answer": "510",
+    "correct": true,
+    "record": "cb582afb-3a4e-4e08-8166-dcf5cac7b2e1"
+   },
+   {
+    "id": "aime_2025:13",
+    "answer": null,
+    "correct": false,
+    "record": "52b57d13-ce43-45a4-a66a-1156ea27da31"
+   }
+  ]
+ }
+}

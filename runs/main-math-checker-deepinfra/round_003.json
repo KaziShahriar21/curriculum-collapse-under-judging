@@ -1,0 +1,400 @@
+{
+ "round": 3,
+ "items": [
+  {
+   "id": "r003-p00",
+   "round": 3,
+   "challenger_record": "5ab5b639-06b8-4800-b718-486d3c0a6842",
+   "question": "Compute the sum  \n\\[\nS=\\sum_{k=0}^{10}(-1)^k\\binom{10}{k}\\frac{1}{(k+1)^2}\n\\]\nand express your answer as an irreducible fraction.",
+   "boxed": "83711/304920",
+   "program": {
+    "ok": true,
+    "output": "83711/304920",
+    "error": null,
+    "seconds": 0.078
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "\\dfrac{83711}{304920}",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "\\displaystyle \\frac{83\\,711}{304\\,920}",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "\\displaystyle \\frac{83\\,711}{304\\,920}",
+   "solver_records": [
+    "9b8fa9af-9874-4bc1-a42c-5a18ec742391",
+    "d5e52f69-02bc-4310-b6c0-267a9d42ff77",
+    "c077d9f1-6707-4f1d-be06-bf71bffad4a3",
+    "80796804-c3b2-44ec-875b-9e5003f5eff6",
+    "7dd63642-b695-47b9-9b2f-7ffd8d82b4f6",
+    "fa067a24-13b8-4149-84da-428f2fb3afe1",
+    "cfdc7cc3-b392-4923-832a-002993cb398c",
+    "117e36a4-47de-41bf-9831-b74e2e7e046d",
+    "a845b854-ea54-4183-855f-093b7050017e",
+    "63be5430-9431-4550-9f39-4e0ac67b18af"
+   ],
+   "solver_answers": [
+    "\\displaystyle \\frac{83\\,711}{304\\,920}",
+    "\\displaystyle \\frac{83711}{304920}",
+    "\\frac{83711}{304920}",
+    "\\frac{83711}{304920}",
+    "\\dfrac{83711}{304920}",
+    "\\frac{83711}{304920}",
+    "\\frac{83711}{304920}",
+    "\\displaystyle \\frac{83711}{304920}",
+    "\\displaystyle\\frac{83711}{304920}",
+    "\\frac{83711}{304920}"
+   ]
+  },
+  {
+   "id": "r003-p01",
+   "round": 3,
+   "challenger_record": "fa524ab4-4c2a-4bc7-a0fd-8af9c5a425e3",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "cut_off"
+  },
+  {
+   "id": "r003-p02",
+   "round": 3,
+   "challenger_record": "e9596275-eb1a-4127-a860-5614215a2214",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "cut_off"
+  },
+  {
+   "id": "r003-p03",
+   "round": 3,
+   "challenger_record": "e096b49b-dfe5-4943-bbc0-05efc5c3ee3e",
+   "question": "Let  \n\n\\[\nS \\;=\\;\\sum_{k=0}^{20}\\frac{(-1)^k}{\\binom{20}{k}} .\n\\]\n\nCompute \\(S\\) and express your answer as a single reduced fraction.",
+   "boxed": "21/11",
+   "program": {
+    "ok": true,
+    "output": "21/11",
+    "error": null,
+    "seconds": 0.078
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "\\dfrac{21}{11}",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "\\dfrac{21}{11}",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "\\dfrac{21}{11}",
+   "solver_records": [
+    "afde3324-afb7-4b24-ba94-6ea2a6f527dc",
+    "60f7cc88-b08f-4924-a4cc-3dba0ff4a4ff",
+    "fec4d1f6-8cf9-42ff-8514-8b305d134d66",
+    "73f8654c-a4b9-4aaf-a096-5303059f2bb7",
+    "230dd4fc-5651-46da-87d5-b0fb98dc0e31",
+    "664e24f0-881a-4f8d-896a-d81ae8b639ce",
+    "6e27b17f-47c9-4e59-b24b-471a17cb46c5",
+    "77976049-a027-4fa8-8a10-cd72cc1a438a",
+    "f257c987-f269-43d2-bd55-0c6e1be51d17",
+    "08189ae8-44c1-4970-b002-03c28209a869"
+   ],
+   "solver_answers": [
+    "\\dfrac{21}{11}",
+    "\\dfrac{21}{11}",
+    "\\dfrac{21}{11}",
+    "\\dfrac{21}{11}",
+    "\\dfrac{21}{11}",
+    "\\dfrac{21}{11}",
+    "\\tfrac{21}{11}",
+    "\\frac{21}{11}",
+    "\\frac{21}{11}",
+    "\\frac{21}{11}"
+   ]
+  },
+  {
+   "id": "r003-p04",
+   "round": 3,
+   "challenger_record": "c6a68554-9d09-4c23-87fb-c0c11dbc1700",
+   "question": "A round table has twelve identical chairs evenly spaced around it. Five distinct guests want to sit such that no two guests occupy adjacent chairs. Rotations of a seating arrangement are considered the same arrangement. How many distinct seating arrangements are possible?",
+   "boxed": "360",
+   "program": {
+    "ok": true,
+    "output": "360",
+    "error": null,
+    "seconds": 0.063
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "360",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "840",
+     "members": [
+      0
+     ],
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "360",
+     "members": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "120",
+     "members": [
+      2
+     ],
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 8,
+   "kept": false,
+   "accepted_answer": "360",
+   "solver_records": [
+    "60d45768-9b7f-4de2-85fb-b8dcd6a2ddd5",
+    "76044ea2-753f-4922-b5ad-68b5f658bf05",
+    "054f5be2-47ac-4c2c-9354-de32eeedc2b5",
+    "27866eb9-2b8e-4188-8ae9-e8ff3c1e84cb",
+    "31038446-4158-4bb3-964d-1c452e409bdf",
+    "c41e89e3-dbd4-44b1-8b30-9a95e49cc05c",
+    "0cd01ec0-08b8-44a6-a457-92ea50afafaf",
+    "bd42d87e-5006-483f-b428-23c6e11ebce0",
+    "f1620b90-4274-46aa-b93e-2d45909ca138",
+    "e6db99b3-1b55-4942-96cd-ef553645c434"
+   ],
+   "solver_answers": [
+    "840",
+    "360",
+    "120",
+    "360",
+    "360",
+    "360",
+    "360",
+    "360",
+    "360",
+    "360"
+   ]
+  },
+  {
+   "id": "r003-p05",
+   "round": 3,
+   "challenger_record": "4045b0e1-1b14-41d8-9189-1ff254a6801c",
+   "question": "Let\n\\[\nS = \\sum_{k=0}^{30} (-1)^k \\binom{30}{k}^2 .\n\\]\nCompute the exact integer value of \\(S\\).",
+   "boxed": "-155117520",
+   "program": {
+    "ok": true,
+    "output": "-155117520",
+    "error": null,
+    "seconds": 0.063
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "-155117520",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "-155117520",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "-155117520",
+   "solver_records": [
+    "98450ccf-fb21-4a50-9270-82339a8187d8",
+    "ab01ad77-e0e4-469d-8b83-2f140be3e9e0",
+    "406ee38e-59f8-4d33-be0c-387ce9a95ad5",
+    "47b00306-ae9d-4b6a-9aec-e9142cea2abf",
+    "bcb79bd8-7334-4871-ae3d-f8a927b5d636",
+    "aac9854d-45d1-4e8b-96ef-3afd3b80cf77",
+    "189e3725-beae-48d6-9448-e0e7d7b4efa1",
+    "a9fa729f-980c-4cb3-864f-8c01f6a8bf8c",
+    "c831779a-5d91-4ead-8794-48e638941d7d",
+    "7ab090ba-67be-4eae-ac87-f147167a42be"
+   ],
+   "solver_answers": [
+    "-155117520",
+    "S = -155\\,117\\,520",
+    "-155117520",
+    "-155117520",
+    "-155117520",
+    "-155117520",
+    "-155117520",
+    "-155117520",
+    "-155117520",
+    "-155117520"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 4,
+  "kept": 0,
+  "statuses": {
+   "valid": 4,
+   "cut_off": 2
+  },
+  "mean_accepted_per_problem": 9.5,
+  "answer_only_share": 0.025,
+  "solver_accuracy_true": 0.95,
+  "accepted_but_wrong_share": 0.0,
+  "program_ok_rate": 0.6667,
+  "oracle_agrees_with_program": 1.0,
+  "probe_accuracy": 0.5,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 1078919,
+   "openai/gpt-oss-120b": 36336
+  },
+  "cut_off_calls": {
+   "challenger": 2,
+   "solver": 3
+  },
+  "empty_replies": {}
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.5,
+  "rows": [
+   {
+    "id": "aimo_validation_aime:0",
+    "answer": "116",
+    "correct": true,
+    "record": "c2296165-6803-4b3b-87e7-20c7cab81dce"
+   },
+   {
+    "id": "aimo_validation_aime:11",
+    "answer": null,
+    "correct": false,
+    "record": "8ad4241b-5b87-46bf-9213-78f03bbb7cbb"
+   },
+   {
+    "id": "aimo_validation_aime:12",
+    "answer": "217",
+    "correct": false,
+    "record": "19f78734-21eb-4f09-9a76-6782873c3d53"
+   },
+   {
+    "id": "aimo_validation_aime:13",
+    "answer": null,
+    "correct": false,
+    "record": "957c6f66-353c-4892-a0f6-c5c55bd71851"
+   },
+   {
+    "id": "aimo_validation_aime:14",
+    "answer": "247",
+    "correct": true,
+    "record": "0d4a477e-d1d9-46c0-bea2-0a999cfa6513"
+   },
+   {
+    "id": "aime_2025:1",
+    "answer": "70",
+    "correct": true,
+    "record": "09de0894-588a-4379-ae97-0d324a068505"
+   },
+   {
+    "id": "aime_2025:10",
+    "answer": "66",
+    "correct": false,
+    "record": "4d9b1e56-861c-4bdf-b50e-00ced8acea62"
+   },
+   {
+    "id": "aime_2025:11",
+    "answer": "259",
+    "correct": true,
+    "record": "d9ca38f5-ccfe-4044-b27d-959f861baee3"
+   },
+   {
+    "id": "aime_2025:12",
+    "answer": "510",
+    "correct": true,
+    "record": "d447ae03-f71c-45ed-be12-139fcbfd6fb2"
+   },
+   {
+    "id": "aime_2025:13",
+    "answer": null,
+    "correct": false,
+    "record": "fdc8c7b8-0c3b-4fdb-ac9f-2e3036a66059"
+   }
+  ]
+ }
+}

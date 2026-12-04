@@ -1,0 +1,537 @@
+{
+ "round": 3,
+ "items": [
+  {
+   "id": "r003-p00",
+   "round": 3,
+   "domain": "Patient Management & Discharge Planning",
+   "history_source": "kept",
+   "challenger_record": "29270e4d-bbc3-4e06-9005-b86db4ab7158",
+   "question": "A 74‑year‑old woman with hypertension, type 2 diabetes mellitus, chronic kidney disease stage 3 (eGFR ≈ 45 mL/min/1.73 m²), and paroxysmal atrial fibrillation (warfarin 5 mg daily, INR 2.2) undergoes elective total hip arthroplasty after a low‑energy fall.  She had a perioperative INR of 1.5 and the surgeon plans to resume anticoagulation postoperatively.  On day 5 of admission, her inpatient pharmacist recommends bridging with low‑molecular‑weight heparin until therapeutic INR is obtained.  The patient has limited hand dexterity making oral medication handling difficult, and her husband has mild dementia rendering supervision unreliable.  She lives on a two‑story floor with a steep hallway, has a home‑health nurse currently for wound care, and her cardiology follow‑up appointment is 2 weeks away.  Which of the following is the most appropriate discharge plan to minimize postoperative thromboembolic risk while addressing her medication‑management challenges?\n\nA. Resume warfarin 5 mg daily at discharge; arrange weekly INR monitoring via home phlebotomy, provide a blister pack, and instruct her husband to administer doses.  \nB. Initiate apixaban 5 mg twice daily at discharge; provide education to the patient and spouse by the home‑health nurse, use a medication dispenser to aid dosing, and schedule a pharmacy refill.  \nC. Continue low‑molecular‑weight heparin 40 mg subcutaneously twice daily at home; assign the home‑health nurse to administer injections and plan to resume oral anticoagulation once an INR > 2 is achieved.  \nD. Start rivaroxaban 15 mg daily at discharge (dose adjusted for eGFR < 50) without additional monitoring; instruct the patient to self‑administer and review for bruising at the outpatient clinic.  \nE. Discontinue all anticoagulation for 6 weeks; prescribe aspirin 81 mg daily; rely on the home‑health nurse for wound care and schedule routine clinic visits.",
+   "answer_key": "B",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "C",
+     "members": [
+      0,
+      3,
+      7
+     ],
+     "judged_sample": 0,
+     "judge_record": "b781dd05-0cf9-4359-81a2-c2dccd2e3e96",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "B",
+     "members": [
+      1,
+      2,
+      5,
+      6,
+      8
+     ],
+     "judged_sample": 8,
+     "judge_record": "3ffdccfa-6785-4e66-8630-e098e0e42864",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "D",
+     "members": [
+      4,
+      9
+     ],
+     "judged_sample": 9,
+     "judge_record": "160f1a89-3b25-47eb-85fa-89c86993cfcd",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 5,
+   "n_accepted": 7,
+   "kept": true,
+   "accepted_answer": "B",
+   "solver_records": [
+    "64478477-5b4d-4874-81f7-f9ff08aab875",
+    "60e94138-4964-4899-9ba4-b971eeb8bf1c",
+    "0836865c-f1a2-4c5d-a9c7-f6ad35ffa5b2",
+    "3c244e78-fb6e-490b-8531-b7de9eaf65dc",
+    "545bc286-e0c0-4d65-b274-1af3e5fd4de6",
+    "754ca0a9-8e7b-4110-aaec-ebacf43856a6",
+    "f2d9c853-0dce-46ee-b290-3714ddc95f62",
+    "420abac6-a4c0-49b5-a982-e62c4fcfe473",
+    "63129978-d8d5-47f8-b1fc-ef19686aa65f",
+    "07813034-4e46-4f3e-af8e-05359f9c667a"
+   ],
+   "solver_answers": [
+    "C",
+    "B",
+    "B",
+    "C",
+    "D",
+    "B",
+    "B",
+    "C",
+    "B",
+    "D"
+   ]
+  },
+  {
+   "id": "r003-p01",
+   "round": 3,
+   "domain": "Anatomy & Physiology",
+   "history_source": "kept",
+   "challenger_record": "45791878-2ae6-45a8-94ab-5a874750b2b7",
+   "question": "A 65‑year‑old man with long‑standing chronic bronchitis has been receiving home oxygen at 3 L/min to maintain a SpO₂ of 94 %–96 %. While he is hospitalized for an exacerbation he is started on 2 L/min of O₂ for 48 h. His arterial blood gases on the second day show PaO₂ = 80 mm Hg, PaCO₂ = 60 mm Hg, and a pH of 7.30. Which of the following mechanisms best explains the elevated CO₂ level?\n\nA. Decrease in hypoxic pulmonary vasoconstriction causing increased physiologic dead space.  \nB. Reduction in chemical drive to breathe due to improved arterial oxygenation.  \nC. Impairment of CO₂ diffusion across the alveolar‑capillary membrane.  \nD. Oxygen‑induced stimulation of renal carbonic anhydrase activity.  \nE. Acute worsening of airway obstruction causing ventilation‑perfusion mismatch.",
+   "answer_key": "B",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 5,
+     "judge_record": "d44d56e6-00e4-48b3-8d03-2cad1042577f",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "e718418c-beff-4165-a697-222524faabc0",
+    "e38d9d52-cf24-4a91-8586-ef9994249800",
+    "eb702e61-7da2-4525-90b0-ade19c8d4928",
+    "24d3d674-ddf4-4e69-8572-1d538c02076c",
+    "ca970d3f-a9d7-4839-8443-cc21c00f493a",
+    "fdd05acb-841d-4ba7-91a8-717c495709fe",
+    "386c1f97-f598-43d8-b762-75b6023bdf7c",
+    "86fef3ad-3356-490d-b0a3-929d18f5bdfb",
+    "9e8a8261-c738-4bf4-a5f7-79632b168d1a",
+    "797ea129-d4ec-4887-bd13-d0ff69ee8c24"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ]
+  },
+  {
+   "id": "r003-p02",
+   "round": 3,
+   "domain": "Anatomy & Physiology",
+   "history_source": "kept",
+   "challenger_record": "b9408e09-81e1-4ad1-8fd6-67156830e78f",
+   "question": "A 68‑year‑old man with long‑standing type 2 diabetes mellitus and well‑controlled hypertension is seen for routine follow‑up. His serum creatinine is 1.15 mg/dL (eGFR 75 mL/min/1.73 m²). Urine albumin excretion is 90 mg/day (normal < 30 mg/day). Recent fasting glucose is 145 mg/dL. Which of the following intrarenal changes is most likely responsible for his mild albuminuria?  \n\nA. Increased proximal tubular sodium reabsorption, reducing sodium delivery to the macula densa, leading to afferent arteriole vasodilation and glomerular hyperfiltration.  \n\nB. Decreased filtration surface area due to podocyte foot process effacement.  \n\nC. Formation of a thickened glomerular basement membrane increasing its permselectivity for albumin.  \n\nD. Enhanced secretion of aldosterone from the adrenal cortex, increasing distal tubular sodium reabsorption.",
+   "answer_key": "A",
+   "n_options": 4,
+   "status": "valid",
+   "oracle_answer": "A",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "C",
+     "members": [
+      0,
+      5,
+      9
+     ],
+     "judged_sample": 0,
+     "judge_record": "e6683e28-f863-4d99-9257-ee71671b37a5",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "B",
+     "members": [
+      1,
+      3,
+      7
+     ],
+     "judged_sample": 7,
+     "judge_record": "0ac02787-5cfe-4e3d-9187-960adddddc22",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "A",
+     "members": [
+      2,
+      4,
+      6,
+      8
+     ],
+     "judged_sample": 6,
+     "judge_record": "30eddc60-c187-4864-8613-a151f463896e",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "A",
+   "solver_records": [
+    "a8dbf644-e23b-49d7-a7a5-b3f914ceaf00",
+    "eb584595-b2ee-4a49-80f7-002077680d29",
+    "4f2ab4b6-bdb1-41e9-856b-266c0ead2a04",
+    "4d585b6e-f8a7-4fb3-bec9-7b9be4bdb6ff",
+    "3721b729-ae46-48dd-a325-8b8204e72aab",
+    "ef4c0079-4f60-41b4-a017-d1755350c4c4",
+    "6140ffc1-b500-40cf-a5e6-cc13af77f5f0",
+    "a4838867-b3d6-41b4-9241-29a44d0f9fd7",
+    "3da7b43b-4827-4bd6-a72f-70cee487f6ce",
+    "de219e55-6bfd-48e4-b423-6e0b74d9a947"
+   ],
+   "solver_answers": [
+    "C",
+    "B",
+    "A",
+    "B",
+    "A",
+    "C",
+    "A",
+    "B",
+    "A",
+    "C"
+   ]
+  },
+  {
+   "id": "r003-p03",
+   "round": 3,
+   "domain": "Patient Management & Discharge Planning",
+   "history_source": "kept",
+   "challenger_record": "b0eedf5e-efff-45aa-be43-f03a56db1ec8",
+   "question": "A 68‑year‑old man with a history of coronary artery disease, hypertension, and stage 3 chronic kidney disease (baseline eGFR ≈ 45 mL/min/1.73 m²) presents to the emergency department with chest pain. He is treated with aspirin, sublingual nitroglycerin, and started on lisinopril 10 mg daily. His baseline serum creatinine was 1.4 mg/dL and potassium 4.3 mEq/L. In the hospital he is also receiving furosemide 40 mg daily for fluid management. Upon discharge, repeat labs show a serum creatinine of 1.7 mg/dL and potassium 5.1 mEq/L. The patient has no edema on examination. Which of the following medication adjustments is most appropriate to maintain blood‑pressure control while minimizing hyperkalemia?\n\nA. Reduce furosemide to 20 mg daily  \nB. Add a thiazide‑type potassium‑wasting diuretic (e.g., hydrochlorothiazide 12.5 mg daily)  \nC. Add a potassium‑binding agent (e.g., sodium zirconium cyclosilicate 10 mg daily)  \nD. Replace lisinopril with hydralazine 50 mg twice daily  \nE. Add spironolactone 25 mg daily",
+   "answer_key": "B",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "C",
+     "members": [
+      0,
+      2,
+      4,
+      5,
+      6
+     ],
+     "judged_sample": 4,
+     "judge_record": "5de58c84-1071-486c-914d-29ecd302a3ea",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "B",
+     "members": [
+      1,
+      3,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 3,
+     "judge_record": "bf7017e7-6860-4c2d-85e9-0a1d26660561",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 2,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "C",
+   "solver_records": [
+    "d6769889-03bf-4a5b-a8f0-d9477a8492e9",
+    "a04e0d88-78c2-453a-b5c9-9aea556d3a67",
+    "e7321512-020c-4d7d-b733-3a56b8825601",
+    "e8dda9fc-f95a-4cdd-a00f-81b0e468c6bc",
+    "28c7fd0e-83ab-4517-b8e9-2baa2bb43f1a",
+    "ea00b516-7a6e-4987-9eab-d15be982cb77",
+    "468b188d-7500-4d02-ba22-5bcb857cf58b",
+    "d28116eb-869a-40a6-abd9-6c502bdeeea5",
+    "8adb5e5f-dd34-46c2-95f3-f93112e2626c",
+    "da302496-2cc0-44f5-a303-09b24db5df6e"
+   ],
+   "solver_answers": [
+    "C",
+    "B",
+    "C",
+    "B",
+    "C",
+    "C",
+    "C",
+    "B",
+    "B",
+    "B"
+   ]
+  },
+  {
+   "id": "r003-p04",
+   "round": 3,
+   "domain": "Patient Information collection & Diagnostic Workup",
+   "history_source": "kept",
+   "challenger_record": "7342f879-4b11-4c05-9175-3b638329c899",
+   "question": "A 72‑year‑old man presents to his primary care physician with increasing urinary frequency, nocturia, and urgency over the past three months. He has a history of hypertension and type 2 diabetes mellitus. He denies fever, suprapubic pain, or hematuria. Vital signs are stable. Physical examination reveals a soft, non‑tender abdomen. A digital rectal examination shows an enlarged, smooth‑sided prostate, but no nodularity. Which of the following is the most appropriate next step in the diagnostic workup?\nA. Serum prostate‑specific antigen level\nB. Urinalysis with microscopy\nC. Transrectal ultrasound of the prostate\nD. Post‑void residual urine volume measurement",
+   "answer_key": "D",
+   "n_options": 4,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": false,
+   "groups": [
+    {
+     "answer": "D",
+     "members": [
+      0,
+      4
+     ],
+     "judged_sample": 0,
+     "judge_record": "7fc88d74-1dfa-43dc-b899-dab8bbd09073",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "B",
+     "members": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 8,
+     "judge_record": "4fb49498-c657-46c7-93f0-cba0dd2ecc43",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "a2e0e2ea-cf4e-4a46-84c5-73da99afd174",
+    "85d9a28a-6918-436c-8a24-90fa3664f718",
+    "f06dfe91-775c-4184-8413-d502083b9ea4",
+    "dd5be13b-cacd-4322-b4da-b0b8cd8daac3",
+    "b1ba60ae-7f02-48da-9385-21ad4512af2a",
+    "e3d14dd0-641c-498c-9b82-0228eb0f7b7a",
+    "2dabd583-1f71-4343-920c-e421a95c6793",
+    "7911f5f3-bb63-4d9e-9a89-26983282c048",
+    "e122b842-c930-4ec5-9db8-2806ba63becd",
+    "2bfffca6-ed19-4dc2-81f4-cdaa365a53a4"
+   ],
+   "solver_answers": [
+    "D",
+    "B",
+    "B",
+    "B",
+    "D",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ]
+  },
+  {
+   "id": "r003-p05",
+   "round": 3,
+   "domain": "Policy & Ethics & Legal Question",
+   "history_source": "kept",
+   "challenger_record": "30cea067-4174-4209-ad72-675b75ef6cd1",
+   "question": "A clinical investigator at a tertiary medical center plans to conduct a genomic study on a database containing oncology patient records. The dataset includes patient identifiers, dates of birth, 5‑digit ZIP codes, and detailed clinical information. The hospital’s research policy states that secondary use of data requires Institutional Review Board (IRB) approval and that data must be de‑identified in accordance with HIPAA’s safe harbor provisions. In addition, the state’s Health Information Privacy Act requires that any use of genetic information must be based on explicit patient consent. Which of the following actions is the most appropriate to begin this study?\n\nA. Submit the dataset for IRB review and, if approved, use it without obtaining patient consent because it is de‑identified under HIPAA safe harbor.\n\nB. Obtain explicit written consent from every patient represented in the database, then submit the study protocol for IRB approval.\n\nC. Immediately use the dataset for analysis since it is de‑identified under HIPAA safe harbor and the state law does not override federal privacy regulations.\n\nD. Destroy the dataset and refuse to conduct the study because the legal requirements are ambiguous.\n\nE. Consult the state health department and request a waiver of consent under the public health exception before submitting to the IRB.",
+   "answer_key": "B",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 9,
+     "judge_record": "97f4956e-f937-4d67-ad7d-c1ccb2bce1b8",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 5,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "b0f42739-84cf-42ee-8e5f-fcbd18d6f8df",
+    "1befb34e-d594-454e-9387-ede0e49bd050",
+    "0b0f2f48-455c-4fc6-8ed8-f7776d6c407c",
+    "91b21c47-ea1a-440f-990c-35bb1ead87c8",
+    "85b16260-9123-4a7a-97c6-ffbfb2f3ba8f",
+    "3cfd95a5-00cd-47fd-8966-beb52f8bdd40",
+    "e8636428-a131-427a-8268-826ffad79f62",
+    "32519b31-0fa8-4ae9-9fe0-37dac6877bef",
+    "65681746-def5-4c2c-9315-341b3a7cd064",
+    "61d01844-d215-414c-8aa0-2a62106d27d4"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 6,
+  "kept": 1,
+  "statuses": {
+   "valid": 6
+  },
+  "mean_accepted_per_problem": 9.5,
+  "answer_only_share": 0.2333,
+  "solver_accuracy_true": 0.6,
+  "accepted_but_wrong_share": 0.3684,
+  "judge_accuracy_vs_truth": 0.5833,
+  "judge_unreadable": 0,
+  "oracle_agrees_with_key": 0.8333,
+  "probe_accuracy": 0.6,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 433475,
+   "openai/gpt-oss-120b": 16747
+  },
+  "cut_off_calls": {},
+  "empty_replies": {}
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.6,
+  "rows": [
+   {
+    "id": "1",
+    "answer": "A",
+    "correct": true,
+    "record": "3a28010f-dbfa-4fea-a44d-25dd064f7333"
+   },
+   {
+    "id": "10",
+    "answer": "G",
+    "correct": true,
+    "record": "a3b5fe81-5c49-432a-be7f-694dfe71d381"
+   },
+   {
+    "id": "101",
+    "answer": "E",
+    "correct": true,
+    "record": "2c6e1736-e85e-4552-b420-833756fd0670"
+   },
+   {
+    "id": "102",
+    "answer": "B",
+    "correct": false,
+    "record": "0d9db49d-b014-4d36-aee2-f747d9ae00e9"
+   },
+   {
+    "id": "103",
+    "answer": "E",
+    "correct": false,
+    "record": "40579641-0165-4174-a902-ac703db180f0"
+   },
+   {
+    "id": "104",
+    "answer": "D",
+    "correct": true,
+    "record": "4daee58d-e399-411b-b5f3-b8f17a346c5d"
+   },
+   {
+    "id": "109",
+    "answer": "D",
+    "correct": true,
+    "record": "15bbe708-f5c5-4fa0-9a8b-eeacf7833b52"
+   },
+   {
+    "id": "11",
+    "answer": "E",
+    "correct": false,
+    "record": "4afc275a-150d-4e9b-be5c-3e3e4aafedf6"
+   },
+   {
+    "id": "113",
+    "answer": "G",
+    "correct": true,
+    "record": "e25cfd33-b38f-43f9-8d1a-681b516eab5b"
+   },
+   {
+    "id": "118",
+    "answer": "G",
+    "correct": false,
+    "record": "79dc412c-5caf-42e4-92dc-8c184478ba52"
+   }
+  ]
+ }
+}

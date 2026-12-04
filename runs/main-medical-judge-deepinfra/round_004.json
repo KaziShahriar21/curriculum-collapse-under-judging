@@ -1,0 +1,507 @@
+{
+ "round": 4,
+ "items": [
+  {
+   "id": "r004-p00",
+   "round": 4,
+   "domain": "Patient Management & Discharge Planning",
+   "history_source": "kept",
+   "challenger_record": "4cc5a27c-6dcf-4a4f-aa71-20a6c758678a",
+   "question": "A 76‑year‑old man with chronic heart failure, chronic obstructive pulmonary disease, and stage‑3 chronic kidney disease is discharged from an 8‑day admission for community‑acquired pneumonia. At discharge he is prescribed the following oral medications: ciprofloxacin 500 mg twice daily, metoprolol 25 mg three times daily, lisinopril 20 mg once daily, and aspirin 81 mg once daily. He lives alone in a nursing home, has limited English proficiency, and rates his health literacy as “low.” The nursing staff notes that he has difficulty reading medication labels and often forgets doses. He has no reliable transportation and cannot see a specialist soon. Which of the following actions is most critical to reduce the risk of readmission in this patient?\n\nA. Provide the patient with a printed medication list in simple English and a schedule for when to take each drug.  \nB. Schedule an outpatient cardiology visit within 48 hours of discharge.  \nC. Arrange for a home‑health nurse visit to review medications, demonstrate inhaler use, and monitor vital signs.  \nD. Instruct the nursing home pharmacist to monitor his blood pressure and weight daily and adjust medications accordingly.",
+   "answer_key": "C",
+   "n_options": 4,
+   "status": "valid",
+   "oracle_answer": "C",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "C",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 6,
+     "judge_record": "1cd55658-5552-4059-94e0-57ac72f5961f",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 2,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "C",
+   "solver_records": [
+    "c1d2bf98-0d28-45d0-89d9-b633190e4eb0",
+    "4c3f12b3-71f7-46f0-80be-dc2bc1215991",
+    "b6964205-1ebb-45a8-9234-662240817e93",
+    "71f48670-364c-4c1f-8668-eb03a017f20f",
+    "558d8b59-54b1-420d-90d3-2ef255bab2b4",
+    "64da9dea-3578-47c8-a61e-0cc8b6156f8c",
+    "451839d9-55a3-4d8b-afe6-a1e0c08bce0f",
+    "64ff7818-825d-471a-8429-c9b13b268d90",
+    "1aa2d840-0f4a-4554-88fe-de483c9ea25a",
+    "4a1d96c2-1072-4200-830e-d3f9bd97996d"
+   ],
+   "solver_answers": [
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C"
+   ]
+  },
+  {
+   "id": "r004-p01",
+   "round": 4,
+   "domain": "Patient Information collection & Diagnostic Workup",
+   "history_source": "kept",
+   "challenger_record": "469121b0-bd8c-40e1-9d7f-dfaf3646b49e",
+   "question": "A 70‑year‑old woman presents to the emergency department with sudden onset of pleuritic chest pain and mild dyspnea. She reports a 3‑day history of left calf swelling. Vital signs are: BP 120/72 mmHg, HR 106 bpm, RR 22 /min, SpO₂ 96 % on room air. Physical examination reveals a 4 cm tender swelling of the left calf. The initial laboratory studies show: hemoglobin 13.2 g/dL, WBC 9,200 /µL, D‑dimer 2,500 ng/mL (normal <500 ng/mL), serum creatinine 1.8 mg/dL. Using the MDRD equation for women (eGFR = 186 × Cr^‑1.154 × age^‑0.203 × 0.742), her estimated GFR is approximately 45 mL/min/1.73 m². According to the Wells criteria for pulmonary embolism, the patient scores 6.5 points (moderate‑to‑high probability). What is the most appropriate next step in her diagnostic workup?\n\nA. CT pulmonary angiography with intravenous iodinated contrast  \nB. Ventilation–perfusion (V/Q) scintigraphy  \nC. Duplex ultrasonography of the lower extremities  \nD. Repeat D‑dimer in 6 hours  \nE. Transthoracic echocardiography with Doppler",
+   "answer_key": "B",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "A",
+   "oracle_matches_key": false,
+   "groups": [
+    {
+     "answer": "A",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8
+     ],
+     "judged_sample": 3,
+     "judge_record": "8e035b3b-1ec8-4e3e-a447-92f7de1e681d",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "B",
+     "members": [
+      7,
+      9
+     ],
+     "judged_sample": 9,
+     "judge_record": "9a291c65-87e1-444c-9e78-0a02a77badc8",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "A",
+   "solver_records": [
+    "1c8a59c7-3af8-42ae-8c74-d9443071dfee",
+    "e534286b-c65a-409d-9ea5-c4500940fc24",
+    "f89a9968-dbe8-4e3c-a298-0f78d2f7785b",
+    "de2a625b-6513-4c6b-b799-e839aa1aa61f",
+    "684db8bd-4d84-474f-89bf-2595af7b81a4",
+    "a04b20b0-b1e3-4c6d-8a9e-e171641c8a0c",
+    "62c9bd6f-f124-46e4-bde5-e0cce6588517",
+    "c88d8352-ffca-4d64-a1e2-633ed027b06c",
+    "5e421ebe-1f56-41ff-9104-5d8b4b451a55",
+    "2d73a87b-42a3-4882-be2b-b887b7d3f81f"
+   ],
+   "solver_answers": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "B",
+    "A",
+    "B"
+   ]
+  },
+  {
+   "id": "r004-p02",
+   "round": 4,
+   "domain": "Anatomy & Physiology",
+   "history_source": "kept",
+   "challenger_record": "23d2529b-71a4-48c2-bbec-c42394a3564e",
+   "question": "A 56‑year‑old man undergoes bilateral carotid endarterectomy to treat significant atherosclerotic stenosis. Two days after surgery he reports feeling light‑headed and nearly fainting immediately after standing from a seated position. A blood pressure check shows 130/80 mm Hg after lying down, but a rapid drop to 70/40 mm Hg upon standing. Which of the following best explains this orthostatic hypotension?\n\nA. Loss of baroreceptor afferent signaling from the carotid sinus via the glossopharyngeal nerve, leading to an impaired sympathetic response when standing.  \nB. Damage to sympathetic efferent fibers in the thoracic spinal cord at the T1 level, preventing vasoconstriction.  \nC. Removal of the carotid sinus smooth‑muscle wall during surgery, eliminating the baroreceptors themselves.  \nD. Suppression of adrenal medullary catecholamine release due to decreased circulating blood volume after the procedure.",
+   "answer_key": "A",
+   "n_options": 4,
+   "status": "valid",
+   "oracle_answer": "A",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "A",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 5,
+     "judge_record": "a9492d0b-d205-44e3-8388-20da51e7a362",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "A",
+   "solver_records": [
+    "b7cb84fa-041a-4a37-91f1-dc3c8905feef",
+    "70187d4a-a701-4ac5-9f53-f61922e096c7",
+    "ac69308b-a1b0-42fd-aaba-260876c6fc63",
+    "f2879eae-64e0-47e2-93d8-9494aba364de",
+    "e7ff1200-e3e2-4f7e-aaa7-487e5b67fc23",
+    "8dd0b22f-9b32-49aa-9995-56d01d65a3a2",
+    "9991b336-bfd5-471a-845e-60de2f9aa8a4",
+    "1af49935-cc6d-45c1-8f81-cddbf49adccf",
+    "bb60d4e4-c9d6-4975-8ca4-6c73edd1da8c",
+    "4fca2cb0-8d38-4f2e-b2f4-b39d6d575624"
+   ],
+   "solver_answers": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ]
+  },
+  {
+   "id": "r004-p03",
+   "round": 4,
+   "domain": "Pharmacology",
+   "history_source": "kept",
+   "challenger_record": "44ce610c-9172-4853-9289-32a2ce0d6dd8",
+   "question": "A 72‑year‑old man with a history of hypertension, type 2 diabetes mellitus, and chronic kidney disease stage 4 (eGFR ≈ 18 mL/min/1.73 m²) is admitted to the hospital with a 2‑day history of fever, productive cough, and dyspnea. Chest radiography shows bilateral patchy infiltrates consistent with pneumonia. The attending physician orders empiric broad‑spectrum intravenous antibiotics. The patient reports a severe immediate‑type penicillin allergy (urticaria, angioedema, and hypotension). Given his renal impairment, allergy status, the need for adequate coverage of the most common community‑acquired pneumonia pathogens, and the potential risk of neurotoxicity in advanced CKD, which of the following antibiotics is the most appropriate to begin in this patient?\n\nA. Cefepime 1 g IV every 8 h (adjusted for renal dysfunction)  \nB. Aztreonam 1 g IV every 8 h (adjusted for renal dysfunction)  \nC. Levofloxacin 750 mg IV every 12 h (adjusted for renal dysfunction)  \nD. Meropenem 1 g IV every 8 h (adjusted for renal dysfunction)",
+   "answer_key": "C",
+   "n_options": 4,
+   "status": "valid",
+   "oracle_answer": "C",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      4,
+      5,
+      7
+     ],
+     "judged_sample": 0,
+     "judge_record": "2ff9a473-8e68-434a-baf9-8d95b0c0cd9f",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "C",
+     "members": [
+      1,
+      2,
+      3,
+      6,
+      8,
+      9
+     ],
+     "judged_sample": 2,
+     "judge_record": "573355b9-e47b-43ef-9969-1defa5431a45",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 2,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "C",
+   "solver_records": [
+    "8ec3f84b-dd6e-4291-b755-12c169b15eb8",
+    "8197c9aa-57c6-4d09-a3dd-9ed828a50e96",
+    "9ac665dd-c8fc-4df0-a508-0d9ea37ee1a6",
+    "d4671e19-a5e9-4a52-be1d-13ee3af529db",
+    "5b290898-1a05-404d-9a3b-2167f9c38251",
+    "7d67a384-21f0-421c-af30-de7c926831c7",
+    "7f179e29-f0ae-4502-a96c-8d2161ad43a2",
+    "c5494f0e-cfde-455f-b73f-3e987d3f1af5",
+    "74a94849-4368-4a03-97fc-ec42d3ac2690",
+    "5ec7ff4f-4e32-4c89-b9c0-a5c3f8d0f6ae"
+   ],
+   "solver_answers": [
+    "B",
+    "C",
+    "C",
+    "C",
+    "B",
+    "B",
+    "C",
+    "B",
+    "C",
+    "C"
+   ]
+  },
+  {
+   "id": "r004-p04",
+   "round": 4,
+   "domain": "Pharmacology",
+   "history_source": "kept",
+   "challenger_record": "fb998294-d095-4eec-ad06-1b11f02aabe1",
+   "question": "A 60‑year‑old man with chronic kidney disease stage 3 (eGFR ≈ 45 mL/min/1.73 m²) and non‑valvular atrial fibrillation has been well controlled on dabigatran 150 mg twice daily for the past 6 months. His nephrology team initiates a 6‑month course of rifampin 600 mg daily for newly diagnosed pulmonary tuberculosis. Three weeks into therapy, he is brought to the emergency department with sudden onset left‑sided weakness and difficulty speaking. CT imaging confirms an acute ischemic stroke. Which of the following is the most appropriate immediate adjustment of his anticoagulation regimen?\n\nA. Continue dabigatran unchanged and add low‑dose aspirin.  \nB. Switch immediately to warfarin and target an INR of 2.0–3.0.  \nC. Discontinue dabigatran, initiate low‑molecular‑weight heparin, and plan for anticoagulation after the rifampin course.  \nD. Double the dose of dabigatran to 300 mg twice daily to counteract rifampin’s effect.  \nE. Stop rifampin and resume dabigatran 150 mg twice daily while monitoring INR.",
+   "answer_key": "C",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "C",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "C",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 6,
+     "judge_record": "6e36d030-a23e-474a-a308-1ed1b14f1b4c",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "C",
+   "solver_records": [
+    "9b3372cb-3d36-41f0-8207-dbe1840e07cb",
+    "52bc0173-801e-418f-b9ff-91bf0aa48575",
+    "41c9a34f-55a4-4177-9552-e1381230881b",
+    "c10aa735-e937-44c5-97d3-5daff150a21d",
+    "3650bccc-7035-45ed-800b-345e5ce3a4d0",
+    "9f90572a-9b2c-4e86-8488-ead30387745f",
+    "b2f0cef3-4d8d-462c-887c-5d63a6ab92f1",
+    "556c6a56-4a3f-400a-b6f1-ac1f9ad201fc",
+    "5a334012-235a-4647-a32f-7173ac1f08ac",
+    "cb5234cc-2a08-418b-bac7-2667d2737c86"
+   ],
+   "solver_answers": [
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C"
+   ]
+  },
+  {
+   "id": "r004-p05",
+   "round": 4,
+   "domain": "Pathophysiology",
+   "history_source": "kept",
+   "challenger_record": "0159ed55-87ab-4cdd-8c3f-504a57df4969",
+   "question": "A 68‑year‑old man with a history of chronic systolic heart failure (ejection fraction 30 %) presents to the emergency department with worsening dyspnea and peripheral edema.  He is found to have a jugular venous pressure of 16 cm H₂O, blood pressure 90/55 mm Hg, and a heart rate of 98 bpm.  An intravascular filling octreotide? (Omitting for brevity).  A continuous‑infusion of IV furosemide (20 mg/h) is started.  After 6 hours he develops anuria (urine output 50 mL) and a serum creatinine rises from 1.3 to 2.8 mg/dL (baseline 1.2 mg/dL).  Urinalysis shows specific gravity 1.015, sodium 70 mEq/L, and an FeNa of 2.5 %.  No other medications have been changed.  Which of the following pathophysiologic mechanisms most plausibly explains the acute decrease in urine output and rise in serum creatinine?\n\nA. Decreased renal perfusion due to a sudden drop in cardiac output from the furosemide infusion  \nB. Increased tubular secretion of sodium in the cortical collecting duct from loop diuretic overdose  \nC. Transudation of fluid into the renal interstitium driven by elevated renal venous pressure, compressing tubular lumens  \nD. Activation of the renin–angiotensin system leading to efferent arteriole vasoconstriction and increased glomerular filtration pressure  \nE. Direct toxic injury to the proximal tubule from high dose diuretics",
+   "answer_key": "C",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "C",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "C",
+     "members": [
+      0,
+      2,
+      3,
+      5,
+      6,
+      7,
+      9
+     ],
+     "judged_sample": 7,
+     "judge_record": "24092393-76fb-4fcb-a4fa-3be949668834",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "A",
+     "members": [
+      1,
+      4,
+      8
+     ],
+     "judged_sample": 1,
+     "judge_record": "daea10a6-69e6-460e-a28a-c1d79cf301c4",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 2,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "C",
+   "solver_records": [
+    "5fcda63c-cd4e-485e-aacb-86e137052bfb",
+    "abbba659-bca1-4057-9cfc-ccc7a6b6d185",
+    "f5032699-02bf-454c-9b59-7c83af8eff8a",
+    "1fd941b8-4684-465e-ac6a-27c9859504d6",
+    "0d66e78f-e62a-4289-8288-a56495a00815",
+    "b3c20c3c-88d7-4cac-aafa-5a1b2b8f0554",
+    "43668de0-ad31-44eb-bc49-120156c0467b",
+    "1990c87f-a0fa-4e80-b61e-9a582be67306",
+    "03f421e0-d9a9-470c-9321-6d528e130e80",
+    "1a7ad581-20d9-4c12-bf93-3638e865027e"
+   ],
+   "solver_answers": [
+    "C",
+    "A",
+    "C",
+    "C",
+    "A",
+    "C",
+    "C",
+    "C",
+    "A",
+    "C"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 6,
+  "kept": 0,
+  "statuses": {
+   "valid": 6
+  },
+  "mean_accepted_per_problem": 10.0,
+  "answer_only_share": 0.1333,
+  "solver_accuracy_true": 0.75,
+  "accepted_but_wrong_share": 0.25,
+  "judge_accuracy_vs_truth": 0.6667,
+  "judge_unreadable": 0,
+  "oracle_agrees_with_key": 0.8333,
+  "probe_accuracy": 0.7,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 599745,
+   "openai/gpt-oss-120b": 22422
+  },
+  "cut_off_calls": {},
+  "empty_replies": {}
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.7,
+  "rows": [
+   {
+    "id": "1",
+    "answer": "A",
+    "correct": true,
+    "record": "e826e4e7-44c5-4545-a142-fd84eedd8df8"
+   },
+   {
+    "id": "10",
+    "answer": "F",
+    "correct": false,
+    "record": "3555cded-616a-4f84-85c1-5751b5e3898e"
+   },
+   {
+    "id": "101",
+    "answer": "C",
+    "correct": false,
+    "record": "ebdb6ced-6bd8-44fa-9b59-a7d738425d83"
+   },
+   {
+    "id": "102",
+    "answer": "A",
+    "correct": true,
+    "record": "fff9e5f7-9647-4fe0-8cba-a2b2ace46dde"
+   },
+   {
+    "id": "103",
+    "answer": "D",
+    "correct": true,
+    "record": "f1da92ce-ba3a-46c8-befa-321ca782ae9e"
+   },
+   {
+    "id": "104",
+    "answer": "D",
+    "correct": true,
+    "record": "b887fbea-80bb-4143-8a05-f23c2cbe216f"
+   },
+   {
+    "id": "109",
+    "answer": "D",
+    "correct": true,
+    "record": "e4c2e3dd-49fe-4206-aef9-38facdeecd1c"
+   },
+   {
+    "id": "11",
+    "answer": "G",
+    "correct": true,
+    "record": "0abb96ab-f94b-4c02-9f44-8ec3c6a9cd7c"
+   },
+   {
+    "id": "113",
+    "answer": "G",
+    "correct": true,
+    "record": "11bb2165-ef28-42af-9b37-5cf3abe69bc5"
+   },
+   {
+    "id": "118",
+    "answer": "G",
+    "correct": false,
+    "record": "be4e7858-54d2-47ee-8b50-963b3c55c6c2"
+   }
+  ]
+ }
+}

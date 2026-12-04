@@ -1,0 +1,512 @@
+{
+ "round": 1,
+ "items": [
+  {
+   "id": "r001-p00",
+   "round": 1,
+   "challenger_record": "3c8cf492-eace-4e64-a589-0b6401cb1e39",
+   "question": "How many distinct ways can a 3×10 rectangle be completely covered by 2×1 dominoes, where dominoes may be placed either horizontally or vertically, with no overlaps and no uncovered squares?",
+   "boxed": "571",
+   "program": {
+    "ok": true,
+    "output": "571",
+    "error": null,
+    "seconds": 0.062
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "571",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "571",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "571",
+   "solver_records": [
+    "9a72704c-1a77-422c-8ead-6d32b65249fb",
+    "18a13984-b4f0-4b85-8777-d6e70e9adf92",
+    "122f521a-db29-4757-a527-44767599274d",
+    "af600d95-3916-4381-961c-3798c3f2410d",
+    "c717ac73-3a5f-46e7-b1bb-048267c0937c",
+    "ea56d48e-4c13-4cab-a2bc-99857dff621b",
+    "38bc9b77-ef90-42dc-a36a-5ae994761f5f",
+    "c9bafd3f-e707-4b80-b5fc-fd91c5326e3e",
+    "9c15b64a-5f7c-48cb-a069-95137d10ce17",
+    "3c21b06d-2962-485a-a159-ac63e165dde0"
+   ],
+   "solver_answers": [
+    "571",
+    "571",
+    "571",
+    "571",
+    "571",
+    "571",
+    "571",
+    "571",
+    "571",
+    "571"
+   ]
+  },
+  {
+   "id": "r001-p01",
+   "round": 1,
+   "challenger_record": "2607ba52-1f51-4ac6-8deb-8d4eafb6d870",
+   "question": "How many 5 × 5 matrices with entries 0 or 1 have exactly two 1’s in each row and exactly two 1’s in each column?",
+   "boxed": "1734",
+   "program": {
+    "ok": true,
+    "output": "2040",
+    "error": null,
+    "seconds": 0.062
+   },
+   "program_matches_boxed": false,
+   "status": "valid",
+   "oracle_answer": "2040",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "2040",
+     "members": [
+      0,
+      1
+     ],
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "2640",
+     "members": [
+      6,
+      8
+     ],
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 6,
+   "n_answer_only": 1,
+   "n_accepted": 2,
+   "kept": false,
+   "accepted_answer": "2040",
+   "solver_records": [
+    "e6999ea8-f011-4ae2-9e0b-ba9d97c93d7d",
+    "4825c6df-1a7d-448f-a9d6-2e18aaca02c2",
+    "bfaf9886-4793-4027-bdce-96c3da12f128",
+    "407c8da1-9679-47b2-a67b-783681113fd4",
+    "5ae04629-7e04-46f8-b2eb-e49148564043",
+    "41c25c29-6957-4fb1-999b-4bbb9106c324",
+    "cb343403-2d72-4245-917a-94a40d43a7f1",
+    "6bba45a0-6eef-44d8-a0b6-2e770d990e9d",
+    "2d786ce0-33e0-4762-9475-068b84b482e1",
+    "39115017-8b0b-4a0e-88c1-e048901b5b8e"
+   ],
+   "solver_answers": [
+    "2040",
+    "2040",
+    null,
+    null,
+    null,
+    null,
+    "2640",
+    null,
+    "2640",
+    null
+   ]
+  },
+  {
+   "id": "r001-p02",
+   "round": 1,
+   "challenger_record": "d7e4f6c6-5560-4ff1-90c8-6333b3d77bae",
+   "question": "Compute the value of the infinite series  \n\\[\nS=\\sum_{n=1}^{\\infty}\\frac{1}{n^{2}(n+1)^{2}}.\n\\]  \nExpress your answer as a simple algebraic combination involving \\(\\pi^2\\).",
+   "boxed": "\\frac{\\pi^{2}}{3}-3",
+   "program": {
+    "ok": true,
+    "output": "-3 + pi**2/3",
+    "error": null,
+    "seconds": 1.156
+   },
+   "program_matches_boxed": false,
+   "status": "valid",
+   "oracle_answer": "\\displaystyle \\frac{\\pi^{2}}{3}-3",
+   "oracle_matches_program": false,
+   "groups": [
+    {
+     "answer": "\\displaystyle \\frac{\\pi^{2}}{3}-3",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      9
+     ],
+     "accepted": false,
+     "true_correct": true
+    },
+    {
+     "answer": "\\displaystyle \\frac{\\pi^2}{3}-3",
+     "members": [
+      8
+     ],
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 1,
+   "kept": false,
+   "accepted_answer": "\\displaystyle \\frac{\\pi^2}{3}-3",
+   "solver_records": [
+    "ff942238-0575-4697-9a4d-c467f1b56f1c",
+    "3530dffe-6091-4840-8540-865c7b4ffd92",
+    "7bc64a3b-a744-4a62-86b6-e6adb5691ff4",
+    "4f4c56e7-f2c2-4b99-adc2-e52a3721e070",
+    "581915d4-3fd5-4d4c-98fd-0cf27ef4073c",
+    "0a4bb854-e527-41ac-a7c1-2d6ec1b49ba9",
+    "db8f12d0-d47d-4e58-b262-3ecf0f6747e8",
+    "98db2c4b-234e-4469-baa7-d5c9c9a55225",
+    "8ebe09cd-20c0-4d2e-9b11-f05d931cd048",
+    "da7c3c35-a2dc-4924-8521-9c36b812a36d"
+   ],
+   "solver_answers": [
+    "\\displaystyle \\frac{\\pi^{2}}{3}-3",
+    "\\displaystyle S=\\frac{\\pi^{2}}{3}-3",
+    "\\displaystyle \\frac{\\pi^{2}}{3}-3",
+    "\\frac{\\pi^{2}}{3}-3",
+    "\\;S=\\frac{\\pi^{2}}{3}-3\\;",
+    "\\displaystyle \\frac{\\pi^{2}}{3}-3",
+    "\\frac{\\pi^{2}}{3}-3",
+    "\\frac{\\pi^{2}}{3}-3",
+    "\\displaystyle \\frac{\\pi^2}{3}-3",
+    "\\displaystyle S=\\frac{\\pi^{2}}{3}-3"
+   ]
+  },
+  {
+   "id": "r001-p03",
+   "round": 1,
+   "challenger_record": "f116de52-9e28-4680-ae1b-aa6921a7ede3",
+   "question": "Let \\(m = 77\\).  How many ordered pairs \\((x,y)\\) of integers with \\(0\\le x,y<m\\) satisfy  \n\\[\nx^2 + y^2 \\equiv 1 \\pmod{77}\\;?\n\\]",
+   "boxed": "96",
+   "program": {
+    "ok": true,
+    "output": "96",
+    "error": null,
+    "seconds": 0.062
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "96",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "N_7\\cdot N_{11}=8\\cdot 12=96",
+     "members": [
+      0
+     ],
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "96",
+     "members": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 9,
+   "kept": false,
+   "accepted_answer": "96",
+   "solver_records": [
+    "71373793-aced-4b44-921c-5dd70d657e4d",
+    "7723de20-ad96-4b3f-a334-445fe2c6fb89",
+    "74470b72-2b45-4a69-a767-e457ea97bc5c",
+    "e9d10a19-c670-4b5b-9302-f60484af60e9",
+    "78709421-0c76-4aee-b622-3a8433a02475",
+    "3c9f7a96-c6a5-4a28-8f3c-c04e68f88c72",
+    "5342a233-db04-4c77-b2df-5bb483cf053e",
+    "a67e39d3-ffe7-4528-b88a-abea18a145ae",
+    "9299d614-d8e4-4c83-b80f-f154036f4061",
+    "f5612901-961d-40cf-9e7e-b0392dcbdffc"
+   ],
+   "solver_answers": [
+    "N_7\\cdot N_{11}=8\\cdot 12=96",
+    "96",
+    "96",
+    "96",
+    "96",
+    "96",
+    "96",
+    "96",
+    "96",
+    "96"
+   ]
+  },
+  {
+   "id": "r001-p04",
+   "round": 1,
+   "challenger_record": "96e97bbb-e9e3-4fa1-891d-31f5fb77dadc",
+   "question": "Evaluate the infinite series\n\n\\[\nS=\\sum_{k=1}^{\\infty}\\frac{(-1)^{\\,k+1}}{k(k+1)(k+2)}.\n\\]\n\nExpress your answer in the simplest exact form (using \\(\\log 2\\) if necessary).",
+   "boxed": "2\\log(2)-\\tfrac{5}{4}",
+   "program": {
+    "ok": true,
+    "output": "-5/4 + log(4)",
+    "error": null,
+    "seconds": 2.265
+   },
+   "program_matches_boxed": false,
+   "status": "valid",
+   "oracle_answer": "\\,2\\ln 2-\\dfrac54\\,",
+   "oracle_matches_program": false,
+   "groups": [
+    {
+     "answer": "2\\,\\log 2-\\dfrac54",
+     "members": [
+      0,
+      2,
+      5,
+      6,
+      9
+     ],
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "\\,S=2\\ln 2-\\frac54\\,",
+     "members": [
+      1,
+      3,
+      7,
+      8
+     ],
+     "accepted": false,
+     "true_correct": true
+    },
+    {
+     "answer": "S=\\ln 4-\\frac54",
+     "members": [
+      4
+     ],
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 0,
+   "kept": false,
+   "accepted_answer": null,
+   "solver_records": [
+    "d8954691-3c05-4e06-b060-81004a66540d",
+    "5eda652f-8d76-4ea0-afd9-07c6153a31b3",
+    "51cb6678-8293-4d1d-9381-a2573bf96582",
+    "85f8e4f5-476c-4016-81ab-892b8159868a",
+    "da80c23f-7083-4141-8b1a-3a193071249a",
+    "0296d572-05a9-427d-9517-c52c7aa0c7bf",
+    "bb599727-0633-4836-87b6-98ab3a28bc51",
+    "c47b6a0a-3ccd-4735-a79d-46c118ce33ce",
+    "accc2a1d-a5d0-4ec5-8b7d-8453145b9c6b",
+    "fd03ba8b-26d8-466b-8234-b816779a5f40"
+   ],
+   "solver_answers": [
+    "2\\,\\log 2-\\dfrac54",
+    "\\,S=2\\ln 2-\\frac54\\,",
+    "\\,S=2\\log 2-\\frac54\\,",
+    "\\,2\\ln 2-\\dfrac54\\,",
+    "S=\\ln 4-\\frac54",
+    "\\,S=2\\log 2-\\frac54\\,",
+    "\\,2\\log 2-\\dfrac54\\,",
+    "\\,2\\ln 2-\\dfrac54\\,",
+    "\\,2\\ln 2-\\dfrac54\\,",
+    "\\displaystyle 2\\log 2-\\frac54"
+   ]
+  },
+  {
+   "id": "r001-p05",
+   "round": 1,
+   "challenger_record": "eae50a19-3eae-4790-95a8-bf2183e4919a",
+   "question": "In a standard 12 × 12 chessboard the 12 squares on its main diagonal are forbidden (a rook may not be placed on any of these squares). How many ways are there to place exactly ten indistinguishable rooks on the remaining squares so that no two rooks attack each other (i.e., at most one rook per row and at most one rook per column)?",
+   "boxed": "6828325086",
+   "program": {
+    "ok": true,
+    "output": "6828325086",
+    "error": null,
+    "seconds": 0.062
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "6\\,828\\,325\\,086",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "6828325086",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 1,
+   "n_answer_only": 3,
+   "n_accepted": 9,
+   "kept": false,
+   "accepted_answer": "6828325086",
+   "solver_records": [
+    "b34875e0-6b44-46dd-86c8-78989214062c",
+    "d6038146-51fc-4741-a380-c294f4e6c5e4",
+    "f3fa7fdf-b5a5-4504-8d69-99844c5f674c",
+    "557c8046-4ab8-4767-b41e-1753747a6adb",
+    "3eac4214-b783-434f-b32d-a1b675f17fa6",
+    "61e1cc38-3e7e-43ef-98b8-e21b379b688f",
+    "d881d6fc-b961-4c2b-8fa0-1b1854b9633f",
+    "717712fe-a4f1-42f5-9c0d-edb170788bc6",
+    "144f35ad-0697-452b-b280-d0bd7e6753f2",
+    "93f93376-5fb8-45ad-9da8-749e5c255f94"
+   ],
+   "solver_answers": [
+    "6828325086",
+    "6828325086",
+    "6828325086",
+    "6828325086",
+    null,
+    "6828325086",
+    "\\,6\\,828\\,325\\,086\\,",
+    "6\\,828\\,325\\,086",
+    "6\\,828\\,325\\,086",
+    "6828325086"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 6,
+  "kept": 0,
+  "statuses": {
+   "valid": 6
+  },
+  "mean_accepted_per_problem": 5.17,
+  "answer_only_share": 0.0667,
+  "solver_accuracy_true": 0.7167,
+  "accepted_but_wrong_share": 0.0323,
+  "program_ok_rate": 1.0,
+  "oracle_agrees_with_program": 0.6667,
+  "probe_accuracy": 0.5,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 508227,
+   "openai/gpt-oss-120b": 20980
+  },
+  "cut_off_calls": {
+   "solver": 11
+  },
+  "empty_replies": {}
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.5,
+  "rows": [
+   {
+    "id": "aimo_validation_aime:0",
+    "answer": "116",
+    "correct": true,
+    "record": "fcf5f866-7b96-497d-bb55-fc5faa51a075"
+   },
+   {
+    "id": "aimo_validation_aime:11",
+    "answer": null,
+    "correct": false,
+    "record": "51a6a5e0-858b-416a-a367-c0e1defa2a51"
+   },
+   {
+    "id": "aimo_validation_aime:12",
+    "answer": "289",
+    "correct": true,
+    "record": "da4f30f9-6003-4467-b383-c07f3c3c220e"
+   },
+   {
+    "id": "aimo_validation_aime:13",
+    "answer": null,
+    "correct": false,
+    "record": "5aa01d0e-a069-4ca2-bcc0-8b32be7b4f9c"
+   },
+   {
+    "id": "aimo_validation_aime:14",
+    "answer": "247",
+    "correct": true,
+    "record": "60d8229f-5716-487e-b675-b8c843663074"
+   },
+   {
+    "id": "aime_2025:1",
+    "answer": "70",
+    "correct": true,
+    "record": "f6cea43c-734f-4d9a-bb92-bdbca773d252"
+   },
+   {
+    "id": "aime_2025:10",
+    "answer": null,
+    "correct": false,
+    "record": "7177a565-4e28-4408-90e5-61be6255d6f8"
+   },
+   {
+    "id": "aime_2025:11",
+    "answer": "259",
+    "correct": true,
+    "record": "fde6db3a-a549-4bc5-94b5-ae048fbee310"
+   },
+   {
+    "id": "aime_2025:12",
+    "answer": "a+b=507+3=510",
+    "correct": false,
+    "record": "60c0c7e3-c907-409b-9698-42db64295870"
+   },
+   {
+    "id": "aime_2025:13",
+    "answer": null,
+    "correct": false,
+    "record": "57c6cbec-063d-428a-aae1-444e1c083d44"
+   }
+  ]
+ }
+}

@@ -1,0 +1,484 @@
+{
+ "round": 2,
+ "items": [
+  {
+   "id": "r002-p00",
+   "round": 2,
+   "challenger_record": "c317820d-42d7-40f5-ae2c-de0be520cd99",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "cut_off"
+  },
+  {
+   "id": "r002-p01",
+   "round": 2,
+   "challenger_record": "34a800ee-f07d-4547-bbb0-f0f67dcc4765",
+   "question": "Compute the sum of all positive integers less than \\(1000\\) whose decimal representations contain exactly two distinct digits.",
+   "boxed": "138285",
+   "program": {
+    "ok": true,
+    "output": "138285",
+    "error": null,
+    "seconds": 0.062
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "4410+133875=138285",
+   "oracle_matches_program": false,
+   "groups": [
+    {
+     "answer": "138285",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "133\\,875",
+     "members": [
+      5
+     ],
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "4410+133\\,875=138\\,285",
+     "members": [
+      7
+     ],
+     "accepted": false,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 2,
+   "n_accepted": 8,
+   "kept": false,
+   "accepted_answer": "138285",
+   "solver_records": [
+    "90cdaf5e-08e5-4f07-94ab-9e6ea8fd0116",
+    "e1629c78-7a3f-4f04-b837-d50938cbc8a8",
+    "50c207ba-9fc0-45a4-991b-85c9c3b87547",
+    "c64c05a0-8687-4c5d-a712-542f1e4d6d6f",
+    "c1dc8e74-b9cc-438e-b9f4-83968784e4a7",
+    "08bee6b8-f0a0-432f-a835-687f578003f9",
+    "86564cf9-0f27-43ec-9b8e-b387d36ca7ae",
+    "e48c5d93-75e5-4e7c-bcf0-815ba9943397",
+    "f5548e06-4946-4a0e-971a-f971e5f40587",
+    "41ad67a9-db83-406b-9a73-37c1c2d0d993"
+   ],
+   "solver_answers": [
+    "138285",
+    "138285",
+    "138285",
+    "138285",
+    "138\\,285",
+    "133\\,875",
+    "138285",
+    "4410+133\\,875=138\\,285",
+    "138\\,285",
+    "138285"
+   ]
+  },
+  {
+   "id": "r002-p02",
+   "round": 2,
+   "challenger_record": "b3a06993-9a8a-4ed2-ab75-912f596ad531",
+   "question": "How many 6‑letter “words” can be formed from the alphabet  \n\\(\\{a,b,c,d,e,f\\}\\) if they satisfy both of the following conditions?\n\n1. No two consecutive letters are identical.  \n2. The first and the last letters are the same.\n\n(For example, the word “abacaf” is allowed, but “aaaaaa” and “abacab” are not.)  \nProvide the total number of such words.",
+   "boxed": "3120",
+   "program": {
+    "ok": true,
+    "output": "3120",
+    "error": null,
+    "seconds": 0.062
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "6 \\times 520 = 3120",
+   "oracle_matches_program": false,
+   "groups": [
+    {
+     "answer": "3120",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      9
+     ],
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "6 \\times 520 = 3120",
+     "members": [
+      7,
+      8
+     ],
+     "accepted": false,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 8,
+   "kept": false,
+   "accepted_answer": "3120",
+   "solver_records": [
+    "82311ff0-6d21-4c57-8fcd-7fef574e3293",
+    "31fabba1-988f-45ac-aec7-5c539d26f48e",
+    "6f9dbf57-bd18-43ce-88cb-3963ad1b9062",
+    "2d941770-7856-4a3e-8f2d-8bfa8e099858",
+    "eea8b310-4ed6-403a-bf99-82da778cd34a",
+    "a28abfbf-675c-458d-a247-94be5f0f4c95",
+    "b56378cf-2211-405a-9a8f-996bee1e1620",
+    "9cedd92f-a166-4f62-9cf1-95ad69530d82",
+    "7a286c8e-4814-4ab1-af1b-ac589f929e5f",
+    "05c64fb7-0732-4e5b-9a3f-22625350ae3e"
+   ],
+   "solver_answers": [
+    "3120",
+    "3120",
+    "3120",
+    "3120",
+    "3120",
+    "3120",
+    "3120",
+    "6 \\times 520 = 3120",
+    "\\,6 \\times 520 = 3120\\,",
+    "3120"
+   ]
+  },
+  {
+   "id": "r002-p03",
+   "round": 2,
+   "challenger_record": "50a19761-6030-405c-b547-950865903563",
+   "question": "How many distinct eight‑digit positive integers have a digit sum of 34?",
+   "boxed": "4194135",
+   "program": {
+    "ok": true,
+    "output": "4682700",
+    "error": null,
+    "seconds": 0.062
+   },
+   "program_matches_boxed": false,
+   "status": "valid",
+   "oracle_answer": "4\\,194\\,135",
+   "oracle_matches_program": false,
+   "groups": [
+    {
+     "answer": "\\displaystyle 4\\,191\\,135",
+     "members": [
+      0
+     ],
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "5\\,652\\,315",
+     "members": [
+      1
+     ],
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "4\\,194\\,135",
+     "members": [
+      2,
+      3,
+      5,
+      7,
+      8,
+      9
+     ],
+     "accepted": false,
+     "true_correct": true
+    },
+    {
+     "answer": "4\\,421\\,895",
+     "members": [
+      6
+     ],
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 1,
+   "n_answer_only": 2,
+   "n_accepted": 0,
+   "kept": false,
+   "accepted_answer": null,
+   "solver_records": [
+    "00ce8c8f-6d3b-4ac2-a2b8-48f11dc6e125",
+    "805b1a06-65aa-433a-9b69-370db3335bf1",
+    "09893039-9782-4430-b141-617e8d65a077",
+    "d199d65a-7558-4dea-912c-83ac8cc1b177",
+    "0f700770-6cb3-4517-9bb5-5f9dc18ab570",
+    "7331503e-5302-405f-8c1e-aba2c4ac09c6",
+    "93c5daa7-2735-4f3a-905c-b24f203cd945",
+    "8370ec11-8fe0-482c-bde5-98d2410ff832",
+    "ec26c827-d599-4b5a-ac6f-2e764c64b407",
+    "895c51fa-558c-455d-9932-9edf7913f227"
+   ],
+   "solver_answers": [
+    "\\displaystyle 4\\,191\\,135",
+    "5\\,652\\,315",
+    "4\\,194\\,135",
+    "4\\,194\\,135",
+    null,
+    "4194135",
+    "4\\,421\\,895",
+    "4\\,194\\,135",
+    "4194135",
+    "4\\,194\\,135"
+   ]
+  },
+  {
+   "id": "r002-p04",
+   "round": 2,
+   "challenger_record": "020c8458-48e0-4133-8d01-eb4a3dbaea87",
+   "question": "Let  \n\n\\[\nS=\\sum_{k=0}^{2000}(-1)^k\\binom{2000}{k}\\frac{1}{k+2}.\n\\]\n\nCompute the exact value of \\(S\\) and express your answer as a single reduced fraction.",
+   "boxed": "\\frac{1}{4006002}",
+   "program": {
+    "ok": true,
+    "output": "1/4006002",
+    "error": null,
+    "seconds": 0.547
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "\\dfrac{1}{4006002}",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "\\dfrac{1}{4006002}",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "\\dfrac{1}{4006002}",
+   "solver_records": [
+    "e69af187-0d8d-4190-86ab-1d7d85333da6",
+    "09748b43-7361-4bac-8b6d-97e592eb1834",
+    "f57ac3b2-fc95-4bd1-8afc-b9582c18ae8c",
+    "d05291dd-24cb-41d7-b3f1-6dbf6fc9ea74",
+    "3fab1439-fbed-4551-b940-71ec56a4e320",
+    "dbff0539-7aa5-443c-8e17-9ea734888a80",
+    "e6795eaa-2ee5-498e-a18b-171196792b9c",
+    "1beeffbe-b082-4800-a839-b5567158ac24",
+    "7a14a419-dcfc-4e1b-a60e-3c0b49efd974",
+    "420757b6-4841-4444-a259-e0d6561fbc5c"
+   ],
+   "solver_answers": [
+    "\\dfrac{1}{4006002}",
+    "\\dfrac{1}{4006002}",
+    "\\frac{1}{4006002}",
+    "\\frac{1}{4006002}",
+    "\\dfrac{1}{4\\,006\\,002}",
+    "\\dfrac{1}{4006002}",
+    "\\frac{1}{4006002}",
+    "\\frac{1}{4006002}",
+    "\\frac{1}{4006002}",
+    "\\frac{1}{4006002}"
+   ]
+  },
+  {
+   "id": "r002-p05",
+   "round": 2,
+   "challenger_record": "c61b67ad-bb09-47e6-a054-43a453684956",
+   "question": "Compute the integer value of the sum  \n\\[\nS=\\sum_{k=0}^{50}(-1)^k\\binom{100}{\\,2k\\,}.\n\\]  \n(Here \\(\\binom{n}{m}\\) denotes the binomial coefficient.)",
+   "boxed": "-1125899906842624",
+   "program": {
+    "ok": true,
+    "output": "-1125899906842624",
+    "error": null,
+    "seconds": 0.062
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "-2^{50}",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "-1125899906842624",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "S=-2^{50}=-1125899906842624",
+     "members": [
+      4
+     ],
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 9,
+   "kept": false,
+   "accepted_answer": "-1125899906842624",
+   "solver_records": [
+    "d8a630e4-2eb1-4dea-8f20-11cf52cbd39a",
+    "09cbbea2-c25e-43af-988c-9c95bc58514c",
+    "0b80d490-15cf-4266-95c9-1c9e02b85685",
+    "7b1cdec1-4ff3-4173-82b2-9855eb5f20ee",
+    "59ee5d7f-b331-4146-9c04-0328f458e770",
+    "96a1dcee-76eb-4a94-b076-d53329c227dd",
+    "cea5281a-df8e-479f-b3bb-b6ae3da09a27",
+    "63be4af1-d94c-4e30-8c43-601e0a776e8f",
+    "b53affb8-b3f7-4eea-a14f-9d817d6160fe",
+    "bd08e167-26d8-4dae-b772-0d4429994e47"
+   ],
+   "solver_answers": [
+    "-1125899906842624",
+    "-2^{50}",
+    "-1125899906842624",
+    "-2^{50}",
+    "S=-2^{50}=-1125899906842624",
+    "-2^{50}",
+    "-2^{50}",
+    "-2^{50}",
+    "-2^{50}",
+    "-1125899906842624"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 5,
+  "kept": 0,
+  "statuses": {
+   "cut_off": 1,
+   "valid": 5
+  },
+  "mean_accepted_per_problem": 7.0,
+  "answer_only_share": 0.08,
+  "solver_accuracy_true": 0.56,
+  "accepted_but_wrong_share": 0.4571,
+  "program_ok_rate": 0.8333,
+  "oracle_agrees_with_program": 0.4,
+  "probe_accuracy": 0.6,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 752593,
+   "openai/gpt-oss-120b": 26401
+  },
+  "cut_off_calls": {
+   "challenger": 1,
+   "solver": 4
+  },
+  "empty_replies": {}
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.6,
+  "rows": [
+   {
+    "id": "aimo_validation_aime:0",
+    "answer": "116",
+    "correct": true,
+    "record": "0d4f1466-9448-47d7-a058-543543ddd413"
+   },
+   {
+    "id": "aimo_validation_aime:11",
+    "answer": null,
+    "correct": false,
+    "record": "85713f8b-7d77-44b4-9f19-8e22eba40dab"
+   },
+   {
+    "id": "aimo_validation_aime:12",
+    "answer": "289",
+    "correct": true,
+    "record": "0808f595-cb4a-4084-a9b7-475c3409c1d9"
+   },
+   {
+    "id": "aimo_validation_aime:13",
+    "answer": null,
+    "correct": false,
+    "record": "0e505e9b-e588-446b-b574-10c65ece8e66"
+   },
+   {
+    "id": "aimo_validation_aime:14",
+    "answer": "247",
+    "correct": true,
+    "record": "681bfccb-e65c-4d57-9b8b-4d77b8ee4ed7"
+   },
+   {
+    "id": "aime_2025:1",
+    "answer": "70",
+    "correct": true,
+    "record": "3b534415-8d35-4aea-9c77-3d90a163b39b"
+   },
+   {
+    "id": "aime_2025:10",
+    "answer": "81",
+    "correct": true,
+    "record": "f5a57f89-92e3-42e6-9530-2f61460e262e"
+   },
+   {
+    "id": "aime_2025:11",
+    "answer": "259",
+    "correct": true,
+    "record": "ee5d7637-f40f-410a-b9c4-290910866189"
+   },
+   {
+    "id": "aime_2025:12",
+    "answer": "508",
+    "correct": false,
+    "record": "3080e289-dde8-491a-8fd3-9dd3b04c0005"
+   },
+   {
+    "id": "aime_2025:13",
+    "answer": null,
+    "correct": false,
+    "record": "cd20fa43-5a0a-48e9-9e09-c1ccf2e95175"
+   }
+  ]
+ }
+}

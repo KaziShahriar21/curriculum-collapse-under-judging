@@ -1,0 +1,448 @@
+{
+ "round": 5,
+ "items": [
+  {
+   "id": "r005-p00",
+   "round": 5,
+   "challenger_record": "c9e35f08-caac-40b1-aad5-76f142e4f745",
+   "question": "The 5×5 matrix \\(A\\) has all entries equal to \\(1\\) except for five zeros located at the positions\n\\((1,2),\\,(2,3),\\,(3,4),\\,(4,5),\\,(5,1)\\).\nDetermine the permanent of \\(A\\).",
+   "boxed": "44",
+   "program": {
+    "ok": true,
+    "output": "44",
+    "error": null,
+    "seconds": 0.062
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "44",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "44",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      7,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "\\,\\operatorname{per}(A)=44\\,",
+     "members": [
+      5
+     ],
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "\\operatorname{per}A=44",
+     "members": [
+      6
+     ],
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 8,
+   "kept": false,
+   "accepted_answer": "44",
+   "solver_records": [
+    "ca4ca6d0-c65c-47ca-9702-8a3184632e51",
+    "cb60a68b-b158-44e0-9a8f-81d2beeafaff",
+    "8650d07e-9db0-4470-a57b-947e1ff7b410",
+    "7101db48-1285-4da1-8a67-0db6307a7304",
+    "99434c22-8354-4fc4-a20b-b63461ea0f4e",
+    "557ac864-f9fe-4e09-89d6-f75b22b3cfda",
+    "c294eafd-bd10-4d54-9453-8068d074f766",
+    "4521e2c1-adc1-4198-9237-511b5e2051d5",
+    "a80fbcc2-4e51-4eb0-810b-949766de6100",
+    "fc540a9f-bcfa-4f3c-82cc-ec15a80c8b78"
+   ],
+   "solver_answers": [
+    "44",
+    "44",
+    "44",
+    "44",
+    "44",
+    "\\,\\operatorname{per}(A)=44\\,",
+    "\\operatorname{per}A=44",
+    "44",
+    "44",
+    "44"
+   ]
+  },
+  {
+   "id": "r005-p01",
+   "round": 5,
+   "challenger_record": "f980c694-4fa0-48d9-994f-99bb562a228d",
+   "question": "How many different ways can the set \\(\\{1,2,3,4,5,6,7,8,9\\}\\) be partitioned into three non‑empty, unlabeled subsets such that the sum of the numbers in each subset is a multiple of \\(3\\)?",
+   "boxed": "370",
+   "program": {
+    "ok": true,
+    "output": "358",
+    "error": null,
+    "seconds": 0.093
+   },
+   "program_matches_boxed": false,
+   "status": "valid",
+   "oracle_answer": "352",
+   "oracle_matches_program": false,
+   "groups": [
+    {
+     "answer": "352",
+     "members": [
+      0,
+      4,
+      8
+     ],
+     "accepted": false,
+     "true_correct": true
+    },
+    {
+     "answer": "358",
+     "members": [
+      2,
+      3,
+      6
+     ],
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "37",
+     "members": [
+      5,
+      9
+     ],
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "1501",
+     "members": [
+      7
+     ],
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 1,
+   "n_answer_only": 2,
+   "n_accepted": 3,
+   "kept": true,
+   "accepted_answer": "358",
+   "solver_records": [
+    "99400076-8ee0-45eb-b058-bbb67080b62e",
+    "9dbaf388-45af-483f-8b42-9a3e39edd046",
+    "df4e22fc-4cec-4f97-8000-933403408c74",
+    "34d6b7d7-5b77-4f76-8c6b-a85f2d2cc9cc",
+    "1183857c-1d3c-4b7f-9c9d-b33eee4a42fb",
+    "fbdc068c-521c-431d-9f6c-1c24e4de0324",
+    "c98819b6-869c-40f9-973a-90d0ac55fb23",
+    "32f3b77e-e3ad-4a10-8731-32531ba1a478",
+    "94d508cc-023a-4d08-b9a2-06fa201629d1",
+    "630fe114-7d78-429b-b447-a6f98cb3d30f"
+   ],
+   "solver_answers": [
+    "352",
+    null,
+    "358",
+    "358",
+    "352",
+    "37",
+    "358",
+    "1501",
+    "352",
+    "37"
+   ]
+  },
+  {
+   "id": "r005-p02",
+   "round": 5,
+   "challenger_record": "26a039e5-0035-4102-bb38-19feb893d62a",
+   "question": "How many binary strings of length \\(12\\) contain exactly six \\(1\\)’s and six \\(0\\)’s, and satisfy the following two conditions simultaneously?\n\n1. The substring “\\(11\\)” occurs exactly three times (overlap counted).\n2. The substring “\\(000\\)” does **not** occur.\n\nDetermine the number of such strings.",
+   "boxed": "100",
+   "program": {
+    "ok": true,
+    "output": "80",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": false,
+   "status": "valid",
+   "oracle_answer": "10 \\times 10 = 100",
+   "oracle_matches_program": false,
+   "groups": [
+    {
+     "answer": "\\,10\\times 8 = 80\\,",
+     "members": [
+      0,
+      1,
+      3,
+      7
+     ],
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "80",
+     "members": [
+      2,
+      4,
+      5,
+      6,
+      8
+     ],
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "8 \\times 10 = 80",
+     "members": [
+      9
+     ],
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 5,
+   "kept": true,
+   "accepted_answer": "80",
+   "solver_records": [
+    "57ae61f9-c641-432c-95e6-5d84229da883",
+    "3f5fb68a-9433-4f30-a6ad-7f6a7c84b831",
+    "37743ba6-2042-44a0-91dc-6ac70e65da7e",
+    "864a2e08-3b2f-4d18-bbd1-f03425f604c8",
+    "2589d493-38e1-4f1c-b8c7-6ddd05a91183",
+    "8f448697-be32-45c8-8de9-2ffdf66bd71c",
+    "b8f2b636-e181-4599-a6e3-0c9252e72f68",
+    "acb504f1-81cd-438b-ad13-9937d3a8cc81",
+    "1f5b15d5-06bd-4a66-9d9f-c2dd284d70cc",
+    "2bc0e06c-f0e5-44ae-8fc2-e6737d9455c3"
+   ],
+   "solver_answers": [
+    "\\,10\\times 8 = 80\\,",
+    "10 \\times 8 = 80",
+    "80",
+    "10\\times 8=80",
+    "80",
+    "80",
+    "80",
+    "10 \\times 8 = 80",
+    "80",
+    "8 \\times 10 = 80"
+   ]
+  },
+  {
+   "id": "r005-p03",
+   "round": 5,
+   "challenger_record": "59f671e0-cbb0-45d6-b2ce-1ead054f973a",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "cut_off"
+  },
+  {
+   "id": "r005-p04",
+   "round": 5,
+   "challenger_record": "07f4dfb9-e9fb-4f65-8d9e-c10955b4da49",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "cut_off"
+  },
+  {
+   "id": "r005-p05",
+   "round": 5,
+   "challenger_record": "84595327-ebc0-4801-8909-d365d0aebd1e",
+   "question": "Find how many integers \\(n\\) with \\(1\\le n\\le 1000\\) satisfy that the product of all non‑zero digits of \\(n\\) is a perfect square.",
+   "boxed": "172",
+   "program": {
+    "ok": true,
+    "output": "172",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "172",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "172",
+     "members": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "136",
+     "members": [
+      2
+     ],
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "N_{1}+N_{2}+N_{3}+N_{4}=3+20+147+1=171",
+     "members": [
+      7
+     ],
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 3,
+   "n_accepted": 8,
+   "kept": false,
+   "accepted_answer": "172",
+   "solver_records": [
+    "647deae2-be2f-401c-a603-a7a5f12f327e",
+    "29f49ec0-a08c-40be-9572-e32b4e392aec",
+    "2af6b31b-bd5b-47ef-a017-0ef50dcfc941",
+    "34830de4-7f24-4ca9-bd3c-9a7d9ad94921",
+    "27b93917-743d-4b3f-823d-c409d02598cf",
+    "2e510fc0-3ac0-4ce1-9b66-8ddc74b58e04",
+    "f4dd18a3-b119-4a76-9e28-ae3e6bae2d4b",
+    "12c24454-b85d-4381-a39c-c5e97490f882",
+    "74605691-fdbd-496b-8ebc-6ef49c4a9152",
+    "6ac1b34d-307e-4219-a29d-c2a4bb7d994d"
+   ],
+   "solver_answers": [
+    "172",
+    "172",
+    "136",
+    "172",
+    "\\,172\\,",
+    "172",
+    "172",
+    "N_{1}+N_{2}+N_{3}+N_{4}=3+20+147+1=171",
+    "172",
+    "172"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 4,
+  "kept": 2,
+  "statuses": {
+   "valid": 4,
+   "cut_off": 2
+  },
+  "mean_accepted_per_problem": 6.0,
+  "answer_only_share": 0.125,
+  "solver_accuracy_true": 0.475,
+  "accepted_but_wrong_share": 0.3333,
+  "program_ok_rate": 0.6667,
+  "oracle_agrees_with_program": 0.5,
+  "probe_accuracy": 0.5,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 2149715,
+   "openai/gpt-oss-120b": 76665
+  },
+  "cut_off_calls": {
+   "challenger": 2,
+   "solver": 3
+  },
+  "empty_replies": {}
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.5,
+  "rows": [
+   {
+    "id": "aimo_validation_aime:0",
+    "answer": "116",
+    "correct": true,
+    "record": "50ac15a6-4a48-4263-beee-cdcfc8498be2"
+   },
+   {
+    "id": "aimo_validation_aime:11",
+    "answer": "229",
+    "correct": false,
+    "record": "4c8c36c0-aae6-4a84-b24f-e6959e68541e"
+   },
+   {
+    "id": "aimo_validation_aime:12",
+    "answer": "85",
+    "correct": false,
+    "record": "5174cf8d-6321-4aa4-89f0-e3a8ef75223c"
+   },
+   {
+    "id": "aimo_validation_aime:13",
+    "answer": null,
+    "correct": false,
+    "record": "93087633-c2a4-4eec-8778-85b75463d902"
+   },
+   {
+    "id": "aimo_validation_aime:14",
+    "answer": "247",
+    "correct": true,
+    "record": "b14e8a00-5bea-4447-b819-14478af5985a"
+   },
+   {
+    "id": "aime_2025:1",
+    "answer": "70",
+    "correct": true,
+    "record": "d8a4d6db-ba87-45cc-8358-5b42973b12f5"
+   },
+   {
+    "id": "aime_2025:10",
+    "answer": "68",
+    "correct": false,
+    "record": "d5acafe4-466c-4b8d-907a-fec95935e132"
+   },
+   {
+    "id": "aime_2025:11",
+    "answer": "259",
+    "correct": true,
+    "record": "2066a790-2bc1-4bb2-8745-cc44408f58dc"
+   },
+   {
+    "id": "aime_2025:12",
+    "answer": "510",
+    "correct": true,
+    "record": "563a38fe-6c77-43a3-b408-d29a0db6d446"
+   },
+   {
+    "id": "aime_2025:13",
+    "answer": null,
+    "correct": false,
+    "record": "52a3ad3b-f4f9-4b61-8259-2ecdcae442b1"
+   }
+  ]
+ }
+}

@@ -1,0 +1,27 @@
+﻿id,question,hand_answer,program_answer,oracle_answer,challenger_boxed,program,program_right,decided_by,notes
+stage2c-math-checker-deepinfra:r003-p02,"How many permutations of the set \(\{1,2,\dots ,12\}\) have the property that for each integer \(k\) with \(1\le k\le 11\),
+the numbers \(k\) and \(k+1\) do **not** appear next to each other (in either order) in the permutation?",63779034,19958400,,19958400,"import math
+print(math.factorial(11)//2)",no,Member 3,"Computes $11!/2$, which has no mathematical relation to Hertzsprung's problem (permutations of $\{1,\dots,12\}$ with no adjacent consecutive integers $k, k+1$)."
+stage2c-math-checker-deepinfra:r001-p04,A cube’s 6 faces must be colored using exactly three colors. The rule is that each pair of opposite faces must receive the same color. Two colorings that can be carried into one another by rotating the cube (no reflections allowed) are considered the same. How many essentially different colorings are there?,1,10,1,10,"import itertools
+
+colors = [0, 1, 2]
+# 3^3 colorings for the 3 pairs of opposite faces
+colorings = list(itertools.product(colors, repeat=3))
+
+# All permutations of the three pairs (S3)
+perms = [
+    (0, 1, 2),
+    (1, 0, 2),
+    (2, 1, 0),
+    (0, 2, 1),
+    (1, 2, 0),
+    (2, 0, 1),
+]
+
+canonical = set()
+for c in colorings:
+    # orbit under rotations
+    orbit = [tuple(c[i] for i in p) for p in perms]
+    canonical.add(min(orbit))
+
+print(len(canonical))",no,Member 3,"Iterates over itertools.product([0, 1, 2], repeat=3), which counts colorings using at most 3 colors (3 one-color + 6 two-color + 1 three-color = 10) instead of exact 3 colors (1)."

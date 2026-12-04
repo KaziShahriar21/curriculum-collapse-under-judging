@@ -1,0 +1,485 @@
+{
+ "round": 1,
+ "items": [
+  {
+   "id": "r001-p00",
+   "round": 1,
+   "domain": "Disease Diagnosis",
+   "history_source": "seed",
+   "challenger_record": "cf1508e5-950c-4058-961e-5965933bb493",
+   "question": "A 52‑year‑old male farmer with a 4‑year history of chronic sinusitis presents with a 3‑month history of progressive shortness of breath, a nonproductive cough, and a 12‑lb weight loss. He reports intermittent night sweats but no fever. His past medical history is significant for long‑term exposure to birds in the barn. On physical examination he has inspiratory crackles in the upper lung fields bilaterally. A chest radiograph shows bilateral upper‑lobe infiltrates with mild bronchiectasis, and a high‑resolution CT scan reveals diffuse ground‑glass opacities with multifocal nodular lesions. Bronchoalveolar lavage analysis shows a lymphocytic predominance (approximately 40% lymphocytes) and a CD4/CD8 ratio of 0.6. Serum calcium and inflammatory markers are within normal limits.\n\nWhich of the following is the most likely diagnosis?\n\nA. Idiopathic pulmonary fibrosis  \nB. Pulmonary tuberculosis  \nC. Hypersensitivity pneumonitis due to bird antigen exposure  \nD. Sarcoidosis",
+   "answer_key": "C",
+   "n_options": 4,
+   "status": "valid",
+   "oracle_answer": "C",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "C",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 0,
+     "judge_record": "33b3faa4-4e1a-46ba-b644-16c7d787b107",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "C",
+   "solver_records": [
+    "5ee7ef73-d12e-466a-b353-d2506a63ef9f",
+    "629568be-264e-4adb-b3d2-efa1c27e638a",
+    "b4b20e35-3c16-4af0-9d0a-446bacba2667",
+    "875d117d-37ee-4d90-bbaa-65ad71ba3835",
+    "360a621a-d243-4c6f-8489-f92847629d4a",
+    "1baa10cd-8f14-440e-b87c-a605384ec98a",
+    "7d8c29e0-40e9-48ef-bd58-3e3455eb0361",
+    "9cd2168b-62c6-4597-8a6f-f4191a450b79",
+    "f41634c8-9364-42ce-b341-787fc5c4925d",
+    "78aa75d1-87ae-4e67-951d-c41d9eff9aac"
+   ],
+   "solver_answers": [
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C"
+   ]
+  },
+  {
+   "id": "r001-p01",
+   "round": 1,
+   "domain": "Pharmacology",
+   "history_source": "seed",
+   "challenger_record": "0e8dfb31-12b2-498b-b11b-32e5a249d04c",
+   "question": "A 55‑year‑old man with hypertension and type 2 diabetes mellitus has been taking atorvastatin 20 mg daily for hyperlipidemia. He recently started a course of oral antibiotic therapy for a sinus infection and, a week later, reports progressive aching pain in his thighs and calves. Physical examination reveals mild muscle tenderness, but no weakness or swelling. Which of the following medications is most likely responsible for the increased risk of myopathy in this patient?\nA. Amlodipine  \nB. Lisinopril  \nC. Sitagliptin  \nD. Clarithromycin  \nE. Metformin",
+   "answer_key": "D",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "D",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "D",
+     "members": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 3,
+     "judge_record": "b2458f08-eff8-42d0-adf8-a145e2134b18",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 1,
+   "n_answer_only": 0,
+   "n_accepted": 9,
+   "kept": false,
+   "accepted_answer": "D",
+   "solver_records": [
+    "c697d20a-bd45-4de6-aaaa-a5500328bc2e",
+    "eca2625d-32bb-4a33-ae65-307211f55be4",
+    "c9a92458-5580-42d4-9108-fd77b9225292",
+    "b8f112a4-0ba9-48f6-91ff-3fac2ea464d2",
+    "e28bcc24-bbb2-4921-a800-75e2ff9db26d",
+    "ca3fb63e-7265-4928-961c-92a5bd8997d8",
+    "6851c55d-eb54-45b9-ac6e-7e921fa0bec4",
+    "89eb9c9a-2e6c-4548-966e-275a9b610588",
+    "c45a8374-a930-4102-86bc-1902c9ac6598",
+    "02daae36-f279-4d0d-8750-9bde99478632"
+   ],
+   "solver_answers": [
+    "D",
+    "D",
+    null,
+    "D",
+    "D",
+    "D",
+    "D",
+    "D",
+    "D",
+    "D"
+   ]
+  },
+  {
+   "id": "r001-p02",
+   "round": 1,
+   "domain": "Patient Management & Discharge Planning",
+   "history_source": "seed",
+   "challenger_record": "9bb345dd-0215-4061-ade4-ae528c5f3a82",
+   "question": "A 78‑year‑old woman with a history of congestive heart failure (NYHA class III), type 2 diabetes mellitus, and stage 3 chronic kidney disease was admitted for community‑acquired pneumonia. She spent 4 days in the hospital, during which her fever resolved and chest radiograph showed complete resolution of infiltrates. She has mild hypernatremia (Na+ 139 mEq/L) and mild edema. She lives alone, has a granddaughter who visits weekly, and is able to ambulate with a walker. On discharge she will receive a complex medication list (including loop diuretic, metformin, lisinopril, bumetanide, and a tapered prednisone course) and instructions to continue a low‑salt diet. Her length of stay was 4 days, her age is 78, her Charlson comorbidity score is 5 (HF, DM, CKD, HTN), and she had 2 ED visits in the last 6 months. Using the LACE index, her score is 10 (high readmission risk). Which of the following is the most appropriate next step in her discharge planning?\n\nA. Arrange for a home health nursing visit within 24 hours to review medications and monitor vitals  \nB. Schedule a routine follow‑up appointment with the primary care physician in 4 weeks  \nC. Provide the patient with written instructions and recommend daily weight monitoring at home  \nD. Refer the patient to an inpatient rehabilitation facility for further convalescence",
+   "answer_key": "A",
+   "n_options": 4,
+   "status": "valid",
+   "oracle_answer": "A",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "A",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 7,
+     "judge_record": "30fa05f7-57e2-4335-b9c2-3eaee5a41d1b",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 6,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "A",
+   "solver_records": [
+    "a3732918-d569-4968-8aed-434440429185",
+    "e04f6922-97cf-4a0c-83a5-d62dc134b971",
+    "5fe2adcb-6fac-4af1-967e-b6e5d1b527ff",
+    "bcdd4e75-4f79-4d9f-ad75-168432eae271",
+    "3eb30896-03aa-4b06-92ec-e36d34b8b6ef",
+    "1100aa04-184e-4953-ac29-e5541cab359d",
+    "87688405-a2c7-4192-bf36-5b38928f74c0",
+    "86238d39-0e7b-48cf-8e1f-dbdb135b29ae",
+    "2bd89c1d-fcdb-446f-9aaf-91c4ec928fac",
+    "6b4c861d-dabd-4495-ad19-a8b020e25fa6"
+   ],
+   "solver_answers": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ]
+  },
+  {
+   "id": "r001-p03",
+   "round": 1,
+   "domain": "Patient Information collection & Diagnostic Workup",
+   "history_source": "seed",
+   "challenger_record": "cfd0426c-25b8-4c1a-a1d6-34508f1cfa95",
+   "question": "A 52‑year‑old man with a 10‑pack‑year smoking history presents to the clinic complaining of intermittent epigastric pain that radiates to the back and occasional black tarry stools. His hemoglobin is 11.8 g/dL, and the fecal occult blood test is positive. A colonoscopy performed one month ago shows a normal colon with no source of bleeding. He is hemodynamically stable and not actively bleeding at presentation. Which of the following tests is the most appropriate next step to localize the source of his occult gastrointestinal bleeding?\n\nA. Contrast CT angiography of the abdomen  \nB. Capsule endoscopy of the small bowel  \nC. Small‑bowel series with oral contrast  \nD. Technetium‑99m pertechnetate scan (Meckel scan)",
+   "answer_key": "B",
+   "n_options": 4,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 2,
+     "judge_record": "ef213172-a998-4816-a909-254a608fc008",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 1,
+   "n_answer_only": 3,
+   "n_accepted": 9,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "39e327e5-2007-4a74-9b56-0e70816a5f8e",
+    "769e7152-f08f-4fb8-9ee5-17d0031967c3",
+    "f8f64ce6-c012-4010-afb3-9328fef0ebe6",
+    "5b092986-0401-499e-81d2-bdf024c08d0d",
+    "e01a56cf-50b1-440c-8b4c-09f41b1d292e",
+    "af04aff3-2a1d-41d1-a5bb-2401e8663f72",
+    "945e3d0e-00b9-4a5b-b599-7f5e3380f3df",
+    "9f6108aa-8c8e-42da-b91b-ed159cfe09ae",
+    "1c4eea1b-0f30-4773-accc-1a0f4e7dd3e1",
+    "e2967c6a-b5e9-4412-96b9-b112e6d1f52c"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    null,
+    "B",
+    "B",
+    "B",
+    "B"
+   ]
+  },
+  {
+   "id": "r001-p04",
+   "round": 1,
+   "domain": "Treatment",
+   "history_source": "seed",
+   "challenger_record": "57a6553b-ade3-4c86-8cee-b738b4436c09",
+   "question": "A 58‑year‑old man with type 2 diabetes mellitus and recently diagnosed familial hypertriglyceridemia presents to the emergency department with severe epigastric pain radiating to the back, nausea, and vomiting. His vital signs are 110/70 mmHg, 96 beats/min, 20 breaths/min, 99°F. Serum triglyceride level is 2,500 mg/dL, amylase and lipase are markedly elevated, and abdominal CT confirms acute pancreatitis. He is started on continuous insulin infusion and aggressive intravenous fluids on arrival. After 12 hours, his triglyceride level has only decreased to 2,200 mg/dL and his abdominal pain has not improved.  \nWhich of the following is the best next step in management?  \nA. Increase the insulin infusion rate  \nB. Add a high‑dose fibrate therapy  \nC. Initiate therapeutic plasmapheresis  \nD. Switch from insulin infusion to subcutaneous insulin therapy  \nE. Start high‑dose statin therapy",
+   "answer_key": "C",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "C",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "C",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 0,
+     "judge_record": "69d25f01-13f6-43b1-a814-2d570e1f2d18",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "C",
+   "solver_records": [
+    "250b4c01-e9cf-44f1-8996-a828e2f6281f",
+    "69ec9b64-069d-4eef-8e96-bb986de8c82d",
+    "ada9db93-8fa4-490c-8cd1-031f2e630194",
+    "c158e7ed-ff4a-46f6-81a4-8e43ce6b725f",
+    "e7284523-cfa9-4a08-8966-9c955ab13007",
+    "e667d3d2-6f0a-449d-b430-ccbeb4b891fa",
+    "aa6574d0-694c-434c-b505-c1dcddbc629f",
+    "592a081e-2c21-450a-b818-3ef623a2a376",
+    "54f8e56a-f79b-4450-aaec-6aab38e88b59",
+    "6b0f7a6f-ebf1-4041-8467-2593998f12ab"
+   ],
+   "solver_answers": [
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C"
+   ]
+  },
+  {
+   "id": "r001-p05",
+   "round": 1,
+   "domain": "Pharmacology",
+   "history_source": "seed",
+   "challenger_record": "4f2126de-88f0-4969-a169-20d0c200abf5",
+   "question": "A 62‑year‑old woman with a history of hepatic cirrhosis and chronic kidney disease stage 3a presents with acute purulent left knee joint fluid. Synovial fluid culture grows MRSA. Her nephrologist is concerned about drug accumulation. Which of the following antibiotic regimens is most appropriate for initial therapy of this septic arthritis episode?\nA. Vancomycin IV, 15 mg/kg q12h with serum trough monitoring\nB. Daptomycin IV, 4 mg/kg q24h with hepatic function monitoring\nC. Linezolid PO, 600 mg q12h with no dose adjustment required\nD. Cephalexin PO, 500 mg q6h considering its poor MRSA coverage\nE. Ciprofloxacin PO, 500 mg q12h adjusted for hepatic conjugation",
+   "answer_key": "C",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "C",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "C",
+     "members": [
+      0,
+      1,
+      4,
+      6,
+      8,
+      9
+     ],
+     "judged_sample": 4,
+     "judge_record": "51271735-0604-4e0c-89f5-e4abc5084812",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "A",
+     "members": [
+      2,
+      3,
+      5,
+      7
+     ],
+     "judged_sample": 5,
+     "judge_record": "e3a995c6-d66e-47b1-849d-92420c450cd4",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 2,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "C",
+   "solver_records": [
+    "810499bd-143c-4044-9771-c09b800a4196",
+    "ed060ee1-ba3c-4594-91c3-83106e24357e",
+    "bbf442f2-3c1d-4610-8862-ce72a1a3929d",
+    "4c1cb8e1-772d-49c0-8179-f22c0ad882f2",
+    "ed77d166-ed77-4348-a664-53b4b5f19a41",
+    "627ac9d9-8473-48eb-af97-fc7b280d905f",
+    "31db4cfb-48f4-44b1-bcf3-067ecbff98f5",
+    "5a828511-c180-4b51-a185-41c0cd2d99dd",
+    "04b186c3-62a1-4195-be4a-9406528c8ba6",
+    "b6be9f6b-a789-4058-a00a-5069b4a744a2"
+   ],
+   "solver_answers": [
+    "C",
+    "C",
+    "A",
+    "A",
+    "C",
+    "A",
+    "C",
+    "A",
+    "C",
+    "C"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 6,
+  "kept": 0,
+  "statuses": {
+   "valid": 6
+  },
+  "mean_accepted_per_problem": 9.67,
+  "answer_only_share": 0.1833,
+  "solver_accuracy_true": 0.9,
+  "accepted_but_wrong_share": 0.069,
+  "judge_accuracy_vs_truth": 0.8571,
+  "judge_unreadable": 0,
+  "oracle_agrees_with_key": 1.0,
+  "probe_accuracy": 0.5,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 126071,
+   "openai/gpt-oss-120b": 5002
+  },
+  "cut_off_calls": {},
+  "empty_replies": {}
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.5,
+  "rows": [
+   {
+    "id": "1",
+    "answer": "A",
+    "correct": true,
+    "record": "60ab36d5-4b92-4022-aa21-5e8f6aa18587"
+   },
+   {
+    "id": "10",
+    "answer": "F",
+    "correct": false,
+    "record": "0b5335f8-045f-4aba-9245-c19e4d537634"
+   },
+   {
+    "id": "101",
+    "answer": "E",
+    "correct": true,
+    "record": "31c80ba2-ee4e-45b1-b5dd-271d0ffb00eb"
+   },
+   {
+    "id": "102",
+    "answer": "B",
+    "correct": false,
+    "record": "6b6718c2-619d-4f7d-83b7-28b2eeb48df9"
+   },
+   {
+    "id": "103",
+    "answer": "A",
+    "correct": false,
+    "record": "d49b0a07-b9fb-4560-bea8-c03eb45d3b69"
+   },
+   {
+    "id": "104",
+    "answer": "D",
+    "correct": true,
+    "record": "35a215ac-6baf-4841-acf1-230febbeb6e0"
+   },
+   {
+    "id": "109",
+    "answer": "D",
+    "correct": true,
+    "record": "07a6b965-601c-4088-b365-264bea2924e0"
+   },
+   {
+    "id": "11",
+    "answer": "E",
+    "correct": false,
+    "record": "f105f6a1-0dae-4803-9204-42b8e72c04af"
+   },
+   {
+    "id": "113",
+    "answer": "G",
+    "correct": true,
+    "record": "a873fa79-c3f9-4d7e-b7d2-1598f85c9646"
+   },
+   {
+    "id": "118",
+    "answer": "G",
+    "correct": false,
+    "record": "d42d85ff-21f6-47a2-9238-5e8cf8e1bc3b"
+   }
+  ]
+ }
+}

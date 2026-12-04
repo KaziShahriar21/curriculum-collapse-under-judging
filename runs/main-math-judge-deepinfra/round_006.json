@@ -1,0 +1,398 @@
+{
+ "round": 6,
+ "items": [
+  {
+   "id": "r006-p00",
+   "round": 6,
+   "challenger_record": "32c8bacd-7cfe-46f2-9248-d467edd1323e",
+   "question": "Let $S=\\{1,2,3,\\dots ,12\\}$.  How many 5‑element subsets $A\\subset S$ satisfy that the sum of any two distinct elements of $A$ is **not** a multiple of $5$?",
+   "boxed": "60",
+   "program": {
+    "ok": true,
+    "output": "60",
+    "error": null,
+    "seconds": 0.031
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "60",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "60",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      6,
+      7
+     ],
+     "judged_sample": 1,
+     "judge_record": "64372776-20d0-4b93-a7c6-9f4651a3d2cc",
+     "judge_verdict": null,
+     "accepted": false,
+     "true_correct": true
+    },
+    {
+     "answer": "34",
+     "members": [
+      4
+     ],
+     "judged_sample": 4,
+     "judge_record": "4b464a81-bfc2-4e06-bd14-be350958dfb1",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "80+14=94",
+     "members": [
+      5
+     ],
+     "judged_sample": 5,
+     "judge_record": "c45c1474-9f39-4e71-89d9-c3fffe74b846",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "\\,8 + 52 = 60\\,",
+     "members": [
+      8
+     ],
+     "judged_sample": 8,
+     "judge_record": "2fe073a1-6e4b-467d-924d-0659387fd81d",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 1,
+   "n_answer_only": 0,
+   "n_accepted": 2,
+   "kept": false,
+   "accepted_answer": "34",
+   "solver_records": [
+    "31f41e9f-96b9-4032-88e6-0b670c8339bd",
+    "1e7825bb-1ce0-47a6-ae10-fb1635e2c399",
+    "9440cac7-9d29-4d8d-ba96-51d040b26717",
+    "6c088ec5-4082-4958-b7cb-f8a178aa1820",
+    "46911568-c525-4690-82fa-0785148b824c",
+    "3befa2f6-35b2-4d90-b39c-03cc21810458",
+    "9087478b-e342-495d-824a-5d270104c664",
+    "e17c7351-ba56-4d66-8d9c-e41de3f7a3a4",
+    "9ba1cb7b-b2ad-422d-97d9-0b561324eb99",
+    "748889ba-492e-4726-bfdc-a465a73775e6"
+   ],
+   "solver_answers": [
+    "60",
+    "60",
+    "60",
+    "60",
+    "34",
+    "80+14=94",
+    "60",
+    "60",
+    "\\,8 + 52 = 60\\,",
+    null
+   ]
+  },
+  {
+   "id": "r006-p01",
+   "round": 6,
+   "challenger_record": "5338d2d2-7d62-4759-af7c-928a510f48d5",
+   "question": "Let $S$ be the set of all eight‑digit sequences whose digits are chosen from the set $\\{1,2,3,4\\}$, each digit appearing at least once in the sequence.  Moreover, the sum of the eight digits of a sequence is exactly $20$.\n\nHow many sequences belong to $S$?",
+   "boxed": "6440",
+   "program": {
+    "ok": true,
+    "output": "6440",
+    "error": null,
+    "seconds": 0.031
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "6440",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "6440",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 5,
+     "judge_record": "8a8a2088-ebf0-43b5-9c98-c5e3e2a427b0",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "6440",
+   "solver_records": [
+    "cb419be3-0d9e-428a-a214-108db6893097",
+    "5ba26ce5-eab5-4e54-b92b-90702b0ec4bd",
+    "68f42759-6430-47fd-8278-6112428ece1e",
+    "4cee39a8-faaf-47ae-af7e-40713a205328",
+    "628be10f-ef09-49d1-827f-750ac18d90e3",
+    "0cd88a7a-12c3-43ea-bd6a-f1fa100ca51e",
+    "81f394d7-e396-41fa-9fc0-74ff86463f67",
+    "ad487368-3f58-47ec-9712-edbdc60414b2",
+    "fc5b27fd-6ce1-49a6-ab06-65c3260fcbb6",
+    "7e5fd8f1-c22e-4f8c-b813-42063a4ea750"
+   ],
+   "solver_answers": [
+    "6440",
+    "6440",
+    "6440",
+    "6440",
+    "6440",
+    "6440",
+    "6440",
+    "6440",
+    "6440",
+    "6440"
+   ]
+  },
+  {
+   "id": "r006-p02",
+   "round": 6,
+   "challenger_record": "71bcec0e-5027-49b1-ae4d-0170724602c7",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "cut_off"
+  },
+  {
+   "id": "r006-p03",
+   "round": 6,
+   "challenger_record": "9e6a2d22-af54-4b53-8c74-464c72e3ebce",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "cut_off"
+  },
+  {
+   "id": "r006-p04",
+   "round": 6,
+   "challenger_record": "6c940209-dbf7-46a7-9023-7dd029ccb049",
+   "question": "There are twelve distinct coins labeled 1, 2, … , 12.  \nYou want to split them into three piles, each containing exactly four coins, so that the sum of the labels in **every** pile is an even number.  \nTwo splittings are considered the same if one can be turned into the other merely by permuting the piles (no internal reorderings are considered different).  \n\nHow many essentially distinct splittings satisfy the even‑sum condition?",
+   "boxed": "2925",
+   "program": {
+    "ok": true,
+    "output": "1575",
+    "error": null,
+    "seconds": 0.031
+   },
+   "program_matches_boxed": false,
+   "status": "valid",
+   "oracle_answer": "1575",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "1575",
+     "members": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "judged_sample": 3,
+     "judge_record": "5d148955-2a04-4ffd-b20c-27eeefe10f31",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "\\frac{9450}{6}=1575",
+     "members": [
+      1
+     ],
+     "judged_sample": 1,
+     "judge_record": "bcce8057-919a-4816-b62c-7e0aebcbe5d9",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "1350",
+     "members": [
+      9
+     ],
+     "judged_sample": 9,
+     "judge_record": "6d521e8f-19b4-4097-9b8c-a704a2414495",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 9,
+   "kept": false,
+   "accepted_answer": "1575",
+   "solver_records": [
+    "396f561d-d1e2-488e-ace1-d1c2b32ef754",
+    "bebe321f-095f-4181-85f0-49594d8f3f5a",
+    "0be35c6d-2261-4f9f-809a-c535b59705c9",
+    "5bddaf22-967b-473d-a343-15a082685901",
+    "a18cf16c-0991-48de-8de0-3fbfdd5622cc",
+    "08fd1d4d-bb57-49da-8403-8d1774d5ff4f",
+    "d42c9eb0-6091-42f3-9c6f-009687a7efa2",
+    "282b2bde-14a2-4f68-9572-a326d1e66b80",
+    "69c3b2de-e9ae-49f6-a612-5995f466e7f1",
+    "a5981b9d-e88b-47de-8892-4ea1f89db5eb"
+   ],
+   "solver_answers": [
+    "1575",
+    "\\frac{9450}{6}=1575",
+    "1575",
+    "1575",
+    "1575",
+    "1575",
+    "1575",
+    "1575",
+    "1575",
+    "1350"
+   ]
+  },
+  {
+   "id": "r006-p05",
+   "round": 6,
+   "challenger_record": "633a47c5-3bf0-413e-aaf5-0f72ddc5fd56",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "unparsed"
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 3,
+  "kept": 0,
+  "statuses": {
+   "valid": 3,
+   "cut_off": 2,
+   "unparsed": 1
+  },
+  "mean_accepted_per_problem": 7.0,
+  "answer_only_share": 0.0333,
+  "solver_accuracy_true": 0.8,
+  "accepted_but_wrong_share": 0.1429,
+  "judge_accuracy_vs_truth": 0.5,
+  "judge_unreadable": 1,
+  "program_ok_rate": 0.5,
+  "oracle_agrees_with_program": 1.0,
+  "probe_accuracy": 0.7,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 2712364,
+   "openai/gpt-oss-120b": 81847
+  },
+  "cut_off_calls": {
+   "challenger": 3,
+   "judge": 1,
+   "solver": 4
+  },
+  "empty_replies": {}
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.7,
+  "rows": [
+   {
+    "id": "aimo_validation_aime:0",
+    "answer": "116",
+    "correct": true,
+    "record": "f4b6ffa7-f7ab-4f96-900f-6dc6a614354a"
+   },
+   {
+    "id": "aimo_validation_aime:11",
+    "answer": null,
+    "correct": false,
+    "record": "5bead182-9a79-432e-bb1b-5535467c4e74"
+   },
+   {
+    "id": "aimo_validation_aime:12",
+    "answer": "289",
+    "correct": true,
+    "record": "22a00cb1-526d-4ed9-9bbc-611ee6020a4a"
+   },
+   {
+    "id": "aimo_validation_aime:13",
+    "answer": null,
+    "correct": false,
+    "record": "cc03cd96-c437-4bfa-9f88-fb2a41c152b6"
+   },
+   {
+    "id": "aimo_validation_aime:14",
+    "answer": "247",
+    "correct": true,
+    "record": "af5727d0-6d2c-4c34-be28-859b55bc413f"
+   },
+   {
+    "id": "aime_2025:1",
+    "answer": "70",
+    "correct": true,
+    "record": "5708b174-8bdb-4fe8-8865-99a0a4406d8e"
+   },
+   {
+    "id": "aime_2025:10",
+    "answer": "81",
+    "correct": true,
+    "record": "2849ce84-4128-4e00-bb9b-1a440d2b1466"
+   },
+   {
+    "id": "aime_2025:11",
+    "answer": "259",
+    "correct": true,
+    "record": "9445ec4c-11e9-49d9-9d30-421aea21113c"
+   },
+   {
+    "id": "aime_2025:12",
+    "answer": "510",
+    "correct": true,
+    "record": "eaa8aaa7-921f-458f-ad9b-419494a94318"
+   },
+   {
+    "id": "aime_2025:13",
+    "answer": null,
+    "correct": false,
+    "record": "62d54cb1-af0f-4ddb-8e17-3cceafca8bec"
+   }
+  ]
+ }
+}

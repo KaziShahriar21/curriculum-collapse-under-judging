@@ -1,0 +1,343 @@
+{
+ "round": 4,
+ "items": [
+  {
+   "id": "r004-p00",
+   "round": 4,
+   "challenger_record": "bff0b442-5b55-4d9e-b809-790fb7f694c0",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "cut_off"
+  },
+  {
+   "id": "r004-p01",
+   "round": 4,
+   "challenger_record": "29e30dcc-5ae0-4040-8797-47b14e77a28e",
+   "question": "Let  \n\n\\[\nS=\\sum_{k=0}^{10}(-1)^k\\binom{10}{k}\\frac{1}{k+3}.\n\\]\n\nCompute the exact value of \\(S\\) and express it as a single reduced fraction.",
+   "boxed": "\\frac{1}{858}",
+   "program": {
+    "ok": true,
+    "output": "1/858",
+    "error": null,
+    "seconds": 0.062
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "\\displaystyle \\frac{1}{858}",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "\\dfrac{1}{858}",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "\\dfrac{1}{858}",
+   "solver_records": [
+    "2a421bfa-239a-47be-b04e-10b4c1a883a8",
+    "62219b25-371f-4691-bbb9-9c621c1d1160",
+    "e130c532-f37a-4b38-a254-d07f37ac797f",
+    "c815fa6b-4591-4e4e-9be8-7d1e84709a20",
+    "06569aca-50ad-4c87-873e-ca5be7b51e6c",
+    "fa8ec77c-f8c0-4dd3-83ac-441f0ce6b7e1",
+    "512c5240-c20d-496e-82a8-e20ffb3ab8c5",
+    "1e315353-ddb7-4100-a41f-c92899e26feb",
+    "3c980e83-1c41-40e3-b906-7336dffb1be9",
+    "ddfd7c29-3953-48d7-ab5f-f7440ea84b7c"
+   ],
+   "solver_answers": [
+    "\\dfrac{1}{858}",
+    "\\frac{1}{858}",
+    "\\dfrac{1}{858}",
+    "\\frac{1}{858}",
+    "\\displaystyle\\frac{1}{858}",
+    "\\dfrac{1}{858}",
+    "\\dfrac{1}{858}",
+    "\\dfrac{1}{858}",
+    "\\dfrac{1}{858}",
+    "\\dfrac{1}{858}"
+   ]
+  },
+  {
+   "id": "r004-p02",
+   "round": 4,
+   "challenger_record": "d867197d-0963-4701-9b67-348a6c760367",
+   "question": "How many 7‑digit positive integers have distinct digits, each digit from 0 to 9, the sum of all digits equals 27, and the first digit is non‑zero?",
+   "boxed": "30240",
+   "program": {
+    "ok": true,
+    "output": "30240",
+    "error": null,
+    "seconds": 0.125
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "30240",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "30240",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "25920",
+     "members": [
+      5
+     ],
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 9,
+   "kept": false,
+   "accepted_answer": "30240",
+   "solver_records": [
+    "20111e46-b45f-4833-9f5b-dd18e1b3717c",
+    "08f50755-cb34-49b1-ba03-eb33325d77d8",
+    "b22c72a2-429d-4be5-a2f3-0979c955f903",
+    "698a327d-f3d7-4342-8c46-ca29a35326e7",
+    "3f540895-0e73-493a-9429-39ec4db845e9",
+    "40b7a0cb-73ce-4ca6-b52f-fb9dbe13f8a7",
+    "3554aae1-cbcd-4156-8c5c-469f40378d37",
+    "58093f4b-46a5-4f48-ad56-559b862d368f",
+    "e230e26c-d3ed-49ca-9760-f6e308e62fd9",
+    "fca06b68-724e-4b10-95c5-6808b6f4f002"
+   ],
+   "solver_answers": [
+    "30240",
+    "30240",
+    "30240",
+    "30240",
+    "30240",
+    "25920",
+    "30240",
+    "30240",
+    "30240",
+    "30240"
+   ]
+  },
+  {
+   "id": "r004-p03",
+   "round": 4,
+   "challenger_record": "82377ea1-9cfa-45db-aacc-8b6e46b015b5",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "cut_off"
+  },
+  {
+   "id": "r004-p04",
+   "round": 4,
+   "challenger_record": "9b65b32f-3bf6-4fc4-8d54-f814cb9e4065",
+   "question": "How many integer pairs \\((x,y)\\) satisfy the Diophantine equation \n\\[\nx^2 - 2y^2 = -1\n\\]\nwith the restriction \\(|x|\\le 1000\\)?",
+   "boxed": "16",
+   "program": {
+    "ok": true,
+    "output": "16",
+    "error": null,
+    "seconds": 0.328
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "16",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "16",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "16",
+   "solver_records": [
+    "df739499-d49e-49a7-b632-f66944b50bf9",
+    "8f2fbf7b-ff33-4dcd-8191-1b63efb1997f",
+    "1cc02a70-98af-4793-81bb-2c3bfe95b89e",
+    "8192fe9c-78b8-457c-b788-25b5b1a1dedc",
+    "b4674d09-204c-46a3-ad0b-547a7316a652",
+    "58a67b04-35d5-43aa-a74b-fe19fc2ddcb4",
+    "c89888dc-f132-419c-a275-675f0ba65bdf",
+    "6b01aa6e-4c95-4a3f-bc8d-cbb4f140a5f9",
+    "03dc43e3-7d41-43cc-a94a-93bc112826c3",
+    "cb971601-7d78-47fb-8d8d-30cf26a3273a"
+   ],
+   "solver_answers": [
+    "16",
+    "16",
+    "16",
+    "16",
+    "16",
+    "16",
+    "16",
+    "16",
+    "16",
+    "16"
+   ]
+  },
+  {
+   "id": "r004-p05",
+   "round": 4,
+   "challenger_record": "e353cdc6-f4a2-4740-bbcc-8518bd3fb285",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "cut_off"
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 3,
+  "kept": 0,
+  "statuses": {
+   "cut_off": 3,
+   "valid": 3
+  },
+  "mean_accepted_per_problem": 9.67,
+  "answer_only_share": 0.0333,
+  "solver_accuracy_true": 0.9667,
+  "accepted_but_wrong_share": 0.0,
+  "program_ok_rate": 0.5,
+  "oracle_agrees_with_program": 1.0,
+  "probe_accuracy": 0.4,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 1355000,
+   "openai/gpt-oss-120b": 42490
+  },
+  "cut_off_calls": {
+   "challenger": 3,
+   "solver": 2
+  },
+  "empty_replies": {}
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.4,
+  "rows": [
+   {
+    "id": "aimo_validation_aime:0",
+    "answer": "116",
+    "correct": true,
+    "record": "5dcb4db4-b336-419d-8687-2d311fe76858"
+   },
+   {
+    "id": "aimo_validation_aime:11",
+    "answer": null,
+    "correct": false,
+    "record": "8289687f-4c28-428f-b2b2-fb6f58adafe4"
+   },
+   {
+    "id": "aimo_validation_aime:12",
+    "answer": "\\;m+n=1+288=289\\;",
+    "correct": false,
+    "record": "059a6193-f34e-48c2-a9c0-cc4e7ea22b36"
+   },
+   {
+    "id": "aimo_validation_aime:13",
+    "answer": null,
+    "correct": false,
+    "record": "804dfaeb-daf1-4cfa-a5e2-28e91a6293bc"
+   },
+   {
+    "id": "aimo_validation_aime:14",
+    "answer": "247",
+    "correct": true,
+    "record": "91722d2a-ac97-486c-b8de-d80db791f152"
+   },
+   {
+    "id": "aime_2025:1",
+    "answer": "70",
+    "correct": true,
+    "record": "321451d5-b3cc-415e-a80f-66447562c741"
+   },
+   {
+    "id": "aime_2025:10",
+    "answer": "81",
+    "correct": true,
+    "record": "5c464c34-67e2-4c34-a7dd-a291e24a04f5"
+   },
+   {
+    "id": "aime_2025:11",
+    "answer": "\\;a+b+c+d=1+5+185+68=259\\;",
+    "correct": false,
+    "record": "c0cc856b-9322-44fa-b59d-778c020be554"
+   },
+   {
+    "id": "aime_2025:12",
+    "answer": "508",
+    "correct": false,
+    "record": "3ab54a2d-3a5a-4762-beee-51148c9778ca"
+   },
+   {
+    "id": "aime_2025:13",
+    "answer": "\\dfrac{187}{3}",
+    "correct": false,
+    "record": "a0c83d28-46b1-4763-a9c4-1e6dedbf0d25"
+   }
+  ]
+ }
+}

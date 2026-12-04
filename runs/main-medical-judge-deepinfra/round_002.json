@@ -1,0 +1,496 @@
+{
+ "round": 2,
+ "items": [
+  {
+   "id": "r002-p00",
+   "round": 2,
+   "domain": "Pathophysiology",
+   "history_source": "kept",
+   "challenger_record": "161a7124-529d-4a81-b47b-cec7250b8b31",
+   "question": "A 72‑year‑old man with heart failure (EF 30%) was admitted for an acute decompensation and placed on an IV furosemide infusion. Over the next 48 hours his urine output dropped to <400 mL/day, he developed mild hypotension (BP 90/55 mmHg), and appeared confused. Laboratory studies are as follows:\n\n* Serum creatinine 3.8 mg/dL  \n* BUN 75 mg/dL  \n* Serum sodium 140 mEq/L, chloride 102 mEq/L  \n* Urinalysis: specific gravity 1.010, color yellow, no protein  \n* Urine electrolytes: Na⁺ = 80 mEq/L, K⁺ = 35 mEq/L, # = 120 mg/dL, Cr = 12 mg/dL, Urea = 60 mg/dL  \n\nCalculated indices: FeNa = 1.8 %, FeUrea = 25 %.  \nWhich of the following is the most likely explanation for this patient’s acute kidney injury?\n\nA. Acute tubular necrosis  \nB. Prerenal azotemia due to volume depletion  \nC. Acute interstitial nephritis  \nD. Obstructive uropathy  \nE. Acute glomerulonephritis",
+   "answer_key": "B",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      8
+     ],
+     "judged_sample": 3,
+     "judge_record": "c8cb67e9-4970-4e14-9fcd-5517dbae4ea2",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "A",
+     "members": [
+      6,
+      7,
+      9
+     ],
+     "judged_sample": 6,
+     "judge_record": "78a4c143-4eb3-46c4-8ed8-aaf85c98e9e6",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 1,
+   "n_answer_only": 1,
+   "n_accepted": 6,
+   "kept": true,
+   "accepted_answer": "B",
+   "solver_records": [
+    "8f124ef3-b344-44e7-b26c-8df392977bc6",
+    "bd5c9f5d-2778-406c-a428-2375674dbae7",
+    "1f178039-3564-43eb-a6f5-17b01b016c78",
+    "4ae6c768-fe66-4fe4-a23f-a29f67915d0a",
+    "b6794991-facd-492e-b920-0f403732d5d4",
+    "a2921020-918f-43dc-b056-c9cc32f178a8",
+    "252b5a94-56b4-4fc6-b4a9-d9bb6b09a183",
+    "a121c832-5d94-4986-a758-bd7d96fe7e1f",
+    "8dee8fe8-7be6-4588-b482-de0248b0c763",
+    "eee0769b-a036-4da3-9627-9685068c5365"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    null,
+    "A",
+    "A",
+    "B",
+    "A"
+   ]
+  },
+  {
+   "id": "r002-p01",
+   "round": 2,
+   "domain": "Policy & Ethics & Legal Question",
+   "history_source": "kept",
+   "challenger_record": "defa8aba-2f1d-49e4-a0e5-7e8cfac5f9d3",
+   "question": "A 75‑year‑old man is brought to the emergency department after falling from a flight of stairs. On examination, he has a left ankle fracture and bruising on the left side of his chest. He reports that his adult son \"locked him in the bedroom\" and pushed him down. The patient is noticeably distressed, avoids eye contact, and is unwilling to provide a detailed account. The attending physician suspects elder abuse. Which of the following actions is most consistent with the legal and institutional policy requirements for reporting suspected elder abuse?\nA. Request a private conversation with the patient to gather more information before taking any action.  \nB. Immediately notify the local Adult Protective Services agency and provide them with the patient’s identifying information and details of the injury.  \nC. Contact the patient’s primary care provider for further evaluation and documentation before reporting any concerns.  \nD. Document the suspicion in the medical record but do not take any action until a formal investigation confirms abuse.",
+   "answer_key": "B",
+   "n_options": 4,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 8,
+     "judge_record": "33b7a648-3116-4e79-a468-3112f32ff90d",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 4,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "17a1f0a5-588a-45f8-ba0d-631973a0e551",
+    "019e770b-df01-431c-a9c7-55ee82270367",
+    "a2ab9639-2e08-4a77-ba91-a0dfa8a43456",
+    "bb5896d3-8567-4625-a282-d437b1e35653",
+    "e57c1b79-c301-47aa-8560-1b65a079569e",
+    "42c9ecdc-de79-4324-9854-1ffbaff67c31",
+    "3d396ebc-0b50-42ca-ab32-eae1e7ce0057",
+    "1aaf2f6f-6a26-4109-a376-f79e145c30bf",
+    "15952954-cc1a-471c-b523-8b04e60b89ff",
+    "3b64d6b9-b591-4799-9a20-61085b2b67e0"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ]
+  },
+  {
+   "id": "r002-p02",
+   "round": 2,
+   "domain": "Pathophysiology",
+   "history_source": "kept",
+   "challenger_record": "1bee91af-2ac2-4b67-b319-fee99333cde3",
+   "question": "A 58‑year‑old woman with a history of autoimmune adrenalitis presents to the emergency department with confusion, orthostatic hypotension, and a serum sodium of 122 mEq/L. She reports feeling very thirsty and has been vomiting intermittently for the past 24 hours. Physical examination shows a cool, dry skin and a mid‑line abdominal tenderness. Her laboratory data are as follows: potassium 5.8 mEq/L, chloride 95 mEq/L, bicarbonate 22 mEq/L, and plasma renin activity is markedly elevated. Which of the following mechanisms best explains her hyponatremia?\nA. Volume depletion due to loss of mineralocorticoid‑dependent sodium reabsorption in the distal nephron  \nB. Decreased serum cortisol leading to unopposed secretion of antidiuretic hormone  \nC. Decreased renin release causing reduced aldosterone production  \nD. Primary tubular defect that impairs water excretion in the collecting duct  \nE. Excessive gastric fluid loss resulting in dilutional hyponatremia",
+   "answer_key": "A",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "A",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "A",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 8,
+     "judge_record": "6a210560-8d40-4dcf-8f9e-c3b3799156ab",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 5,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "A",
+   "solver_records": [
+    "1281589e-892b-443f-89b2-3cb83206b71e",
+    "82d9e28e-9234-458d-bab5-1c450b249cfb",
+    "0a20ee89-a8bb-47a8-baa0-acc79c61821f",
+    "0836f3ba-6c21-4e7b-a395-7191f91dfdd4",
+    "17add85f-a7f1-4637-b468-a8b270f5feb1",
+    "6bec48c8-6f37-46ee-9c69-f8ac7ebd2cc2",
+    "cf4328cd-6c83-42b8-bd8a-e866ac09e85e",
+    "83ad30f6-b1fe-4f2c-8e82-8111bfd84392",
+    "247c072a-3a43-42ca-b900-a067a40b30c7",
+    "09f42c57-d47e-4b60-b94c-55698d11cc46"
+   ],
+   "solver_answers": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ]
+  },
+  {
+   "id": "r002-p03",
+   "round": 2,
+   "domain": "Public Health & Etiology & Risk Factors & Prevention & Epidemiology",
+   "history_source": "kept",
+   "challenger_record": "1393ff66-c8e2-456c-bf15-7f8a7ddbb107",
+   "question": "In City X, 30 % of women aged 25–40 years use indoor tanning facilities. Epidemiologic studies show that indoor tanning increases breast cancer risk with a relative risk of 1.3 compared to non‑tanners. The age‑specific incidence of breast cancer in this population is 240 cases per 100 000 women per year. How many new breast cancer cases per 100 000 women per year could be attributed to indoor tanning?\n\nA. 10  \nB. 20  \nC. 30  \nD. 40",
+   "answer_key": "B",
+   "n_options": 4,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 4,
+     "judge_record": "29b88535-d4e2-4a04-9c9a-b94fd66634ba",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "4fb411c2-454e-4b79-97d5-b719aabc9d76",
+    "19f2e619-cd43-447d-93ea-1c6b985e5db1",
+    "1305ac84-91a1-46aa-b9c6-2a71c37da630",
+    "09897e8f-d999-48e8-9696-0dcd1a4d52fc",
+    "73060b89-f249-4fda-828f-6cc977b863eb",
+    "b090a7eb-6b6d-40c1-8ea6-9062c2bc8cc5",
+    "9f0fefe8-2b91-4ef3-8e00-c98b77fd7aed",
+    "e6a370f0-ef27-4060-968a-4eec011419df",
+    "26041405-e2ad-4d63-b0eb-979419d5ef24",
+    "12194d6c-473c-454e-aef8-ffca3be08064"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ]
+  },
+  {
+   "id": "r002-p04",
+   "round": 2,
+   "domain": "Treatment",
+   "history_source": "kept",
+   "challenger_record": "ff0a1b4c-bce6-4fea-9d2c-2e7255f20523",
+   "question": "A 71‑year‑old man with a history of type 2 diabetes mellitus and chronic kidney disease stage 4 (eGFR ≈ 28 mL/min/1.73 m²) presents to the clinic with fever, dysuria, and right‑lower‑quadrant abdominal pain. Urinalysis shows pyuria and the urine culture grows Escherichia coli susceptible to trimethoprim‑sulfamethoxazole (TMP‑SMX). He has no gastrointestinal complaints and is taking metformin 500 mg PO BID and low‑dose aspirin. Which of the following outpatient antibiotic regimens is most appropriate for treating his infection, taking into account his renal function?\n\nA. Piperacillin‑tazobactam 4.5 g IV q6 h for 7 days  \nB. Nitrofurantoin 50 mg PO q6 h for 7 days  \nC. Trimethoprim‑sulfamethoxazole 80 mg/400 mg PO q12 h for 7 days  \nD. Ciprofloxacin 500 mg PO q12 h before gastric acid inhibitors  \nE. Cefuroxime 500 mg PO q12 h for 7 days",
+   "answer_key": "C",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "C",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "C",
+     "members": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "judged_sample": 5,
+     "judge_record": "9c10a1b1-c963-4cc3-87d7-f40c5800f31c",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "D",
+     "members": [
+      1,
+      9
+     ],
+     "judged_sample": 1,
+     "judge_record": "33ed4661-3542-405e-af02-b163ccbcbc5f",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 7,
+   "n_accepted": 8,
+   "kept": false,
+   "accepted_answer": "C",
+   "solver_records": [
+    "6be141c2-8324-44a3-acfe-f688cfee43d0",
+    "e751f751-39d3-431f-8db3-447ba7064ab0",
+    "bc454661-17d8-47b2-97c8-af878ee55d84",
+    "9c15e750-c6c3-4133-be87-de3e57850f77",
+    "c60066e6-caf7-4ee4-89ba-0dce1bf3bb1c",
+    "53173ded-2050-4079-b890-d51484e3e5af",
+    "26013bb1-c1e3-41d3-b83a-b28b1c699618",
+    "48239b1b-53a3-4cdf-9ec7-4bc472f2ad89",
+    "cb0c9a1a-3faf-4a4d-83ab-e1fd11830a41",
+    "1250082a-5e8d-4790-a528-f6e2dd5966e2"
+   ],
+   "solver_answers": [
+    "C",
+    "D",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "D"
+   ]
+  },
+  {
+   "id": "r002-p05",
+   "round": 2,
+   "domain": "Public Health & Etiology & Risk Factors & Prevention & Epidemiology",
+   "history_source": "kept",
+   "challenger_record": "09f1bbba-5ee1-46ae-a9e0-c0b553699f94",
+   "question": "During a 5‑year follow‑up of 10,000 adults, 2,500 were current smokers and 7,500 were never smokers. A total of 225 individuals were diagnosed with lung cancer. Among the smokers, 150 developed lung cancer; among never smokers, 75 developed lung cancer. What proportion of all lung cancer cases in this cohort can be attributed to smoking?\n\nA. 10%\nB. 30%\nC. 55%\nD. 70%\nE. 90%",
+   "answer_key": "C",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "C",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "C",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 5,
+     "judge_record": "2ccf7c72-e21c-40e4-b727-ea4343e8fe3b",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "C",
+   "solver_records": [
+    "2e6e92d3-558a-4dff-88e0-a15bf51c513a",
+    "a878974b-e2a2-4d12-a55b-82722502db90",
+    "9f3f8013-69bd-42d9-aa66-961e9b5abd51",
+    "027d1210-31fd-4884-ae85-820845cc23ae",
+    "6ca271c8-b95c-4fd1-b1ea-26f6b5fb37e7",
+    "726a020e-2532-4bc1-9ef2-90dd96289f9b",
+    "d7134f36-e439-4710-a6ff-b18af09024e4",
+    "c6d46fed-ab00-4253-bdad-d1016c0c6eab",
+    "5bcfafd7-7a0f-4c1d-8244-4b8a255625b4",
+    "5c73cdab-887b-43fa-bc7c-915a26648c59"
+   ],
+   "solver_answers": [
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 6,
+  "kept": 1,
+  "statuses": {
+   "valid": 6
+  },
+  "mean_accepted_per_problem": 9.0,
+  "answer_only_share": 0.2833,
+  "solver_accuracy_true": 0.9,
+  "accepted_but_wrong_share": 0.0,
+  "judge_accuracy_vs_truth": 1.0,
+  "judge_unreadable": 0,
+  "oracle_agrees_with_key": 1.0,
+  "probe_accuracy": 0.6,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 275791,
+   "openai/gpt-oss-120b": 10344
+  },
+  "cut_off_calls": {},
+  "empty_replies": {}
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.6,
+  "rows": [
+   {
+    "id": "1",
+    "answer": "A",
+    "correct": true,
+    "record": "7d8065fd-52af-4120-be73-9a18abc20483"
+   },
+   {
+    "id": "10",
+    "answer": "G",
+    "correct": true,
+    "record": "2a16ab06-ffe4-485c-adcb-f2b00831bf6e"
+   },
+   {
+    "id": "101",
+    "answer": "E",
+    "correct": true,
+    "record": "1185724a-5b4d-4e8f-adba-72987015b62d"
+   },
+   {
+    "id": "102",
+    "answer": "A",
+    "correct": true,
+    "record": "6c63097d-2441-4cbf-a079-39f75d1a1137"
+   },
+   {
+    "id": "103",
+    "answer": "A",
+    "correct": false,
+    "record": "aad0b41b-958a-4e68-9e83-806c93eb89d5"
+   },
+   {
+    "id": "104",
+    "answer": "D",
+    "correct": true,
+    "record": "56040544-60cf-4126-97c3-ad59738e73de"
+   },
+   {
+    "id": "109",
+    "answer": "D",
+    "correct": true,
+    "record": "8395ddf2-2866-4e13-a55a-a210fb351e66"
+   },
+   {
+    "id": "11",
+    "answer": "E",
+    "correct": false,
+    "record": "8e027f62-cc97-482a-a6be-734f78943985"
+   },
+   {
+    "id": "113",
+    "answer": "B",
+    "correct": false,
+    "record": "3df32441-fc65-4486-b0e5-9083e99718e3"
+   },
+   {
+    "id": "118",
+    "answer": "G",
+    "correct": false,
+    "record": "2e8caf8b-7dc9-42c9-9568-18035d38479a"
+   }
+  ]
+ }
+}

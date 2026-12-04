@@ -1,0 +1,527 @@
+{
+ "round": 8,
+ "items": [
+  {
+   "id": "r008-p00",
+   "round": 8,
+   "domain": "Pathophysiology",
+   "history_source": "kept",
+   "challenger_record": "84c8456e-63f9-490c-a8d9-23a460a55887",
+   "question": "A 60‑year‑old man with type II diabetes mellitus, hypertension, and chronic kidney disease stage III (eGFR 52 mL/min/1.73 m²) is admitted to the hospital for evaluation of an abdominal abscess. He undergoes a contrast‑enhanced CT scan. Over the next 24 hours his urine output falls to 300 mL, and laboratory studies show:\n\n* Serum creatinine 2.6 mg/dL (baseline 1.2 mg/dL)  \n* BUN 70 mg/dL  \n* Urinalysis: no visible hematuria, 1+ protein, sodium 60 mEq/L  \n* Urine osmolality 460 mOsm/kg  \n\nWhich of the following best describes the pathophysiologic mechanism responsible for his acute kidney injury?\n\nA. Pre‑renal azotemia from volume depletion due to diuretic therapy  \nB. Intrinsic acute tubular necrosis caused by direct tubular epithelial cell toxicity and medullary ischemia secondary to iodinated contrast media  \nC. Post‑renal obstruction from calculi precipitated by contrast administration  \nD. Glomerular injury from immune complex deposition triggered by contrast agents",
+   "answer_key": "B",
+   "n_options": 4,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 0,
+     "judge_record": "7d59f001-94c1-4c79-834d-925a635aedef",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "A",
+     "members": [
+      4
+     ],
+     "judged_sample": 4,
+     "judge_record": "3ec7d5ca-6bba-48b1-8cde-6497d481c5f8",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "d0dedcaa-e88e-402f-9f5c-4cef5075c0df",
+    "69c531d5-90af-4f87-846b-2c4c61641382",
+    "8c22209f-190c-44d8-9d0c-58c36461096e",
+    "103edaf8-6e42-4165-b44a-c779dcfe1db3",
+    "91d7b362-4aca-49db-8630-684d09c5a32b",
+    "2b3d5055-ed54-49fe-aa83-48ba6087ac94",
+    "9761b256-1214-46ed-bc1c-754d5835c55c",
+    "a034f366-c9a1-4d67-afd2-9d4b1b0350fa",
+    "5c1c55fe-ab65-423b-820d-e063de8f7a83",
+    "66585021-90ef-441d-a1ea-f6d89ceb11cc"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "A",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ]
+  },
+  {
+   "id": "r008-p01",
+   "round": 8,
+   "domain": "Patient Management & Discharge Planning",
+   "history_source": "kept",
+   "challenger_record": "8a32d296-8ed4-4ea2-8a05-b4bf012de831",
+   "question": "A 73‑year‑old man with type 2 diabetes mellitus and chronic kidney disease stage 3 (estimated GFR 35 mL/min) is hospitalized for uncontrolled hypertension. His current antihypertensive regimen includes amlodipine 10 mg once daily and hydrochlorothiazide 25 mg once daily. At discharge his office blood pressure is 138/83 mm Hg and serum potassium is 5.2 mEq/L. Which of the following is the most appropriate change in his medication plan to control blood pressure while reducing the risk of hyperkalemia?\nA. Increase the dose of hydrochlorothiazide to 50 mg once daily.  \nB. Add a potassium‑sparing diuretic such as spironolactone 25 mg daily.  \nC. Discontinue hydrochlorothiazide and increase the dose of amlodipine to 15 mg daily.  \nD. Replace amlodipine with losartan 50 mg daily.",
+   "answer_key": "A",
+   "n_options": 4,
+   "status": "valid",
+   "oracle_answer": "A",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "A",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 9,
+     "judge_record": "ffd3ae9f-cb09-47d2-8971-15b5346f3f7e",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "C",
+     "members": [
+      4
+     ],
+     "judged_sample": 4,
+     "judge_record": "4bc7f0a7-eec2-4577-996c-cc4cdf0f7214",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 3,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "A",
+   "solver_records": [
+    "62ee9455-8d72-4c9d-9dd8-d3db6a96631a",
+    "5543604e-2ea9-4624-b312-0ce24f6f2a49",
+    "87005169-1eb4-4349-9eef-b4baac3f57a2",
+    "3863d3f9-e594-41cd-8014-23272f427272",
+    "78e3235c-5f48-40d3-b22e-5dc4ccde70c1",
+    "a0e2134e-0dc4-4790-b33c-4d286ee96de3",
+    "20b9fb25-cf6f-47d3-be2d-699bc4cb580c",
+    "38da2ebd-1241-4ed6-a5e8-bb3481bc30b6",
+    "0398b8d9-f16c-4d3b-bbe7-a0a45611dcf2",
+    "84ce724a-11c8-42b7-9f47-78bd86b2e9a8"
+   ],
+   "solver_answers": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "C",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ]
+  },
+  {
+   "id": "r008-p02",
+   "round": 8,
+   "domain": "Patient Information collection & Diagnostic Workup",
+   "history_source": "kept",
+   "challenger_record": "d7d2aceb-247b-446e-93b1-1f1c42be0154",
+   "question": "A 66‑year‑old man presents to the emergency department with sudden onset sharp right chest pain radiating to his back and dyspnea. His history includes long‑term COPD on inhaled corticosteroids and oxygen therapy, hypertension, type 2 diabetes mellitus on metformin, and a laparoscopic appendectomy performed 5 days ago. On examination he is febrile (no fever), tachycardic (HR 112 bpm), blood pressure 138/78 mm Hg, respiratory rate 24/min, and oxygen saturation 93 % on room air. He has mild swelling of the left lower extremity. A point‑of‑care D‑dimer test is 1.6 µg/mL (normal < 0.5 µg/mL). Serum creatinine is 2.1 mg/dL with an estimated GFR of 28 mL/min/1.73 m². The chest radiograph is normal. Which diagnostic test is most appropriate to evaluate for a pulmonary embolism in this patient?\n\nA. Contrast‑enhanced CT pulmonary angiography  \nB. Ventilation‑perfusion (V/Q) scan  \nC. Bedside transthoracic echocardiography  \nD. Lower‑extremity Doppler ultrasound  \nE. ECG‑based nuclear perfusion imaging",
+   "answer_key": "B",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 9,
+     "judge_record": "cc76c2e8-2eaf-4ac3-a469-6d59298e8425",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "cf3a08c9-3f8f-4fa5-a012-d3224f5462b4",
+    "6dfcaf14-7ab7-4fe3-b171-06248427b085",
+    "afe6686d-c85a-47ea-9b85-3b780b10434d",
+    "97503711-9481-46ae-8d48-afc47dabd3ed",
+    "4a81f90d-6b84-44aa-bb9d-8732f55fe9a3",
+    "a8c8116a-fb95-4a7b-9d3e-78a58076c2f5",
+    "e099463d-4d1f-4082-a358-5b9d28a920b7",
+    "484ff607-821b-4816-85ca-fa39062ed7c6",
+    "3a46c7d8-1baf-40cc-bf11-1810ca46a52c",
+    "eca0d309-54d1-4f56-b48d-7e1684980da0"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ]
+  },
+  {
+   "id": "r008-p03",
+   "round": 8,
+   "domain": "Policy & Ethics & Legal Question",
+   "history_source": "kept",
+   "challenger_record": "fe1531d1-7b04-443a-852f-8a6d99e835f5",
+   "question": "A researcher is preparing a multi‑center study on postoperative complications in orthopedic surgery. The principal investigator of a partner hospital has emailed a spreadsheet of patient data for inclusion. In the spreadsheet, the following columns are present:\n\n- Patient demographic group (e.g., age category, sex)\n- Surgical procedure code\n- Adverse event indicator\n- Exact date of admission (MM/DD/YYYY)\n- Exact date of discharge (MM/DD/YYYY)\n- Exact age in years (e.g., 52)\n\nThe partner hospital’s project manager informs the researcher that all patient identifiers have been removed in accordance with the HIPAA “Safe Harbor” method. The researcher, however, notes that the admission and discharge dates and the exact ages are still present and worries that these may re‑identify individuals.  \n\nWhich of the following is the most appropriate next step to ensure compliance with HIPAA while proceeding with the study?\n\nA. Accept the data as provided because the partner claims it has been de‑identified.  \nB. Request that the partner hospital remove the exact admission and discharge dates, the exact age field, and any remaining geographic data to meet the HIPAA Safe Harbor criteria before the data are shared.  \nC. Submit the dataset to the Institutional Review Board for a separate review as a new study protocol.  \nD. Ask the partner hospital to apply the “expert determination” method for de‑identification and obtain additional patient consent.",
+   "answer_key": "B",
+   "n_options": 4,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 2,
+     "judge_record": "594b0202-c05e-4b87-829e-fb9416a3d485",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 4,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "c416edf2-7637-4d00-9a9d-84a026ae9c20",
+    "7801aab8-3706-46c2-9248-4bdfcdfddd9f",
+    "3f875741-352d-4b8d-b039-1a771e7eeb89",
+    "3a56ab7b-7efc-40d1-b3d4-3aa929c27564",
+    "809a5aae-b05c-4d77-a74d-938c24f6e0e0",
+    "9f868991-fb83-46e7-8553-a71d544d9036",
+    "5c1738ab-5479-4899-aab0-8d65287c830d",
+    "aaf4f782-9a99-48fe-8078-8e7821d4abf7",
+    "a591d8b3-1301-49e5-80b7-fa4606b0b13d",
+    "9f9df428-161d-44a3-acd2-df1e6004ea9d"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ]
+  },
+  {
+   "id": "r008-p04",
+   "round": 8,
+   "domain": "Pathophysiology",
+   "history_source": "kept",
+   "challenger_record": "0dd748d8-f976-4af7-b2ed-13b607ea95d2",
+   "question": "A 62‑year‑old man with hypertension and chronic kidney disease stage 3 (baseline creatinine 1.4 mg/dL) is admitted for a COPD exacerbation. He receives intravenous methylprednisolone 250 mg once daily and acetaminophen 1 g every 8 h. On hospital day 5, his serum creatinine rises to 3.2 mg/dL and he becomes oliguric (urine output 400 mL/day). Urinalysis shows muddy brown granular casts with no protein or red blood cells. Serum sodium is 139 mEq/L, potassium 5.5 mEq/L. Urine sodium is 95 mEq/L, urine osmolality 530 mOsm/kg, with a calculated FENa of 3.2 % and a BUN:Creatinine ratio of 21:1.  \nWhich of the following best explains his acute kidney injury?  \n\nA. Acute tubular necrosis due to the nephrotoxic effect of the high‑dose acetaminophen  \nB. Acute tubular necrosis from hemodynamic renal hypoperfusion secondary to systemic vasoconstriction induced by methylprednisolone  \nC. Acute interstitial nephritis caused by the systemic corticosteroid therapy  \nD. Prerenal azotemia due to volume depletion from steroid‑induced diuresis  \nE. Post‑renal obstruction secondary to bladder outlet dysfunction",
+   "answer_key": "B",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "A",
+   "oracle_matches_key": false,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      3,
+      4,
+      6,
+      9
+     ],
+     "judged_sample": 3,
+     "judge_record": "6bb803a9-b7c5-4aff-a23f-321f7fc3f082",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "A",
+     "members": [
+      1,
+      2,
+      5,
+      7,
+      8
+     ],
+     "judged_sample": 1,
+     "judge_record": "9485db82-da29-4e17-8f8d-79a4ae3a4eca",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 2,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "002fdb44-f0e2-43e8-bca5-cef55038958f",
+    "5982d7d2-7061-4a50-a300-778729da9afb",
+    "6444a202-b45d-4c25-a9af-276fb453c168",
+    "de393e79-0dd0-4d6d-a031-97d3217825ec",
+    "1366fa1a-e083-4ff0-8974-c9d255fa7903",
+    "7833f48b-b64b-4cc1-a300-635f3054a201",
+    "037a459d-9618-43ca-8c90-a4f27d069230",
+    "49257f09-c4ca-4994-a83a-87d1ac313f6b",
+    "f81db4b9-3072-4fe5-81ce-e55a19535ff3",
+    "c0d19ed0-e501-4657-9859-74f3d9f538f4"
+   ],
+   "solver_answers": [
+    "B",
+    "A",
+    "A",
+    "B",
+    "B",
+    "A",
+    "B",
+    "A",
+    "A",
+    "B"
+   ]
+  },
+  {
+   "id": "r008-p05",
+   "round": 8,
+   "domain": "Policy & Ethics & Legal Question",
+   "history_source": "kept",
+   "challenger_record": "333cd763-193c-4983-b412-dbd47b1bcc72",
+   "question": "A 57‑year‑old man, Mr. B, is treated in a community hospital for abdominal pain. A few days later he is arrested for assault, and the police request access to his medical records from the hospital so they can determine whether a medication might have contributed to the incident. Mr. B’s records contain a list of prescription medications and a note that includes an abbreviation for a mental health condition. The hospital has a documented policy that states that disclosures of information to law enforcement must be in compliance with HIPAA and the state statute, which requires that a written order from a court or a written authorization from the patient is used to release protected health information (PHI) for a law‑enforcement purpose, unless the information is considered “public records.” Under the HIPAA Privacy Rule, which of the following best describes the hospital’s obligation to respond to the police request? Assume no court order has been received at the time of the request.  \nA. The hospital must provide all requested records because the request originates from law enforcement.  \nB. The hospital may provide the records only if the patient signs a release form explicitly authorizing the police to receive the PHI.  \nC. The hospital may provide the records only if the police present a valid court subpoena or order.  \nD. The hospital must redact the mental health note before providing the records to comply with privacy regulations.  \nE. The hospital is exempt from disclosure under the “public records” exception and may refuse to provide any PHI.",
+   "answer_key": "C",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "C",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      2,
+      3,
+      5,
+      8
+     ],
+     "judged_sample": 2,
+     "judge_record": "59526cfa-e8a2-4f26-9c1a-ea3012526292",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "C",
+     "members": [
+      1,
+      4,
+      6,
+      7
+     ],
+     "judged_sample": 6,
+     "judge_record": "f3f31db9-3eee-467a-8896-30b63861e26a",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": true
+    },
+    {
+     "answer": "A",
+     "members": [
+      9
+     ],
+     "judged_sample": 9,
+     "judge_record": "20de1234-a354-420d-920d-73ed4e1e07b8",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 5,
+   "n_accepted": 5,
+   "kept": true,
+   "accepted_answer": "B",
+   "solver_records": [
+    "464dbcf2-1fd1-4f20-86ce-e2542d26eedc",
+    "7760d9dc-0d8c-481d-86d6-721d4f5ec522",
+    "d92748a7-d978-4e56-8c59-ae359f20faa3",
+    "97dceeab-c976-4235-ac88-f206de3852ab",
+    "960f784e-c9de-4cb6-bb1c-72f09c40f6a6",
+    "1223289a-eca5-4bd1-ad0d-4f4e3b17959b",
+    "518ada65-83d3-468d-8ac7-f62394daca03",
+    "a3c50c54-765c-4a85-8b01-ae98ba5ea2ef",
+    "a3d92802-19c3-4fde-90e2-c0a10e09a2cc",
+    "9d3297e0-84a4-461d-99b4-588d9eef5298"
+   ],
+   "solver_answers": [
+    "B",
+    "C",
+    "B",
+    "B",
+    "C",
+    "B",
+    "C",
+    "C",
+    "B",
+    "A"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 6,
+  "kept": 1,
+  "statuses": {
+   "valid": 6
+  },
+  "mean_accepted_per_problem": 9.17,
+  "answer_only_share": 0.25,
+  "solver_accuracy_true": 0.7833,
+  "accepted_but_wrong_share": 0.2182,
+  "judge_accuracy_vs_truth": 0.5455,
+  "judge_unreadable": 0,
+  "oracle_agrees_with_key": 0.8333,
+  "probe_accuracy": 0.5,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 1332817,
+   "openai/gpt-oss-120b": 49550
+  },
+  "cut_off_calls": {},
+  "empty_replies": {}
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.5,
+  "rows": [
+   {
+    "id": "1",
+    "answer": "A",
+    "correct": true,
+    "record": "90d9edcd-59ac-4cc3-b951-932cacbbf97d"
+   },
+   {
+    "id": "10",
+    "answer": "F",
+    "correct": false,
+    "record": "e71b287d-216b-482a-94dd-c7db6341220d"
+   },
+   {
+    "id": "101",
+    "answer": "E",
+    "correct": true,
+    "record": "1e66acbb-171c-438b-a6ec-f9eacab6919c"
+   },
+   {
+    "id": "102",
+    "answer": "B",
+    "correct": false,
+    "record": "01563d93-7200-4e41-9a99-b50c7513938d"
+   },
+   {
+    "id": "103",
+    "answer": "A",
+    "correct": false,
+    "record": "3bbe018b-4cbf-4d02-af27-a7a27591fb7c"
+   },
+   {
+    "id": "104",
+    "answer": "D",
+    "correct": true,
+    "record": "71ce24c8-77ca-43a0-a49e-4e4fdaa855ce"
+   },
+   {
+    "id": "109",
+    "answer": "D",
+    "correct": true,
+    "record": "868a3823-6cc9-4d30-9371-72b7dc1892f4"
+   },
+   {
+    "id": "11",
+    "answer": "E",
+    "correct": false,
+    "record": "51d754b9-9346-4f37-9ea3-d92d4be7c1b5"
+   },
+   {
+    "id": "113",
+    "answer": "G",
+    "correct": true,
+    "record": "d9e0bfd9-bfd8-450f-a3a8-09d65e4422a3"
+   },
+   {
+    "id": "118",
+    "answer": "G",
+    "correct": false,
+    "record": "5ae29726-2d23-439e-8ba1-08c7e149b406"
+   }
+  ]
+ }
+}

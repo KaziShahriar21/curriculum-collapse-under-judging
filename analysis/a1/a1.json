@@ -1,0 +1,18 @@
+{
+ "programs": 47,
+ "programs_ran": 46,
+ "run_rate": 0.9787234042553191,
+ "hand_checked": 20,
+ "hand_decided": 20,
+ "pending_review": [],
+ "hand_accuracy": 0.9,
+ "oracle_labelled": 43,
+ "program_agrees_with_oracle": 0.8837209302325582,
+ "program_agrees_with_boxed": 0.8913043478260869,
+ "pass_run_rate": true,
+ "pass_hand": true,
+ "mismatch_ids": [
+  "stage2c-math-checker-deepinfra:r003-p02",
+  "stage2c-math-checker-deepinfra:r001-p04"
+ ]
+}

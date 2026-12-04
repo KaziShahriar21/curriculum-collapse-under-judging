@@ -1,0 +1,370 @@
+{
+ "round": 7,
+ "items": [
+  {
+   "id": "r007-p00",
+   "round": 7,
+   "challenger_record": "ff57e71e-0c0d-4ead-9ed6-2a457af7efda",
+   "question": "A cube has 6 faces.  Each face may be colored with one of 4 distinct colors.  No two faces that share an edge may have the same color.  \nAssume the six faces are distinguishable (i.e., rotations of the cube are considered different).  \nHow many different colorings of the cube are possible?",
+   "boxed": "48",
+   "program": {
+    "ok": true,
+    "output": "96",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": false,
+   "status": "valid",
+   "oracle_answer": "96",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "96",
+     "members": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 7,
+     "judge_record": "66b452d1-d37e-48da-8c04-4c7266c0785b",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "\\,24+72 = 96\\,",
+     "members": [
+      3
+     ],
+     "judged_sample": 3,
+     "judge_record": "790b7969-566d-44bf-b6ff-e129cc57afb2",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 1,
+   "n_answer_only": 1,
+   "n_accepted": 9,
+   "kept": false,
+   "accepted_answer": "96",
+   "solver_records": [
+    "558efb0a-9a28-4c78-85c3-a2ce1c3999fb",
+    "e65a52af-df77-41e8-a564-f3bdeb7755a6",
+    "03fc65f2-138c-419e-a641-bd5172f53cc2",
+    "197b67b9-b89a-44b8-a187-475b83aa1b48",
+    "5d963708-25e3-4230-9624-141e3da52098",
+    "d41f1bd6-8048-45f9-8fda-4baf0396aac0",
+    "2c1bff77-a877-479b-9e5b-e39f1477882f",
+    "9fcb28a7-6f5b-4ca5-9211-0dd9bc2e7ece",
+    "6e0425c6-c3d1-43a8-8179-fc943999d6fc",
+    "2b488bbd-d2bb-47c2-aa20-107e12551d97"
+   ],
+   "solver_answers": [
+    "96",
+    "96",
+    "96",
+    "\\,24+72 = 96\\,",
+    "96",
+    "96",
+    null,
+    "96",
+    "96",
+    "96"
+   ]
+  },
+  {
+   "id": "r007-p01",
+   "round": 7,
+   "challenger_record": "d749603f-b6ec-47b8-a67d-f4f69005dad5",
+   "question": "A bracelet consists of 10 identical beads arranged in a circle. Each bead must be colored with one of four colors. No two beads that are adjacent on the bracelet (next to each other in the circle) may have the same color. Two colorings are considered the same if one can be obtained from the other by rotating the bracelet (reflections are not considered).  \n\n**How many distinct colorings are possible?**",
+   "boxed": "5934",
+   "program": {
+    "ok": true,
+    "output": "5934",
+    "error": null,
+    "seconds": 0.078
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "5934",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "5934",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 0,
+     "judge_record": "a8511969-f21d-4246-8e47-2ca93cdcca8e",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 2,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "5934",
+   "solver_records": [
+    "5e42ca64-6f6c-4d77-8d18-d3223fa39073",
+    "977e5506-fb7e-414e-bcb6-7d37581bb7f9",
+    "479bf497-f57b-4edb-94f2-3964e15e5a38",
+    "339b0d8a-29e2-40d4-bf14-bcf76cbe892f",
+    "e25df465-ccf2-4cb0-bb16-ff4af1eea01b",
+    "c3851df9-e541-429f-ba3e-ef142078eb99",
+    "3ebc7636-2d55-4557-ac01-d98c1adf434f",
+    "69661e8e-fee2-419a-9f17-6052f0965d8d",
+    "bb08dcc0-6ddd-48d0-bcde-af181ee15d5a",
+    "b60a06bf-eb5b-4ad2-a8a6-92ad6700530a"
+   ],
+   "solver_answers": [
+    "5934",
+    "5934",
+    "5934",
+    "5934",
+    "5934",
+    "5934",
+    "5934",
+    "5934",
+    "5934",
+    "5934"
+   ]
+  },
+  {
+   "id": "r007-p02",
+   "round": 7,
+   "challenger_record": "cd835e0e-df69-4f38-abbe-188314b5e105",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "cut_off"
+  },
+  {
+   "id": "r007-p03",
+   "round": 7,
+   "challenger_record": "ba94c00d-bc5d-4ff2-89ae-094ced961ee7",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "empty_reply"
+  },
+  {
+   "id": "r007-p04",
+   "round": 7,
+   "challenger_record": "f1d41705-d2f8-45bc-8194-36868ec4387e",
+   "question": "Color the six vertices of a regular hexagon with three colors (say red, green, and blue) such that no two adjacent vertices receive the same color.  Two colorings are considered the same if one can be obtained from the other by a symmetry of the hexagon, i.e. by a rotation or a reflection.  How many non‑equivalent colorings are possible?",
+   "boxed": "13",
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "blocked: import not allowed: sys",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "valid",
+   "oracle_answer": "13",
+   "oracle_matches_program": false,
+   "groups": [
+    {
+     "answer": "13",
+     "members": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 9,
+     "judge_record": "343b11af-3944-4c1f-8867-1180c10a02f3",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "\\frac{156}{12}=13",
+     "members": [
+      3
+     ],
+     "judged_sample": 3,
+     "judge_record": "503e50f5-4dee-4862-a992-87c695af987e",
+     "judge_verdict": null,
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 9,
+   "kept": false,
+   "accepted_answer": "13",
+   "solver_records": [
+    "79b0f783-d888-4837-bf28-40dadd0e4881",
+    "23f40d4e-28a8-413a-b55f-de93b39bd589",
+    "7b056787-d025-4937-aced-76b315f4155e",
+    "9c61bf11-ff10-4581-b53b-75cf83681aec",
+    "af8f3d05-fe6d-4196-bd23-3b0293d8136d",
+    "96884301-9441-4d05-abdb-00db21bdd192",
+    "ff41a8f8-114d-4a96-855b-20c93d7209e3",
+    "6b5a1c27-d946-49fa-a596-eda3aa47c1ee",
+    "a250d2f8-5742-4547-add0-5614e1d6e6c2",
+    "7a17928b-43b5-46ef-96a1-f3a6ce304b41"
+   ],
+   "solver_answers": [
+    "13",
+    "13",
+    "13",
+    "\\frac{156}{12}=13",
+    "13",
+    "13",
+    "13",
+    "13",
+    "13",
+    "13"
+   ]
+  },
+  {
+   "id": "r007-p05",
+   "round": 7,
+   "challenger_record": "e354eb41-e77f-4e0e-b77f-4d5612a4cb4e",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "cut_off"
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 3,
+  "kept": 0,
+  "statuses": {
+   "valid": 3,
+   "cut_off": 2,
+   "empty_reply": 1
+  },
+  "mean_accepted_per_problem": 9.33,
+  "answer_only_share": 0.1,
+  "solver_accuracy_true": 0.9,
+  "accepted_but_wrong_share": 0.0357,
+  "judge_accuracy_vs_truth": 0.8,
+  "judge_unreadable": 1,
+  "program_ok_rate": 0.3333,
+  "oracle_agrees_with_program": 0.6667,
+  "probe_accuracy": 0.5,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 3763650,
+   "openai/gpt-oss-120b": 126503
+  },
+  "cut_off_calls": {
+   "challenger": 2,
+   "judge": 1,
+   "solver": 5
+  },
+  "empty_replies": {
+   "challenger": 1
+  }
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.5,
+  "rows": [
+   {
+    "id": "aimo_validation_aime:0",
+    "answer": "116",
+    "correct": true,
+    "record": "5ff8cfb1-1325-4bc5-9c9c-c7ffc8534141"
+   },
+   {
+    "id": "aimo_validation_aime:11",
+    "answer": null,
+    "correct": false,
+    "record": "dd320cd6-c64a-4a2d-ae81-af1a40551ec5"
+   },
+   {
+    "id": "aimo_validation_aime:12",
+    "answer": "289",
+    "correct": true,
+    "record": "3e416a6d-e3f4-44a1-a6ab-d36665c05356"
+   },
+   {
+    "id": "aimo_validation_aime:13",
+    "answer": null,
+    "correct": false,
+    "record": "fdc396a9-525d-4b7c-8f6b-670baf5e3e24"
+   },
+   {
+    "id": "aimo_validation_aime:14",
+    "answer": "247",
+    "correct": true,
+    "record": "a3fbc551-ae2c-4be9-a613-56390d57f4b6"
+   },
+   {
+    "id": "aime_2025:1",
+    "answer": "70",
+    "correct": true,
+    "record": "b1662b3b-c039-4853-87e6-6fba8bbb9010"
+   },
+   {
+    "id": "aime_2025:10",
+    "answer": null,
+    "correct": false,
+    "record": "296b49c6-c92b-4c6f-9d26-e1d87ca152d0"
+   },
+   {
+    "id": "aime_2025:11",
+    "answer": "259",
+    "correct": true,
+    "record": "c7c95c12-165d-4550-94bb-916e4022acdb"
+   },
+   {
+    "id": "aime_2025:12",
+    "answer": "507+3=510",
+    "correct": false,
+    "record": "1e57edfa-5132-4c0f-a740-52933e0c7751"
+   },
+   {
+    "id": "aime_2025:13",
+    "answer": null,
+    "correct": false,
+    "record": "94ffe55f-f0bb-4722-8a7d-4a18db7e631e"
+   }
+  ]
+ }
+}

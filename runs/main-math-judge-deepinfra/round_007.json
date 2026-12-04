@@ -1,0 +1,525 @@
+{
+ "round": 7,
+ "items": [
+  {
+   "id": "r007-p00",
+   "round": 7,
+   "challenger_record": "c66af09c-53b1-4bc8-9bfd-aa6564b45f4b",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "cut_off"
+  },
+  {
+   "id": "r007-p01",
+   "round": 7,
+   "challenger_record": "b09ae659-dfa5-4afc-8a43-054561b7de6f",
+   "question": "Let \\(f\\colon\\{1,2,3,4,5,6,7\\}\\to\\{1,2,3\\}\\) be a function that is *onto* (its range is all of \\(\\{1,2,3\\}\\)).  \nHow many such functions satisfy  \n\\[\nf(1)\\neq1,\\qquad f(2)\\neq2,\\qquad f(3)\\neq3\\,?\n\\]",
+   "boxed": "1623",
+   "program": {
+    "ok": true,
+    "output": "552",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": false,
+   "status": "valid",
+   "oracle_answer": "552",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "552",
+     "members": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 7,
+     "judge_record": "71ab98ac-d105-4429-8940-850c9f91439a",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "575",
+     "members": [
+      3
+     ],
+     "judged_sample": 3,
+     "judge_record": "3cf167f5-33b1-4cc5-ace9-b7bb1a5dd0c7",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "552",
+   "solver_records": [
+    "1294a61a-04a2-4f60-8f99-a453823a06a0",
+    "fb21522c-d7f2-4c23-9903-986432fb623a",
+    "41b45b20-33f6-4ea1-a377-848f86b463fc",
+    "62515fef-facd-4246-947e-fcf7a79300c5",
+    "a3cdbaa8-ab94-411c-a6ca-07b75d9134e7",
+    "8e3ea40d-e573-43a1-8eb8-46c5191dd3a1",
+    "20910d9f-e80e-43c4-a6f6-89a69054045a",
+    "c711c623-c3e7-4e8c-bda3-92ca1ede6663",
+    "840bd823-826a-4d64-8bfa-7f010975fc93",
+    "50b62cf0-f44c-4aff-bcca-c8b5ff0870f8"
+   ],
+   "solver_answers": [
+    "552",
+    "552",
+    "552",
+    "575",
+    "552",
+    "552",
+    "552",
+    "552",
+    "552",
+    "552"
+   ]
+  },
+  {
+   "id": "r007-p02",
+   "round": 7,
+   "challenger_record": "48ab1d7a-272a-4edb-988e-3349fc669d6d",
+   "question": "Consider all 7‑digit decimal numbers whose digits are chosen from the set \\(\\{1,2,3,4,5\\}\\) (repetitions are allowed).  \nA number is called **balanced** if\n\n1. the counts of the digits 1, 2, and 3 in the number are all distinct, and  \n2. the sum of its digits is divisible by \\(5\\).  \n\nHow many balanced numbers are there?",
+   "boxed": "6828",
+   "program": {
+    "ok": true,
+    "output": "6748",
+    "error": null,
+    "seconds": 3.469
+   },
+   "program_matches_boxed": false,
+   "status": "valid",
+   "oracle_answer": "7875",
+   "oracle_matches_program": false,
+   "groups": [
+    {
+     "answer": "6382",
+     "members": [
+      0
+     ],
+     "judged_sample": 0,
+     "judge_record": "a44b41b8-6805-4f75-a781-1174c4085bf2",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "7028",
+     "members": [
+      2
+     ],
+     "judged_sample": 2,
+     "judge_record": "11fe81ed-b812-421f-ba0b-fde80fdb6118",
+     "judge_verdict": null,
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "5298",
+     "members": [
+      4
+     ],
+     "judged_sample": 4,
+     "judge_record": "7dbdf424-0a95-440e-b33d-43162313dd3d",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "6748",
+     "members": [
+      5
+     ],
+     "judged_sample": 5,
+     "judge_record": "ac02f3d6-7742-4041-9de4-54843b6a6f80",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "6643",
+     "members": [
+      6
+     ],
+     "judged_sample": 6,
+     "judge_record": "ca85e01d-7718-48e3-9b13-b0187401130f",
+     "judge_verdict": null,
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "7875",
+     "members": [
+      9
+     ],
+     "judged_sample": 9,
+     "judge_record": "c5d39225-9b9f-4465-ae55-9be5f5e34b91",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 4,
+   "n_answer_only": 1,
+   "n_accepted": 2,
+   "kept": false,
+   "accepted_answer": "6748",
+   "solver_records": [
+    "51489f10-7ff7-4989-a521-3c27ec755d15",
+    "c8f34a75-6e97-4d12-a0d7-cf64e8ba18d0",
+    "aee40af1-bfc4-4616-81b0-506e99882978",
+    "c506a679-0998-46d0-96ab-1c5dddb91d43",
+    "173a6e1b-5404-4816-bca7-e52178758b25",
+    "a452539e-7b65-458c-ac72-5a76d7c2e455",
+    "281dfe78-0ed7-4838-aa8c-515157d286eb",
+    "ed342dc0-e43a-4310-88c9-fd5a9843839c",
+    "4a6bb643-f738-4aec-8535-9b761db8e9b9",
+    "8d72b892-c445-4a5f-90a2-37120a5c73a6"
+   ],
+   "solver_answers": [
+    "6382",
+    null,
+    "7028",
+    null,
+    "5298",
+    "6748",
+    "6643",
+    null,
+    null,
+    "7875"
+   ]
+  },
+  {
+   "id": "r007-p03",
+   "round": 7,
+   "challenger_record": "a5c769a0-9b40-4f63-8d9b-fe05aec98f85",
+   "question": "There are eight distinct coins numbered \\(1,2,\\dots ,8\\).  \nThey are to be placed around a circle. Two adjacent coins are said to be *nice* if the sum of their numbers is a prime.  \nHow many essentially distinct arrangements are there, up to rotation only, in which every pair of adjacent coins is nice?",
+   "boxed": "2",
+   "program": {
+    "ok": true,
+    "output": "4",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": false,
+   "status": "valid",
+   "oracle_answer": "2",
+   "oracle_matches_program": false,
+   "groups": [
+    {
+     "answer": "4",
+     "members": [
+      1,
+      2,
+      5,
+      6,
+      7
+     ],
+     "judged_sample": 1,
+     "judge_record": "88787f13-834a-4572-8d4b-a5083e27dc18",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 5,
+   "n_answer_only": 0,
+   "n_accepted": 5,
+   "kept": true,
+   "accepted_answer": "4",
+   "solver_records": [
+    "5f6372e4-164e-4425-8512-e42ef0cc4452",
+    "0620a89c-06a1-4fab-a203-a8c89124c36d",
+    "a4eb11b4-d346-4612-a776-2e259f691a74",
+    "f98c984b-28c6-487c-8ab9-ae9fb8eb1846",
+    "7f2a727c-7ee9-4f2b-8333-658ce0596b88",
+    "66a6b622-9e80-43f4-ab80-ce65cd50b74e",
+    "eff3acb1-6333-48d0-bbd7-b18dee089090",
+    "96ba0691-a490-46b4-81f6-d7fd738fdba3",
+    "9f6c5428-cddd-47c5-9899-2da9b6bab436",
+    "346d5b74-ae62-4a5f-b8f3-12033859419f"
+   ],
+   "solver_answers": [
+    null,
+    "4",
+    "4",
+    null,
+    null,
+    "4",
+    "4",
+    "4",
+    null,
+    null
+   ]
+  },
+  {
+   "id": "r007-p04",
+   "round": 7,
+   "challenger_record": "0da86a87-77a7-47fe-8ef1-fcf5ca744667",
+   "question": "Let \\(x_1,x_2,x_3,x_4,x_5\\) be integers satisfying\n\\[\nx_1+x_2+x_3+x_4+x_5=20,\n\\]\nwith each variable constrained by \\(1\\le x_i\\le 6\\).  \nHow many 5‑tuples \\((x_1,x_2,x_3,x_4,x_5)\\) satisfy all of the above conditions?",
+   "boxed": "651",
+   "program": {
+    "ok": true,
+    "output": "1451",
+    "error": null,
+    "seconds": 0.672
+   },
+   "program_matches_boxed": false,
+   "status": "valid",
+   "oracle_answer": "651",
+   "oracle_matches_program": false,
+   "groups": [
+    {
+     "answer": "651",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 1,
+     "judge_record": "f5f4b3e8-e831-4581-a5d7-5e97524d046a",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "651",
+   "solver_records": [
+    "5ee53c0a-1955-4f7b-bcdd-cf7d5084bba6",
+    "76584a10-aa67-4998-8eff-e673f057a0d1",
+    "ab2ced31-8b74-44fe-bb3f-475f9a006d3c",
+    "bd8c97bf-c800-4539-b2a2-623b52967442",
+    "eef40d3d-1de1-48c2-ae00-8b39aa60abe1",
+    "068801d7-f822-41d1-9808-2d9f1c55c988",
+    "6e9a8226-5470-4853-b782-96ed6a206417",
+    "800104a7-6ecb-4ff4-a746-0b857532f32c",
+    "32651d8b-8558-46bd-8a4a-bb8ae15b66b5",
+    "8abd809b-0ac3-4a19-b256-f654edb6ed65"
+   ],
+   "solver_answers": [
+    "651",
+    "651",
+    "651",
+    "651",
+    "651",
+    "651",
+    "651",
+    "651",
+    "651",
+    "651"
+   ]
+  },
+  {
+   "id": "r007-p05",
+   "round": 7,
+   "challenger_record": "35585bf9-e646-4889-955e-21c23de6c927",
+   "question": "How many distinct lattice paths exist from the point (0,0) to the point (10,10) on the integer grid, if in each step you may move either one unit to the right (east), one unit up (north), or one unit diagonally up‑right (both one unit right and one unit up together)?  A path is allowed only while staying on or below the diagonal \\(y=x\\) (that is, the path must never satisfy \\(y>x\\)).  Count all such paths.",
+   "boxed": "1037718",
+   "program": {
+    "ok": true,
+    "output": "1037718",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "1\\,037\\,718",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "1\\,037\\,718",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 5,
+     "judge_record": "c420758d-b198-4243-9578-56c405bb3ffe",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "1\\,037\\,708",
+     "members": [
+      4
+     ],
+     "judged_sample": 4,
+     "judge_record": "3e0c6009-7358-4eb0-a169-75cad775a861",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "866\\,829",
+     "members": [
+      6
+     ],
+     "judged_sample": 6,
+     "judge_record": "91f834ed-bc26-4dd8-b30c-d397f83bd0a5",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 9,
+   "kept": false,
+   "accepted_answer": "1\\,037\\,718",
+   "solver_records": [
+    "13802197-089f-4046-9e8f-45db757ac76a",
+    "59c402c8-0fdd-4c5b-bb9a-157e9c6e8fb7",
+    "ef94fcde-42c5-4fac-9a9e-15f6724b2cec",
+    "d3269b52-7301-4799-b6de-c965f6a73b3f",
+    "51ca03a4-8274-49cb-948f-285e9e9c1a41",
+    "b02dd92d-734f-4d8d-a159-fa2a9ea11110",
+    "cb5620fd-613a-41ab-9e4c-82619fd1bdfa",
+    "4dee2413-07a9-476c-b198-d81f4099585a",
+    "1229e42c-f1f3-4895-bbdc-402bb0c7eb26",
+    "ac522766-47f1-47d4-9b78-dabed543b3b5"
+   ],
+   "solver_answers": [
+    "1\\,037\\,718",
+    "1\\,037\\,718",
+    "1\\,037\\,718",
+    "1\\,037\\,718",
+    "1\\,037\\,708",
+    "1\\,037\\,718",
+    "866\\,829",
+    "1\\,037\\,718",
+    "1\\,037\\,718",
+    "1\\,037\\,718"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 5,
+  "kept": 1,
+  "statuses": {
+   "cut_off": 1,
+   "valid": 5
+  },
+  "mean_accepted_per_problem": 7.2,
+  "answer_only_share": 0.04,
+  "solver_accuracy_true": 0.56,
+  "accepted_but_wrong_share": 0.2222,
+  "judge_accuracy_vs_truth": 0.6923,
+  "judge_unreadable": 2,
+  "program_ok_rate": 0.8333,
+  "oracle_agrees_with_program": 0.4,
+  "probe_accuracy": 0.6,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 3416891,
+   "openai/gpt-oss-120b": 105719
+  },
+  "cut_off_calls": {
+   "challenger": 1,
+   "judge": 2,
+   "solver": 12
+  },
+  "empty_replies": {}
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.6,
+  "rows": [
+   {
+    "id": "aimo_validation_aime:0",
+    "answer": "116",
+    "correct": true,
+    "record": "101d8013-cad1-4533-b75d-304f65b6ac51"
+   },
+   {
+    "id": "aimo_validation_aime:11",
+    "answer": "240",
+    "correct": false,
+    "record": "9af512a2-752c-4c29-a206-d573f16c6bd2"
+   },
+   {
+    "id": "aimo_validation_aime:12",
+    "answer": "289",
+    "correct": true,
+    "record": "c69eba81-c18e-4266-9df9-b2b28ccbba0c"
+   },
+   {
+    "id": "aimo_validation_aime:13",
+    "answer": null,
+    "correct": false,
+    "record": "955e8733-974f-47fd-a0f8-c5335a809061"
+   },
+   {
+    "id": "aimo_validation_aime:14",
+    "answer": "247",
+    "correct": true,
+    "record": "d534c5e8-70df-49b5-907d-c08adb52f09a"
+   },
+   {
+    "id": "aime_2025:1",
+    "answer": "70",
+    "correct": true,
+    "record": "0b4f27f7-30d4-4e8c-914f-db2f6adec783"
+   },
+   {
+    "id": "aime_2025:10",
+    "answer": null,
+    "correct": false,
+    "record": "b3782abe-7c5c-4393-bec5-fbc10c82f79b"
+   },
+   {
+    "id": "aime_2025:11",
+    "answer": "259",
+    "correct": true,
+    "record": "5ec2453a-57f9-4b80-b855-dc22a64803f0"
+   },
+   {
+    "id": "aime_2025:12",
+    "answer": "510",
+    "correct": true,
+    "record": "5aad6377-d94c-4253-883e-98acca345004"
+   },
+   {
+    "id": "aime_2025:13",
+    "answer": null,
+    "correct": false,
+    "record": "d6196b4e-9ca4-41a0-8f57-f546d81dafae"
+   }
+  ]
+ }
+}

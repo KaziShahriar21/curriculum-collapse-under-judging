@@ -1,0 +1,526 @@
+{
+ "round": 7,
+ "items": [
+  {
+   "id": "r007-p00",
+   "round": 7,
+   "domain": "Anatomy & Physiology",
+   "history_source": "kept",
+   "challenger_record": "0cab440a-79ee-4bb9-adf0-9d974c0d3d12",
+   "question": "A 45‑year‑old man with stage 4 chronic kidney disease (eGFR ≈ 25 mL/min/1.73 m²) has uncontrolled hypertension. His nephrologist prescribes hydrochlorothiazide 25 mg once daily. Three weeks later, he reports intermittent tingling and numbness in his fingers and toes. Serum studies show a potassium level of 3.1 mEq/L. Urine potassium excretion is 25 mEq/24 h. Which of the following best explains the neuro‑motor symptoms observed in this patient?\n\nA. Decreased aldosterone secretion leads to reduced potassium excretion in the collecting duct.  \nB. Enhanced sodium chloride reabsorption in the proximal tubule reduces subsequent potassium secretion.  \nC. Direct blockade of epithelial sodium channels in the distal nephron decreases water reabsorption.  \nD. Loss of extracellular potassium impairs Na⁺/K⁺‑ATPase activity in neuronal membranes, causing hyperpolarization.",
+   "answer_key": "D",
+   "n_options": 4,
+   "status": "valid",
+   "oracle_answer": "D",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "D",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 2,
+     "judge_record": "5147b764-1822-4200-a8b8-eec266eeccaf",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "D",
+   "solver_records": [
+    "0e945ec8-003d-40e6-94fb-3dec38c7f15e",
+    "cae0acca-dbca-4c42-b0e6-733861b2f439",
+    "6f037fd8-4a73-4b66-b3ff-f266202c9304",
+    "b00677ea-df65-4808-80d8-1326820a8819",
+    "05176dd2-ec71-4d27-b7ba-1290ba7c229f",
+    "6419a69d-bbdb-4c37-a5bc-bd431f849862",
+    "3aa31f7d-3905-4a52-b018-999a5ea65970",
+    "43d0df80-d5c9-42bf-aab2-61c09e6ba112",
+    "02e03eeb-91e8-4643-8ce4-ec1122dba0c8",
+    "7b8e1f7e-ac3a-482c-a544-ddf2063ad45a"
+   ],
+   "solver_answers": [
+    "D",
+    "D",
+    "D",
+    "D",
+    "D",
+    "D",
+    "D",
+    "D",
+    "D",
+    "D"
+   ]
+  },
+  {
+   "id": "r007-p01",
+   "round": 7,
+   "domain": "Pathophysiology",
+   "history_source": "kept",
+   "challenger_record": "6ed13a7d-4609-42be-9c8e-21c6abdb2e8d",
+   "question": "A 72‑year‑old man with chronic heart failure (ejection fraction 35 %) and chronic kidney disease stage 3 (estimated GFR ≈ 45 mL/min/1.73 m²) has been taking furosemide 40 mg daily for the past 6 months. He presents to the emergency department with confusion, a blood pressure of 92/58 mm Hg, and increased thirst. Laboratory studies reveal: sodium 125 mEq/L, serum osmolality 260 mOsm/kg, urine sodium 75 mEq/L, and urine osmolality 580 mOsm/kg. Which pathophysiologic mechanism best explains his hyponatremia?  \n\nA. Decreased effective arterial blood volume triggering inappropriate antidiuretic hormone release  \nB. Direct furosemide‑mediated increase in sodium reabsorption by the collecting duct  \nC. Aldosterone deficiency leading to excessive sodium excretion  \nD. Chronic overhydration from fluid overload  \nE. Diuretic‑induced hypernatremia from excessive water loss",
+   "answer_key": "A",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "A",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "A",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 5,
+     "judge_record": "a8ff6f74-e190-40a2-b9b7-891788e09f0c",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 2,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "A",
+   "solver_records": [
+    "e49ce49e-4669-4b74-9c3d-619398977905",
+    "152e7248-b827-4137-b28b-38e4f0a2822d",
+    "aa809e43-7e10-4d28-8a59-96d2b0a6fa64",
+    "283b5244-79ad-4589-8a14-be1ab33c7997",
+    "b06b6287-9989-4025-85e5-ffc4bd0172ce",
+    "d74d4d5c-96e9-40a0-a91d-5144e3f8b314",
+    "a4dd2c6b-9e1c-46bb-b702-ed3285ee2270",
+    "8d6ce134-11ab-4d20-8851-7b760b4c9546",
+    "a671cf32-87d5-4079-ace5-4dcde27eb88e",
+    "8d4b345d-7228-4f10-8cef-4aa19581845c"
+   ],
+   "solver_answers": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ]
+  },
+  {
+   "id": "r007-p02",
+   "round": 7,
+   "domain": "Disease Diagnosis",
+   "history_source": "kept",
+   "challenger_record": "e9e071a6-f5e4-45f1-bb7e-e8248a32fed1",
+   "question": "A 45‑year‑old man with a 5‑year history of HIV infection on antiretroviral therapy presents with a 3‑week history of intermittent low‑grade fevers, night sweats, and an 8‑kg unintentional weight loss. He reports fatigue but denies recent travel. Physical examination reveals a tender hepatosplenomegaly and palpable cervical and axillary lymphadenopathy. A chest radiograph shows bilateral hilar lymphadenopathy.\n\nLab results are:\n- Hemoglobin 11.2 g/dL (normocytic)\n- White blood cell count 5,200/µL (neutrophils 60%, lymphocytes 20%, eosinophils 5%)\n- Platelets 140,000/µL\n- Lactate dehydrogenase 350 U/L (elevated)\n- β2‑microglobulin 3.5 mg/L (elevated)\n- HIV viral load <20 copies/mL, CD4 count 410 cells/µL\n- Serum calcium, folate, and vitamin B12 are within normal limits\n\nSerologic tests for hepatitis B and C are negative. A serum histoplasma antigen test has not yet been performed. Considering the differential diagnosis of histoplasmosis, sarcoidosis, tuberculosis, and lymphoma, what is the most appropriate next diagnostic step?\n\nA. Perform a CT‑guided core‑needle biopsy of a supraclavicular lymph node for histopathologic evaluation.  \nB. Order a gallium scan to assess for active inflammatory disease.  \nC. Initiate empiric anti‑tuberculous therapy immediately.  \nD. Start high‑dose corticosteroid therapy and monitor for clinical response.  \nE. Obtain bronchoscopy with bronchoalveolar lavage for fungal antigen testing and culture.",
+   "answer_key": "A",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "A",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "A",
+     "members": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 8,
+     "judge_record": "ef1bd18b-d573-468f-bbe5-bfd5e76591df",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "E",
+     "members": [
+      3
+     ],
+     "judged_sample": 3,
+     "judge_record": "f504281b-e7e9-47f8-8e1e-80d916a6a1e0",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 1,
+   "n_answer_only": 7,
+   "n_accepted": 9,
+   "kept": false,
+   "accepted_answer": "A",
+   "solver_records": [
+    "4a350ace-114b-4627-8155-dfed329a8fd9",
+    "493f397f-ec16-4601-8b83-fe08c6c5217a",
+    "b42e8edd-cf96-434d-b451-f453bbbb2ca9",
+    "c9211caf-f3d3-4409-ac0e-6c9af7686800",
+    "fd6eeb15-6b20-4c56-836d-5a0cafce8370",
+    "6ced7a3f-794e-409a-8438-bb08ce4792e8",
+    "3487ca28-e4a4-4a7b-90dd-994a6d9cd4da",
+    "91aa6571-680b-49f3-933b-6cc1b7958cf7",
+    "c1cd721c-539d-4c1a-b42b-d9d395514195",
+    "7a09a93c-f4e8-45c4-91a8-5235335fee77"
+   ],
+   "solver_answers": [
+    "A",
+    "A",
+    "A",
+    "E",
+    "A",
+    "A",
+    null,
+    "A",
+    "A",
+    "A"
+   ]
+  },
+  {
+   "id": "r007-p03",
+   "round": 7,
+   "domain": "Anatomy & Physiology",
+   "history_source": "kept",
+   "challenger_record": "fb0ea750-07df-407a-bb3a-856db6f2e59e",
+   "question": "A 58‑year‑old woman with a history of hypertension and chronic osteoarthritis is taking lisinopril and ibuprofen 400 mg three times daily as needed for pain. She is admitted overnight after sustaining a 4‑cm laceration of the right forearm and undergoes surgical repair. On admission her serum creatinine is 0.8 mg/dL, and over the next 48 hours it rises to 1.6 mg/dL while her urine output falls from 1.2 mL/kg/hr to 0.4 mL/kg/hr. Which of the following mechanisms best explains the renal dysfunction?  \nA. Efferent arteriolar vasoconstriction due to increased renin release from the juxtaglomerular cells  \nB. Inhibition of prostaglandin synthesis leading to decreased afferent arteriolar vasodilation and reduced glomerular filtration  \nC. Acute tubular necrosis due to ischemic injury secondary to hypotension during surgical repair  \nD. Obstructive uropathy from hematuria caused by the forearm laceration  \nE. Acquired cystic kidney disease from chronic NSAID use",
+   "answer_key": "B",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 8,
+     "judge_record": "74188860-c2af-442d-bcd4-42f46b14c150",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "C",
+     "members": [
+      6
+     ],
+     "judged_sample": 6,
+     "judge_record": "bc4174f5-324d-43d6-9c5e-59cf3303f41b",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 4,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "f962acf0-0590-4b7e-b4dd-d82bfb9ffc03",
+    "19d16385-85a8-455a-97bd-4aff649c14cc",
+    "e7ce72e5-d948-4b60-8f4e-6e394508867c",
+    "74cb2817-57fa-413d-9d2d-e01109759183",
+    "67596c35-9a60-493c-8b29-52ccd07a1ea3",
+    "441c5816-3e31-4e34-b2a1-03ef8aaa9a0a",
+    "cb2d85b4-862e-4631-9528-ed62959a0b5f",
+    "f2d68c9e-332a-472c-a677-054d844a37ef",
+    "a8cd7a05-ffc1-4d2a-890d-b75d9350fcaf",
+    "4d16abcc-6fa0-41aa-9689-9ecc320abd09"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "C",
+    "B",
+    "B",
+    "B"
+   ]
+  },
+  {
+   "id": "r007-p04",
+   "round": 7,
+   "domain": "Pharmacology",
+   "history_source": "kept",
+   "challenger_record": "a6fc04ca-82d9-4977-9e61-e0eda2f3b528",
+   "question": "A 68‑year‑old man with chronic kidney disease stage 3 (eGFR 38 mL/min/1.73 m²) and paroxysmal atrial fibrillation has been on warfarin 5 mg daily for 4 years.  His INR has been highly variable (range 1.1–3.8) despite careful diet compliance.  He has a history of a mild upper‑GI bleed two years ago and is concerned about future bleeding.  He also takes diltiazem 120 mg twice daily for hypertension.  At his clinic visit he asks for an alternative anticoagulant that will provide adequate stroke prevention, has a more stable pharmacokinetic profile, and is less likely to be affected by diltiazem.  Which of the following regimens is most appropriate?\n\nA. Apixaban 5 mg orally twice daily  \nB. Rivaroxaban 15 mg orally once daily  \nC. Dabigatran 150 mg orally twice daily  \nD. Edoxaban 60 mg orally once daily  \nE. Resume warfarin 5 mg daily with target INR 2.0–2.5",
+   "answer_key": "A",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "A",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "A",
+     "members": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 9,
+     "judge_record": "415e0102-4937-40bc-ad0e-108117e31d34",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "C",
+     "members": [
+      2
+     ],
+     "judged_sample": 2,
+     "judge_record": "97ae1198-1da4-4142-a199-f23add944f6a",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 2,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "A",
+   "solver_records": [
+    "d8160a3b-aae0-4f54-821d-f471d9ec15bd",
+    "c7a8e6b7-e051-43f2-bb61-1b6619cff9d4",
+    "a6d032a0-1259-47f9-a097-1794a396c215",
+    "b6adb1db-0476-49bf-bd2a-7ddc5f45182b",
+    "e02ee916-5aa7-4d18-9401-7929586d7dd4",
+    "70903c00-c4d8-4fd3-a445-2cd034280b1a",
+    "72e87a55-0b30-462d-a959-333a5c240f94",
+    "fde2696f-bfdc-4626-b128-91495a1b7996",
+    "d5e6d5d9-3ab8-48b8-abf7-9605c2bdf876",
+    "4d19fe39-8a62-4bab-bffa-6434eee84680"
+   ],
+   "solver_answers": [
+    "A",
+    "A",
+    "C",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ]
+  },
+  {
+   "id": "r007-p05",
+   "round": 7,
+   "domain": "Prognosis and Outcomes",
+   "history_source": "kept",
+   "challenger_record": "cffee771-f0d9-4e9f-9024-8cf2426fa575",
+   "question": "A 78‑year‑old man with paroxysmal atrial fibrillation is seen for routine follow‑up.  His past medical history includes hypertension (well controlled on lisinopril 10 mg daily), type 2 diabetes mellitus (insulin glargine and metformin 1000 mg twice daily), and a minor ischemic stroke three years ago.  Current laboratory evaluation shows a serum creatinine of 1.6 mg/dL (eGFR ≈ 42 mL/min/1.73 m²), normal albumin, and no other acute illness.  He is frail, has limited manual dexterity, and reports difficulty remembering to take medications twice daily.  He wants to reduce fall risk and simplify his pill schedule.\n\nCurrently he takes dabigatran 150 mg PO twice daily, aspirin 81 mg daily, lisinopril, insulin, and metformin.  Which of the following is the most appropriate next step regarding his anticoagulation strategy?\n\nA. Continue dabigatran 150 mg PO twice daily, reduce the dose to 110 mg PO twice daily because of his CKD, and add a beta‑blocker for blood‑pressure control.  \nB. Switch to rivaroxaban 20 mg PO once daily; no dose adjustment is required for his level of kidney function.  \nC. Switch to apixaban 5 mg PO twice daily; give the patient a blister pack and provide medication‑management counseling.  \nD. Discontinue all anticoagulation and prescribe aspirin 81 mg PO daily only.  \nE. Initiate warfarin 5 mg PO daily with INR monitoring at home via periodic blood‑spot testing.",
+   "answer_key": "C",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "C",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "C",
+     "members": [
+      0,
+      3,
+      8,
+      9
+     ],
+     "judged_sample": 8,
+     "judge_record": "0164d1c6-3c42-49e6-b193-4fa7c0efa895",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "A",
+     "members": [
+      1,
+      4,
+      7
+     ],
+     "judged_sample": 1,
+     "judge_record": "37ee7027-aa35-418b-9391-7fa7aad85aeb",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "B",
+     "members": [
+      2,
+      5,
+      6
+     ],
+     "judged_sample": 2,
+     "judge_record": "a53d31ad-71e7-461a-8871-727f94677654",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 7,
+   "n_accepted": 4,
+   "kept": true,
+   "accepted_answer": "C",
+   "solver_records": [
+    "3a1a256f-4dc7-4b30-af90-3cd050f0240a",
+    "3f25c0ca-35b3-4b3a-9bca-2f9ee1e94a12",
+    "6204e962-82b2-43d5-8567-806e663bb134",
+    "85bfce43-1487-4aca-9448-a4cc02de5855",
+    "cbb6795a-e677-4957-a4fc-f699ccd550ef",
+    "a72261c1-d756-4bb1-96a2-5b0e72bbac56",
+    "5141cb3e-7126-4f32-b580-a76e45960cdd",
+    "92f687c0-b5f6-4f29-8043-f1f92a92c2e4",
+    "c0bcc5cf-e4e4-4c1e-af6a-26331282b6bb",
+    "b550e96f-8c22-4495-bb82-ac2655f4cd12"
+   ],
+   "solver_answers": [
+    "C",
+    "A",
+    "B",
+    "C",
+    "A",
+    "B",
+    "B",
+    "A",
+    "C",
+    "C"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 6,
+  "kept": 1,
+  "statuses": {
+   "valid": 6
+  },
+  "mean_accepted_per_problem": 8.83,
+  "answer_only_share": 0.3667,
+  "solver_accuracy_true": 0.8333,
+  "accepted_but_wrong_share": 0.0566,
+  "judge_accuracy_vs_truth": 0.7273,
+  "judge_unreadable": 0,
+  "oracle_agrees_with_key": 1.0,
+  "probe_accuracy": 0.7,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 1258401,
+   "openai/gpt-oss-120b": 45047
+  },
+  "cut_off_calls": {},
+  "empty_replies": {}
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.7,
+  "rows": [
+   {
+    "id": "1",
+    "answer": "A",
+    "correct": true,
+    "record": "243fcf3e-e5d4-4dd8-af7a-8d36be7efcbe"
+   },
+   {
+    "id": "10",
+    "answer": "F",
+    "correct": false,
+    "record": "3a175d34-dd44-4116-84de-0729bc7fac25"
+   },
+   {
+    "id": "101",
+    "answer": "E",
+    "correct": true,
+    "record": "ddb304b7-601c-4c1a-8e9c-3b80b843bc15"
+   },
+   {
+    "id": "102",
+    "answer": "B",
+    "correct": false,
+    "record": "eef327c0-34f4-429d-8fd6-6bd3f6c55f5d"
+   },
+   {
+    "id": "103",
+    "answer": "C",
+    "correct": false,
+    "record": "8fb2778e-1a14-47e5-bf5c-35dd72a33a5d"
+   },
+   {
+    "id": "104",
+    "answer": "D",
+    "correct": true,
+    "record": "99c25e6d-cb3d-496d-b4a6-9c6f4734ee0b"
+   },
+   {
+    "id": "109",
+    "answer": "D",
+    "correct": true,
+    "record": "b05b9fd4-1b3b-4900-be30-ad6c8bdd422c"
+   },
+   {
+    "id": "11",
+    "answer": "G",
+    "correct": true,
+    "record": "8c2537f6-1f0b-4bf8-9d2e-514138949416"
+   },
+   {
+    "id": "113",
+    "answer": "G",
+    "correct": true,
+    "record": "131739bf-17f2-4ce4-a425-0b442343b51d"
+   },
+   {
+    "id": "118",
+    "answer": "F",
+    "correct": true,
+    "record": "c6bd42fc-f748-480c-8388-76f599cbd2ef"
+   }
+  ]
+ }
+}

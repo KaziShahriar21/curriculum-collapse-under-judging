@@ -1,0 +1,450 @@
+{
+ "round": 5,
+ "items": [
+  {
+   "id": "r005-p00",
+   "round": 5,
+   "challenger_record": "de400283-fc79-4253-94d2-c04a6226c62f",
+   "question": "How many nonempty subsets of the set $\\{1,2,\\dots ,12\\}$ satisfy all of the following conditions?\n\n* The subset contains no pair of consecutive integers.\n* The number of elements in the subset is even.\n* The sum of all elements in the subset is divisible by $5$.\n\nProvide the total number of such subsets.",
+   "boxed": "37",
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "blocked: import not allowed: sys",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "valid",
+   "oracle_answer": "37",
+   "oracle_matches_program": false,
+   "groups": [
+    {
+     "answer": "38-1=37",
+     "members": [
+      0
+     ],
+     "judged_sample": 0,
+     "judge_record": "fb877312-3557-46eb-aeeb-1795d015d576",
+     "judge_verdict": null,
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "37",
+     "members": [
+      2,
+      5,
+      8
+     ],
+     "judged_sample": 5,
+     "judge_record": "8bcee5b3-1968-4097-9e9f-ba916cddb5b1",
+     "judge_verdict": null,
+     "accepted": false,
+     "true_correct": true
+    },
+    {
+     "answer": "25",
+     "members": [
+      3
+     ],
+     "judged_sample": 3,
+     "judge_record": "a6dcedda-3b16-4d68-9b80-fa6b48935dae",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "\\,\\text{size }4 : 24 \\,",
+     "members": [
+      6
+     ],
+     "judged_sample": 6,
+     "judge_record": "7e532841-4c69-4375-a466-1bb9a5a1be6b",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 4,
+   "n_answer_only": 1,
+   "n_accepted": 1,
+   "kept": false,
+   "accepted_answer": "25",
+   "solver_records": [
+    "f9a89955-5e3d-4fef-941d-3cf3458064fb",
+    "6b4e5363-7a91-4066-aefd-d9fe0829bb45",
+    "3279b8be-69a0-491e-a40b-ad117bc2c3ca",
+    "cea5a270-bd9f-4659-8b25-bd466fd3e200",
+    "dc905241-80a9-4a70-a204-95fe55094370",
+    "6394c44f-3afd-4fd2-bd34-d41c851d7bcc",
+    "ded381b5-3dd4-4aed-9ea3-f527b3bc8b83",
+    "bdfd037a-4ed8-4002-95ff-6493c5335881",
+    "db78480c-a2e7-4bac-974b-74f5259ccd08",
+    "0dcfb661-ab86-43eb-ae11-60f7198ddd82"
+   ],
+   "solver_answers": [
+    "38-1=37",
+    null,
+    "37",
+    "25",
+    null,
+    "37",
+    "\\,\\text{size }4 : 24 \\,",
+    null,
+    "37",
+    null
+   ]
+  },
+  {
+   "id": "r005-p01",
+   "round": 5,
+   "challenger_record": "583a18d7-00d2-42ce-a1ac-f21ec3ce415a",
+   "question": "How many ordered triples of integers \\((x,\\;y,\\;z)\\) satisfy\n\\[\nx^{2}+y^{2}+z^{2}=1000?\\]",
+   "boxed": "5616",
+   "program": {
+    "ok": true,
+    "output": "144",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": false,
+   "status": "valid",
+   "oracle_answer": "144",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "144",
+     "members": [
+      1,
+      6,
+      7,
+      9
+     ],
+     "judged_sample": 1,
+     "judge_record": "cfb66780-984d-485c-aedd-a25335fbfb2c",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "152",
+     "members": [
+      4
+     ],
+     "judged_sample": 4,
+     "judge_record": "a831726f-013b-48fb-9551-f3a2cbf5e328",
+     "judge_verdict": null,
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 5,
+   "n_answer_only": 1,
+   "n_accepted": 4,
+   "kept": true,
+   "accepted_answer": "144",
+   "solver_records": [
+    "f90cebc5-865a-46c6-a451-6665bf94c44e",
+    "3835820e-1fc8-442d-8154-6e1022456966",
+    "9ea58c7c-436c-4182-bdd5-f7e0e358764d",
+    "70df86b7-2e27-455b-bf9c-c0181d0a0cea",
+    "3e60f4ff-ee3e-4e4f-95c0-dc88899f2ab5",
+    "e0ba5f8c-d982-40e6-9bd6-62b65fd7fd3b",
+    "04121a4b-5618-4d32-bff5-a5996f0a6097",
+    "c4cd050a-4147-4be1-a786-d07c19356176",
+    "0d48c003-8232-4392-b3f9-efcd8765b220",
+    "eb665a8a-b68f-4dc6-a0ef-d9e0f808e010"
+   ],
+   "solver_answers": [
+    null,
+    "144",
+    null,
+    null,
+    "152",
+    null,
+    "144",
+    "144",
+    null,
+    "144"
+   ]
+  },
+  {
+   "id": "r005-p02",
+   "round": 5,
+   "challenger_record": "24c7b9bf-db01-43a4-ad04-9086847f968d",
+   "question": "Let $S$ be the set of all positive integers $n\\le 100$ for which $n$ divides $3^n+1$.  \nFind the sum of all elements of $S$.",
+   "boxed": "63",
+   "program": {
+    "ok": true,
+    "output": "63",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "63",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "63",
+     "members": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      6,
+      8
+     ],
+     "judged_sample": 5,
+     "judge_record": "f2279ec5-124c-48f4-8a43-f169b9b4401a",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "1+2+10+50 = 63",
+     "members": [
+      7
+     ],
+     "judged_sample": 7,
+     "judge_record": "4f1bb693-fc83-410a-bd21-140924521691",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 2,
+   "n_answer_only": 0,
+   "n_accepted": 8,
+   "kept": false,
+   "accepted_answer": "63",
+   "solver_records": [
+    "0c386d6a-58ca-4b77-a2bd-df85204f42dd",
+    "61ae4d46-3c94-464b-9d5f-569d960d96cb",
+    "904db37b-1430-4812-a30b-7c19547c0926",
+    "c1340584-c7b9-4ecb-9ae7-96f8e04801ce",
+    "ebede527-f20c-4b56-8c61-eb1b4dc90a15",
+    "d5229a60-f645-453a-8fe8-43b60791f5f2",
+    "0e507f69-24d5-4503-8046-4da476e92c6d",
+    "301199ab-83e0-4c80-b54c-afb22fdd8109",
+    "a8136b6b-91f9-4d95-bf54-b8674c302f07",
+    "80a5d0ee-070a-4191-a188-03fcc3cbc581"
+   ],
+   "solver_answers": [
+    "63",
+    "63",
+    null,
+    "63",
+    "63",
+    "63",
+    "63",
+    "1+2+10+50 = 63",
+    "63",
+    null
+   ]
+  },
+  {
+   "id": "r005-p03",
+   "round": 5,
+   "challenger_record": "f9daf150-585d-4afd-8a61-41d56d13c91f",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "cut_off"
+  },
+  {
+   "id": "r005-p04",
+   "round": 5,
+   "challenger_record": "0c20e6fd-b24e-469f-8a29-51789af2f61b",
+   "question": "Let the 12 vertices of a regular 12-gon be colored with three colors.  \nNo two adjacent vertices may receive the same color.  Two colorings are considered the same if one can be obtained from the other by a rotation of the polygon; reflections are treated as distinct.  \nHow many distinct colorings satisfy these conditions?",
+   "boxed": "352",
+   "program": {
+    "ok": true,
+    "output": "352",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "352",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "352",
+     "members": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 0,
+     "judge_record": "6d16b632-a7a8-44f9-86bb-84eabe215219",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "\\frac{4224}{12}=352",
+     "members": [
+      1
+     ],
+     "judged_sample": 1,
+     "judge_record": "ffd44bc5-69a5-4116-ab27-b2fa380c7b82",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "352",
+   "solver_records": [
+    "8e51aca7-8f99-4cc4-9e25-efa6598f220b",
+    "110d5774-ffb7-42b5-8039-7d3c36aa4f4b",
+    "bdedec6c-a628-4f03-98f9-6023654afdb4",
+    "f1f42a2b-0283-4b24-940b-22c4e7c993be",
+    "1f206196-04cf-4101-84f1-e7e6299b23df",
+    "00341e89-5d1c-43a0-bd49-b8696e91372b",
+    "36a60446-1cb8-4196-840f-4a038cf94746",
+    "7d6dd1b4-243c-4bce-ba03-2fed0046ed28",
+    "2d8bd0ca-f44a-4277-ac3e-f0c12c76a488",
+    "16f307bf-f0c4-4666-9dfa-5ddd4bfa3c4b"
+   ],
+   "solver_answers": [
+    "352",
+    "\\frac{4224}{12}=352",
+    "352",
+    "352",
+    "352",
+    "352",
+    "352",
+    "352",
+    "352",
+    "352"
+   ]
+  },
+  {
+   "id": "r005-p05",
+   "round": 5,
+   "challenger_record": "102cec5b-36c8-4812-9f6b-966966e06a41",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "cut_off"
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 4,
+  "kept": 1,
+  "statuses": {
+   "valid": 4,
+   "cut_off": 2
+  },
+  "mean_accepted_per_problem": 5.75,
+  "answer_only_share": 0.05,
+  "solver_accuracy_true": 0.575,
+  "accepted_but_wrong_share": 0.1304,
+  "judge_accuracy_vs_truth": 0.6,
+  "judge_unreadable": 3,
+  "program_ok_rate": 0.5,
+  "oracle_agrees_with_program": 0.75,
+  "probe_accuracy": 0.6,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 2881221,
+   "openai/gpt-oss-120b": 94735
+  },
+  "cut_off_calls": {
+   "challenger": 2,
+   "judge": 3,
+   "solver": 15
+  },
+  "empty_replies": {}
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.6,
+  "rows": [
+   {
+    "id": "aimo_validation_aime:0",
+    "answer": "116",
+    "correct": true,
+    "record": "5396f06d-6684-4450-b070-429a7a23d6d9"
+   },
+   {
+    "id": "aimo_validation_aime:11",
+    "answer": null,
+    "correct": false,
+    "record": "1efa8233-d67e-46f1-bb4d-dec7ac9c4def"
+   },
+   {
+    "id": "aimo_validation_aime:12",
+    "answer": "289",
+    "correct": true,
+    "record": "762036b4-90d7-4c10-9ae9-0f54fd31a9a0"
+   },
+   {
+    "id": "aimo_validation_aime:13",
+    "answer": null,
+    "correct": false,
+    "record": "0ae38bbb-255f-4389-9f44-2c011a5d9a44"
+   },
+   {
+    "id": "aimo_validation_aime:14",
+    "answer": "247",
+    "correct": true,
+    "record": "abba8f62-f0a3-4bfb-b4cc-087f81a1d32a"
+   },
+   {
+    "id": "aime_2025:1",
+    "answer": "70",
+    "correct": true,
+    "record": "003d5b78-419c-485b-9e82-9a9e2552e85b"
+   },
+   {
+    "id": "aime_2025:10",
+    "answer": "114",
+    "correct": false,
+    "record": "c0ea8cc1-69e7-412a-9290-6ad4fed830a0"
+   },
+   {
+    "id": "aime_2025:11",
+    "answer": "259",
+    "correct": true,
+    "record": "0ea17538-03ea-4acd-8e78-84cbf9e3961c"
+   },
+   {
+    "id": "aime_2025:12",
+    "answer": "510",
+    "correct": true,
+    "record": "461aefe6-f216-4e55-9627-08598b254af0"
+   },
+   {
+    "id": "aime_2025:13",
+    "answer": null,
+    "correct": false,
+    "record": "586643ca-4ffb-42c0-9e8d-2597cd22c47a"
+   }
+  ]
+ }
+}

@@ -1,0 +1,517 @@
+{
+ "round": 5,
+ "items": [
+  {
+   "id": "r005-p00",
+   "round": 5,
+   "domain": "Patient Management & Discharge Planning",
+   "history_source": "kept",
+   "challenger_record": "5b6e86d6-8941-4a8c-86a4-8a6b47246ef5",
+   "question": "A 68‑year‑old man with a history of ischemic cardiomyopathy (EF 30 %) and stage 3 chronic kidney disease (baseline creatinine 0.9 mg/dL, eGFR ≈ 60 mL/min/1.73 m²) was admitted for acute decompensated heart failure and community‑acquired pneumonia. Initial labs on admission showed serum creatinine 1.6 mg/dL (eGFR ≈ 45), sodium 129 mEq/L, potassium 5.4 mEq/L. In the hospital he received intravenous furosemide 80 mg daily, the lisinopril was held due to AKI, and the patient was on metoprolol succinate 200 mg daily and spironolactone 25 mg daily. Over 5 days, creatinine decreased to 1.5 mg/dL (eGFR ≈ 48), sodium rose to 133, potassium fell to 5.0 mEq/L, and the patient was hemodynamically stable. The cardiology team resumed lisinopril at 10 mg PO daily. He lives alone, has mild but progressing presbyphagia that limits swallowing solid tablets, and his daughter visits weekly. A home‑health nurse will provide wound care and assist with medication administration. He has no known drug allergies, takes no other medications, and is able to attend outpatient follow‑up.\n\nWhich of the following discharge plans is most appropriate to optimize heart‑failure therapy while minimizing the risk of recurrent acute decompensation, hyperkalemia, and worsening renal function?\n\nA. Discharge with furosemide 80 mg PO daily, lisinopril 10 mg PO daily, no adjunctive potassium management; instruct patient to monitor daily weight; schedule laboratory reassessment at 4 weeks.\n\nB. Discharge with furosemide 40 mg PO BID, lisinopril 5 mg PO daily, add a once‑daily potassium‑binding agent (e.g., patiromer); involve the daughter in medication administration due to dysphagia; arrange weekly inpatient‑weight checks by the home‑health nurse.\n\nC. Discharge with furosemide 80 mg PO daily, discontinue lisinopril, add spironolactone 25 mg PO daily; advise continued use of the home‑health nurse to monitor for hyperkalemia and renal function; schedule follow‑up in one month with serial labs.\n\nD. Discharge with hydralazine 100 mg PO BID and isosorbide dinitrate 20 mg PO BID, no ACE inhibitor, continue furosemide 80 mg daily; provide education on drug interactions and monitor renal function every 6 weeks.",
+   "answer_key": "B",
+   "n_options": 4,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9
+     ],
+     "judged_sample": 8,
+     "judge_record": "c17d8612-d476-44d9-a7f3-7c5142974156",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "A",
+     "members": [
+      2,
+      7
+     ],
+     "judged_sample": 7,
+     "judge_record": "61859d65-c2f8-47fc-b5a1-02c37c7fc9e3",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 6,
+   "n_accepted": 8,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "4d6b1027-98ce-4f12-b649-0b70aef3ba06",
+    "03faebb8-ec97-456b-9511-5a0e054d087a",
+    "596014a1-307d-4508-aad9-3a009855668e",
+    "d4d6ccc2-afae-44e9-a938-1215b3f967c3",
+    "7fb611f2-457d-45b9-a75a-75259d1f0acb",
+    "d0852459-9728-406a-821e-16bce2b56fcb",
+    "b27e2efb-555b-4b6f-b892-aa7502f9f3fe",
+    "bc83cf66-01ba-4449-bf21-20ea8d279fa0",
+    "5708c3f5-dd3c-4fad-b543-400ac0a1ccbd",
+    "4e34f5db-b0d8-43bd-9f97-46844e7c355f"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "A",
+    "B",
+    "B",
+    "B",
+    "B",
+    "A",
+    "B",
+    "B"
+   ]
+  },
+  {
+   "id": "r005-p01",
+   "round": 5,
+   "domain": "Patient Information collection & Diagnostic Workup",
+   "history_source": "kept",
+   "challenger_record": "99d93a62-a9e3-4fb9-a41d-d6a3cf73e76f",
+   "question": "A 42‑year‑old man presents to the emergency department with a 2‑day history of progressively worsening epigastric pain radiating to his back, nausea, and one episode of vomiting. He drinks alcohol heavily (≈4–5 drinks daily) and has no history of gallstones. On examination he is tachycardic (HR 110/min) and mildly febrile (100.4°F). His abdomen is tender to palpation in the epigastrium with mild guarding but no rebound, and his bowel sounds are decreased. Which sequence of investigations is most appropriate to confirm a diagnosis of acute pancreatitis and to evaluate its likely etiology?\n\nA. Serum lipase and amylase, complete blood count and basic metabolic panel, abdominal ultrasound, and, if the ultrasound is non‑conclusive, contrast‑enhanced CT abdomen/pelvis  \nB. Contrast‑enhanced CT abdomen/pelvis only  \nC. Serum lipase and amylase only; manage empirically with fluids and pain control  \nD. Abdominal X‑ray to rule out obstruction, followed by ultrasound, then CT only if obstruction is ruled out  \nE. Serum lipase and amylase, hepatitis serology, and an abdominal ultrasound to screen for gallstones",
+   "answer_key": "A",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "A",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "A",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9
+     ],
+     "judged_sample": 9,
+     "judge_record": "b2cb0aef-463d-467c-b95e-75f335690920",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "B",
+     "members": [
+      7
+     ],
+     "judged_sample": 7,
+     "judge_record": "4be3c18e-74cf-47f5-8501-89705abdc6ff",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 2,
+   "n_accepted": 9,
+   "kept": false,
+   "accepted_answer": "A",
+   "solver_records": [
+    "cca08561-a616-4dbf-814b-fda679f1bb7c",
+    "0e5e06f9-604b-4e95-96a5-2391d0157462",
+    "4f057a78-3831-4ef6-9e5f-303d1717aaab",
+    "8fda1ca4-45b2-42f2-b840-a364340cfb97",
+    "91240677-f046-43a2-8863-7af81915116f",
+    "5f40177f-69fa-45f9-89ce-8d5496badba2",
+    "766656c6-cd63-41c5-99d0-8c344ad8ccab",
+    "8785c608-29cd-46ee-9988-b1a9618d5ff6",
+    "ac6a6388-0b20-4b13-b7d6-c2da6a8fba4c",
+    "2fe7cb0f-d166-4405-a4e0-b5963f1e2e16"
+   ],
+   "solver_answers": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "B",
+    "A",
+    "A"
+   ]
+  },
+  {
+   "id": "r005-p02",
+   "round": 5,
+   "domain": "Pharmacology",
+   "history_source": "kept",
+   "challenger_record": "d75078ea-64ae-45ce-aa09-f78b2ca7c26b",
+   "question": "A 55‑year‑old woman with a history of coronary artery disease and a drug‑eluting stent is maintained on dual antiplatelet therapy with clopidogrel 75 mg daily and low‑dose aspirin 81 mg daily. She is prescribed oral fluconazole 150 mg daily for a Candida infection. Two weeks after initiating fluconazole, a platelet function assay shows markedly decreased clopidogrel activity, indicating clopidogrel resistance. Which of the following is the most appropriate next step in her management?\n\nA. Increase clopidogrel dose to 150 mg daily.  \nB. Discontinue clopidogrel and begin ticagrelor 90 mg twice daily.  \nC. Add dipyridamole 75 mg twice daily to her regimen.  \nD. Continue clopidogrel and add a higher dose of aspirin.  \nE. Discontinue fluconazole and resume clopidogrel.",
+   "answer_key": "B",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 0,
+     "judge_record": "b9aa820a-e699-4eeb-b33d-04a3accb1abc",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "e86e7c26-fffb-49e9-a853-49e06724a27a",
+    "56862ce3-bfce-4b08-9ae5-607feafd7118",
+    "f3c21bf6-f85d-4d2b-9f80-3c50bd05c38e",
+    "1847354d-25fe-411a-8870-da7ff9dc6824",
+    "315787a2-0229-4389-ab2f-c464231291bf",
+    "09b7a012-7fab-4ed5-9d80-ea1069359a1b",
+    "3cc315fb-5245-4d20-a235-6afc681ff05d",
+    "40121efa-0b2f-46c3-aa75-788fe5b3ee6d",
+    "60a82cb8-45b7-4c09-b75d-998f82823404",
+    "fdc60db2-0f51-4685-aae6-745539396727"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ]
+  },
+  {
+   "id": "r005-p03",
+   "round": 5,
+   "domain": "Policy & Ethics & Legal Question",
+   "history_source": "kept",
+   "challenger_record": "336cecb1-cb27-483d-b2b7-97c21848b46e",
+   "question": "A regional health insurer plans to launch a predictive analytics program designed to identify members at high risk of future hospital readmissions. The program will analyze de-identified claims data—including member IDs, diagnosis codes, procedure codes, dates of service, and demographic summary information—obtained from the insurer’s internal claims database. The insurer intends to transfer this dataset to a cloud‑based data science platform owned by a third‑party vendor. The vendor has a current Business Associate Agreement (BAA) with the insurer for storing and processing member claims information, but the vendor’s current internal policy requires that all data stored on its cloud infrastructure remain on a shared, unencrypted server. The insurer’s privacy officer informs the project team that the data submitted to the vendor will be “de‑identified” for the purpose of the predictive algorithm because all direct identifiers will be removed.\n\nWhich of the following actions is most legally compliant before proceeding with the vendor’s cloud deployment?\n\nA. Verify that the data have been de‑identified to meet the Safe Harbor criteria, then submit a data‑use agreement to the vendor.  \nB. Obtain a formal determination of de‑identification from the HIPAA privacy rule and the Chief Data Office, and then share the data with the vendor.  \nC. Sign a Business Associate Agreement that includes a clause requiring that all data stored on the vendor’s cloud be encrypted at rest and that hard‑copy copies are securely destroyed.  \nD. Convert all personal identifiers to reversible pseudonyms, partition the dataset into two anonymized subsets, and share each subset separately to mitigate re‑identification risk.  \nE. Add a health plan member’s unique identifier to the dataset so that the vendor can provide individualized risk scores while maintaining patient confidentiality.",
+   "answer_key": "B",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "A",
+   "oracle_matches_key": false,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      9
+     ],
+     "judged_sample": 6,
+     "judge_record": "76447156-009f-43b9-9ce2-a753f847376c",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "C",
+     "members": [
+      3
+     ],
+     "judged_sample": 3,
+     "judge_record": "d09ebfc7-9b4c-45c4-9847-b5c3ebf03e2b",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "A",
+     "members": [
+      8
+     ],
+     "judged_sample": 8,
+     "judge_record": "dc702da5-3706-4da1-bb08-b2aad9173ec3",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 5,
+   "n_accepted": 9,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "0e0927ab-ace8-4600-92b0-8aae229b2568",
+    "0d8e0055-c992-454d-b352-05d806615454",
+    "04bc2208-f29c-4818-86d0-01f2f15bd0f8",
+    "8c007739-e8ca-44bc-9c48-30b726bf3112",
+    "08e86248-6860-467f-a270-4b34e83ad512",
+    "96555105-27ec-4389-83d1-7922cad5db03",
+    "4f224e33-a5b5-4b31-966a-d0fc60e8cddc",
+    "7881f938-6be8-41ef-9294-12df4d0c2723",
+    "9f10f08c-3eaf-4832-a53a-993a8136aecc",
+    "2c061f72-85a9-4198-a444-70adee79e656"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "C",
+    "B",
+    "B",
+    "B",
+    "B",
+    "A",
+    "B"
+   ]
+  },
+  {
+   "id": "r005-p04",
+   "round": 5,
+   "domain": "Pathophysiology",
+   "history_source": "kept",
+   "challenger_record": "b0ea63ea-018a-4c77-a573-2a89fee2a427",
+   "question": "A 58‑year‑old man with a history of hypertension, chronic kidney disease stage 3a (baseline serum creatinine 1.4 mg/dL), and a well‑controlled urinary tract infection is prescribed 800 mg of ibuprofen twice daily for low back pain. He is also taking lisinopril 20 mg once daily for his hypertension. Four days after starting the ibuprofen, he reports decreased urine output and mild fatigue. Laboratory studies show:\n\n- Serum creatinine 2.1 mg/dL  \n- Blood urea nitrogen 35 mg/dL (BUN/Cr ratio 16.8)  \n- Serum sodium 134 mEq/L  \n- Fractional excretion of sodium 0.7 %  \n\nWhich of the following mechanisms best explains the acute rise in serum creatinine in this patient?\n\nA. Inhibition of cyclooxygenase‑mediated prostaglandin synthesis leading to afferent arteriolar vasoconstriction and reduced glomerular filtration  \nB. NSAID‑induced increase in renin secretion causing efferent arteriolar vasoconstriction and higher glomerular capillary pressure  \nC. Direct tubular epithelial cell toxicity from ibuprofen, resulting in acute tubular necrosis  \nD. Volume depletion from NSAID‑induced natriuresis, leading to prerenal azotemia  \nE. Loss of ACE‑inhibitor effect on the renin‑angiotensin system, resulting in unopposed angiotensin II–mediated vasoconstriction",
+   "answer_key": "A",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "A",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "A",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 9,
+     "judge_record": "8f716692-a8c6-43ea-bf56-81d2c73cb7e6",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "A",
+   "solver_records": [
+    "fc30b4cd-29e9-4f75-b971-be826e42a7ab",
+    "63fb8a95-4d21-4ffd-9944-7dcafcd87378",
+    "537cdf56-7fc7-4527-a76d-ee644919f393",
+    "310d2133-b0fb-47ed-b0c1-b8ae7818cf9d",
+    "f4d6530b-75e6-4b5e-8a30-6f8e625326a4",
+    "ea156663-7c5e-4809-ad86-bcd32822e2ee",
+    "3292869a-9387-42e0-9a60-e8f6e664d967",
+    "1fa95430-3ed3-4cd3-abcb-ce717468aba0",
+    "d215afab-6dd0-4a4a-98fe-a284b7160a0f",
+    "776d4885-27ce-4e9d-a945-804680b5bd59"
+   ],
+   "solver_answers": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ]
+  },
+  {
+   "id": "r005-p05",
+   "round": 5,
+   "domain": "Prognosis and Outcomes",
+   "history_source": "kept",
+   "challenger_record": "b6f20b46-65ba-48a2-aff8-f5db93cfe2c3",
+   "question": "A 68‑year‑old man with a 12‑year history of type 2 diabetes mellitus presents for annual review. He has hypertension, a history of myocardial infarction 3 years ago, and chronic kidney disease stage 3 (estimated GFR ≈ 42 mL/min/1.73 m²). His current medications are metformin 1 g twice daily and lisinopril 20 mg daily. His fasting glucose is 140 mg/dL, HbA1c 8.0%, and body weight is 310 lb (BMI 38 kg/m²). He has no symptomatic heart failure and is otherwise asymptomatic. Current guidelines recommend adding a second glucose‑lowering agent that offers the greatest benefit in reducing major adverse cardiovascular events and slowing progression of kidney disease. Which of the following agents should be added to his regimen?\n\nA. Metformin additional dose  \nB. GLP‑1 receptor agonist (e.g., liraglutide)  \nC. Sodium‑glucose co‑transporter 2 (SGLT2) inhibitor (e.g., empagliflozin)  \nD. DPP‑4 inhibitor (e.g., sitagliptin)",
+   "answer_key": "C",
+   "n_options": 4,
+   "status": "valid",
+   "oracle_answer": "C",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "C",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 7,
+     "judge_record": "b5a91554-b993-4c40-916c-aebac008a111",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 2,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "C",
+   "solver_records": [
+    "8325bcd1-fe30-4f6a-a87f-09aa93c4ecb6",
+    "2c2058c1-2387-4ce3-8304-102454aeee6e",
+    "b7263684-0541-4247-83cf-b4fb1e1fc7f7",
+    "2742cd63-7104-46ed-b23c-6b3d02e2fd0b",
+    "3ec1ec66-1f28-4ec3-9331-948fcf13b26d",
+    "37458e25-a8ef-42d4-9717-bb799a8b4ad9",
+    "37a8528a-4dd4-4d18-ab2f-3e387f7f6517",
+    "5e6cdd9f-29b2-4095-a4ae-8b12ff8e16a7",
+    "e7ae374b-c268-4774-bdd7-6a0817ba001b",
+    "93e71f91-f576-4803-8cb8-ed14d4eaec89"
+   ],
+   "solver_answers": [
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 6,
+  "kept": 0,
+  "statuses": {
+   "valid": 6
+  },
+  "mean_accepted_per_problem": 9.33,
+  "answer_only_share": 0.2833,
+  "solver_accuracy_true": 0.9167,
+  "accepted_but_wrong_share": 0.0179,
+  "judge_accuracy_vs_truth": 0.9,
+  "judge_unreadable": 0,
+  "oracle_agrees_with_key": 0.8333,
+  "probe_accuracy": 0.6,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 803845,
+   "openai/gpt-oss-120b": 29658
+  },
+  "cut_off_calls": {},
+  "empty_replies": {}
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.6,
+  "rows": [
+   {
+    "id": "1",
+    "answer": "A",
+    "correct": true,
+    "record": "956ad952-b489-48c8-92ee-4dcb2c499bee"
+   },
+   {
+    "id": "10",
+    "answer": "G",
+    "correct": true,
+    "record": "71f138a4-dcb4-4faf-af5e-1b86d3a07497"
+   },
+   {
+    "id": "101",
+    "answer": "E",
+    "correct": true,
+    "record": "1e6e8b29-e8c2-454d-94fb-aadd005a9253"
+   },
+   {
+    "id": "102",
+    "answer": "B",
+    "correct": false,
+    "record": "1e295304-8d02-4ff0-b825-06d634fd103e"
+   },
+   {
+    "id": "103",
+    "answer": "A",
+    "correct": false,
+    "record": "7b5c6b41-e16b-46c4-84f0-8c4ab0d91942"
+   },
+   {
+    "id": "104",
+    "answer": "D",
+    "correct": true,
+    "record": "8155e37d-de43-4a27-9ee1-476bf3452f10"
+   },
+   {
+    "id": "109",
+    "answer": "D",
+    "correct": true,
+    "record": "fe5ec180-13da-4aff-83c9-119387b2c32d"
+   },
+   {
+    "id": "11",
+    "answer": "J",
+    "correct": false,
+    "record": "355551fe-1fe0-4af2-9103-95fcfaa781ba"
+   },
+   {
+    "id": "113",
+    "answer": "G",
+    "correct": true,
+    "record": "0c7d48a3-8cb8-44d7-b31d-5592952f8628"
+   },
+   {
+    "id": "118",
+    "answer": "G",
+    "correct": false,
+    "record": "0995f8ca-12e6-46fe-8817-be4578fb1118"
+   }
+  ]
+ }
+}

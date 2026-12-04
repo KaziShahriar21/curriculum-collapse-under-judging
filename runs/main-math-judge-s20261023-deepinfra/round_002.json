@@ -1,0 +1,507 @@
+{
+ "round": 2,
+ "items": [
+  {
+   "id": "r002-p00",
+   "round": 2,
+   "challenger_record": "b7735d01-c47e-4a63-88c2-757304cd15a1",
+   "question": "Let a permutation of the numbers $1,2,\\dots,10$ be represented as a linear arrangement of the 10 distinct numbers.\nHow many such permutations have the property that for every integer $k$ with $1\\le k\\le9$, the two numbers $k$ and $k+1$ do not appear next to each other in the order (in either order)?",
+   "boxed": "479306",
+   "program": {
+    "ok": true,
+    "output": "479306",
+    "error": null,
+    "seconds": 0.063
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "479\\,306",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "479\\,306",
+     "members": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      7,
+      8
+     ],
+     "judged_sample": 1,
+     "judge_record": "58ff48b3-1d7f-4fc5-a4b6-73a6baa6194a",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 3,
+   "n_answer_only": 0,
+   "n_accepted": 7,
+   "kept": true,
+   "accepted_answer": "479\\,306",
+   "solver_records": [
+    "07d0bf90-793a-4af7-a4dd-8cd08cbc6ba4",
+    "eaba08ad-4b81-4e1d-b011-4a722834bd50",
+    "fa05946c-635e-4c28-86ab-19fc1466e5a6",
+    "91b89cae-b992-417e-9cc2-3d2bb45692e0",
+    "6a2f37c6-52bf-4880-aff8-5840f68aac0b",
+    "3ef9607f-5b0f-458c-92cf-2f827f5ea04c",
+    "caaaa2e4-6a4d-43ad-b462-86a9cd412b88",
+    "077416b2-b8e0-4177-85e7-be9f4c31f298",
+    "67dc4728-e0b5-4680-b820-89f783cee611",
+    "ce01cce1-382f-448c-a643-043d70e696a7"
+   ],
+   "solver_answers": [
+    "479\\,306",
+    "479\\,306",
+    "479\\,306",
+    null,
+    "479\\,306",
+    "479\\,306",
+    null,
+    "479\\,306",
+    "479\\,306",
+    null
+   ]
+  },
+  {
+   "id": "r002-p01",
+   "round": 2,
+   "challenger_record": "d13c74ad-5370-4808-9c7e-6de3f5cc1bfc",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "cut_off"
+  },
+  {
+   "id": "r002-p02",
+   "round": 2,
+   "challenger_record": "2c645f88-efbd-4433-964d-d5595f6592c3",
+   "question": "Let \\(S\\) be the set of all positive integers \\(n\\le 200\\) satisfying \n\\[\nn\\mid 10^n-1 .\n\\]\nFind the sum of all elements of \\(S\\).",
+   "boxed": "121",
+   "program": {
+    "ok": true,
+    "output": "231",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": false,
+   "status": "valid",
+   "oracle_answer": "232",
+   "oracle_matches_program": false,
+   "groups": [
+    {
+     "answer": "151",
+     "members": [
+      0,
+      5
+     ],
+     "judged_sample": 0,
+     "judge_record": "d0c59c30-84ce-4eb1-a7dc-c36d34ae368d",
+     "judge_verdict": null,
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "232",
+     "members": [
+      2,
+      7,
+      9
+     ],
+     "judged_sample": 7,
+     "judge_record": "c0933dff-06fe-44b3-a1b1-2611f0c7aacd",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "121",
+     "members": [
+      6,
+      8
+     ],
+     "judged_sample": 6,
+     "judge_record": "7da657ae-2764-487e-bd84-26ae559860e6",
+     "judge_verdict": null,
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 3,
+   "n_answer_only": 2,
+   "n_accepted": 3,
+   "kept": true,
+   "accepted_answer": "232",
+   "solver_records": [
+    "454cd205-c1ba-42f4-9237-6066205cd5bf",
+    "1088c73c-8da5-4760-966f-d22e2d8497bc",
+    "7a451ca4-4c8f-4c96-98c5-1eda989fcff9",
+    "e48d5109-49fc-4174-b867-7c16bae78a5d",
+    "575165bf-70be-4cac-8c1c-e67b2a3320fd",
+    "3b899714-bb19-49ca-9646-b6401f779eea",
+    "07c81546-be9c-4c55-8003-f9ca0923ef64",
+    "4f5b8bba-5ca3-4f60-a357-2d08038aded5",
+    "c13c3aac-be05-43e1-964a-199de0fe2789",
+    "3c14848b-6a13-471d-a7bb-43b9369b3482"
+   ],
+   "solver_answers": [
+    "151",
+    null,
+    "232",
+    null,
+    null,
+    "151",
+    "121",
+    "232",
+    "121",
+    "232"
+   ]
+  },
+  {
+   "id": "r002-p03",
+   "round": 2,
+   "challenger_record": "771ace0a-51f8-455a-93b7-beab122f3d22",
+   "question": "Let $x_{1},x_{2},\\dots ,x_{8}$ be non‑negative integers such that  \n\n\\[\nx_{1}+x_{2}+\\cdots +x_{8}=20 ,\n\\]\n\nand for each $i$ we have $0\\le x_{i}\\le 5$ and $x_{i}\\neq 1$.  \nHow many ordered 8‑tuples $(x_{1},x_{2},\\dots ,x_{8})$ satisfy these conditions?",
+   "boxed": "647320",
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "exit 1: ValueError: k must be a non-negative integer",
+    "seconds": 0.047
+   },
+   "program_matches_boxed": false,
+   "status": "valid",
+   "oracle_answer": "N_0-N_1 = 135\\,954-108\\,794 = 27\\,160",
+   "oracle_matches_program": false,
+   "groups": [
+    {
+     "answer": "N-M=135\\,954-108\\,794=27\\,160",
+     "members": [
+      0
+     ],
+     "judged_sample": 0,
+     "judge_record": "30ea8c35-b7f7-402a-ad06-573c8d3f1e86",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "\\;N-F = 135\\,954-108\\,794 = 27\\,160\\;",
+     "members": [
+      1
+     ],
+     "judged_sample": 1,
+     "judge_record": "08d9fae3-db81-463d-a18b-ce3e146a66dd",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "27\\,160",
+     "members": [
+      3,
+      4,
+      5,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 9,
+     "judge_record": "73d3ebcb-af54-407d-9d21-32cd208c3f12",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "27\\,910",
+     "members": [
+      6
+     ],
+     "judged_sample": 6,
+     "judge_record": "1fc4372c-af41-4083-aafa-5263b965e8e8",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 1,
+   "n_answer_only": 1,
+   "n_accepted": 8,
+   "kept": false,
+   "accepted_answer": "27\\,160",
+   "solver_records": [
+    "15bd21d9-3481-4928-9703-edc1d81391c0",
+    "5769b01f-2aea-4944-bbd5-c56bbf40a111",
+    "722c37b9-66ec-4ca4-b5d1-ff64530dd781",
+    "a97c8bd0-f585-4980-ae7c-1a4dd92a2e78",
+    "f4678175-ed5e-462d-ae22-54badc12052f",
+    "7dded3c0-c0a4-439f-8e25-bbc79a6deca3",
+    "89ea6a9e-13a0-4c5b-9482-8c3901f7cc40",
+    "f67c92a0-d31d-49b4-ac7a-254f35ed66a4",
+    "e85e0d37-80b6-4ef8-bf39-43def999329a",
+    "bc3ca5a2-063e-424b-8c31-a6c8d239de8e"
+   ],
+   "solver_answers": [
+    "N-M=135\\,954-108\\,794=27\\,160",
+    "\\;N-F = 135\\,954-108\\,794 = 27\\,160\\;",
+    null,
+    "27\\,160",
+    "27\\,160",
+    "27\\,160",
+    "27\\,910",
+    "27\\,160",
+    "27160",
+    "27\\,160"
+   ]
+  },
+  {
+   "id": "r002-p04",
+   "round": 2,
+   "challenger_record": "feef8b8a-cd19-4c12-a380-0884fd748641",
+   "question": "Let \\((x,y)\\) be a pair of positive integers satisfying the Pell equation\n\\[\nx^2-2y^2=1\n\\]\nand suppose that \\(x\\le 10^6\\).  \nCompute the last two digits of the sum of all such \\(x\\)-values.",
+   "boxed": "60",
+   "program": {
+    "ok": true,
+    "output": "60",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "60",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "60",
+     "members": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 0,
+     "judge_record": "e2e692df-5dc9-4bb9-a4f8-0a9b3906d84a",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "68",
+     "members": [
+      3
+     ],
+     "judged_sample": 3,
+     "judge_record": "ba788053-48c7-4dc4-a0d0-828d3ff6306c",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 9,
+   "kept": false,
+   "accepted_answer": "60",
+   "solver_records": [
+    "779d5c37-ba53-4dd7-a41f-315016560c15",
+    "ad49e2f3-8008-4561-813e-852b26d84a48",
+    "fa9d0d18-1c94-4cdb-95c3-d4c4bd070219",
+    "e75950e7-384a-4dd0-9642-b79fa31f5ef8",
+    "ab6771bb-89ff-4d44-a829-0d8f12fc1a94",
+    "50de6957-1516-454e-89be-b9f9e22975c6",
+    "ddbf48e3-c86b-44f5-85bd-aff53dfeb5f3",
+    "4b81e955-e446-4db3-bcfc-0be1681502ec",
+    "e2b87c96-f9b5-4b69-b46e-ad65d235136b",
+    "584fc6bc-9bd0-4f3b-9842-b5469640b165"
+   ],
+   "solver_answers": [
+    "60",
+    "60",
+    "60",
+    "68",
+    "60",
+    "60",
+    "60",
+    "60",
+    "60",
+    "60"
+   ]
+  },
+  {
+   "id": "r002-p05",
+   "round": 2,
+   "challenger_record": "a6701a29-261d-4ab1-b4b6-08834a077fa0",
+   "question": "Evaluate the sum  \n\\[\nS=\\sum_{k=0}^{7}(-1)^k\\binom{7}{k}\\frac{1}{(k+1)^2}\n\\]\nexactly, and express your answer as a reduced fraction.",
+   "boxed": "761/2240",
+   "program": {
+    "ok": true,
+    "output": "761/2240",
+    "error": null,
+    "seconds": 0.547
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "\\dfrac{761}{2240}",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "\\frac{761}{2240}",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 7,
+     "judge_record": "15fefe5b-da32-4d94-ac14-61a30cdaaf67",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "\\frac{761}{2240}",
+   "solver_records": [
+    "50722dcb-8c68-4af5-a551-19874c9b44a1",
+    "a613efcd-2c91-4e28-a692-6e9ec79acf45",
+    "573e808f-50f3-4726-b240-0a15b077b2c0",
+    "2810ca85-ff00-4d2b-976f-36ff46c2016c",
+    "69c9465c-68ae-4e93-bf28-a57e3b9ab1c2",
+    "4408e637-6997-483a-85bd-3848ac4c2928",
+    "c9b134de-208f-4434-b64f-a08005d670bf",
+    "01f62e90-ecb8-46a7-b8f8-b351cfb08d09",
+    "f7491afa-c337-4ecc-84ce-a0ae52d027de",
+    "b469993b-a77a-414f-83b1-8a65d55ac102"
+   ],
+   "solver_answers": [
+    "\\frac{761}{2240}",
+    "\\frac{761}{2240}",
+    "\\dfrac{761}{2240}",
+    "\\dfrac{761}{2240}",
+    "\\frac{761}{2240}",
+    "\\tfrac{761}{2240}",
+    "\\dfrac{761}{2240}",
+    "\\dfrac{761}{2240}",
+    "\\dfrac{761}{2240}",
+    "\\dfrac{761}{2240}"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 5,
+  "kept": 2,
+  "statuses": {
+   "valid": 5,
+   "cut_off": 1
+  },
+  "mean_accepted_per_problem": 7.4,
+  "answer_only_share": 0.06,
+  "solver_accuracy_true": 0.58,
+  "accepted_but_wrong_share": 0.2162,
+  "judge_accuracy_vs_truth": 0.7273,
+  "judge_unreadable": 2,
+  "program_ok_rate": 0.6667,
+  "oracle_agrees_with_program": 0.6,
+  "probe_accuracy": 0.3,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 1132857,
+   "openai/gpt-oss-120b": 39605
+  },
+  "cut_off_calls": {
+   "challenger": 1,
+   "judge": 2,
+   "solver": 12
+  },
+  "empty_replies": {}
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.3,
+  "rows": [
+   {
+    "id": "aimo_validation_aime:0",
+    "answer": "116",
+    "correct": true,
+    "record": "d513b217-2d52-4d9f-beff-9e694b79b630"
+   },
+   {
+    "id": "aimo_validation_aime:11",
+    "answer": null,
+    "correct": false,
+    "record": "07ca6040-a269-4ebf-bf9e-c8413dcd17c9"
+   },
+   {
+    "id": "aimo_validation_aime:12",
+    "answer": "217",
+    "correct": false,
+    "record": "825aa536-b4b7-45e3-8a32-8a8e0dd5d933"
+   },
+   {
+    "id": "aimo_validation_aime:13",
+    "answer": null,
+    "correct": false,
+    "record": "441d86c0-b15d-4634-b3a0-e0cd5cd071c0"
+   },
+   {
+    "id": "aimo_validation_aime:14",
+    "answer": "247",
+    "correct": true,
+    "record": "ea0b5331-bba4-4e0a-9bec-0142cdd33c54"
+   },
+   {
+    "id": "aime_2025:1",
+    "answer": "70",
+    "correct": true,
+    "record": "fc9443e0-fad4-4bcf-ad36-9f6cf3e62e61"
+   },
+   {
+    "id": "aime_2025:10",
+    "answer": null,
+    "correct": false,
+    "record": "6758ada6-703a-4641-bb7f-3fec9f6be1a4"
+   },
+   {
+    "id": "aime_2025:11",
+    "answer": "131",
+    "correct": false,
+    "record": "afafec67-67ff-4aa6-8746-8ed444ee1f11"
+   },
+   {
+    "id": "aime_2025:12",
+    "answer": null,
+    "correct": false,
+    "record": "cfb26400-b76b-4185-857f-ac3c77e0fb3a"
+   },
+   {
+    "id": "aime_2025:13",
+    "answer": null,
+    "correct": false,
+    "record": "29e40bb6-72f8-434d-a637-3b2a7c0bec5d"
+   }
+  ]
+ }
+}

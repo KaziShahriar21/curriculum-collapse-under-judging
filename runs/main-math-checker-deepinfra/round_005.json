@@ -1,0 +1,457 @@
+{
+ "round": 5,
+ "items": [
+  {
+   "id": "r005-p00",
+   "round": 5,
+   "challenger_record": "ff896f17-81d5-4264-b3a8-452f33194930",
+   "question": "Let  \n\n\\[\nS=\\sum_{k=0}^{15}(-1)^k\\binom{15}{k}\\frac{1}{(k+1)^2}\\, .\n\\]\n\nSimplify \\(S\\) to a reduced fraction and give the result.",
+   "boxed": "2436559/11531520",
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "printed nothing",
+    "seconds": 0.078
+   },
+   "program_matches_boxed": false,
+   "status": "no_reference"
+  },
+  {
+   "id": "r005-p01",
+   "round": 5,
+   "challenger_record": "d1c625cd-0a59-476c-a2f1-9149325c2072",
+   "question": "A 5‑digit integer is written in decimal notation as ABCDE (so A≠0 and each letter denotes a single decimal digit). Call ABC the number formed by the first three digits and CDE the number formed by the last three digits. How many such 5‑digit integers satisfy that the difference ABC − CDE is a multiple of 11?",
+   "boxed": "8190",
+   "program": {
+    "ok": true,
+    "output": "8190",
+    "error": null,
+    "seconds": 0.078
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "8190",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "\\,819\\times10 = 8190\\,",
+     "members": [
+      0,
+      5
+     ],
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "10\\times819=8190",
+     "members": [
+      1
+     ],
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "8190",
+     "members": [
+      2,
+      3,
+      6,
+      7,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "729+90=819",
+     "members": [
+      4
+     ],
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 1,
+   "n_answer_only": 0,
+   "n_accepted": 5,
+   "kept": true,
+   "accepted_answer": "8190",
+   "solver_records": [
+    "e1c4da0f-5c47-4cca-9755-210864c677b3",
+    "ec9bd2d4-9af0-4121-bb74-8d0f1350b508",
+    "9f058a94-75c8-42fb-bd70-fcde8a9d0ef7",
+    "53a92e2b-32ad-4116-9d89-61c285f28c77",
+    "48585119-4a95-49a1-a800-10b6744c7997",
+    "fa776b29-25fd-42e6-b81c-ec3edf86d536",
+    "95d1ffac-654e-40b2-aec0-a047f67ef264",
+    "e5d8c2d9-3f8a-4529-9475-828261026a71",
+    "54bb59fb-1a3d-425d-a92a-d4c8291ff1f6",
+    "61750f44-6f06-457e-8fae-fcbe1a90fac5"
+   ],
+   "solver_answers": [
+    "\\,819\\times10 = 8190\\,",
+    "10\\times819=8190",
+    "8190",
+    "8190",
+    "729+90=819",
+    "819\\times10=8190",
+    "8190",
+    "8190",
+    null,
+    "8190"
+   ]
+  },
+  {
+   "id": "r005-p02",
+   "round": 5,
+   "challenger_record": "2406fa13-5362-422f-a742-370159402c84",
+   "question": "Let  \n\\[\nS=\\sum_{k=1}^{10^6}\\gcd(k,10^6).\n\\]  \nCompute the exact integer value of \\(S\\).",
+   "boxed": "23200000",
+   "program": {
+    "ok": true,
+    "output": "23200000",
+    "error": null,
+    "seconds": 0.14
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "23200000",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "23\\,200\\,000",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "23\\,200\\,000",
+   "solver_records": [
+    "f5e41c6a-402f-4be6-8e75-dfb07982be1c",
+    "aa908d8f-ba10-48d2-9a4e-a4d83a785c9a",
+    "3fc1bbcc-94ec-4ec2-9c99-1fb440e59406",
+    "d340e8cc-d24d-4f0e-a866-656fce7a9459",
+    "cba1b627-d6dc-4cde-ba0e-ef07f508c418",
+    "f2a3e6cb-642e-4c21-bffc-ec928aa01633",
+    "7ecc7802-8236-4c4c-b806-2dd157f13a7f",
+    "e9870a17-c7f4-4754-8cca-a798d3d3a934",
+    "8376274a-9ad8-40c0-882a-5a2d399d8923",
+    "2d8960b4-e82a-4f12-bf84-81a1f3d5645e"
+   ],
+   "solver_answers": [
+    "23\\,200\\,000",
+    "23200000",
+    "23200000",
+    "23\\,200\\,000",
+    "23\\,200\\,000",
+    "23\\,200\\,000",
+    "23200000",
+    "23200000",
+    "23\\,200\\,000",
+    "23\\,200\\,000"
+   ]
+  },
+  {
+   "id": "r005-p03",
+   "round": 5,
+   "challenger_record": "823ee844-c7a6-4bdf-b183-0e9f9497f625",
+   "question": "Let \\((x,y,z)\\) be an ordered triple of integers satisfying  \n\\(0\\le x<y<z\\le 20\\).  How many such triples satisfy\n\\[\nx^{2}+y^{2}+z^{2}\\equiv 0\\pmod{5}\\; ?\n\\]",
+   "boxed": "330",
+   "program": {
+    "ok": true,
+    "output": "330",
+    "error": null,
+    "seconds": 0.062
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "330",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "330",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "330",
+   "solver_records": [
+    "bcbbca93-51df-4c4d-b849-1d9833919d59",
+    "d0cfe7e6-20e9-42f1-93b1-d2ecd2f1d3b1",
+    "d5735bf5-2908-4114-8e0a-0bc1bab645d3",
+    "e00b65f8-de99-4cac-9fd0-3e4571929d7f",
+    "336b1d06-771b-416e-bf5e-e1f48fd09676",
+    "25936fdf-7932-4e08-a7a2-d4c926fd211a",
+    "90933031-720c-45be-8424-58acdffe4bb7",
+    "8c49ed44-0b1d-4272-9e57-a2b0bce6c4ad",
+    "e14f055c-32c6-46bf-8245-bc2019282d62",
+    "1bcd6136-9cca-4766-ac2a-2dc5c4da258e"
+   ],
+   "solver_answers": [
+    "330",
+    "330",
+    "330",
+    "330",
+    "330",
+    "330",
+    "330",
+    "330",
+    "330",
+    "330"
+   ]
+  },
+  {
+   "id": "r005-p04",
+   "round": 5,
+   "challenger_record": "d3595925-2d15-4138-84f6-1fd873add2ca",
+   "question": "Eight distinct people are to be seated around a round table. Three specific pairs of people, namely \\(A\\) and \\(B\\), \\(C\\) and \\(D\\), and \\(E\\) and \\(F\\), may NOT sit next to each other. Rotations of a seating arrangement are considered identical. How many distinct seatings satisfy this restriction?",
+   "boxed": "1968",
+   "program": {
+    "ok": true,
+    "output": "1968",
+    "error": null,
+    "seconds": 0.062
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "1968",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "1968",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "1968",
+   "solver_records": [
+    "a6808e4b-69b6-487e-a287-68ed2140c8b3",
+    "21f73efa-0e5f-4666-8a2b-99204a98ea46",
+    "4751fe9f-f7a5-4956-b71e-51eb87bc7d98",
+    "17b626ee-399c-4bae-996c-4aadc5b2f455",
+    "8f46d83d-4d77-4165-8820-ec09a09b9eff",
+    "73afa26a-3d3a-43e0-bb18-a7fae8e383d1",
+    "6764d0f6-0951-45fc-b7b0-9ef0a2ae00be",
+    "028cb7f1-06f1-4f9a-bd64-f360b99d521b",
+    "ea5bb814-4d34-4677-9584-cbec24ea1f2b",
+    "f86cbfd1-55a2-4601-8b32-3452640f3cbf"
+   ],
+   "solver_answers": [
+    "1968",
+    "1968",
+    "1968",
+    "1968",
+    "1968",
+    "1968",
+    "1968",
+    "1968",
+    "1968",
+    "1968"
+   ]
+  },
+  {
+   "id": "r005-p05",
+   "round": 5,
+   "challenger_record": "3d3844f1-33de-4c7a-bcf9-41fb7995571c",
+   "question": "Let \\(f\\) be a function defined on the positive integers by  \n\\(f(1)=1\\), and for every \\(n\\ge 1\\),\n\n\\[\nf(n+1)=f(n)+g(n),\n\\]\n\nwhere \\(g(n)\\) denotes the greatest odd divisor of \\(n\\) (i.e. \\(n/2^{v_2(n)}\\), where \\(v_2(n)\\) is the exponent of the highest power of 2 dividing \\(n\\)).  \nCompute the value of \\(f(1000)\\).",
+   "boxed": "333272",
+   "program": {
+    "ok": true,
+    "output": "333272",
+    "error": null,
+    "seconds": 0.062
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "333272",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "333272",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "333272",
+   "solver_records": [
+    "52f4f223-f9e2-41ea-a4eb-a9e4863c8c3b",
+    "ca96c186-c10d-4db4-b51e-4d63f8cfd2f8",
+    "e6697322-a8c3-4cb7-98f6-450e62631db7",
+    "dac47086-aa7d-43bc-a717-198d2867a5cd",
+    "f8b45f19-f6f6-4048-b539-08d58d8434c2",
+    "1daf09d4-6506-4e0b-9f66-efa408307564",
+    "9bde9b3a-d273-4ac4-b164-16257dafa229",
+    "d7815df5-c664-4f0c-89d0-79355fb8b08e",
+    "c64a21c6-7a23-4c84-be1a-40b93900936b",
+    "9f34f4d9-18fd-4214-989e-51ff6a10a478"
+   ],
+   "solver_answers": [
+    "333272",
+    "333272",
+    "333\\,272",
+    "333272",
+    "333272",
+    "333272",
+    "333\\,272",
+    "333272",
+    "333\\,272",
+    "333272"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 5,
+  "kept": 1,
+  "statuses": {
+   "no_reference": 1,
+   "valid": 5
+  },
+  "mean_accepted_per_problem": 9.0,
+  "answer_only_share": 0.0,
+  "solver_accuracy_true": 0.9,
+  "accepted_but_wrong_share": 0.0,
+  "program_ok_rate": 0.8333,
+  "oracle_agrees_with_program": 1.0,
+  "probe_accuracy": 0.6,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 1699993,
+   "openai/gpt-oss-120b": 56427
+  },
+  "cut_off_calls": {
+   "solver": 4
+  },
+  "empty_replies": {
+   "solver": 1
+  }
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.6,
+  "rows": [
+   {
+    "id": "aimo_validation_aime:0",
+    "answer": "116",
+    "correct": true,
+    "record": "0549c7fd-e06d-4b09-b86f-1fdfbcad841e"
+   },
+   {
+    "id": "aimo_validation_aime:11",
+    "answer": null,
+    "correct": false,
+    "record": "d2b529ef-610e-416f-84ee-f066bc831736"
+   },
+   {
+    "id": "aimo_validation_aime:12",
+    "answer": "289",
+    "correct": true,
+    "record": "b08dec60-cbed-4aa5-af6d-bb8102dff7e6"
+   },
+   {
+    "id": "aimo_validation_aime:13",
+    "answer": null,
+    "correct": false,
+    "record": "7718147d-7763-422c-8d3b-b5cacbef5848"
+   },
+   {
+    "id": "aimo_validation_aime:14",
+    "answer": "247",
+    "correct": true,
+    "record": "8d4a16c6-4dc8-47af-82b9-f7a859ecd840"
+   },
+   {
+    "id": "aime_2025:1",
+    "answer": "70",
+    "correct": true,
+    "record": "e1b01428-e10d-4680-accb-afd2dfa86030"
+   },
+   {
+    "id": "aime_2025:10",
+    "answer": null,
+    "correct": false,
+    "record": "d83af836-e83e-4ec4-b1d6-a67c01a33246"
+   },
+   {
+    "id": "aime_2025:11",
+    "answer": "259",
+    "correct": true,
+    "record": "ce2206bb-4db6-4342-9f44-20d582cd9b20"
+   },
+   {
+    "id": "aime_2025:12",
+    "answer": "510",
+    "correct": true,
+    "record": "097be609-d316-4578-8632-737a9cd35b9f"
+   },
+   {
+    "id": "aime_2025:13",
+    "answer": null,
+    "correct": false,
+    "record": "87b2f310-f2bc-4242-96e4-735e66840df6"
+   }
+  ]
+ }
+}

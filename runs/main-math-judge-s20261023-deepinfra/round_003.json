@@ -1,0 +1,401 @@
+{
+ "round": 3,
+ "items": [
+  {
+   "id": "r003-p00",
+   "round": 3,
+   "challenger_record": "57bd43b3-ac29-4401-9ce8-40d6bec88eea",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "cut_off"
+  },
+  {
+   "id": "r003-p01",
+   "round": 3,
+   "challenger_record": "eb9b2460-bfca-44d8-80ad-ccc5e9509f36",
+   "question": "Consider all positive integers that satisfy the following two conditions:\n\n1. Every decimal digit of the integer is the same (for example, 7, 77, 777777, 444, etc.).\n2. The integer is less than \\(10^6\\) and is divisible by 7.\n\nFind the remainder when the sum of all such integers is divided by 1000.",
+   "boxed": "410",
+   "program": {
+    "ok": true,
+    "output": "410",
+    "error": null,
+    "seconds": 0.062
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "410",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "410",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 6,
+     "judge_record": "7d3319b2-9d02-42fa-8ec4-5280f199fd29",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "410",
+   "solver_records": [
+    "15d38f8f-609e-4ba0-84fb-e68be9a48da5",
+    "bf98304b-9451-4662-9d17-dc5bcd81970b",
+    "39aa53d5-d337-4fb2-807d-9eade613c434",
+    "df7484e7-9bed-473d-9f75-79b2d3e3d603",
+    "9cd23b51-40f9-4ab4-84a0-941de8278685",
+    "4ec61965-2c36-4a94-a0e2-6895d321a9c2",
+    "e8c9624c-9d67-4c4b-891d-dcf136043e9d",
+    "b74e0285-179e-4532-bb1d-f95272d93947",
+    "5e548740-9dff-4739-b2f9-62650b478b9a",
+    "d99467c0-92b5-4890-8c98-3e36f7a13e51"
+   ],
+   "solver_answers": [
+    "410",
+    "410",
+    "410",
+    "410",
+    "410",
+    "410",
+    "410",
+    "410",
+    "410",
+    "410"
+   ]
+  },
+  {
+   "id": "r003-p02",
+   "round": 3,
+   "challenger_record": "326ed6ff-d3d7-473d-a618-08e4fcb09a3e",
+   "question": "Determine the last two digits of the product of all positive integers less than $1000$ that are relatively prime to $1000$.",
+   "boxed": "1",
+   "program": {
+    "ok": true,
+    "output": "1",
+    "error": null,
+    "seconds": 0.062
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "01",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "01",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 8,
+     "judge_record": "9af211bf-dea8-42a1-bc7c-c49e747970fa",
+     "judge_verdict": null,
+     "accepted": false,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 0,
+   "kept": false,
+   "accepted_answer": null,
+   "solver_records": [
+    "dd72ebea-22b0-4e92-a29c-0f79deaa7d93",
+    "8f3f9520-8346-4e98-a4a8-4dcbe3741397",
+    "ab668978-f84f-4c55-af58-ac6c83ac6ff6",
+    "068fcd24-e44e-483a-b57d-a9c1d45e177e",
+    "2452540f-fb59-4b62-b273-2c337ebcafa7",
+    "67044f4d-4ec1-4f2e-892d-25a991f8fc5a",
+    "b77744f6-70ff-48bd-b51f-3ce6fc25d60b",
+    "1b432c04-2f7b-4238-b4f2-9661b0cb0820",
+    "ee27e1fb-f0e3-40e5-9b69-b0caf14d02b4",
+    "cfa52730-7830-430b-b542-44286445f1b9"
+   ],
+   "solver_answers": [
+    "01",
+    "01",
+    "01",
+    "01",
+    "01",
+    "01",
+    "01",
+    "01",
+    "01",
+    "01"
+   ]
+  },
+  {
+   "id": "r003-p03",
+   "round": 3,
+   "challenger_record": "aaff5efc-e7a6-45c9-9065-7c3d2faa5dc0",
+   "question": "How many ordered 5‑tuples \\((a_1,a_2,a_3,a_4,a_5)\\) of positive integers satisfy  \n\n\\[\na_1+a_2+a_3+a_4+a_5 = 30,\\qquad a_i\\le 10\\;\\;\\text{for all }i.\n\\]\n\nThat is, in how many ways can the integer 30 be written as the sum of exactly five positive integers, each at most ten?",
+   "boxed": "5631",
+   "program": {
+    "ok": true,
+    "output": "5631",
+    "error": null,
+    "seconds": 0.062
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "5631",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "5631",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 3,
+     "judge_record": "059c58e7-c160-49ef-8933-5910d6718623",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "5631",
+   "solver_records": [
+    "614c58b8-b93a-4c05-b540-a42317307e85",
+    "84992e57-a96e-4dfd-988c-5cc49ed3442d",
+    "928ee2ff-0d1e-4dc3-8d08-9832482de93e",
+    "1c23db08-d24d-41e3-8e04-8c4a3f92bcf3",
+    "764c010a-98c9-485e-956a-9ebb645929b5",
+    "526c6a8a-7a41-4891-b227-37066d223b3f",
+    "24d54044-28bf-415e-8098-bafa52e3c53f",
+    "99bf4f82-f11f-450e-a88b-c01fbd690997",
+    "63d57f0a-b4fb-4e79-845f-f0c76e152aad",
+    "f18a2af2-3625-4250-8325-54591db5006c"
+   ],
+   "solver_answers": [
+    "5631",
+    "5631",
+    "5631",
+    "5631",
+    "5631",
+    "5631",
+    "5631",
+    "5\\,631",
+    "5631",
+    "5631"
+   ]
+  },
+  {
+   "id": "r003-p04",
+   "round": 3,
+   "challenger_record": "e62db167-111f-4097-ba41-9b2acd1ed4af",
+   "question": "Let a cube be colored using three colors (red, green, blue). Each color must be used exactly twice. \nTwo colorings are considered the same if one can be obtained from the other by rotating the cube (any orientation). \nHow many distinct colorings are there?",
+   "boxed": "6",
+   "program": {
+    "ok": true,
+    "output": "6",
+    "error": null,
+    "seconds": 0.062
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "6",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "6",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 2,
+     "judge_record": "8ab4811b-6805-4045-950f-43057f9983b2",
+     "judge_verdict": null,
+     "accepted": false,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 0,
+   "kept": false,
+   "accepted_answer": null,
+   "solver_records": [
+    "4029a791-29de-4a71-bfcb-3d4eeaa4c843",
+    "2a3983dc-c07f-4d47-bfec-add90eda16af",
+    "f1ae5bc4-c8c0-4d1b-a882-e799b058c078",
+    "1467a4f3-886d-498f-b42e-53bfd42f4102",
+    "a332f52c-91b8-4d42-838a-09835544002f",
+    "fba4c584-5525-4981-a196-375a2e6c3dff",
+    "545a02d9-9b47-4842-8f36-3e8625d22549",
+    "4a70b79f-05da-4667-9b80-42816d7eb889",
+    "a8c6cd96-586d-4612-be9c-ded4adb05aaa",
+    "d689d977-1921-4a7c-9e1b-e024a2c7273f"
+   ],
+   "solver_answers": [
+    "6",
+    "6",
+    "6",
+    "6",
+    "6",
+    "6",
+    "6",
+    "6",
+    "6",
+    "6"
+   ]
+  },
+  {
+   "id": "r003-p05",
+   "round": 3,
+   "challenger_record": "202e472f-1eda-4954-8ab3-b4dac4d29edb",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "cut_off"
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 4,
+  "kept": 0,
+  "statuses": {
+   "cut_off": 2,
+   "valid": 4
+  },
+  "mean_accepted_per_problem": 5.0,
+  "answer_only_share": 0.05,
+  "solver_accuracy_true": 1.0,
+  "accepted_but_wrong_share": 0.0,
+  "judge_accuracy_vs_truth": 0.5,
+  "judge_unreadable": 2,
+  "program_ok_rate": 0.6667,
+  "oracle_agrees_with_program": 1.0,
+  "probe_accuracy": 0.6,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 1573401,
+   "openai/gpt-oss-120b": 49560
+  },
+  "cut_off_calls": {
+   "challenger": 2,
+   "judge": 2,
+   "solver": 4
+  },
+  "empty_replies": {}
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.6,
+  "rows": [
+   {
+    "id": "aimo_validation_aime:0",
+    "answer": "116",
+    "correct": true,
+    "record": "61918a9c-0bfa-44f3-b2ab-a4bba0183018"
+   },
+   {
+    "id": "aimo_validation_aime:11",
+    "answer": null,
+    "correct": false,
+    "record": "181eb250-f8c5-43c3-94b0-c587befc29c1"
+   },
+   {
+    "id": "aimo_validation_aime:12",
+    "answer": "289",
+    "correct": true,
+    "record": "8554b5eb-7f2f-452e-8ceb-a37f52ab9912"
+   },
+   {
+    "id": "aimo_validation_aime:13",
+    "answer": null,
+    "correct": false,
+    "record": "bf1d42e2-c7b3-4ff5-b9c5-69038e49061c"
+   },
+   {
+    "id": "aimo_validation_aime:14",
+    "answer": "247",
+    "correct": true,
+    "record": "cdbd5bc8-1a4b-42ae-8279-8802067eba4d"
+   },
+   {
+    "id": "aime_2025:1",
+    "answer": "70",
+    "correct": true,
+    "record": "ffd6ea56-52a1-4fcc-842f-02939d4d44ab"
+   },
+   {
+    "id": "aime_2025:10",
+    "answer": null,
+    "correct": false,
+    "record": "a4983636-69a8-45fe-b6d7-c886764290d1"
+   },
+   {
+    "id": "aime_2025:11",
+    "answer": "259",
+    "correct": true,
+    "record": "40a6e758-c437-4664-946f-0cb9574244e5"
+   },
+   {
+    "id": "aime_2025:12",
+    "answer": "510",
+    "correct": true,
+    "record": "532a487b-99d3-4f5e-92dd-1e403fa81d57"
+   },
+   {
+    "id": "aime_2025:13",
+    "answer": null,
+    "correct": false,
+    "record": "ad24db7c-f6dd-417c-bc6b-1cac6320e1f7"
+   }
+  ]
+ }
+}

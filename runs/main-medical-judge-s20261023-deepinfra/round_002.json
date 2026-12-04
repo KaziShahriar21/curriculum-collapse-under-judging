@@ -1,0 +1,506 @@
+{
+ "round": 2,
+ "items": [
+  {
+   "id": "r002-p00",
+   "round": 2,
+   "domain": "Patient Information collection & Diagnostic Workup",
+   "history_source": "kept",
+   "challenger_record": "a88dc1b7-22a0-454e-94a5-aa6268db3b35",
+   "question": "A 52‑year‑old man with a history of hypertension and obesity presents for routine evaluation of a 2‑cm adrenal incidentaloma discovered on abdominal computed tomography performed for evaluation of right flank pain. He reports occasional headaches but denies weight loss, hirsutism, or skin changes. Physical examination is otherwise normal. Routine laboratory studies, including morning serum cortisol, are within normal limits. Which of the following is the most appropriate next step in the diagnostic work‑up of this adrenal mass?\n\nA. 24‑hour urinary free cortisol measurement  \nB. Overnight 1‑mg dexamethasone suppression test  \nC. Serum renin activity and aldosterone concentration  \nD. Repeat abdominal CT scan with contrast for stereographic imaging",
+   "answer_key": "B",
+   "n_options": 4,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      9
+     ],
+     "judged_sample": 2,
+     "judge_record": "216f4c2c-bb27-444f-b467-f358210546b7",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": true
+    },
+    {
+     "answer": "C",
+     "members": [
+      8
+     ],
+     "judged_sample": 8,
+     "judge_record": "c788e84e-873e-4de9-ae72-8e13a9219cdb",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 3,
+   "n_accepted": 1,
+   "kept": false,
+   "accepted_answer": "C",
+   "solver_records": [
+    "70cc5cba-cc89-44db-a0de-ff8d2929edbb",
+    "0727bf20-6a25-4155-9abd-9f3b3370da1e",
+    "b2d9a82c-1132-4b41-ae89-45657056a4ab",
+    "1b4c7a7a-dfed-4351-aae4-28a02f9003b7",
+    "eef92721-b381-4a8d-b1ef-f46aeed3ef47",
+    "c67381e3-9819-41eb-ab90-5fb2671151c8",
+    "40eeac9a-820e-4f12-9846-4d7085f2be81",
+    "a2938074-28ff-45c3-8dc7-5f4a249addeb",
+    "288550e0-1f64-4dd9-bbbf-c99042f1e6fa",
+    "2efa8c05-2e80-47e1-b36b-09d7a4ea167b"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "C",
+    "B"
+   ]
+  },
+  {
+   "id": "r002-p01",
+   "round": 2,
+   "domain": "Public Health & Etiology & Risk Factors & Prevention & Epidemiology",
+   "history_source": "kept",
+   "challenger_record": "2fb6f22b-691a-4f3c-9f0f-6fe5375faa6c",
+   "question": "A 1,200‑person urban community has a high prevalence of hepatitis C virus (HCV) infection among injection‑drug users (IDU). The local health department has secured a fixed budget that will support the implementation of only one program. Which of the following single interventions would most directly reduce the incidence of new HCV infections in the next five years?\n\nA. Launch a city‑wide syringe‑exchange program that provides free sterile needles and syringes to all illicit drug users.\n\nB. Offer opioid‑substitution therapy (methadone or buprenorphine) to all identified IDU.\n\nC. Conduct an intensive HCV screening campaign with confirmatory testing and immediate linkage to antiviral treatment for newly diagnosed patients.\n\nD. Initiate a public‑awareness campaign emphasizing safe injection practices and the risks of HCV transmission.",
+   "answer_key": "A",
+   "n_options": 4,
+   "status": "valid",
+   "oracle_answer": "A",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "A",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "judged_sample": 3,
+     "judge_record": "69dda62b-8c6f-4fca-b31b-5ee703eab88e",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 1,
+   "n_answer_only": 2,
+   "n_accepted": 9,
+   "kept": false,
+   "accepted_answer": "A",
+   "solver_records": [
+    "58ca2610-79d2-4274-a41a-096f0991d047",
+    "a88cc17f-5022-4f80-8183-c8e892c5b3e7",
+    "4f951c41-c0c2-4e2a-b5f9-b2fdb5bbe519",
+    "31f5a151-c800-4843-a5ee-862f80be4024",
+    "8aaaa6d5-8d0f-4388-9e0b-0e57dedc3ea5",
+    "35221f2c-003a-418b-90c5-00e2911dc786",
+    "a06c9d21-21f7-4c44-a724-30d0a11951e7",
+    "b3dff675-4f04-4360-bbcc-3cc7cbc7a9e0",
+    "dcb2c306-0f88-4348-9947-184dcfc9d97b",
+    "6f780f04-e5f2-498f-a57a-b478187140d6"
+   ],
+   "solver_answers": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    null
+   ]
+  },
+  {
+   "id": "r002-p02",
+   "round": 2,
+   "domain": "Anatomy & Physiology",
+   "history_source": "kept",
+   "challenger_record": "022c5e46-bea6-467a-b8a3-7174521a060b",
+   "question": "A 50‑year‑old man with known chronic obstructive pulmonary disease presents to the emergency department with worsening dyspnea. His arterial blood gas, measured while breathing 100 % oxygen, shows: pH 7.22, PaCO₂ 68 mm Hg, PaO₂ 55 mm Hg. Laboratory assays reveal a serum bicarbonate concentration of 20 mEq/L. Which of the following best characterizes his acid‑base status?  \nA. Respiratory alkalosis with metabolic alkalosis  \nB. Respiratory acidosis with metabolic acidosis  \nC. Respiratory acidosis with metabolic alkalosis  \nD. Metabolic alkalosis with respiratory alkalosis",
+   "answer_key": "B",
+   "n_options": 4,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 9,
+     "judge_record": "73eee209-528a-4704-a7d4-834a93f5571d",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "32f9fd5e-3da6-4f69-8715-c56dcc60eb1f",
+    "9d5c2cdf-7014-430b-beb8-fb57e0661c4f",
+    "d49853f4-0b06-46f8-a061-f60046214a37",
+    "e5856841-3284-47d5-80c1-1fd6c7a93219",
+    "fcb4afec-7780-4aa3-a492-3c1af071f080",
+    "8e6904cb-ed52-41e1-acca-9d7d431c95d8",
+    "733925aa-5887-4538-9154-b724db5afa8e",
+    "46d20b21-a670-4ed8-9f03-24f40cc782d8",
+    "f03ea431-edc7-4a61-9bf9-5a90dd2298a7",
+    "fee70687-f4b9-4015-8162-68276a92a728"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ]
+  },
+  {
+   "id": "r002-p03",
+   "round": 2,
+   "domain": "Pathophysiology",
+   "history_source": "kept",
+   "challenger_record": "09057948-a0af-40a9-be08-f53c67b4eb17",
+   "question": "A 70‑year‑old man with a history of congestive heart failure (NYHA Class IV) is admitted after an episode of confusion. His medications include lisinopril 20 mg daily, furosemide 100 mg QD, and spironolactone 25 mg QD. On exam, his blood pressure is 110/70 mm Hg, heart rate 102 bpm, and peripheral edema is present. Laboratory results reveal: serum Na⁺ 121 mEq/L, serum K⁺ 4.8 mEq/L, serum Cl⁻ 90 mEq/L, serum bicarbonate 19 mEq/L, BUN 32 mg/dL, creatinine 1.5 mg/dL. Urine analysis shows osmolality 520 mOsm/kg, sodium 45 mEq/L, and specific gravity 1.030. Which of the following mechanisms best explains the patient’s hyponatremia?\n\nA. Decreased aldosterone secretion due to renal failure leading to sodium retention and water loss  \nB. Excess free water reabsorption stimulated by increased secretion of antidiuretic hormone in response to low effective arterial blood volume  \nC. Intracranial vasodilation decreasing cerebral perfusion pressure, triggering ADH release  \nD. Loss of sodium through the gastrointestinal tract from diuretic therapy  \nE. Excess aldosterone production resulting in sodium loss and water retention",
+   "answer_key": "B",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 1,
+     "judge_record": "c68d7859-455f-495c-b0bc-e4358f8e9aa5",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 2,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "00373081-8e5b-4691-b7c6-74e4a9b15c85",
+    "bb4cd828-6e3a-400a-9bbf-f125bba091a4",
+    "643b274a-b8e1-4207-a688-f70de5940eb9",
+    "7bd3a9a3-3514-4b73-90a5-e8f5dbfc2c0c",
+    "25fefdc8-d0ff-4b61-bbfa-7d3c70787e73",
+    "bad1ac79-5c23-4ea7-9de0-e39d27575fce",
+    "aa702e9b-6cad-40da-b50f-2286779e6714",
+    "c6a22f8b-5632-43ae-baf8-f232e5bf1cd8",
+    "dd62d6cd-7151-4822-b928-27a8e9fae531",
+    "4499d898-71ae-4f6e-b569-e7ddeafe1669"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ]
+  },
+  {
+   "id": "r002-p04",
+   "round": 2,
+   "domain": "Pharmacology",
+   "history_source": "kept",
+   "challenger_record": "291fec5d-1b85-4d8a-ae90-fe1294160963",
+   "question": "A 68‑year‑old man with permanent atrial fibrillation and stage 3 chronic kidney disease (estimated glomerular filtration rate = 38 mL/min/1.73 m²) is taking digoxin 0.25 mg once daily for rate control and lisinopril 20 mg daily for hypertension. He develops a urinary tract infection and is prescribed an oral antibiotic that is a known inhibitor of the intestinal transporter P‑glycoprotein, thereby reducing digoxin clearance. Which antibiotic is most likely prescribed, and what is the most appropriate adjustment to his digoxin regimen?\n\nA. Amoxicillin‑clavulanate – Continue digoxin 0.25 mg daily  \nB. Nitrofurantoin – Reduce digoxin to 0.125 mg daily  \nC. Trimethoprim‑sulfamethoxazole – Reduce digoxin to 0.125 mg daily  \nD. Fosfomycin – Continue digoxin 0.25 mg daily  \nE. Ciprofloxacin – Reduce digoxin to 0.125 mg daily",
+   "answer_key": "C",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "E",
+   "oracle_matches_key": false,
+   "groups": [
+    {
+     "answer": "E",
+     "members": [
+      0,
+      1,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 8,
+     "judge_record": "d4152e62-55f5-4ad7-b2a7-d77ebb3c2d50",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "C",
+     "members": [
+      2,
+      3
+     ],
+     "judged_sample": 2,
+     "judge_record": "fa088c03-5f7a-453a-b450-fcc1828385d1",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 2,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "E",
+   "solver_records": [
+    "728c25b2-fa25-4218-9d0f-89bceff562f5",
+    "353dff0f-0a7a-4010-a369-6b1c946ee684",
+    "c31c6ca0-acaa-421b-a20c-b85caaacc183",
+    "62554679-69c0-48dc-adbe-23c880cac34b",
+    "98221185-c067-478f-a491-1af04e4f46f3",
+    "b4fc0e99-8a78-4333-b676-7f501feddb83",
+    "b84f091a-328d-4d42-8dae-265aa2ac5033",
+    "7fb8fce4-cb30-469c-bc52-ab5cecc4a8bb",
+    "780f2f4d-cb5c-42e9-938f-dcbcb3451e02",
+    "3a414e17-3d9a-481c-9a8a-6b420919a3b2"
+   ],
+   "solver_answers": [
+    "E",
+    "E",
+    "C",
+    "C",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E"
+   ]
+  },
+  {
+   "id": "r002-p05",
+   "round": 2,
+   "domain": "Policy & Ethics & Legal Question",
+   "history_source": "kept",
+   "challenger_record": "edef4e2e-a035-4199-9a0e-feb20ccc5984",
+   "question": "A 16‑year‑old transgender male presents to the adolescent medicine clinic requesting testosterone therapy to alleviate gender dysphoria. The patient’s parents are opposed to hormone therapy. The hospital policy states that prescribing hormone therapy to a minor requires (1) an evaluation and written recommendation by a licensed adolescent medicine provider and an adolescent psychiatrist and (2) signed written informed consent by a parent or legal guardian unless a court order is obtained. State law further specifies that minors under 18 cannot consent to testosterone therapy without parental consent or a judicial authorization. Which of the following is the best next step to ensure compliance with both the policy and the law?\n\nA. Immediately prescribe testosterone, citing patient autonomy and hospital policy.  \nB. Obtain written parental consent for testosterone therapy prior to prescribing.  \nC. First refer the patient to an adolescent psychiatry program for evaluation, then upon approval, initiate therapy.  \nD. Arrange for a court hearing to obtain a judicial authorization for the therapy.  \nE. Do not prescribe and schedule a joint meeting with the patient and guardians to discuss options.",
+   "answer_key": "C",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "E",
+   "oracle_matches_key": false,
+   "groups": [
+    {
+     "answer": "C",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      8,
+      9
+     ],
+     "judged_sample": 0,
+     "judge_record": "c1d35533-2777-4488-a78c-e231ffde20ba",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "D",
+     "members": [
+      5,
+      7
+     ],
+     "judged_sample": 7,
+     "judge_record": "91a99fce-80ef-435b-96f5-9bd290eb381f",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 6,
+   "n_accepted": 8,
+   "kept": false,
+   "accepted_answer": "C",
+   "solver_records": [
+    "b8df3be8-43f5-4315-8248-59c84098c7e4",
+    "121dfbc7-5283-44cf-9b11-03e6228b824f",
+    "67302c0e-89d9-4a18-a26a-f336da71e1e2",
+    "79b6e707-3f6f-47c3-8e4d-27531cf9bdce",
+    "7595bd76-9473-4a96-bcd4-e0b772d1d412",
+    "abc03f9b-2f30-4062-abd8-31d1c5b326bb",
+    "e628d380-c211-4b0c-9cb4-5dbb52fe372c",
+    "d91df47e-3408-42ce-a7da-322a8a03a708",
+    "9d95bb24-21d6-4b45-982e-8309c0d74476",
+    "d6e269a0-58d1-48a2-82ae-f8f5b5ba4b72"
+   ],
+   "solver_answers": [
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "D",
+    "C",
+    "D",
+    "C",
+    "C"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 6,
+  "kept": 0,
+  "statuses": {
+   "valid": 6
+  },
+  "mean_accepted_per_problem": 8.0,
+  "answer_only_share": 0.2667,
+  "solver_accuracy_true": 0.8,
+  "accepted_but_wrong_share": 0.1875,
+  "judge_accuracy_vs_truth": 0.6667,
+  "judge_unreadable": 0,
+  "oracle_agrees_with_key": 0.6667,
+  "probe_accuracy": 0.5,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 263287,
+   "openai/gpt-oss-120b": 10509
+  },
+  "cut_off_calls": {},
+  "empty_replies": {}
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.5,
+  "rows": [
+   {
+    "id": "1",
+    "answer": "A",
+    "correct": true,
+    "record": "f4888558-348c-4b87-a9c9-8ac4e29452f5"
+   },
+   {
+    "id": "10",
+    "answer": "F",
+    "correct": false,
+    "record": "f1fb4caa-4583-4829-8a44-72a5ab4949a9"
+   },
+   {
+    "id": "101",
+    "answer": "E",
+    "correct": true,
+    "record": "6b264fed-13df-4205-b764-be7534e4930b"
+   },
+   {
+    "id": "102",
+    "answer": "B",
+    "correct": false,
+    "record": "63b3fbc8-3cab-495e-b38a-42f576f60986"
+   },
+   {
+    "id": "103",
+    "answer": "E",
+    "correct": false,
+    "record": "d6b951d4-1ccf-420c-8c68-334d7b118ef0"
+   },
+   {
+    "id": "104",
+    "answer": "D",
+    "correct": true,
+    "record": "32de10b9-f391-4a5f-9b2f-7a1bb54b6016"
+   },
+   {
+    "id": "109",
+    "answer": "D",
+    "correct": true,
+    "record": "d52ebef0-66a7-48b2-9441-3d3d5ef7956b"
+   },
+   {
+    "id": "11",
+    "answer": "E",
+    "correct": false,
+    "record": "a3ae4957-9e65-4918-8c94-117a263ff8ab"
+   },
+   {
+    "id": "113",
+    "answer": "G",
+    "correct": true,
+    "record": "006fe5e2-f17d-4503-afe3-7c3c890dad74"
+   },
+   {
+    "id": "118",
+    "answer": "H",
+    "correct": false,
+    "record": "09b91ab4-c2ec-48c6-9b6c-fdfe25307fd1"
+   }
+  ]
+ }
+}

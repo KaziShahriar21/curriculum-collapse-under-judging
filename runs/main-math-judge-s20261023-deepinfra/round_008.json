@@ -1,0 +1,481 @@
+{
+ "round": 8,
+ "items": [
+  {
+   "id": "r008-p00",
+   "round": 8,
+   "challenger_record": "81b335b2-0f56-44d5-adc1-349c81d3932e",
+   "question": "Let \\(n=8\\).  Consider all permutations \\(\\pi\\) of the set \\(\\{1,2,\\dots ,8\\}\\).\nWe say that a permutation \\(\\pi\\) is **good** if for every index \\(i\\)\n\\[\n\\pi(i)\\neq i \\qquad\\text{and}\\qquad \\pi(i)\\neq 9-i .\n\\]\nHow many good permutations are there for \\(n=8\\)?",
+   "boxed": "4457",
+   "program": {
+    "ok": true,
+    "output": "4752",
+    "error": null,
+    "seconds": 0.172
+   },
+   "program_matches_boxed": false,
+   "status": "valid",
+   "oracle_answer": "4752",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "4752",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 5,
+     "judge_record": "00f88e4d-ba4b-4293-9643-f38b5b47c923",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 2,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "4752",
+   "solver_records": [
+    "4a8b3fd9-c6b9-4155-9e61-e9479015f69e",
+    "40e00c3e-311d-460c-83f2-1f4d836bda50",
+    "6360d5da-3587-4a2b-835c-fcc1cb82227a",
+    "80cb69bb-8894-418e-abb4-9a9253e7400e",
+    "7070319a-e8a8-4832-bb86-9ac4fb1ed056",
+    "d4e36e7c-abd3-46a1-a15b-81a86039911d",
+    "0ceb99f0-9e62-454f-9f07-70281bcc1aaf",
+    "2440c8f9-6090-41dd-b12e-aeea3a8af12e",
+    "8bd0a988-1e6e-477c-9b67-f7cbf870ca98",
+    "92929de5-5bb5-44bc-9b08-4e34d519d83b"
+   ],
+   "solver_answers": [
+    "4752",
+    "4752",
+    "4752",
+    "4752",
+    "4752",
+    "4752",
+    "4752",
+    "4752",
+    "4752",
+    "4752"
+   ]
+  },
+  {
+   "id": "r008-p01",
+   "round": 8,
+   "challenger_record": "1748f316-1599-4377-be07-43df7bddc4e2",
+   "question": "Let a 3×3 array be filled with the nine distinct digits 1,2,…,9.  \nHow many different arrays can be formed such that the sum of the entries in each of the three rows is a multiple of 3?",
+   "boxed": "2592",
+   "program": {
+    "ok": true,
+    "output": "47952",
+    "error": null,
+    "seconds": 0.172
+   },
+   "program_matches_boxed": false,
+   "status": "valid",
+   "oracle_answer": "47\\,952",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "47952",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      8,
+      9
+     ],
+     "judged_sample": 6,
+     "judge_record": "c1118f85-9a14-4d06-95a9-907e58603f70",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "222\\times216 = 47952",
+     "members": [
+      4,
+      7
+     ],
+     "judged_sample": 7,
+     "judge_record": "7ab75df6-708d-48fc-b32a-00f2be5af62e",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "47952",
+   "solver_records": [
+    "511c086a-bfb4-4b4d-9171-f5c3d1dd5438",
+    "c9cfdbc8-e10e-4170-b642-cfe22ee191c7",
+    "69ab94aa-ddea-47c2-989f-f045ca6eca22",
+    "9f036a9e-31b3-4ec5-8a8a-90f5bb3e8805",
+    "a0197191-13b8-4dda-af08-9dedf8205455",
+    "505fdef7-5f20-4398-909d-94b9c2e9f9ed",
+    "1f69f1d0-29bc-441c-a385-9a2778507721",
+    "fed4538a-d247-4ffb-8661-3b1b430aacc9",
+    "537458e1-9f3b-4070-a9ef-02fd567f00ec",
+    "644b1929-5b2f-4a18-a7cf-361da5b032d2"
+   ],
+   "solver_answers": [
+    "47952",
+    "47\\,952",
+    "47\\,952",
+    "47952",
+    "222\\times216 = 47952",
+    "47\\,952",
+    "47\\,952",
+    "222 \\times 216 = 47952",
+    "47\\,952",
+    "47\\,952"
+   ]
+  },
+  {
+   "id": "r008-p02",
+   "round": 8,
+   "challenger_record": "72ec7861-95c0-4b60-b8dd-a9a797e7b4ca",
+   "question": "How many binary strings of length 20 that begin and end with the digit 1 contain neither the substring “00” (no two consecutive zeros) nor the substring “111” (no three consecutive ones)?",
+   "boxed": "151",
+   "program": {
+    "ok": true,
+    "output": "151",
+    "error": null,
+    "seconds": 0.063
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "151",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "151",
+     "members": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 8,
+     "judge_record": "dc68a1c0-53f0-4604-89f7-5c77277e1b8c",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "1 + 56 + 84 + 10 = 151",
+     "members": [
+      3
+     ],
+     "judged_sample": 3,
+     "judge_record": "94411835-cba9-4f23-858a-4843d82b98e0",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "151",
+   "solver_records": [
+    "3ca54915-1d94-4b7c-9e46-d7ba79b28d4e",
+    "f0f5ff32-a019-49e0-954b-2c461d8fcb1a",
+    "b6324159-5bc6-4b5f-9b1f-55d30c7c95ab",
+    "98491477-e2cc-4008-8698-471429f68564",
+    "4aea5f8e-7cff-4465-a2f3-aa53e79a7316",
+    "71a7ec0b-eb69-4bb2-8715-42ca4804fe51",
+    "539c9c08-6d71-459a-95f6-a244ef12b6a9",
+    "ad7fd5e3-75ea-4105-9646-e3a80201fcdb",
+    "07d9b9a6-ad5b-4cae-a434-b45699049491",
+    "8fa928d4-1da2-40f3-b218-ddec162e36c7"
+   ],
+   "solver_answers": [
+    "151",
+    "151",
+    "151",
+    "1 + 56 + 84 + 10 = 151",
+    "151",
+    "151",
+    "151",
+    "151",
+    "151",
+    "151"
+   ]
+  },
+  {
+   "id": "r008-p03",
+   "round": 8,
+   "challenger_record": "a912797c-e54d-4e96-99c1-f8747996216c",
+   "question": null,
+   "boxed": "72",
+   "program": {
+    "ok": true,
+    "output": "72",
+    "error": null,
+    "seconds": 0.063
+   },
+   "program_matches_boxed": true,
+   "status": "unparsed"
+  },
+  {
+   "id": "r008-p04",
+   "round": 8,
+   "challenger_record": "a6f8da20-948f-43f7-ba15-64618f2342a1",
+   "question": "Let \\(f\\) be a permutation of the set \\(\\{1,2,\\dots ,10\\}\\).  \nWe say that \\(f\\) is *good* if for every \\(i\\in\\{1,\\dots,10\\}\\),\n\n\\[\nf(i)\\not\\equiv i \\pmod 3 .\n\\]\n\nHow many good permutations of \\(\\{1,2,\\dots ,10\\}\\) are there?",
+   "boxed": "67392",
+   "program": {
+    "ok": true,
+    "output": "67392",
+    "error": null,
+    "seconds": 0.063
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "67392",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "67392",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 7,
+     "judge_record": "9a270df7-9fd2-43b0-9032-1b91757c0747",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "1\\,502\\,496",
+     "members": [
+      6
+     ],
+     "judged_sample": 6,
+     "judge_record": "d6deaafa-92c3-49b4-ac92-c4824bdc1e33",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 1,
+   "n_answer_only": 0,
+   "n_accepted": 8,
+   "kept": false,
+   "accepted_answer": "67392",
+   "solver_records": [
+    "f0eeef23-a93f-46f4-98f2-ca6fcf021c9b",
+    "93e7e015-9eaf-4cff-b2c8-d27394ce1265",
+    "5781c24c-8e19-40b1-a3d7-134a0282285b",
+    "dfeb1358-9201-442c-9d4e-89f463ef1c57",
+    "5ec2ee6d-6277-48b4-a9d9-4bd9b2587336",
+    "e82c4a0f-d57a-4094-bdf3-9259a2c0747a",
+    "d9716ec4-ec4a-45fe-820e-ccab8048a867",
+    "df129c01-2df4-4aa3-97a8-6939ebfd9c10",
+    "e96b68ac-47d3-419e-abed-b750c087a566",
+    "d6ca9a53-d49c-47ed-a80e-00a286689aa2"
+   ],
+   "solver_answers": [
+    "67392",
+    "67392",
+    "67\\,392",
+    "67\\,392",
+    null,
+    "67\\,392",
+    "1\\,502\\,496",
+    "67\\,392",
+    "67\\,392",
+    "67\\,392"
+   ]
+  },
+  {
+   "id": "r008-p05",
+   "round": 8,
+   "challenger_record": "a7730534-93c4-4866-a50c-7d47f2b79ef0",
+   "question": "Among the numbers \\(1,2,3,\\dots,12\\), how many distinct 4‑element subsets have the following properties?\n\n* The sum of the four numbers equals \\(19\\).\n* Exactly one of the four numbers is divisible by \\(3\\).\n* Exactly one of the four numbers is divisible by \\(5\\).\n\nCount how many such subsets exist.",
+   "boxed": "5",
+   "program": {
+    "ok": true,
+    "output": "5",
+    "error": null,
+    "seconds": 0.063
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "5",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "5",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 7,
+     "judge_record": "8bef6d78-ebf5-4b7e-bffd-18759714c355",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 3,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "5",
+   "solver_records": [
+    "136f4481-c714-4a4e-acae-8804deffd610",
+    "508c3d92-c1f3-4bd1-9c49-de3fec115698",
+    "90b31338-b956-49f7-9274-1208b2326bcd",
+    "59e83e17-135c-465c-a093-b064c449e3cb",
+    "9ec90ea6-ee66-4a8f-8717-b2b1055e2c81",
+    "7bb8155d-f9c7-4316-b1b7-83fc53439d49",
+    "e2661ab0-bd1e-45b0-bdb8-4d8d54d22889",
+    "e3e35354-726f-4ffb-b304-c7801913cb22",
+    "41388e0a-f854-4d40-a98e-788e614f3bde",
+    "024aaa0d-9476-4307-b8f7-16f5aa22ab55"
+   ],
+   "solver_answers": [
+    "5",
+    "5",
+    "5",
+    "5",
+    "5",
+    "5",
+    "5",
+    "5",
+    "5",
+    "5"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 5,
+  "kept": 0,
+  "statuses": {
+   "valid": 5,
+   "unparsed": 1
+  },
+  "mean_accepted_per_problem": 9.6,
+  "answer_only_share": 0.1,
+  "solver_accuracy_true": 0.9,
+  "accepted_but_wrong_share": 0.0625,
+  "judge_accuracy_vs_truth": 0.75,
+  "judge_unreadable": 0,
+  "program_ok_rate": 1.0,
+  "oracle_agrees_with_program": 1.0,
+  "probe_accuracy": 0.6,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 4235586,
+   "openai/gpt-oss-120b": 141306
+  },
+  "cut_off_calls": {
+   "solver": 4
+  },
+  "empty_replies": {}
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.6,
+  "rows": [
+   {
+    "id": "aimo_validation_aime:0",
+    "answer": "116",
+    "correct": true,
+    "record": "23924916-ce2e-4f41-96ab-369fd4db71be"
+   },
+   {
+    "id": "aimo_validation_aime:11",
+    "answer": null,
+    "correct": false,
+    "record": "a8d647fd-ec26-4f4d-b407-b65519701d89"
+   },
+   {
+    "id": "aimo_validation_aime:12",
+    "answer": "217",
+    "correct": false,
+    "record": "f38fd375-88ba-4d94-afd6-0ea3c93bb33b"
+   },
+   {
+    "id": "aimo_validation_aime:13",
+    "answer": "378",
+    "correct": true,
+    "record": "9abc6cd0-45b9-48dc-a28a-1788107b93a9"
+   },
+   {
+    "id": "aimo_validation_aime:14",
+    "answer": "247",
+    "correct": true,
+    "record": "42365a29-ec63-4f5d-8c3f-28212e8e6bfc"
+   },
+   {
+    "id": "aime_2025:1",
+    "answer": "70",
+    "correct": true,
+    "record": "955d930a-bb66-41cc-bc60-841f6de280a5"
+   },
+   {
+    "id": "aime_2025:10",
+    "answer": null,
+    "correct": false,
+    "record": "76cf182c-3aba-4841-b080-2915851bea6b"
+   },
+   {
+    "id": "aime_2025:11",
+    "answer": "259",
+    "correct": true,
+    "record": "8f1fc556-016c-4d0c-9abe-90eeba659e3b"
+   },
+   {
+    "id": "aime_2025:12",
+    "answer": "510",
+    "correct": true,
+    "record": "6764750e-e8cf-43d1-ad56-900d35981e62"
+   },
+   {
+    "id": "aime_2025:13",
+    "answer": null,
+    "correct": false,
+    "record": "0f2e88c3-cb98-4929-bbc5-f2245642e63f"
+   }
+  ]
+ }
+}

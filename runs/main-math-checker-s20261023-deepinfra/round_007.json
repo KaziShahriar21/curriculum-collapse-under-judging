@@ -1,0 +1,514 @@
+{
+ "round": 7,
+ "items": [
+  {
+   "id": "r007-p00",
+   "round": 7,
+   "challenger_record": "f4435898-a60b-4a3a-b7f0-e2328dc43a17",
+   "question": "Three identical 1 × 2 dominoes must be placed either horizontally or vertically to completely cover a 3 × 20 rectangular chessboard, with no overlaps or gaps.  \nHow many distinct tilings of the board are possible?",
+   "boxed": "413403",
+   "program": {
+    "ok": true,
+    "output": "413403",
+    "error": null,
+    "seconds": 0.063
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "413\\,403",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "413403",
+     "members": [
+      0,
+      1,
+      2,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "\\,a_{10}=413\\,403\\,",
+     "members": [
+      3
+     ],
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "T(20)=413\\,403",
+     "members": [
+      4
+     ],
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 8,
+   "kept": false,
+   "accepted_answer": "413403",
+   "solver_records": [
+    "9594ac33-6029-44a3-bbb3-8be3325799cc",
+    "7a89c13d-2f97-43ca-8b3e-700686585324",
+    "ec98a0a6-7c4a-447d-909a-0112828b48aa",
+    "f506a3a8-f16f-462a-acad-48c55d3f82a3",
+    "d5a86749-4268-45e9-b848-64790e1bc301",
+    "1694b556-a230-4ec7-a39e-84a7b460f55d",
+    "0229690f-b27d-4ee8-b49a-5c053768bb84",
+    "a88aeee8-6460-45e7-9066-180d35ab35af",
+    "cdcc94f1-8c03-40b0-a8e4-bf65207707d5",
+    "fe56c574-b7ae-4f0b-859c-e0b95b4cfa71"
+   ],
+   "solver_answers": [
+    "413403",
+    "413\\,403",
+    "413\\,403",
+    "\\,a_{10}=413\\,403\\,",
+    "T(20)=413\\,403",
+    "413\\,403",
+    "413\\,403",
+    "413403",
+    "413\\,403",
+    "413\\,403"
+   ]
+  },
+  {
+   "id": "r007-p01",
+   "round": 7,
+   "challenger_record": "de22c43e-dba6-4ef4-aeca-9c15656e73c1",
+   "question": "How many distinct 7‑letter strings can be formed from the multiset  \n\\(\\{\\,A,A,B,B,C,C,D\\,\\}\\) such that\n\n1. no two identical letters are adjacent, and\n2. the letter \\(D\\) occupies the fourth (middle) position of the string?",
+   "boxed": "42",
+   "program": {
+    "ok": true,
+    "output": "42",
+    "error": null,
+    "seconds": 0.063
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "42",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "30",
+     "members": [
+      0,
+      6,
+      8
+     ],
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "6",
+     "members": [
+      1
+     ],
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "42",
+     "members": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 6,
+   "kept": true,
+   "accepted_answer": "42",
+   "solver_records": [
+    "0d6400ce-f015-48f1-92b7-5235bb8294b2",
+    "b1e483c0-f0fc-4adb-af4c-0b6faa64366e",
+    "dc35ba38-20a2-4c9d-8513-2935e26659d2",
+    "35677cde-186e-400a-9251-20c77854c0dc",
+    "29bddb1b-3ae8-4d2c-a7aa-3b27e671d6ba",
+    "d7c8058e-5036-4305-a234-35083a1dced0",
+    "1790d8fc-ff7e-474c-ae18-9e579c57ee04",
+    "ea18f3fa-c122-4a39-8cb5-70cc3226dbe2",
+    "e788eb52-0803-4dc5-af9e-a91b969ea600",
+    "39829e88-f9a9-41a0-8b98-ff4e00923c75"
+   ],
+   "solver_answers": [
+    "30",
+    "6",
+    "42",
+    "42",
+    "42",
+    "42",
+    "30",
+    "42",
+    "30",
+    "42"
+   ]
+  },
+  {
+   "id": "r007-p02",
+   "round": 7,
+   "challenger_record": "80bb72ed-d854-4b8e-b7e3-09cac6646037",
+   "question": "In a dinner party there are 12 distinct guests, who form exactly 6 friendship pairs.  The guests are to sit around a circular table.  Two people who are friends must **not** sit next to each other.  How many different seatings are possible (considering rotations of the whole arrangement as the same seating)?",
+   "boxed": "12771840",
+   "program": {
+    "ok": true,
+    "output": "12771840",
+    "error": null,
+    "seconds": 0.063
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "12\\,771\\,840",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "12\\,771\\,840",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "12\\,771\\,840",
+   "solver_records": [
+    "903bc517-abc2-4b8d-b1aa-4be66d84f040",
+    "3fa47cb6-5ea5-4a6c-89da-823d24ac66e2",
+    "643364d7-c4da-4909-a620-4fd8244d547b",
+    "3890f357-bc7d-45b5-b570-a56a5832bdf5",
+    "43d5ea8c-01bd-4138-9e80-f8b8f224eb00",
+    "5e2768ce-fc87-46db-9be2-30d14cdd23c2",
+    "a9c5adb8-ddcf-40bb-88b1-1c930eb55172",
+    "b5dfbaf7-ade9-4fcc-8800-3c3d7da0f65a",
+    "ec573278-0d7e-41df-bb17-ea1cda8ffcf6",
+    "7739c821-9c93-4766-9ae2-b356e737df3c"
+   ],
+   "solver_answers": [
+    "12\\,771\\,840",
+    "12\\,771\\,840",
+    "12\\,771\\,840",
+    "12\\,771\\,840",
+    "12\\,771\\,840",
+    "12\\,771\\,840",
+    "12\\,771\\,840",
+    "12\\,771\\,840",
+    "12\\,771\\,840",
+    "12\\,771\\,840"
+   ]
+  },
+  {
+   "id": "r007-p03",
+   "round": 7,
+   "challenger_record": "05feaa41-2a34-4ea4-ab1f-9e0c562147c3",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "empty_reply"
+  },
+  {
+   "id": "r007-p04",
+   "round": 7,
+   "challenger_record": "5673e112-1b6c-4991-a2d0-3a217675c606",
+   "question": "Let \\(\\sigma\\) be a permutation of the set \\(\\{1,2,\\dots ,10\\}\\).  \nWe require:\n\n* For all \\(i=1,\\dots ,10\\), the value \\(\\sigma(i)\\) must satisfy\n  \\[\n  \\sigma(i)\\neq i\\quad\\text{and}\\quad \\sigma(i)\\neq i+1\\pmod{10},\n  \\]\n  where the addition is taken modulo \\(10\\) (so \\(i+1=1\\) when \\(i=10\\)).\n* For \\(i=1,2,3,4,5\\), the value \\(\\sigma(i)\\) must be **odd**.\n  For \\(i=6,7,8,9,10\\), the value \\(\\sigma(i)\\) must be **even**.\n\nHow many such permutations \\(\\sigma\\) exist?",
+   "boxed": "1600",
+   "program": {
+    "ok": true,
+    "output": "1600",
+    "error": null,
+    "seconds": 0.063
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "1600",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "40\\times 40 = 1600",
+     "members": [
+      0,
+      9
+     ],
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "1936",
+     "members": [
+      1
+     ],
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "44\\times 44 = 1936",
+     "members": [
+      2
+     ],
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "1600",
+     "members": [
+      3,
+      5,
+      6,
+      7
+     ],
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "1760",
+     "members": [
+      4
+     ],
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "2560",
+     "members": [
+      8
+     ],
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 4,
+   "kept": true,
+   "accepted_answer": "1600",
+   "solver_records": [
+    "322b493c-6e81-4fce-8fe4-7389a9caa93d",
+    "07f33e0a-b01d-435e-abf9-c7e4e022a3ac",
+    "81a9b194-7224-4045-afc7-7d9f9c799a0a",
+    "92030632-7df9-462d-b00b-f252205a1a4b",
+    "8628291e-111c-4d0c-8205-b4bdb21e7622",
+    "ca2e9254-ec01-432b-b584-f0d5ce5fb3c5",
+    "66919720-e339-4392-9e58-f0894b4296fe",
+    "829da3c9-8bbc-43e2-9be2-f54b0fa2526c",
+    "6cceef5e-ca8d-4129-8225-036c998a68e9",
+    "e409c652-a4e0-4fa7-ae5b-321377e86f6e"
+   ],
+   "solver_answers": [
+    "40\\times 40 = 1600",
+    "1936",
+    "44\\times 44 = 1936",
+    "1600",
+    "1760",
+    "1600",
+    "1600",
+    "1600",
+    "2560",
+    "40 \\times 40 = 1600"
+   ]
+  },
+  {
+   "id": "r007-p05",
+   "round": 7,
+   "challenger_record": "6e1eb83b-fdd4-48ac-8f86-0b7aaf05ecd3",
+   "question": "Let \\(T\\) be a tree (i.e., a connected acyclic graph) whose vertex set is \\(\\{1,2,3,4,5,6,7,8\\}\\).  \nFor each vertex \\(v\\), let \\(\\deg(v)\\) be the number of edges incident with \\(v\\).\n\nAssume that  \n1. \\(\\deg(1)=4\\);  \n2. among the remaining vertices \\(\\{2,3,\\dots,8\\}\\) **exactly one** vertex has degree \\(3\\).\n\nHow many such labeled trees on the vertex set \\(\\{1,2,\\dots ,8\\}\\) satisfy these conditions?",
+   "boxed": "2520",
+   "program": {
+    "ok": true,
+    "output": "2520",
+    "error": null,
+    "seconds": 0.141
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "42 \\times 60 = 2520",
+   "oracle_matches_program": false,
+   "groups": [
+    {
+     "answer": "2520",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "\\,7\\times 6 \\times 60\\,=\\,2520\\,",
+     "members": [
+      4
+     ],
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "\\,42 \\times 60 = 2520\\,",
+     "members": [
+      7
+     ],
+     "accepted": false,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 8,
+   "kept": false,
+   "accepted_answer": "2520",
+   "solver_records": [
+    "4136e887-3022-4dc2-b6c3-45805e8bea2d",
+    "946164cc-ccfd-465d-80c6-d5b6768c4527",
+    "3f882a69-83d7-4ac6-afce-5432def0418e",
+    "30582661-d46c-43ba-b5a5-53676e0810e3",
+    "032c40f4-290a-4a86-ae24-b6b5898a7e36",
+    "3cdd4e59-6187-480f-b1f3-78bf90532eb5",
+    "76d455f2-d499-4e40-9c43-59e36514a808",
+    "e3a7f954-64ce-42b2-ace7-c2acb74e4ff1",
+    "0725d4e9-c236-4881-aeb3-484776ab3f99",
+    "958f7c19-772a-46c5-8fef-072e032c27c3"
+   ],
+   "solver_answers": [
+    "2520",
+    "2520",
+    "2520",
+    "2520",
+    "\\,7\\times 6 \\times 60\\,=\\,2520\\,",
+    "2520",
+    "2520",
+    "\\,42 \\times 60 = 2520\\,",
+    "2520",
+    "2520"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 5,
+  "kept": 2,
+  "statuses": {
+   "valid": 5,
+   "empty_reply": 1
+  },
+  "mean_accepted_per_problem": 7.2,
+  "answer_only_share": 0.02,
+  "solver_accuracy_true": 0.58,
+  "accepted_but_wrong_share": 0.2222,
+  "program_ok_rate": 0.8333,
+  "oracle_agrees_with_program": 0.8,
+  "probe_accuracy": 0.4,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 3137634,
+   "openai/gpt-oss-120b": 115252
+  },
+  "cut_off_calls": {
+   "solver": 3
+  },
+  "empty_replies": {
+   "challenger": 1
+  }
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.4,
+  "rows": [
+   {
+    "id": "aimo_validation_aime:0",
+    "answer": "116",
+    "correct": true,
+    "record": "34ca5e2a-1409-4f00-8fb1-323c6a4b6d49"
+   },
+   {
+    "id": "aimo_validation_aime:11",
+    "answer": "252",
+    "correct": false,
+    "record": "39c6d303-a0db-41a6-b67a-a7098ed098ba"
+   },
+   {
+    "id": "aimo_validation_aime:12",
+    "answer": "85",
+    "correct": false,
+    "record": "ce669709-a234-4372-8531-c9e66e345420"
+   },
+   {
+    "id": "aimo_validation_aime:13",
+    "answer": null,
+    "correct": false,
+    "record": "4b6e0f0b-4e0a-409e-9953-44612f1c4f84"
+   },
+   {
+    "id": "aimo_validation_aime:14",
+    "answer": "247",
+    "correct": true,
+    "record": "9517d398-9384-4c4a-bcf4-149164ee2e8d"
+   },
+   {
+    "id": "aime_2025:1",
+    "answer": "70",
+    "correct": true,
+    "record": "56a065c7-3e93-41c7-a5c3-621d4b4de1e2"
+   },
+   {
+    "id": "aime_2025:10",
+    "answer": "81",
+    "correct": true,
+    "record": "912c8b93-f32f-43b2-807d-39289588e196"
+   },
+   {
+    "id": "aime_2025:11",
+    "answer": null,
+    "correct": false,
+    "record": "a3069e7c-5ee1-4f1f-99ef-4fa31665e780"
+   },
+   {
+    "id": "aime_2025:12",
+    "answer": "508",
+    "correct": false,
+    "record": "776d518d-b266-43ed-ba91-ef9a98335242"
+   },
+   {
+    "id": "aime_2025:13",
+    "answer": null,
+    "correct": false,
+    "record": "14992383-d752-44fd-8282-9f2efff43029"
+   }
+  ]
+ }
+}

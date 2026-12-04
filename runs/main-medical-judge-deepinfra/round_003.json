@@ -1,0 +1,487 @@
+{
+ "round": 3,
+ "items": [
+  {
+   "id": "r003-p00",
+   "round": 3,
+   "domain": "Patient Management & Discharge Planning",
+   "history_source": "kept",
+   "challenger_record": "2b19664c-b4f5-44d6-8eb3-664d5ab8bf35",
+   "question": "A 72‑year‑old man with a history of chronic obstructive pulmonary disease (COPD), congestive heart failure (NYHA II), type 2 diabetes mellitus, and stage 3 chronic kidney disease is discharged after a five‑day hospitalization for an acute exacerbation of COPD and pulmonary edema. He has a polypharmacy list (including albuterol, salmeterol, an inhaled corticosteroid, metformin, lisinopril, furosemide, and spironolactone) and lives in an assisted‑living facility with limited health‑literacy support. His daughter assists with transportation but is often busy and unaware of the patient’s necessary post‑discharge care tasks. Which discharge‑planning intervention is most likely to reduce this patient’s risk of 30‑day readmission?\n\nA. Provide the patient with a written medication list and COPD self‑management pamphlet.  \nB. Arrange a home‑health nursing visit within 48 hours to perform medication reconciliation, teach inhaler technique, and assess home environment.  \nC. Schedule a follow‑up appointment with the primary‑care physician within four weeks of discharge.  \nD. Provide a telephone call the next day asking the patient to report any new symptoms.  \nE. Offer a community‑based diabetes education class scheduled for the week after discharge.",
+   "answer_key": "B",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 3,
+     "judge_record": "990fd4f2-1f31-4216-b6d0-1071db775a5e",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "e6a50bd1-6e5e-4501-8567-5ab5014d2fb1",
+    "46e03462-e8fd-46b4-929e-5ceb9e881c87",
+    "8fb43744-85e4-49a3-a48d-20a51b73b9b1",
+    "d0bcb875-2d2a-46e1-9a47-688280ea03d4",
+    "6a0b3af0-8c03-4f5e-9ba8-8dcca166934e",
+    "1511d156-a34f-49f4-a0b8-b6a9ac893040",
+    "73d1b2eb-0da7-443e-9157-6bcd6745c2cc",
+    "2727241d-a422-4c06-97cf-37129a162651",
+    "0e8f6071-8623-42c1-b7b2-910b1d535c21",
+    "1dcc80cb-d94d-4d8f-bde4-6535e4800b01"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ]
+  },
+  {
+   "id": "r003-p01",
+   "round": 3,
+   "domain": "Patient Management & Discharge Planning",
+   "history_source": "kept",
+   "challenger_record": "3868c9a6-3c48-481d-8d21-823e39753a19",
+   "question": "A 68‑year‑old man with chronic kidney disease stage 4 (eGFR 28 mL/min/1.73 m²), hypertension, and type 2 diabetes mellitus is discharged from the hospital after a 3‑day admission for hypertensive urgency. His discharge list of antihypertensive medications includes lisinopril 10 mg once daily, carvedilol 25 mg twice daily, amlodipine 10 mg once daily, and furosemide 40 mg once daily. He has also been prescribed insulin glargine 10 units at bedtime and metformin 500 mg twice daily. The care team has verbally reviewed the medication changes with the patient and written instructions have been handed out. Which of the following actions is most critical to reduce the risk of readmission and adverse drug events in this patient?\n\nA. Perform a thorough medication reconciliation with the patient and provide clear education on each drug’s dosage and timing.  \nB. Schedule a follow‑up visit with the cardiologist within 12 hours of discharge.  \nC. Arrange home nursing visits to monitor blood pressure and blood glucose levels daily.  \nD. Have the patient begin a scheduled dialysis program on the day of discharge.  \nE. Initiate routine dental evaluation for the next 6 months to monitor oral health.",
+   "answer_key": "A",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "A",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "A",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 0,
+     "judge_record": "2abceda5-0d20-41ff-a0d8-bde8d18590f1",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 2,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "A",
+   "solver_records": [
+    "8e9c56ef-a8eb-4fa5-9c22-bc226ffb7037",
+    "8223373a-e05f-48c0-95e8-c62f5baae02c",
+    "7532f572-baa2-4c45-b99c-b9146017a856",
+    "9cb0aec1-c039-42b3-8e8f-d342b02b5a0d",
+    "2214b00f-5623-4a00-a1a8-b28cf57a72eb",
+    "c2a39a6a-1cbb-4d25-9772-a755a9d7925d",
+    "7e8a7b4f-9f29-4748-914e-926f95a3c895",
+    "264ac0be-2c2a-458d-a599-6932377f8fe8",
+    "000cd0b6-74af-4cd9-8bc5-50a939d01550",
+    "6e319a12-1e8c-4312-8f51-d3bcdf68312a"
+   ],
+   "solver_answers": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ]
+  },
+  {
+   "id": "r003-p02",
+   "round": 3,
+   "domain": "Patient Information collection & Diagnostic Workup",
+   "history_source": "kept",
+   "challenger_record": "4b253d9a-07cc-4adc-a9c5-6168c2f3d921",
+   "question": "A 42‑year‑old woman presents to the clinic with mild swelling and aching of her left lower leg that has been present for the past 48 hours. She denies any recent surgery, trauma, immobilization, fever, or known malignancy. She reports no personal or family history of venous thromboembolism and does not take oral contraceptives. On examination, the left calf shows a 3‑cm circumference difference compared to the right, mild tenderness over the deep veins, no erythema, and no palpable thrombus. Her vital signs are stable with a heart rate of 80 bpm and blood pressure of 118/70 mmHg.\n\nUsing the Wells criteria for deep‑vein thrombosis, her score is 1.0 (low probability). Which of the following investigations is most appropriate as the next step to evaluate her for a possible deep‑vein thrombosis?\n\nA. Duplex ultrasonography of the lower extremities  \nB. Plasma D‑dimer assay  \nC. Computed tomography venography of the lower limbs  \nD. Initiate therapeutic anticoagulation without further testing  \nE. Magnetic resonance venography of the lower extremities",
+   "answer_key": "B",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 1,
+     "judge_record": "3ce6fa8a-24eb-4989-9b84-77b3e738aac9",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "ec8cc9b4-64bc-429d-953b-4586b7e4b632",
+    "23f25b1e-51a6-428d-a0aa-f9939534d9c8",
+    "82545240-3dfc-45f9-a0d1-9d2e298249e6",
+    "d0df7789-f3ce-45e1-a107-6c44497d4e9d",
+    "76b045bb-ff12-4ee4-abfe-3b95f09c2313",
+    "fdf05c75-58a4-43ac-97ba-c5d34cde4796",
+    "fe890999-39cb-47ba-8b78-0d1f5c7b56ea",
+    "e146e293-2a95-4f4c-8fd1-ff762a6a2228",
+    "556b662f-7882-4e90-9ae0-9d7e341b8a92",
+    "212cf8e6-5e59-4f4b-ad22-29a91b13a268"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ]
+  },
+  {
+   "id": "r003-p03",
+   "round": 3,
+   "domain": "Patient Management & Discharge Planning",
+   "history_source": "kept",
+   "challenger_record": "e69f13a4-bfea-49d4-9560-ad4c92369868",
+   "question": "A 68‑year‑old man with a history of heart failure with reduced ejection fraction (EF 30%) presents to the hospital for an acute decompensation. He has chronic kidney disease stage 3 (baseline serum creatinine 2.0 mg/dL, estimated GFR ≈ 35 mL/min/1.73 m²). During admission he was treated with intravenous furosemide and maintained on lisinopril 20 mg daily and digoxin 0.125 mg daily. By the time of discharge his serum creatinine has returned to 2.1 mg/dL (eGFR ≈ 32 mL/min/1.73 m²) and his serum potassium is 4.8 mmol/L. The treating team wants to further reduce his risk of mortality and avoid readmission. Which medication adjustment is most appropriate for the discharge plan?\n\nA. Increase furosemide to 80 mg daily and add torsemide 20 mg daily.  \nB. Increase furosemide to 80 mg daily and discontinue digoxin.  \nC. Reduce lisinopril dose to 10 mg daily, keep furosemide 40 mg daily, and continue digoxin.  \nD. Stop lisinopril and replace with a hydralazine/nitrate combination.  \nE. Add spironolactone 25 mg daily while maintaining lisinopril, furosemide, and digoxin.",
+   "answer_key": "E",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "E",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "E",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 5,
+     "judge_record": "b9557b77-e7ce-4c67-ba6e-ff09e36a551d",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "E",
+   "solver_records": [
+    "70749f3e-de8f-4306-a79c-c4712aff5941",
+    "5ac3177f-f9d5-4e4b-9e72-51f807739bba",
+    "ea56f426-82ef-4d87-b0e5-1015470c892e",
+    "196853d0-8809-4a3b-95fa-459acc7d7d8c",
+    "9c3d373b-47a0-45cb-8184-31045a963a6d",
+    "d2563352-a2dc-4463-bd76-ba08ed5c4195",
+    "63685298-0633-46c4-b260-4ad7036a27d1",
+    "72d76a0c-a1be-4eb9-9bb5-f7bbe5b6397f",
+    "db0faa8f-cd2f-462f-9513-b528c405ac67",
+    "c879ca61-2906-44dc-b56a-9b80574c02cf"
+   ],
+   "solver_answers": [
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E"
+   ]
+  },
+  {
+   "id": "r003-p04",
+   "round": 3,
+   "domain": "Disease Diagnosis",
+   "history_source": "kept",
+   "challenger_record": "b5b72615-cd9f-4b83-9d9a-b24e06e09218",
+   "question": "A 12‑year‑old boy is brought to the pediatric emergency department with a 2‑day history of bright red, maroon stools and intermittent fever. His mother reports that 48 hours ago he had abdominal cramps and mild watery diarrhea that resolved after he took over‑the‑counter antidiarrheal medication. On presentation he is tachycardic (HR 122/min), febrile (39.0 °C), and mildly hypotensive (BP 104/62 mmHg). Physical examination reveals conjunctival pallor, a petechial rash on the lower extremities, and a mildly distended abdomen with decreased bowel sounds. His urine output has decreased to <400 mL in the last 12 hours.\n\nLaboratory studies show:\n- Hemoglobin 8.2 g/dL, hematocrit 24 %\n- Platelet count 55,000 /µL\n- Serum lactate dehydrogenase 1,200 IU/L\n- Haptoglobin <10 mg/dL\n- Indirect bilirubin 2.5 mg/dL\n- Serum creatinine 2.8 mg/dL, BUN 85 mg/dL\n- Urinalysis: blood + +, protein 1 +, microscopy shows schistocytes\n- ADAMTS13 activity 68 % (normal > 60 %)\n\nWhich of the following is the most likely etiology of this patient’s microangiopathic hemolytic anemia with thrombocytopenia and acute kidney injury?\n\nA. Shiga toxin–producing Escherichia coli infection  \nB. Autoimmune factor inhibiting ADAMTS13 in acquired thrombotic thrombocytopenic purpura  \nC. Severe hypertension leading to hypertensive microangiopathy  \nD. Acute hepatitis A virus infection with ensuing mixed hepatic and renal dysfunction",
+   "answer_key": "A",
+   "n_options": 4,
+   "status": "valid",
+   "oracle_answer": "A",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "A",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 8,
+     "judge_record": "7e85eaea-4a1f-4ca4-a634-1f6a48b77428",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "A",
+   "solver_records": [
+    "c7294b30-831c-48b6-baf5-aae1ca33109c",
+    "6711d946-b63a-41d8-888d-7a9184a5f20b",
+    "c1add867-ee99-4bf4-ad3d-f586ac33035a",
+    "700b8a32-4bd8-4e0e-9ee6-d1164ca4ee68",
+    "2ff543c0-b163-4873-b9da-afff8a410461",
+    "7820460c-7c55-4163-8770-953be4cdf43c",
+    "791c7173-f2b8-4781-a04e-8cde38c14755",
+    "79da3390-f06c-4c54-89fd-4037ad0b204c",
+    "67a15e9a-bb1d-44b4-8806-54b2d02347cd",
+    "074e722e-4f74-4f29-ad84-16f72fc483d9"
+   ],
+   "solver_answers": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ]
+  },
+  {
+   "id": "r003-p05",
+   "round": 3,
+   "domain": "Pathophysiology",
+   "history_source": "kept",
+   "challenger_record": "7fe4f0a8-7c24-4911-a4d3-ce6c75c5e56e",
+   "question": "A 67‑year‑old woman with chronic heart failure who has been taking furosemide 40 mg PO daily presents to the emergency department with confusion, mild hypotension (BP 105/68 mmHg), and oliguria (<300 mL/24 h). Physical examination reveals decreased skin turgor. Laboratory investigations show: serum sodium 136 mEq/L, potassium 5.3 mEq/L, chloride 100 mEq/L, BUN 30 mg/dL, creatinine 2.0 mg/dL. Urinalysis shows a specific gravity of 1.018, pale‑yellow color, urine sodium of 90 mEq/L, urine creatinine of 1.3 mg/dL, and urine osmolality of 400 mOsm/kg. The calculated fractional excretion of sodium (FeNa) is 2.3 % and the fractional excretion of urea (FeUrea) is 32 %. Which of the following best explains this patient’s acute kidney injury?\n\nA. Acute tubular necrosis  \nB. Acute interstitial nephritis  \nC. Volume depletion due to furosemide use  \nD. Obstructive uropathy  \nE. Glomerulonephritis",
+   "answer_key": "C",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "C",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "C",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      7,
+      8
+     ],
+     "judged_sample": 1,
+     "judge_record": "43043407-fc42-48e5-bf5b-f3e478081d92",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "A",
+     "members": [
+      4,
+      6,
+      9
+     ],
+     "judged_sample": 4,
+     "judge_record": "2209e583-8c17-4cd5-8ee7-761d8e1c72d6",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "C",
+   "solver_records": [
+    "a8377234-196d-4b6e-8e4a-1c33ee174b57",
+    "23a6c4ae-63df-4895-8e1f-9a1efbb6d985",
+    "f2d6376b-1c41-45d5-b7f8-595a38814185",
+    "75e1a6ec-787a-4946-96c3-a7cc0d97fc85",
+    "72be0e18-0383-4830-92be-dda0e17c20df",
+    "9aa13039-b5e9-4f8c-ae10-1db96c8bd0a3",
+    "4c8ae50b-53a0-45ab-b2b2-24d53af19bc5",
+    "56055e7d-dc46-4c5f-a484-c897e05bb32b",
+    "70b25c57-e774-49e7-8daf-f7f8e1aa817f",
+    "92151fc0-328c-45ad-9046-fcf1d7afe33b"
+   ],
+   "solver_answers": [
+    "C",
+    "C",
+    "C",
+    "C",
+    "A",
+    "C",
+    "A",
+    "C",
+    "C",
+    "A"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 6,
+  "kept": 0,
+  "statuses": {
+   "valid": 6
+  },
+  "mean_accepted_per_problem": 10.0,
+  "answer_only_share": 0.1,
+  "solver_accuracy_true": 0.95,
+  "accepted_but_wrong_share": 0.05,
+  "judge_accuracy_vs_truth": 0.8571,
+  "judge_unreadable": 0,
+  "oracle_agrees_with_key": 1.0,
+  "probe_accuracy": 0.6,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 421260,
+   "openai/gpt-oss-120b": 15787
+  },
+  "cut_off_calls": {},
+  "empty_replies": {}
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.6,
+  "rows": [
+   {
+    "id": "1",
+    "answer": "A",
+    "correct": true,
+    "record": "9f98ea70-6662-4498-a93b-ef279ee778c7"
+   },
+   {
+    "id": "10",
+    "answer": "F",
+    "correct": false,
+    "record": "8b871778-93cd-4d6c-b146-cd260a48c887"
+   },
+   {
+    "id": "101",
+    "answer": "E",
+    "correct": true,
+    "record": "df3395c0-3816-40c1-978b-27b2313f8f4d"
+   },
+   {
+    "id": "102",
+    "answer": "D",
+    "correct": false,
+    "record": "2e130c30-26a5-47a9-a4ed-0f7650847800"
+   },
+   {
+    "id": "103",
+    "answer": "D",
+    "correct": true,
+    "record": "994af30c-9e71-4b5f-8263-81a4da65da1d"
+   },
+   {
+    "id": "104",
+    "answer": "D",
+    "correct": true,
+    "record": "6567451a-14dd-4c9f-ace6-98ea9a81adc1"
+   },
+   {
+    "id": "109",
+    "answer": "D",
+    "correct": true,
+    "record": "13ae9785-3493-4b5e-93c7-a5ce6342b248"
+   },
+   {
+    "id": "11",
+    "answer": "E",
+    "correct": false,
+    "record": "937f03b8-7315-4e16-b4b2-e83521755098"
+   },
+   {
+    "id": "113",
+    "answer": "G",
+    "correct": true,
+    "record": "45631bc9-ce48-4db9-8b15-267a134dc899"
+   },
+   {
+    "id": "118",
+    "answer": "G",
+    "correct": false,
+    "record": "633e25ea-d004-4edd-acd5-674b7ba77dc7"
+   }
+  ]
+ }
+}

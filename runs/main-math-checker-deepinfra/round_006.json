@@ -1,0 +1,449 @@
+{
+ "round": 6,
+ "items": [
+  {
+   "id": "r006-p00",
+   "round": 6,
+   "challenger_record": "4803c0d4-8d53-47e8-acdb-304831f545c6",
+   "question": "Compute the value of the alternating binomial sum  \n\n\\[\nS=\\sum_{k=1}^{10}(-1)^{\\,k-1}\\binom{10}{k}\\frac1k .\n\\]\n\nGive your answer as a single reduced fraction in lowest terms.",
+   "boxed": "\\dfrac{7381}{2520}",
+   "program": {
+    "ok": true,
+    "output": "7381/2520",
+    "error": null,
+    "seconds": 0.547
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "\\dfrac{7381}{2520}",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "\\dfrac{7381}{2520}",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "\\dfrac{7381}{2520}",
+   "solver_records": [
+    "e98108b7-94d0-42d3-bf5b-0277456edeea",
+    "acac19ef-a620-469d-bac4-8954653d82ba",
+    "81bbaabf-dc8a-4779-9a11-3edb163832eb",
+    "287b7f82-9cc8-4f07-95d1-c49881954b30",
+    "8a5ba0e9-6ac3-4be5-a939-49e36535b9dc",
+    "a96c9bc7-c356-49c2-9b7a-4650499bb6be",
+    "b8c38678-ad1b-4b89-8d57-0b8cb1d5bb37",
+    "293a5165-6677-41f8-b50a-a6212e42a553",
+    "73df799d-fd48-4c20-9191-b62ce84adaff",
+    "db702324-9a86-4925-864e-d34b5058fae4"
+   ],
+   "solver_answers": [
+    "\\dfrac{7381}{2520}",
+    "\\dfrac{7381}{2520}",
+    "\\dfrac{7381}{2520}",
+    "\\frac{7381}{2520}",
+    "\\dfrac{7381}{2520}",
+    "\\frac{7381}{2520}",
+    "\\dfrac{7381}{2520}",
+    "\\dfrac{7381}{2520}",
+    "\\dfrac{7381}{2520}",
+    "\\frac{7381}{2520}"
+   ]
+  },
+  {
+   "id": "r006-p01",
+   "round": 6,
+   "challenger_record": "0d3a4e34-ef8d-4cde-aea0-38c79ba628f2",
+   "question": "A six‑digit palindrome is an integer of the form $$abc\\,cba,$$ where each of $a,b,c$ is a decimal digit and $a\\neq0$.  How many such palindromes have the property that the sum of all six of its digits is a multiple of 7?",
+   "boxed": "126",
+   "program": {
+    "ok": true,
+    "output": "126",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "126",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "126",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "126",
+   "solver_records": [
+    "75f115b3-9d48-4a81-b0be-c817e5e16f2d",
+    "eaebdae1-a4c6-4c91-a90a-3d1b571b1cf7",
+    "454a639c-001f-4110-aa92-064b058ff93f",
+    "754b80fd-f6e6-46da-bb47-77fe56ed10ab",
+    "d5baeb70-803d-462a-9b37-cd2ecb0b377b",
+    "db85d792-b964-462b-996e-9c081b22e56e",
+    "63aaa266-89aa-4634-b1e7-2ba0d227202e",
+    "ce1e184e-361e-4b13-b6e2-9e743eb54a8f",
+    "977fb51e-10d5-46d6-a381-2e5fa9314aff",
+    "1c7fec87-af43-4f88-b16d-e1f56f78f6f3"
+   ],
+   "solver_answers": [
+    "126",
+    "126",
+    "126",
+    "126",
+    "126",
+    "126",
+    "126",
+    "126",
+    "126",
+    "126"
+   ]
+  },
+  {
+   "id": "r006-p02",
+   "round": 6,
+   "challenger_record": "d29f0cbe-3d4c-4b7a-aefc-268c470aa385",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "cut_off"
+  },
+  {
+   "id": "r006-p03",
+   "round": 6,
+   "challenger_record": "be95ee46-0094-4563-b1cb-5e25d5924641",
+   "question": "In a group of twelve distinct people, six are “VIPs.”  They are to be seated around a round table in such a way that no two VIPs sit next to each other.  Rotations of the seating arrangement are considered the same.  How many distinct seatings are possible?",
+   "boxed": "86400",
+   "program": {
+    "ok": true,
+    "output": "86400",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "86400",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "86\\,400",
+     "members": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "5! \\times 6! = 120 \\times 720 = 86\\,400",
+     "members": [
+      2,
+      6
+     ],
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 8,
+   "kept": false,
+   "accepted_answer": "86\\,400",
+   "solver_records": [
+    "46231f43-64e5-4c2b-87dc-6ef4427a73a7",
+    "e4abf173-c1b8-425f-8d2c-7c3b38115548",
+    "e5d9f6e4-86a5-4bde-9331-8b549a1f2bfb",
+    "88b19afe-931f-4879-93fd-bb867bc53247",
+    "2b7e1d4c-49e2-442d-baf8-12582adf3e78",
+    "e8e2f0e8-958e-4730-9966-9a370aed0796",
+    "00c71a31-b6d1-42a2-96c0-66a3711fbc4a",
+    "72814860-d4a9-4b40-b1be-d79eebb6ea71",
+    "e39fb7ba-b85e-4036-b903-f7648b094714",
+    "b155f4a5-e873-44a3-b2b1-330258ed73cf"
+   ],
+   "solver_answers": [
+    "86\\,400",
+    "86400",
+    "5! \\times 6! = 120 \\times 720 = 86\\,400",
+    "86400",
+    "86400",
+    "86400",
+    "5!\\times 6! = 120 \\times 720 = 86\\,400",
+    "86400",
+    "86\\,400",
+    "86400"
+   ]
+  },
+  {
+   "id": "r006-p04",
+   "round": 6,
+   "challenger_record": "491288d6-7608-4807-a4a7-7fcfa4df6765",
+   "question": "Consider all 5‑digit integers that can be formed from the digits 0,1,2,3,4,5 without using any digit more than once.  \nLet \\(S\\) be the sum of all such integers that are divisible by 3.  \nCompute \\(S\\).",
+   "boxed": "7119936",
+   "program": {
+    "ok": true,
+    "output": "7119936",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "7119936",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "7119936",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 1,
+   "n_answer_only": 1,
+   "n_accepted": 9,
+   "kept": false,
+   "accepted_answer": "7119936",
+   "solver_records": [
+    "b673db32-ab28-4072-9d1e-8d74cadb9269",
+    "19ee7514-a38e-4fae-aead-92e8f903718a",
+    "98170049-cd47-4c5f-ab59-96361ffbfe7c",
+    "2be24ad6-7b32-46ef-bd56-293de1078d16",
+    "03ffa804-bcee-4b6e-8dd8-84ba088f3883",
+    "ef078963-4043-4065-b5cb-c897978281a6",
+    "6a0e26c5-8338-405a-983b-db8491923bd4",
+    "975b9b45-99a4-4c8d-9b5b-5be393347dcf",
+    "cba7add1-e06c-4117-9f05-eb4500bc61e7",
+    "e3a0071f-b01b-4d8f-b5b0-3fcd6b02ec4c"
+   ],
+   "solver_answers": [
+    "7119936",
+    "7\\,119\\,936",
+    "7\\,119\\,936",
+    "7\\,119\\,936",
+    "7\\,119\\,936",
+    "7\\,119\\,936",
+    "7\\,119\\,936",
+    "7\\,119\\,936",
+    null,
+    "7119936"
+   ]
+  },
+  {
+   "id": "r006-p05",
+   "round": 6,
+   "challenger_record": "2a98f8eb-6a47-48ec-a10c-65dea40e61b8",
+   "question": "Let \\(S=\\{1,2,\\dots ,9\\}\\).  \nA permutation \\(\\sigma\\) of \\(S\\) is called an **involution** if applying it twice gives the identity, that is, \\(\\sigma(\\sigma(i))=i\\) for all \\(i\\in S\\).  \nHow many distinct involutions \\(\\sigma\\) of \\(S\\) are there?",
+   "boxed": "2620",
+   "program": {
+    "ok": true,
+    "output": "2620",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "2620",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "2620",
+     "members": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "N = N_0+N_1+N_2+N_3+N_4\n      = 1+36+378+1260+945\n      = 2620",
+     "members": [
+      2
+     ],
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 9,
+   "kept": false,
+   "accepted_answer": "2620",
+   "solver_records": [
+    "4bc83c3e-e46a-46e1-b106-a881f9ad842c",
+    "fe7500c2-4e5a-4f75-b21c-c84ed44a39cb",
+    "392787e9-85cf-47b9-b2bc-ebab8a8b658e",
+    "80047edd-665a-434b-8c0a-11017b64ac7f",
+    "674a4184-4e2c-45f0-b6a2-a75147f9f967",
+    "a40d097a-2e98-48fd-8e5c-e7afb35e63d1",
+    "eb1a65dc-b778-4a70-96c8-8f80c3b0e93d",
+    "e642c6cb-028f-4bcf-9ed4-a55ba2a3ea5b",
+    "93749941-48d4-4942-988e-5dd62fd6805f",
+    "d52e85cf-7f32-4688-aaac-8dccfac208e4"
+   ],
+   "solver_answers": [
+    "2620",
+    "2620",
+    "N = N_0+N_1+N_2+N_3+N_4\n      = 1+36+378+1260+945\n      = 2620",
+    "2620",
+    "2620",
+    "2620",
+    "2620",
+    "2620",
+    "2620",
+    "2620"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 5,
+  "kept": 0,
+  "statuses": {
+   "valid": 5,
+   "cut_off": 1
+  },
+  "mean_accepted_per_problem": 9.2,
+  "answer_only_share": 0.02,
+  "solver_accuracy_true": 0.92,
+  "accepted_but_wrong_share": 0.0,
+  "program_ok_rate": 0.8333,
+  "oracle_agrees_with_program": 1.0,
+  "probe_accuracy": 0.4,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 2038444,
+   "openai/gpt-oss-120b": 65147
+  },
+  "cut_off_calls": {
+   "challenger": 1,
+   "solver": 4
+  },
+  "empty_replies": {}
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.4,
+  "rows": [
+   {
+    "id": "aimo_validation_aime:0",
+    "answer": "116",
+    "correct": true,
+    "record": "10af7191-7abb-47fe-b478-dc57e37f2aa7"
+   },
+   {
+    "id": "aimo_validation_aime:11",
+    "answer": null,
+    "correct": false,
+    "record": "7106a5db-068d-4222-abc3-08374218a077"
+   },
+   {
+    "id": "aimo_validation_aime:12",
+    "answer": "85",
+    "correct": false,
+    "record": "255673fd-96b1-4878-987a-2246443350cf"
+   },
+   {
+    "id": "aimo_validation_aime:13",
+    "answer": null,
+    "correct": false,
+    "record": "6c1743ea-6a1f-49cd-b121-1396fb654c91"
+   },
+   {
+    "id": "aimo_validation_aime:14",
+    "answer": "247",
+    "correct": true,
+    "record": "749e99f8-d8a0-467a-9459-47511b47bcb0"
+   },
+   {
+    "id": "aime_2025:1",
+    "answer": "70",
+    "correct": true,
+    "record": "ffc304d2-5e69-42ac-a5b7-6c3c34c2e768"
+   },
+   {
+    "id": "aime_2025:10",
+    "answer": null,
+    "correct": false,
+    "record": "6edc856b-17a5-4abe-ba03-4e2baf318a5f"
+   },
+   {
+    "id": "aime_2025:11",
+    "answer": "259",
+    "correct": true,
+    "record": "05cc3651-2c05-4576-8ab8-99911cc1701e"
+   },
+   {
+    "id": "aime_2025:12",
+    "answer": null,
+    "correct": false,
+    "record": "cc1d7615-f41c-4655-baa9-7cf4c83b6be1"
+   },
+   {
+    "id": "aime_2025:13",
+    "answer": "\\,\\mathbb E[\\text{regions}]\n       = 1 + n + E[I]\n       = 1 + 27 + 51\n       = 79\\,",
+    "correct": false,
+    "record": "a94646d8-b92a-4479-819d-3d52b8a14f1c"
+   }
+  ]
+ }
+}

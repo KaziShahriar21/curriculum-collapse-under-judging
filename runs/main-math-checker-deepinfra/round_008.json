@@ -1,0 +1,527 @@
+{
+ "round": 8,
+ "items": [
+  {
+   "id": "r008-p00",
+   "round": 8,
+   "challenger_record": "b4b13c80-4759-4b18-b36f-bbd3607c4b38",
+   "question": "How many permutations of the set \\(\\{1,2,\\dots ,10\\}\\) have the property that\nfor every \\(k\\) with \\(1\\le k\\le9\\), the numbers \\(k\\) and \\(k+1\\) do **not**\nappear next to each other in the permutation (in either order)?  \nCompute this number.",
+   "boxed": "479306",
+   "program": {
+    "ok": true,
+    "output": "479306",
+    "error": null,
+    "seconds": 1.125
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "479\\,306",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "479\\,306",
+     "members": [
+      1,
+      2,
+      4,
+      5,
+      7,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "665378",
+     "members": [
+      6
+     ],
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 2,
+   "n_answer_only": 0,
+   "n_accepted": 7,
+   "kept": true,
+   "accepted_answer": "479\\,306",
+   "solver_records": [
+    "477f4d8f-b46d-4701-8f22-b0643258a785",
+    "7a91b932-d0c6-42ec-b753-d38722ec9e94",
+    "18b72687-fc9b-42ba-af5d-11e0a4ddc155",
+    "3954024f-547a-44be-a84d-93a5c61a2e2d",
+    "d1a10266-953e-4279-be11-2cdf4bf2307a",
+    "5ceb500e-f134-4312-be5f-660df711f6e3",
+    "b7c05249-085b-44c7-8d54-5f51f1f9b462",
+    "43106c4c-8434-4cd6-a014-262032f75e2a",
+    "2275f1d8-f1f6-41d5-8df4-b260cd11de85",
+    "619a90bc-063f-40e1-8f6a-ce6c55eb9433"
+   ],
+   "solver_answers": [
+    null,
+    "479\\,306",
+    "479\\,306",
+    null,
+    "479\\,306",
+    "479\\,306",
+    "665378",
+    "479306",
+    "\\;479\\,306\\;",
+    "479\\,306"
+   ]
+  },
+  {
+   "id": "r008-p01",
+   "round": 8,
+   "challenger_record": "eaf261e1-8fa7-4ae9-bfcc-543aa0a6e3f2",
+   "question": "Let \\(f(n)\\) denote the sum of the products of the lengths of the cycles in the cycle decompositions of all permutations of \\(\\{1,2,\\dots ,n\\}\\).  In other words, for each permutation \\(\\pi\\) of \\(\\{1,\\ldots ,n\\}\\), write \\(\\pi\\) as disjoint cycles, take the product of the lengths of those cycles, and sum these products over all \\(n!\\) permutations.  Compute \\(f(6)\\).",
+   "boxed": "4051",
+   "program": {
+    "ok": true,
+    "output": "4051",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "4051",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "4051",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "\\,f(6)=4051\\,",
+     "members": [
+      4,
+      7
+     ],
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 8,
+   "kept": false,
+   "accepted_answer": "4051",
+   "solver_records": [
+    "67d3f4bc-13eb-4959-8dda-1c26396576af",
+    "c5b77add-3758-43d8-adbe-6c9c6d1f7321",
+    "19538832-be24-42d0-919e-200ef30832f4",
+    "f110b038-5ab3-4928-b868-5e634466e12e",
+    "4ee9f7cf-10d6-4a14-9fe7-a67a5fa6c63b",
+    "979d819d-0ed7-460e-b7de-a3b72f534074",
+    "632b0fcb-cdab-4a7d-8058-0c6a1d16e71f",
+    "00352e64-2c15-4b7d-a858-34d4018584e0",
+    "7fab1e2f-0a14-4f72-aa6f-9fbbc656a9e9",
+    "123b92e4-c0c8-4c64-a4d8-076aebdeb877"
+   ],
+   "solver_answers": [
+    "4051",
+    "4051",
+    "4051",
+    "4051",
+    "\\,f(6)=4051\\,",
+    "4051",
+    "4051",
+    "\\,f(6)=4051\\,",
+    "4051",
+    "4051"
+   ]
+  },
+  {
+   "id": "r008-p02",
+   "round": 8,
+   "challenger_record": "3fca1e39-dd3d-42fd-b502-9422e0348996",
+   "question": "How many \\(4\\times 4\\) matrices with entries in \\(\\{0,1\\}\\) have exactly two 1’s in each row and exactly two 1’s in each column?",
+   "boxed": "90",
+   "program": {
+    "ok": true,
+    "output": "90",
+    "error": null,
+    "seconds": 0.109
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "\\,x+y = 72+18 = 90\\,",
+   "oracle_matches_program": false,
+   "groups": [
+    {
+     "answer": "90",
+     "members": [
+      0,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "N_8 + N_4 = 72 + 18 = 90",
+     "members": [
+      2
+     ],
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "\\, 72 + 9 = 81 \\,",
+     "members": [
+      3
+     ],
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 5,
+   "n_answer_only": 0,
+   "n_accepted": 3,
+   "kept": true,
+   "accepted_answer": "90",
+   "solver_records": [
+    "f2eba845-fda6-4b50-bb2b-29811f991442",
+    "8cc84bc7-7d0c-4e2c-bf83-fa9b9e960cc1",
+    "2542bcd4-6f3f-47f0-b4e7-350a8477d776",
+    "9bc69ef3-0404-499b-ab4d-18138930797f",
+    "f4e0b12b-4ba5-4aaa-80f6-518d3669fa46",
+    "d0005c17-d0ab-472a-b3cb-54c912f6b401",
+    "fd1986eb-81b3-43b9-8dd9-6d43887b06c6",
+    "b9290716-58ef-4fe0-a91b-399c8d7062c0",
+    "df72b537-c9be-4551-a869-d28fc8ab14d5",
+    "748c26af-8db8-4e92-b0b4-0f581e038252"
+   ],
+   "solver_answers": [
+    "90",
+    null,
+    "N_8 + N_4 = 72 + 18 = 90",
+    "\\, 72 + 9 = 81 \\,",
+    null,
+    null,
+    null,
+    null,
+    "90",
+    "90"
+   ]
+  },
+  {
+   "id": "r008-p03",
+   "round": 8,
+   "challenger_record": "b9f0d96f-c708-4681-b2d5-eb56bb4501c8",
+   "question": "Let \\((x,y)\\) be a pair of positive integers satisfying\n\n\\[\nx^{2}-2y^{2}=-1 .\n\\]\n\nFind the sum of all possible values of \\(x\\) that are less than \\(100\\).",
+   "boxed": "49",
+   "program": {
+    "ok": true,
+    "output": "49",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "49",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "49",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "49",
+   "solver_records": [
+    "52b91cab-c5c2-47b7-8be0-fe628bfc8569",
+    "18da9eb6-63a7-4345-9eaf-5723ec5f33bc",
+    "65d7e5c9-793d-47d0-9c64-9103bfa7ab83",
+    "81b59e00-1e07-4e3a-a965-a066de2bde49",
+    "f9ac68de-ae47-4622-9c29-e43f822b3028",
+    "5dc7357b-d7ac-48b9-86b9-378e119059b8",
+    "7cf1df9c-e4ff-4d0b-8c80-885f9854351e",
+    "f1f0a572-8a10-4cb8-b655-d5cfd7a35561",
+    "437e4aef-5388-41bf-8039-74b3995e043d",
+    "34107728-f98e-48c3-9fe0-27069006b464"
+   ],
+   "solver_answers": [
+    "49",
+    "49",
+    "49",
+    "49",
+    "49",
+    "49",
+    "49",
+    "49",
+    "49",
+    "49"
+   ]
+  },
+  {
+   "id": "r008-p04",
+   "round": 8,
+   "challenger_record": "8f7481ce-569d-4ed0-9603-c74151e453eb",
+   "question": "The word **MATHEMATICS** contains 11 letters in which the letters M, A, and T each appear twice, and the other letters H, E, I, C, S each appear once.  \nHow many distinct arrangements of all the letters of this word are there such that no two identical letters are adjacent (i.e., the two M’s are not next to each other, the two A’s are not next to each other, and the two T’s are not next to each other)?",
+   "boxed": "2772000",
+   "program": {
+    "ok": true,
+    "output": "2772000",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "2\\,772\\,000",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "2\\,772\\,000",
+     "members": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "2\\,610\\,720",
+     "members": [
+      6
+     ],
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 1,
+   "n_answer_only": 1,
+   "n_accepted": 8,
+   "kept": false,
+   "accepted_answer": "2\\,772\\,000",
+   "solver_records": [
+    "c8fe407d-1baf-435c-84d0-52d00fe4167c",
+    "d707fef4-49e6-46ed-9bcb-5b5c5ed1c3f3",
+    "9d256aa1-8e23-4d73-a299-e8ac370a85ef",
+    "2f387f35-6619-4adf-a641-119e3d97ec9f",
+    "5c125a42-4ba1-4441-9a64-b6f60b8589ea",
+    "949e49b1-87d3-4bca-b735-7d3b37a8f9e2",
+    "d09a6d90-7d84-45ad-8525-1c1982d14d5a",
+    "790cd353-a5d6-465c-9997-20325b3c1a40",
+    "07210779-1a9d-4716-b4e8-ee872f55c106",
+    "c0f6a1d7-a49e-4c3b-95a7-0225244f0567"
+   ],
+   "solver_answers": [
+    "2\\,772\\,000",
+    "2\\,772\\,000",
+    null,
+    "2\\,772\\,000",
+    "2\\,772\\,000",
+    "2\\,772\\,000",
+    "2\\,610\\,720",
+    "2\\,772\\,000",
+    "2\\,772\\,000",
+    "2772000"
+   ]
+  },
+  {
+   "id": "r008-p05",
+   "round": 8,
+   "challenger_record": "472df03f-3fd6-4381-8983-bba967bfee2f",
+   "question": "Let $(x,y)$ be positive integer solutions to the Diophantine equation $x^2-5y^2=1$.  \nDenote by $S$ the set of the five smallest positive integers $x$ that occur in such solutions.  Compute the sum of the elements of $S$.",
+   "boxed": "986289",
+   "program": {
+    "ok": true,
+    "output": "985149",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": false,
+   "status": "valid",
+   "oracle_answer": "985149",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "985149",
+     "members": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "985148",
+     "members": [
+      3
+     ],
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "986109",
+     "members": [
+      7
+     ],
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 8,
+   "kept": false,
+   "accepted_answer": "985149",
+   "solver_records": [
+    "ad868882-881d-4b79-9c5b-5f506ccfcf78",
+    "ed74dbf2-f933-4289-9341-aec7970f7880",
+    "6fb433a4-7df9-45a3-a1da-e234d301d8c8",
+    "b2f911e6-0661-4314-8206-e3d5fc4ce17c",
+    "634838bf-24a7-4f9a-8dbb-8e6e33f54a55",
+    "b26cea80-8adf-4a44-98e8-3082ae0d3dd8",
+    "775e0e2d-f28c-43d6-8e5d-2a66be90a1fe",
+    "8a325454-85eb-4de0-b594-2579a62220bf",
+    "95b497f2-447d-486b-85eb-9fe0979654da",
+    "78c1ffea-e407-40fc-9919-39196ed51f51"
+   ],
+   "solver_answers": [
+    "985149",
+    "985149",
+    "985149",
+    "985148",
+    "985149",
+    "985149",
+    "985149",
+    "986109",
+    "985149",
+    "985149"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 6,
+  "kept": 2,
+  "statuses": {
+   "valid": 6
+  },
+  "mean_accepted_per_problem": 7.33,
+  "answer_only_share": 0.0167,
+  "solver_accuracy_true": 0.6833,
+  "accepted_but_wrong_share": 0.0682,
+  "program_ok_rate": 1.0,
+  "oracle_agrees_with_program": 0.8333,
+  "probe_accuracy": 0.7,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 2892129,
+   "openai/gpt-oss-120b": 95929
+  },
+  "cut_off_calls": {
+   "solver": 8
+  },
+  "empty_replies": {
+   "solver": 1
+  }
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.7,
+  "rows": [
+   {
+    "id": "aimo_validation_aime:0",
+    "answer": "116",
+    "correct": true,
+    "record": "9901f0c4-4a10-4653-85c7-00392b5f1ace"
+   },
+   {
+    "id": "aimo_validation_aime:11",
+    "answer": null,
+    "correct": false,
+    "record": "83093aae-61f6-4447-b0f9-08d927265b02"
+   },
+   {
+    "id": "aimo_validation_aime:12",
+    "answer": "289",
+    "correct": true,
+    "record": "6407b670-2968-4f0f-9d83-65db7a2d2bb5"
+   },
+   {
+    "id": "aimo_validation_aime:13",
+    "answer": null,
+    "correct": false,
+    "record": "04b36266-6a78-458c-8e7d-13193d2584e3"
+   },
+   {
+    "id": "aimo_validation_aime:14",
+    "answer": "247",
+    "correct": true,
+    "record": "08556ea5-dc4b-4f2b-b906-4be3e8c16d33"
+   },
+   {
+    "id": "aime_2025:1",
+    "answer": "70",
+    "correct": true,
+    "record": "fb10099e-e1e5-40a8-a5cc-925a1ae20ce7"
+   },
+   {
+    "id": "aime_2025:10",
+    "answer": "81",
+    "correct": true,
+    "record": "32e02cdf-462c-4f7e-8a52-02b8a3071668"
+   },
+   {
+    "id": "aime_2025:11",
+    "answer": "259",
+    "correct": true,
+    "record": "af87d8af-97ef-43b5-8b1b-a5ceee36ffbd"
+   },
+   {
+    "id": "aime_2025:12",
+    "answer": "510",
+    "correct": true,
+    "record": "2e327b1b-34bb-4c39-a8b0-62c038c5e014"
+   },
+   {
+    "id": "aime_2025:13",
+    "answer": "\\frac{337}{3}",
+    "correct": false,
+    "record": "5da09b3e-610c-45fc-b63d-cf73f1b9f166"
+   }
+  ]
+ }
+}

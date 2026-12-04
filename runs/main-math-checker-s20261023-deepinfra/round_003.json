@@ -1,0 +1,376 @@
+{
+ "round": 3,
+ "items": [
+  {
+   "id": "r003-p00",
+   "round": 3,
+   "challenger_record": "a0a8a807-9e23-413a-951d-d48228843d12",
+   "question": null,
+   "boxed": "80",
+   "program": {
+    "ok": true,
+    "output": "80",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": true,
+   "status": "unparsed"
+  },
+  {
+   "id": "r003-p01",
+   "round": 3,
+   "challenger_record": "a4697203-bb38-4fa1-9940-c68049dcd0d0",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "cut_off"
+  },
+  {
+   "id": "r003-p02",
+   "round": 3,
+   "challenger_record": "7bbd391a-9fb8-4da4-97be-d90d0dd6fabd",
+   "question": "Evaluate\n\n\\[\nS=\\sum_{k=0}^{10}(-1)^k\\,\\frac{\\binom{10}{k}^{\\,2}}{k+1}\n\\]\n\nand express the result as a single reduced fraction.",
+   "boxed": "-\\tfrac{252}{11}",
+   "program": {
+    "ok": true,
+    "output": "-252/11",
+    "error": null,
+    "seconds": 0.562
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "-\\dfrac{252}{11}",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "-\\dfrac{252}{11}",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 1,
+   "n_answer_only": 0,
+   "n_accepted": 9,
+   "kept": false,
+   "accepted_answer": "-\\dfrac{252}{11}",
+   "solver_records": [
+    "5fab6d21-2ab0-4a2a-86c5-a04299fc82e1",
+    "3f9d8326-6591-4863-88e1-2c3acd5f8820",
+    "39f5d4fe-c6f6-449e-b436-35da9c914484",
+    "13242bb9-3661-4d42-812c-278cb2f84d27",
+    "2da303e0-2a19-4cb0-8d1a-9aa87671ed40",
+    "c2b67342-d7bf-4eb8-ad47-3cdff8abd074",
+    "e930887c-0cfb-4925-b059-3b7987b716ff",
+    "6e1901e3-c886-4d9c-89f6-424817c29df8",
+    "fcce4bbc-b769-4c2d-9fca-e7869d60a0b9",
+    "ac5f7ca2-1b52-4a16-9662-19560dbfcd0d"
+   ],
+   "solver_answers": [
+    "-\\dfrac{252}{11}",
+    "-\\dfrac{252}{11}",
+    "-\\dfrac{252}{11}",
+    "\\displaystyle S=\\frac{-252}{11}",
+    "-\\dfrac{252}{11}",
+    "-\\dfrac{252}{11}",
+    null,
+    "-\\displaystyle \\frac{252}{11}",
+    "-\\dfrac{252}{11}",
+    "-\\dfrac{252}{11}"
+   ]
+  },
+  {
+   "id": "r003-p03",
+   "round": 3,
+   "challenger_record": "8d6bc8c0-8b76-4c43-876e-9975e14a1257",
+   "question": "Let \\(A\\) be a \\(4\\times4\\) matrix whose entries are either \\(0\\) or \\(1\\).  Suppose that\neach row contains exactly two \\(1\\)’s and each column also contains exactly two \\(1\\)’s.  \nHow many such matrices exist?",
+   "boxed": "90",
+   "program": {
+    "ok": true,
+    "output": "90",
+    "error": null,
+    "seconds": 0.187
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "90",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "108",
+     "members": [
+      0
+     ],
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "90",
+     "members": [
+      3,
+      6,
+      7,
+      8
+     ],
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "\\,72+18=90\\,",
+     "members": [
+      4,
+      9
+     ],
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "6+24+6+24+24+6 = 90",
+     "members": [
+      5
+     ],
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 2,
+   "n_answer_only": 0,
+   "n_accepted": 4,
+   "kept": true,
+   "accepted_answer": "90",
+   "solver_records": [
+    "790faa90-2173-4656-95a0-3590d6f9e427",
+    "873eb9d6-43f5-4b60-ba9b-0fcc65bde5d0",
+    "a4cf5de5-fea3-481c-aefc-3534a62de977",
+    "fb5c583a-6d6f-40ed-805a-a599a8c6d6f0",
+    "a81b2fbb-204f-4fe0-b3d6-a39b94b3423a",
+    "bf78ab16-ce76-4aa3-9ffc-61272bc096ad",
+    "2db70375-37b6-4ad0-a213-6071336dc9a2",
+    "c6ef8a0a-de32-4797-938a-c6169a493166",
+    "94a41ae7-e695-4285-8ad8-8d88da734066",
+    "21ac3c89-f0cd-431b-9787-778186bbafd2"
+   ],
+   "solver_answers": [
+    "108",
+    null,
+    null,
+    "90",
+    "\\,72+18=90\\,",
+    "6+24+6+24+24+6 = 90",
+    "90",
+    "90",
+    "90",
+    "72+18 = 90"
+   ]
+  },
+  {
+   "id": "r003-p04",
+   "round": 3,
+   "challenger_record": "d285c470-41a0-427d-bee7-0f46f459fed3",
+   "question": "How many distinct 12‑digit positive integers can be formed from the digits 0,1,…,9 such that\n\n* each of the ten digits appears at least once;\n* no digit appears more than twice;\nand the first digit is non‑zero (so the number really has twelve digits).\n\nCompute this number.",
+   "boxed": "4849891200",
+   "program": {
+    "ok": true,
+    "output": "4849891200",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "4\\,849\\,891\\,200",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "4\\,849\\,891\\,200",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      6,
+      7,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "~898\\,128\\,000 + 3\\,951\\,763\\,200\n      = 4\\,849\\,891\\,200~",
+     "members": [
+      4
+     ],
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "4\\,670\\,265\\,600",
+     "members": [
+      5
+     ],
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "\\text{Total} = \\text{Case A}+\\text{Case B}\n        = 2\\,175\\,465\\,600+4\\,849\\,891\\,200\n        = 7\\,025\\,356\\,800",
+     "members": [
+      8
+     ],
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 7,
+   "kept": true,
+   "accepted_answer": "4\\,849\\,891\\,200",
+   "solver_records": [
+    "6403a28f-6705-4301-a8e3-2d37b3422fbb",
+    "4886a598-3668-41d0-b076-47d20ac21cf7",
+    "d9a7d387-c64c-4241-8392-e0b10563d6e1",
+    "d6fbfe2b-c7ba-496c-a259-53d43032f947",
+    "237e911e-85ee-4589-b734-7d6cf972d227",
+    "5c34cfc9-3536-45fd-9f44-4ca0f277f12e",
+    "acdee11d-510f-46e7-b70b-ac6de6210f78",
+    "f6d25f1d-601c-4389-b96b-346c2c951c32",
+    "bbe40e3e-bed1-44aa-9911-a5f8b92af313",
+    "28cafdec-3de0-47ab-a73b-dd74bb1c22de"
+   ],
+   "solver_answers": [
+    "4\\,849\\,891\\,200",
+    "4\\,849\\,891\\,200",
+    "4\\,849\\,891\\,200",
+    "4\\,849\\,891\\,200",
+    "~898\\,128\\,000 + 3\\,951\\,763\\,200\n      = 4\\,849\\,891\\,200~",
+    "4\\,670\\,265\\,600",
+    "4\\,849\\,891\\,200",
+    "4\\,849\\,891\\,200",
+    "\\text{Total} = \\text{Case A}+\\text{Case B}\n        = 2\\,175\\,465\\,600+4\\,849\\,891\\,200\n        = 7\\,025\\,356\\,800",
+    "4\\,849\\,891\\,200"
+   ]
+  },
+  {
+   "id": "r003-p05",
+   "round": 3,
+   "challenger_record": "4c4c9343-e63d-43f2-8d0c-0c6bc346d4b2",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "cut_off"
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 3,
+  "kept": 2,
+  "statuses": {
+   "unparsed": 1,
+   "cut_off": 2,
+   "valid": 3
+  },
+  "mean_accepted_per_problem": 6.67,
+  "answer_only_share": 0.0,
+  "solver_accuracy_true": 0.6667,
+  "accepted_but_wrong_share": 0.0,
+  "program_ok_rate": 0.6667,
+  "oracle_agrees_with_program": 1.0,
+  "probe_accuracy": 0.5,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 1204332,
+   "openai/gpt-oss-120b": 41825
+  },
+  "cut_off_calls": {
+   "challenger": 2,
+   "solver": 8
+  },
+  "empty_replies": {}
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.5,
+  "rows": [
+   {
+    "id": "aimo_validation_aime:0",
+    "answer": "116",
+    "correct": true,
+    "record": "43fead3d-8a77-437f-9bac-eef0fa9000ad"
+   },
+   {
+    "id": "aimo_validation_aime:11",
+    "answer": null,
+    "correct": false,
+    "record": "76bd3df3-c3ff-4522-a6d2-c29a989e2e87"
+   },
+   {
+    "id": "aimo_validation_aime:12",
+    "answer": "289",
+    "correct": true,
+    "record": "7c038f63-4f20-497a-98f3-59f01a6beffb"
+   },
+   {
+    "id": "aimo_validation_aime:13",
+    "answer": null,
+    "correct": false,
+    "record": "f2d2e274-7728-4896-bbc6-a1f4248ad38a"
+   },
+   {
+    "id": "aimo_validation_aime:14",
+    "answer": "247",
+    "correct": true,
+    "record": "21c4bdac-ef1a-4df4-869e-85c4ba00a1c2"
+   },
+   {
+    "id": "aime_2025:1",
+    "answer": "70",
+    "correct": true,
+    "record": "85396486-f26e-440b-8805-1cc70ea6beae"
+   },
+   {
+    "id": "aime_2025:10",
+    "answer": null,
+    "correct": false,
+    "record": "fbdb21f9-8fd4-470b-9076-68ff8269a4ee"
+   },
+   {
+    "id": "aime_2025:11",
+    "answer": "259",
+    "correct": true,
+    "record": "230d55ae-f702-4647-9958-0f96a2793de7"
+   },
+   {
+    "id": "aime_2025:12",
+    "answer": null,
+    "correct": false,
+    "record": "a71b275d-c438-4047-a1eb-70ae5eb10888"
+   },
+   {
+    "id": "aime_2025:13",
+    "answer": null,
+    "correct": false,
+    "record": "5ed5c82e-d5ea-4c44-8e64-76d1bb4eb7fd"
+   }
+  ]
+ }
+}

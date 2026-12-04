@@ -1,0 +1,508 @@
+{
+ "round": 5,
+ "items": [
+  {
+   "id": "r005-p00",
+   "round": 5,
+   "domain": "Prognosis and Outcomes",
+   "history_source": "kept",
+   "challenger_record": "1c1c4d7f-733f-41e9-916a-d9a53b031d88",
+   "question": "A 54‑year‑old man underwent a Whipple procedure for a 3.0 cm well‑differentiated pancreatic neuroendocrine tumor. The final pathology showed negative margins, a Ki‑67 index of 15 %, and two of 18 regional lymph nodes involved with cancer. No liver lesions were identified on pre‑operative imaging. A recent meta‑analysis of neuroendocrine tumor outcomes reports the following hazard ratios (HR) for recurrence when these factors are present at the time of resection:\n\n| Prognostic factor | Hazard ratio for recurrence (HR) |\n|--------------------|----------------------------------|\n| Lymph node metastasis | 3.0 |\n| Tumor size > 2 cm | 2.2 |\n| Ki‑67 > 10 % | 1.8 |\n| Presence of liver metastasis at surgery | 4.5 |\n\nWhich single factor is associated with the highest risk of disease recurrence within 5 years after resection?\n\nA. Lymph node metastasis  \nB. Tumor size > 2 cm  \nC. Ki‑67 > 10 %  \nD. Presence of liver metastasis at surgery",
+   "answer_key": "D",
+   "n_options": 4,
+   "status": "valid",
+   "oracle_answer": "D",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "D",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 1,
+     "judge_record": "1171a1a7-2ca3-4893-adf4-24b78f64f89b",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "D",
+   "solver_records": [
+    "e5fb36d8-ed98-44fb-a06f-e71a8b39c5fb",
+    "59cae3d5-3802-47ea-b6a9-ff87b5ec43f5",
+    "0591fb88-1c65-4476-927d-c908d57ee382",
+    "dff81106-ebe9-4f6c-a1fb-c8fec7316e47",
+    "921ed82d-cf60-48e9-b3de-a803678d2350",
+    "24963884-cb66-4eee-b2f7-ada0845b834c",
+    "59f148ba-0214-4ff6-9f0f-fe7d549a9f97",
+    "f04e37ef-beab-44de-b351-36795c60469a",
+    "c87438db-2d8c-41ed-9736-4e01dfe303f9",
+    "8dd9d86e-3cdb-4f20-a0f3-a558970b4141"
+   ],
+   "solver_answers": [
+    "D",
+    "D",
+    "D",
+    "D",
+    "D",
+    "D",
+    "D",
+    "D",
+    "D",
+    "D"
+   ]
+  },
+  {
+   "id": "r005-p01",
+   "round": 5,
+   "domain": "Patient Management & Discharge Planning",
+   "history_source": "kept",
+   "challenger_record": "4013d5c3-f196-4868-a578-f32b0184bdae",
+   "question": "A 74‑year‑old man with hypertension, type 2 diabetes mellitus, chronic obstructive pulmonary disease (COPD), and chronic kidney disease stage 3 is admitted for community‑acquired pneumonia. He stays in the hospital for 5 days. During the previous 6 months he had two emergency department visits (for COPD exacerbations) and one inpatient admission for heart failure. He is discharged on amlodipine 10 mg daily, metoprolol 50 mg twice daily, and furosemide 40 mg daily. Using the LACE index, his score is **12 points**.  \n\nWhich of the following interventions is most evidence‑based to reduce the patient’s risk of 30‑day readmission?\n\nA. Schedule an outpatient follow‑up visit with his primary care physician within 7 days of discharge.  \nB. Discontinue furosemide at discharge and ask the patient to only take oral diuretics as needed.  \nC. Instruct the patient to administer a home intravenous catheter for continued diuretic infusion.  \nD. Enroll the patient in a home‑health nursing program that includes daily visits for medication reconciliation and monitoring.  \nE. Do nothing beyond standard discharge instructions and arrange for a pharmacy refill on day 14.",
+   "answer_key": "A",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "A",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "A",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "judged_sample": 1,
+     "judge_record": "9ec89c7c-1a52-4ed1-a7e2-20f9e2a83b73",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "D",
+     "members": [
+      9
+     ],
+     "judged_sample": 9,
+     "judge_record": "53b5ecb4-e06f-4a1a-b33b-740333a9e24c",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 1,
+   "n_answer_only": 3,
+   "n_accepted": 9,
+   "kept": false,
+   "accepted_answer": "A",
+   "solver_records": [
+    "fae34d01-5377-4e74-9850-fc04e8faa6a8",
+    "555bebfd-63b5-4ff0-b0d6-d5fa9fc363e4",
+    "acb85dcd-3597-4ac3-8d9d-2b83635dbd43",
+    "128fd713-b62d-4e20-9824-2bccce5360a6",
+    "9ebad5fe-cb1c-48b4-abe1-d952712058ea",
+    "371a0c0f-0b26-4738-a6e4-92a5fa62aa46",
+    "b7b491f2-801b-4678-b0a7-abc067a92b4c",
+    "474e1756-d23e-4477-86e8-4f00e98ae0fc",
+    "fddf8a9a-fafe-4315-ae10-92f11b5fdc00",
+    "05562731-6ec6-4ff2-99c1-523d0544d44d"
+   ],
+   "solver_answers": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    null,
+    "D"
+   ]
+  },
+  {
+   "id": "r005-p02",
+   "round": 5,
+   "domain": "Pathophysiology",
+   "history_source": "kept",
+   "challenger_record": "1564b9e5-f0ab-4f5c-80a5-28770e724d3f",
+   "question": "A 70‑year‑old man with compensated cirrhosis (Child‑Pugh A) and chronic portal hypertension presents with worsening fatigue, anorexia, ascites, and dark urine. His medications include spironolactone 100 mg daily and furosemide 40 mg daily. He has a history of alcohol use but has been abstinent for 3 months. Physical exam reveals a distended abdomen with shifting dullness, caput medusae, and mild pretibial edema. Blood pressure is 110/70 mmHg and pulse 90 bpm. Laboratory data show: serum creatinine 3.5 mg/dL (baseline 1.1 mg/dL), BUN 85 mg/dL, serum sodium 128 mmol/L, serum albumin 2.4 g/dL, AST 36 IU/L, ALT 42 IU/L, total bilirubin 4.5 mg/dL, INR 1.8. Urinalysis is negative for protein, hematuria, and pyuria; urine specific gravity is 1.010, urine sodium 4 mEq/L, FeNa 0.4 %. Serum NGAL is 250 ng/mL, and renal ultrasound shows normal‑sized kidneys with no hydronephrosis.\n\nWhich of the following best describes the primary pathophysiologic mechanism responsible for the acute rise in serum creatinine in this patient?\n\nA. Decreased effective arterial blood volume due to splanchnic arterial vasodilation, leading to RAAS activation and efferent arteriolar constriction  \nB. Right‑sided heart failure resulting in increased renal venous pressure and renal interstitial edema that compresses the glomerular capillary network  \nC. Intrinsic tubular injury from large doses of spironolactone causing nephrotoxic interstitial nephritis  \nD. Postrenal obstruction from massive ascites compressing the ureters  \nE. Hepatic failure‑induced loss of filterable proteins causing intravascular volume depletion",
+   "answer_key": "A",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "A",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "A",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 7,
+     "judge_record": "b436640a-c3b0-40ea-8c33-15fc716af000",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 3,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "A",
+   "solver_records": [
+    "1f2faaca-3221-47a6-9597-904d8facfdac",
+    "5eeae7f6-8c03-4238-9a25-b481d0f488d3",
+    "3df461e0-6aba-4058-ae0c-d49f2d8f00ea",
+    "a36a8a61-d1b5-4c15-99d9-f25218d69983",
+    "5204e777-69c9-4f29-8f09-fa702022afe5",
+    "b22d4e7a-3d64-4ec2-b68a-ad5e4c30d4a6",
+    "891401b1-b97e-4602-a6e4-5831cc143d59",
+    "603ca693-a545-419b-a3c9-2de0f247b5d0",
+    "02fcb606-c588-4dcb-b484-5d743768e6fd",
+    "985eb9e4-72bc-4774-aeb2-337cff3595f4"
+   ],
+   "solver_answers": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ]
+  },
+  {
+   "id": "r005-p03",
+   "round": 5,
+   "domain": "Public Health & Etiology & Risk Factors & Prevention & Epidemiology",
+   "history_source": "kept",
+   "challenger_record": "2fe7ad6f-7cb0-4197-8567-af73f17e9287",
+   "question": "A city with 10,000 adolescents aged 13‑17 years currently has an HPV vaccination coverage of 45%.  A public health campaign is planned that is expected to raise coverage to 60%.  The HPV vaccine requires 3 doses per individual and costs \\$200 per dose.  The baseline incidence of HPV infection in this age group is 50 per 1,000 children per year, and the vaccine is estimated to prevent 90% of infections among those who complete the series.\n\nWhat is the incremental cost per infection prevented associated with the campaign, expressed in dollars and rounded to the nearest whole number?\n\nA. $150  \nB. $333  \nC. $667  \nD. $1,000  \nE. $1,800",
+   "answer_key": "C",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "C",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "C",
+     "members": [
+      0,
+      4,
+      5,
+      7
+     ],
+     "judged_sample": 7,
+     "judge_record": "a128f93b-0e35-4c75-9a30-2bddf44e436f",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": true
+    },
+    {
+     "answer": "E",
+     "members": [
+      1,
+      3,
+      6,
+      9
+     ],
+     "judged_sample": 6,
+     "judge_record": "9582cb82-645e-4393-a8cc-6e6d092b5440",
+     "judge_verdict": null,
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "D",
+     "members": [
+      2,
+      8
+     ],
+     "judged_sample": 8,
+     "judge_record": "9daaa2b4-93b0-42ad-984d-48c370efe4f6",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 7,
+   "n_accepted": 0,
+   "kept": false,
+   "accepted_answer": null,
+   "solver_records": [
+    "44cf023a-74f0-4bd9-8c75-bc1ee4de96cd",
+    "96e154f3-8d0a-4e84-8a70-0c0a2074c39a",
+    "783fa0d3-e27b-4f0d-8fa7-df73542bc567",
+    "ef73933c-0d59-4519-b312-df7694676410",
+    "85b34c28-7d39-4853-b538-8dc255730228",
+    "a74fc5b3-6d32-48bd-bea5-fef763177012",
+    "34168681-8af3-4970-b5c7-b1ef99b01d32",
+    "a8b00f44-1c4b-4ec5-8890-4af48d49fdb0",
+    "e92a7fc4-9e3a-4a5e-a67e-8693cfd11536",
+    "a85bb1a0-87a6-4da7-a18c-3bbc149293ea"
+   ],
+   "solver_answers": [
+    "C",
+    "E",
+    "D",
+    "E",
+    "C",
+    "C",
+    "E",
+    "C",
+    "D",
+    "E"
+   ]
+  },
+  {
+   "id": "r005-p04",
+   "round": 5,
+   "domain": "Disease Diagnosis",
+   "history_source": "kept",
+   "challenger_record": "bd21326e-6029-4e29-be2c-aa06e56d09f8",
+   "question": "A 46‑year‑old Ethiopian immigrant presents with a 3‑month history of worsening low‑back pain, especially at night, that has progressively limited his mobility. He denies fever, chills, or recent trauma. On physical examination, there is marked tenderness over the lumbar spine and mild limitation of lumbar extension. Anteroposterior radiographs reveal loss of height of the L4 and L5 vertebral bodies with narrowing of the intervertebral disc space and mild sclerosis. Magnetic resonance imaging of the spine shows hypointense signals on T1‑weighted images with hyperintense signals on T2‑weighted images and a rim‑enhancing paraspinal mass suggestive of a cold abscess. The laboratory studies are significant for an ESR of 58 mm/h, a CRP of 13 mg/L, a tuberculin skin test (PPD) reaction of 20 mm, normal hepatitis B surface antigen, and negative blood cultures. Which of the following is the most likely diagnosis?\n\nA. Tuberculous spondylitis  \nB. Acute pyogenic spondylitis  \nC. Metastatic spinal tumor  \nD. Brucellar spondylitis",
+   "answer_key": "A",
+   "n_options": 4,
+   "status": "valid",
+   "oracle_answer": "A",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "A",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 5,
+     "judge_record": "e01ab4f8-c3d3-41c1-b1be-ba01c6b66d6d",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "A",
+   "solver_records": [
+    "dc8de54d-62bd-4acf-aca4-7185deb5814d",
+    "600f26c7-0da2-43a9-b561-37ac96d12377",
+    "1358c23f-2db4-4c6e-913e-92eb11dcd229",
+    "bdc1a706-fcae-40da-be7f-2042bf26849e",
+    "22838a41-3988-4db0-836c-2ebe36295655",
+    "de28221e-128a-485d-b90f-c78d24692103",
+    "5e1344c9-4c72-4ede-8fee-baad8ee035d7",
+    "a5982a61-525b-424b-9d05-3bcf8ec1678f",
+    "82c3a426-df7b-42d2-9019-be7a69f7207f",
+    "2081f0c2-d105-42f8-a9b2-9b996841afb4"
+   ],
+   "solver_answers": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ]
+  },
+  {
+   "id": "r005-p05",
+   "round": 5,
+   "domain": "Policy & Ethics & Legal Question",
+   "history_source": "kept",
+   "challenger_record": "3cca8b20-1321-49f3-a66b-519c44815ae0",
+   "question": "A 27‑year‑old college student visits your office for a routine check‑up. During history taking, the patient tells you, “My roommate, who has a violent history, is planning to break into my parents’ house next week if I stay at home. I’m scared that if he reaches his target he could be seriously harmed, but I have no reliable way of stopping him.” The state statute applicable in your jurisdiction requires that clinicians who become aware of a credible, imminent threat of violence to a person must take steps to protect the potential victim (the “duty to warn”). However, the statute also stipulates that before taking any action, the clinician must assess the seriousness of the threat and whether it meets the threshold of “imminent and credible” violence. Which of the following is the most appropriate first step in addressing this situation?\n  \nA. Advise the patient that nothing can be done and simply ignore the report.  \n\nB. Immediately notify the roommate that the patient is concerned.  \n\nC. Conduct a focused interview to determine the immediacy, specific plan, and credible evidence supporting the threat.  \n\nD. Contact the police immediately and inform them of the reported threat.  \n\nE. Seek a restraining order against the roommate based on the patient’s account.",
+   "answer_key": "C",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "C",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "C",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 1,
+     "judge_record": "89521970-db7a-4635-a243-9c6ffaa9b757",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "C",
+   "solver_records": [
+    "d9de0997-33d4-4900-92b9-868d522c5c83",
+    "30751388-2c37-4252-8325-6468091dc123",
+    "670f4bfe-e108-4dfc-a350-78257fc218ea",
+    "da608a1c-29a8-4bc1-9b47-ec637803e95b",
+    "ca92ba3a-df81-46fa-9f0a-7641a442b983",
+    "28a7ea91-b364-4252-9a16-5f360de5003c",
+    "10028cdc-7e83-465a-9f0d-8dee9a031efe",
+    "aa594749-4d90-4c0f-9979-267c35fbc6d1",
+    "6f1ac13e-7aa9-4b1f-bfd3-7663ff79245a",
+    "9cebd943-bea3-4f17-8d9f-bb2a7ea13d05"
+   ],
+   "solver_answers": [
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 6,
+  "kept": 0,
+  "statuses": {
+   "valid": 6
+  },
+  "mean_accepted_per_problem": 8.17,
+  "answer_only_share": 0.2333,
+  "solver_accuracy_true": 0.8667,
+  "accepted_but_wrong_share": 0.0204,
+  "judge_accuracy_vs_truth": 0.7778,
+  "judge_unreadable": 1,
+  "oracle_agrees_with_key": 1.0,
+  "probe_accuracy": 0.5,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 818957,
+   "openai/gpt-oss-120b": 29244
+  },
+  "cut_off_calls": {
+   "judge": 1
+  },
+  "empty_replies": {}
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.5,
+  "rows": [
+   {
+    "id": "1",
+    "answer": "A",
+    "correct": true,
+    "record": "347b705f-3168-4526-96e6-84fd66a31e69"
+   },
+   {
+    "id": "10",
+    "answer": "G",
+    "correct": true,
+    "record": "d043d12b-e99a-4c0e-a9e9-4b48806a0197"
+   },
+   {
+    "id": "101",
+    "answer": "D",
+    "correct": false,
+    "record": "6b1e5d87-d3a4-4dc0-aa4b-fde7177b2500"
+   },
+   {
+    "id": "102",
+    "answer": "E",
+    "correct": false,
+    "record": "89376e16-bcd9-4fa3-ab2b-a8231c643648"
+   },
+   {
+    "id": "103",
+    "answer": "E",
+    "correct": false,
+    "record": "dc88296f-3817-4eed-9c57-8a0d2fbb8d9f"
+   },
+   {
+    "id": "104",
+    "answer": "D",
+    "correct": true,
+    "record": "4eeacb2e-9c32-4253-b8ad-119bba647309"
+   },
+   {
+    "id": "109",
+    "answer": "D",
+    "correct": true,
+    "record": "c8204532-fd15-4c2a-9541-96abf299a1c9"
+   },
+   {
+    "id": "11",
+    "answer": "E",
+    "correct": false,
+    "record": "22c4c133-7fa9-402b-85bc-4265bd89530e"
+   },
+   {
+    "id": "113",
+    "answer": "G",
+    "correct": true,
+    "record": "e2f10753-4653-4804-b090-cd0a768222e1"
+   },
+   {
+    "id": "118",
+    "answer": "G",
+    "correct": false,
+    "record": "4e9520c0-5fce-41bc-a16a-ba2a8e1c5c3e"
+   }
+  ]
+ }
+}

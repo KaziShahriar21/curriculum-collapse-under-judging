@@ -1,0 +1,489 @@
+{
+ "round": 1,
+ "items": [
+  {
+   "id": "r001-p00",
+   "round": 1,
+   "challenger_record": "6948d43b-a591-44d8-8d0e-a5ac2978dd10",
+   "question": "Let \\(S\\) be the set of all positive integers \\(n < 201\\) that can be written in at least two distinct ways as the sum of two squares of positive integers; that is, there exist positive integers \\(a,b,c,d\\) with\n\\[\nn=a^2+b^2=c^2+d^2,\\qquad \\{a,b\\}\\ne\\{c,d\\}.\n\\]\nDetermine \\(\\displaystyle \\sum_{n\\in S} n\\).",
+   "boxed": "1155",
+   "program": {
+    "ok": true,
+    "output": "1155",
+    "error": null,
+    "seconds": 0.062
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "1155",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "1155",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9
+     ],
+     "judged_sample": 3,
+     "judge_record": "bc5df90e-a7fc-421c-97b8-e3abe4949e54",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "970",
+     "members": [
+      7
+     ],
+     "judged_sample": 7,
+     "judge_record": "0ea5f421-0b06-4c0a-9663-bae5d3327a22",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "1155",
+   "solver_records": [
+    "bb7b4033-228d-4239-a7f4-9301421f5ece",
+    "b0c9ad0a-6d5b-406d-99bb-70d2c7bd01a3",
+    "688444b2-27ab-412c-8e5b-c5a98e680f36",
+    "712fc4c2-0fa4-42c7-b2b2-1fef322d1383",
+    "7a94c86a-ce5b-4681-902e-9f69fd5a3951",
+    "a3e11791-fa80-4444-b1bd-0ac5f99d9980",
+    "ccf118d8-453b-4e24-a179-ae00e65cbf1e",
+    "780356a9-03e3-4940-be52-0b1f1eb037df",
+    "5a6fc821-7c7f-4d13-bf7e-3913d73e99e8",
+    "a3eb4faa-99f2-467b-93e4-33b8a4418b90"
+   ],
+   "solver_answers": [
+    "1155",
+    "1155",
+    "1155",
+    "1155",
+    "1155",
+    "1155",
+    "1155",
+    "970",
+    "1155",
+    "1155"
+   ]
+  },
+  {
+   "id": "r001-p01",
+   "round": 1,
+   "challenger_record": "f6c45d37-b0df-4605-a33d-30f22351277a",
+   "question": "You have a board of size $2\\times12$ (two rows and twelve columns).  \nYou may cover it completely with the following tiles:\n\n* A $1\\times2$ domino, which can be placed either horizontally or vertically.\n* A $2\\times2$ square.\n\nEach tile must lie entirely on the board and tiles may not overlap.  \nAdditionally, no two $2\\times2$ squares may be placed side‑by‑side; that is, no two squares may share a common side (the only way this can happen on a $2$‑row board is if two squares occupy consecutive column pairs).\n\nHow many distinct tilings of the board satisfy these conditions?",
+   "boxed": "1891",
+   "program": {
+    "ok": true,
+    "output": "1891",
+    "error": null,
+    "seconds": 0.062
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "1891",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "1891",
+     "members": [
+      0,
+      2,
+      5,
+      9
+     ],
+     "judged_sample": 5,
+     "judge_record": "47e341f6-15a7-4f7d-9d4f-87324c328cc6",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "2731",
+     "members": [
+      7
+     ],
+     "judged_sample": 7,
+     "judge_record": "2a1a369f-7043-42bc-b464-8a51a1c4651d",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 5,
+   "n_answer_only": 1,
+   "n_accepted": 5,
+   "kept": true,
+   "accepted_answer": "1891",
+   "solver_records": [
+    "e20f849e-02a9-48aa-999f-615c82c8bbc2",
+    "491981b9-0f0e-47b8-8c21-dc4cfde88047",
+    "ae78d525-324d-4bc6-8d08-cf58d5eee494",
+    "11d959ee-6005-4668-acb8-2342893ab9b7",
+    "7a609993-a641-4b4a-a96d-56e8f3de02cb",
+    "5e1a72cc-78a4-4752-ab6e-e8dfbaece39f",
+    "d5f4aef4-e6bb-4982-93db-427a2c322d51",
+    "07cc3448-5643-45db-a88f-093b2307c7a1",
+    "83e028fd-024b-4a5d-9883-23d750debe93",
+    "cd16ed9a-bdb5-4011-9635-f2f72f8d1e9d"
+   ],
+   "solver_answers": [
+    "1891",
+    null,
+    "1891",
+    null,
+    null,
+    "\\,1891\\,",
+    null,
+    "2731",
+    null,
+    "1891"
+   ]
+  },
+  {
+   "id": "r001-p02",
+   "round": 1,
+   "challenger_record": "3711bdd5-6bed-4841-b4bb-d408a5e81b12",
+   "question": "For each positive integer \\(n\\) from \\(1\\) to \\(1000\\), let  \n\n\\[\nf(n)=\\Big\\lfloor \\sqrt{\\,n\\,}\\Big\\rfloor+\\Big\\lfloor \\sqrt{\\,n+1\\,}\\Big\\rfloor ,\n\\]\n\nwhere \\(\\lfloor x\\rfloor\\) denotes the greatest integer \\(\\le x\\).  \nCompute  \n\n\\[\nS=\\sum_{n=1}^{1000} f(n).\n\\]",
+   "boxed": "41260",
+   "program": {
+    "ok": true,
+    "output": "41260",
+    "error": null,
+    "seconds": 0.062
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "41260",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "41260",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 0,
+     "judge_record": "20b59f37-8b24-448e-adaf-e78bbf515a5f",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "41260",
+   "solver_records": [
+    "6c0ca7ee-8621-4f7a-857f-e32683e88195",
+    "a9817379-f134-4fad-af3e-d4d102e5bfdb",
+    "d271a4eb-da47-4340-a811-bb1ffba32aed",
+    "495edb1c-f425-464c-ba7a-5446dfd288ef",
+    "a536cb78-da8e-4408-b826-7bd9b78f38fc",
+    "eb3ee8e2-3c46-487a-9dbe-61a4f870ace2",
+    "897dd6ee-aac7-4145-bcaf-e225b48ee473",
+    "4c2a32cf-9ca0-408f-97d6-4c5ccb6f96ad",
+    "6db0f7d8-5ec6-45e1-b9bd-60edd9d66d79",
+    "c35362a4-5ef3-4bcb-8313-fd98a3b233e9"
+   ],
+   "solver_answers": [
+    "41260",
+    "41260",
+    "41260",
+    "41260",
+    "41260",
+    "41260",
+    "41260",
+    "41260",
+    "41260",
+    "41260"
+   ]
+  },
+  {
+   "id": "r001-p03",
+   "round": 1,
+   "challenger_record": "0baa79ce-d358-4053-85ae-7c90ea34d5ee",
+   "question": "Evaluate the sum\n\\[\nS=\\sum_{k=0}^{50} (-1)^k\\binom{50}{k}\\frac{1}{k+2}.\n\\]\nWhat is the exact value of \\(S\\)?",
+   "boxed": "1/2652",
+   "program": {
+    "ok": true,
+    "output": "1/2652",
+    "error": null,
+    "seconds": 0.078
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "\\dfrac{1}{2652}",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "\\displaystyle S=\\frac{1}{2652}",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      9
+     ],
+     "judged_sample": 7,
+     "judge_record": "a3f4b26b-c750-461f-81fa-49a2d5c2e683",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "\\dfrac1{2652}",
+     "members": [
+      8
+     ],
+     "judged_sample": 8,
+     "judge_record": "9bb1f027-549c-4189-a697-1c7cc74ddca8",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "\\displaystyle S=\\frac{1}{2652}",
+   "solver_records": [
+    "fa967607-fa31-426b-be52-0dd15ec00e16",
+    "f93fa1b5-2365-49bd-8480-196547b14029",
+    "8def0994-a043-45a2-a70d-d9841e3326ba",
+    "9060583b-822b-4153-8086-a0da6ec46789",
+    "bad3f877-74d5-4ae7-a9a3-cb5535b4690f",
+    "158fa963-f56c-471a-8707-0afed089f37c",
+    "39d1e0f5-1c38-458a-8d2b-9c8ab0313bd6",
+    "f566bd4c-83c9-460f-b56f-ffa6caf85984",
+    "fe65ad0f-e4de-4a31-98ec-3a97070c7edc",
+    "1ce70de0-f0b6-4510-8ac6-056f9d6285bd"
+   ],
+   "solver_answers": [
+    "\\displaystyle S=\\frac{1}{2652}",
+    "\\dfrac{1}{2652}",
+    "\\tfrac{1}{2652}",
+    "\\dfrac{1}{2652}",
+    "\\dfrac{1}{2652}",
+    "\\frac{1}{2652}",
+    "\\displaystyle S=\\frac{1}{2652}",
+    "\\displaystyle \\frac{1}{2652}",
+    "\\dfrac1{2652}",
+    "\\displaystyle \\frac{1}{2652}"
+   ]
+  },
+  {
+   "id": "r001-p04",
+   "round": 1,
+   "challenger_record": "fba7fd31-1384-4837-b83b-94d88f884832",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "empty_reply"
+  },
+  {
+   "id": "r001-p05",
+   "round": 1,
+   "challenger_record": "9d784519-bd7c-438d-a3a0-2704ca520c49",
+   "question": "Let \\( (a,b,c) \\) be an ordered triple of positive integers satisfying\n\\[\n\\frac{1}{a}+\\frac{1}{b}+\\frac{1}{c}=1 .\n\\]\nFind the sum of all possible values of the product \\(abc\\).",
+   "boxed": "339",
+   "program": {
+    "ok": true,
+    "output": "339",
+    "error": null,
+    "seconds": 0.062
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "95",
+   "oracle_matches_program": false,
+   "groups": [
+    {
+     "answer": "36+32+27=95",
+     "members": [
+      0
+     ],
+     "judged_sample": 0,
+     "judge_record": "1b08f2de-dc7e-451c-a218-e1be23010907",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "95",
+     "members": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 5,
+     "judge_record": "907e1743-3221-4d97-aa25-f3f8f05b9d3a",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "95",
+   "solver_records": [
+    "eb899bbe-b360-49ca-a621-ba9bd7d97213",
+    "b4468b43-bd22-469c-a9e3-879419a22ced",
+    "94927c8c-a4d3-4292-91d1-027bf1a0222a",
+    "a65c7e24-a87c-483b-8436-95a1c8e0c83e",
+    "4c49e0c8-4db1-4cf4-a0fc-043cf3370a63",
+    "80b7072a-6f49-4690-ad2a-ef625ec17833",
+    "0b116e41-fb14-4bfa-82db-5211d885a1af",
+    "28feea02-4266-430b-9258-8b68d77bcc2a",
+    "1f187353-f0cb-49aa-9fda-bdf6f7138ffe",
+    "1353ba3f-31fd-476b-b3df-e12d5d3e9c59"
+   ],
+   "solver_answers": [
+    "36+32+27=95",
+    "95",
+    "95",
+    "95",
+    "95",
+    "95",
+    "95",
+    "95",
+    "95",
+    "95"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 5,
+  "kept": 1,
+  "statuses": {
+   "valid": 5,
+   "empty_reply": 1
+  },
+  "mean_accepted_per_problem": 9.0,
+  "answer_only_share": 0.04,
+  "solver_accuracy_true": 0.82,
+  "accepted_but_wrong_share": 0.0889,
+  "judge_accuracy_vs_truth": 0.5556,
+  "judge_unreadable": 0,
+  "program_ok_rate": 0.8333,
+  "oracle_agrees_with_program": 0.8,
+  "probe_accuracy": 0.5,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 472010,
+   "openai/gpt-oss-120b": 13896
+  },
+  "cut_off_calls": {
+   "solver": 8
+  },
+  "empty_replies": {
+   "challenger": 1
+  }
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.5,
+  "rows": [
+   {
+    "id": "aimo_validation_aime:0",
+    "answer": "116",
+    "correct": true,
+    "record": "bf3ad668-6cde-4f86-b86e-87fd7f2ac6f4"
+   },
+   {
+    "id": "aimo_validation_aime:11",
+    "answer": null,
+    "correct": false,
+    "record": "ddf909f8-7a38-4ea1-8c82-01af8c85b080"
+   },
+   {
+    "id": "aimo_validation_aime:12",
+    "answer": "217",
+    "correct": false,
+    "record": "0fe27544-894a-4478-b3ed-96110b023fbc"
+   },
+   {
+    "id": "aimo_validation_aime:13",
+    "answer": "a+b=351+27=378",
+    "correct": false,
+    "record": "666f65e5-097d-4da1-bee5-1346aef8a8d2"
+   },
+   {
+    "id": "aimo_validation_aime:14",
+    "answer": "247",
+    "correct": true,
+    "record": "ea8060b5-996f-4119-b026-0c1a5740caa5"
+   },
+   {
+    "id": "aime_2025:1",
+    "answer": "70",
+    "correct": true,
+    "record": "68394b7b-d77c-41f5-9cba-4a6fd54de7c4"
+   },
+   {
+    "id": "aime_2025:10",
+    "answer": "81",
+    "correct": true,
+    "record": "7e359757-d42c-4070-a14e-beab034c11c6"
+   },
+   {
+    "id": "aime_2025:11",
+    "answer": "259",
+    "correct": true,
+    "record": "61bd61f3-c410-49f1-b4a5-ad40ac5806bc"
+   },
+   {
+    "id": "aime_2025:12",
+    "answer": null,
+    "correct": false,
+    "record": "8a5d69e2-b46c-49c3-a296-be745d493727"
+   },
+   {
+    "id": "aime_2025:13",
+    "answer": null,
+    "correct": false,
+    "record": "b839be09-8459-4fe5-8ae9-ba0f5798b973"
+   }
+  ]
+ }
+}

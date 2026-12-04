@@ -8,19 +8,19 @@
   },
   {
    "id": "aimo_validation_aime:11",
-   "answer": null,
+   "answer": "229",
    "key": "228",
    "correct": false
   },
   {
    "id": "aimo_validation_aime:12",
-   "answer": "85",
+   "answer": "289",
    "key": "289",
-   "correct": false
+   "correct": true
   },
   {
    "id": "aimo_validation_aime:13",
-   "answer": null,
+   "answer": "200",
    "key": "378",
    "correct": false
   },
@@ -38,9 +38,9 @@
   },
   {
    "id": "aimo_validation_aime:17",
-   "answer": null,
+   "answer": "180",
    "key": "180",
-   "correct": false
+   "correct": true
   },
   {
    "id": "aimo_validation_aime:19",
@@ -50,7 +50,7 @@
   },
   {
    "id": "aimo_validation_aime:20",
-   "answer": null,
+   "answer": "3061",
    "key": "188",
    "correct": false
   },
@@ -80,13 +80,13 @@
   },
   {
    "id": "aimo_validation_aime:28",
-   "answer": "70",
+   "answer": "80",
    "key": "080",
-   "correct": false
+   "correct": true
   },
   {
    "id": "aimo_validation_aime:29",
-   "answer": "241",
+   "answer": "234",
    "key": "244",
    "correct": false
   },
@@ -110,19 +110,19 @@
   },
   {
    "id": "aimo_validation_aime:33",
-   "answer": null,
+   "answer": "\\dfrac13",
    "key": "075",
    "correct": false
   },
   {
    "id": "aimo_validation_aime:35",
-   "answer": "0",
+   "answer": "608",
    "key": "608",
-   "correct": false
+   "correct": true
   },
   {
    "id": "aimo_validation_aime:36",
-   "answer": "997",
+   "answer": "53",
    "key": "349",
    "correct": false
   },
@@ -158,21 +158,21 @@
   },
   {
    "id": "aimo_validation_aime:5",
-   "answer": null,
+   "answer": "657",
    "key": "459",
    "correct": false
   },
   {
    "id": "aimo_validation_aime:51",
-   "answer": null,
+   "answer": "363",
    "key": "363",
-   "correct": false
+   "correct": true
   },
   {
    "id": "aimo_validation_aime:53",
-   "answer": "250",
+   "answer": "\\dfrac{490}{9}",
    "key": "250",
-   "correct": true
+   "correct": false
   },
   {
    "id": "aimo_validation_aime:56",
@@ -182,15 +182,15 @@
   },
   {
    "id": "aimo_validation_aime:57",
-   "answer": "2744",
+   "answer": "928",
    "key": "928",
-   "correct": false
+   "correct": true
   },
   {
    "id": "aimo_validation_aime:6",
-   "answer": null,
+   "answer": "33",
    "key": "033",
-   "correct": false
+   "correct": true
   },
   {
    "id": "aimo_validation_aime:60",
@@ -200,7 +200,7 @@
   },
   {
    "id": "aimo_validation_aime:62",
-   "answer": null,
+   "answer": "497",
    "key": "371",
    "correct": false
   },
@@ -236,9 +236,9 @@
   },
   {
    "id": "aimo_validation_aime:77",
-   "answer": "601",
+   "answer": "1",
    "key": "601",
-   "correct": true
+   "correct": false
   },
   {
    "id": "aimo_validation_aime:80",
@@ -248,7 +248,7 @@
   },
   {
    "id": "aimo_validation_aime:81",
-   "answer": "144+15 = 159",
+   "answer": "540",
    "key": "315",
    "correct": false
   },
@@ -272,7 +272,7 @@
   },
   {
    "id": "aimo_validation_aime:85",
-   "answer": null,
+   "answer": "120",
    "key": "080",
    "correct": false
   },
@@ -290,9 +290,9 @@
   },
   {
    "id": "aimo_validation_aime:88",
-   "answer": "127",
+   "answer": "7",
    "key": "127",
-   "correct": true
+   "correct": false
   },
   {
    "id": "aimo_validation_aime:9",
@@ -326,19 +326,19 @@
   },
   {
    "id": "aime_2025:13",
-   "answer": "\\dfrac{487}{3}",
+   "answer": "\\dfrac{740}{3}",
    "key": "204",
    "correct": false
   },
   {
    "id": "aime_2025:14",
-   "answer": null,
+   "answer": "58",
    "key": "60",
    "correct": false
   },
   {
    "id": "aime_2025:15",
-   "answer": null,
+   "answer": "\\,\\displaystyle  \\text{(value)}\\,",
    "key": "735",
    "correct": false
   },
@@ -356,9 +356,9 @@
   },
   {
    "id": "aime_2025:18",
-   "answer": "82",
+   "answer": "100",
    "key": "82",
-   "correct": true
+   "correct": false
   },
   {
    "id": "aime_2025:2",
@@ -368,9 +368,9 @@
   },
   {
    "id": "aime_2025:20",
-   "answer": "336",
+   "answer": "318",
    "key": "336",
-   "correct": true
+   "correct": false
   },
   {
    "id": "aime_2025:21",
@@ -386,21 +386,21 @@
   },
   {
    "id": "aime_2025:23",
-   "answer": "610",
+   "answer": "600+1 = 601",
    "key": "610",
-   "correct": true
+   "correct": false
   },
   {
    "id": "aime_2025:24",
-   "answer": "149",
+   "answer": "150",
    "key": "149",
-   "correct": true
+   "correct": false
   },
   {
    "id": "aime_2025:25",
-   "answer": "907",
+   "answer": "888",
    "key": "907",
-   "correct": true
+   "correct": false
   },
   {
    "id": "aime_2025:26",
@@ -428,7 +428,7 @@
   },
   {
    "id": "aime_2025:30",
-   "answer": null,
+   "answer": "188",
    "key": "240",
    "correct": false
   },
@@ -452,9 +452,9 @@
   },
   {
    "id": "aime_2025:9",
-   "answer": null,
+   "answer": "62",
    "key": "62",
-   "correct": false
+   "correct": true
   },
   {
    "id": "aime_2026:1",
@@ -494,7 +494,7 @@
   },
   {
    "id": "aime_2026:15",
-   "answer": "485",
+   "answer": "42",
    "key": "83",
    "correct": false
   },
@@ -530,9 +530,9 @@
   },
   {
    "id": "aime_2026:23",
-   "answer": null,
+   "answer": "245",
    "key": "245",
-   "correct": false
+   "correct": true
   },
   {
    "id": "aime_2026:24",
@@ -542,9 +542,9 @@
   },
   {
    "id": "aime_2026:25",
-   "answer": "850",
+   "answer": "4590",
    "key": "850",
-   "correct": true
+   "correct": false
   },
   {
    "id": "aime_2026:26",
@@ -560,19 +560,19 @@
   },
   {
    "id": "aime_2026:28",
-   "answer": null,
+   "answer": "\\text{No such set }S\\text{ exists; therefore there is no minimal size.}",
    "key": "107",
    "correct": false
   },
   {
    "id": "aime_2026:29",
-   "answer": null,
+   "answer": "48+144+100 = 292",
    "key": "157",
    "correct": false
   },
   {
    "id": "aime_2026:30",
-   "answer": "243",
+   "answer": "3^{5}=243",
    "key": "393",
    "correct": false
   },
@@ -596,7 +596,7 @@
   },
   {
    "id": "aime_2026:9",
-   "answer": null,
+   "answer": "7",
    "key": "29",
    "correct": false
   }
@@ -605,9 +605,9 @@
   {
    "id": "100",
    "oracle_120b": "H",
-   "oracle_qwen": null,
+   "oracle_qwen": "H",
    "key": "H",
-   "agree": false,
+   "agree": true,
    "correct_120b": true
   },
   {
@@ -661,7 +661,7 @@
   {
    "id": "112",
    "oracle_120b": "I",
-   "oracle_qwen": null,
+   "oracle_qwen": "A",
    "key": "A",
    "agree": false,
    "correct_120b": false
@@ -677,7 +677,7 @@
   {
    "id": "115",
    "oracle_120b": "J",
-   "oracle_qwen": "B",
+   "oracle_qwen": null,
    "key": "J",
    "agree": false,
    "correct_120b": true
@@ -693,7 +693,7 @@
   {
    "id": "117",
    "oracle_120b": "G",
-   "oracle_qwen": null,
+   "oracle_qwen": "B",
    "key": "A",
    "agree": false,
    "correct_120b": false
@@ -708,11 +708,11 @@
   },
   {
    "id": "123",
-   "oracle_120b": "I",
-   "oracle_qwen": null,
+   "oracle_120b": "C",
+   "oracle_qwen": "C",
    "key": "C",
-   "agree": false,
-   "correct_120b": false
+   "agree": true,
+   "correct_120b": true
   },
   {
    "id": "124",
@@ -733,18 +733,18 @@
   {
    "id": "127",
    "oracle_120b": "D",
-   "oracle_qwen": null,
+   "oracle_qwen": "D",
    "key": "D",
-   "agree": false,
+   "agree": true,
    "correct_120b": true
   },
   {
    "id": "129",
-   "oracle_120b": "J",
+   "oracle_120b": "F",
    "oracle_qwen": null,
    "key": "F",
    "agree": false,
-   "correct_120b": false
+   "correct_120b": true
   },
   {
    "id": "131",
@@ -781,9 +781,9 @@
   {
    "id": "137",
    "oracle_120b": "C",
-   "oracle_qwen": null,
+   "oracle_qwen": "C",
    "key": "D",
-   "agree": false,
+   "agree": true,
    "correct_120b": false
   },
   {
@@ -797,7 +797,7 @@
   {
    "id": "14",
    "oracle_120b": "E",
-   "oracle_qwen": null,
+   "oracle_qwen": "A",
    "key": "A",
    "agree": false,
    "correct_120b": false
@@ -845,9 +845,9 @@
   {
    "id": "147",
    "oracle_120b": "D",
-   "oracle_qwen": "D",
+   "oracle_qwen": null,
    "key": "D",
-   "agree": true,
+   "agree": false,
    "correct_120b": true
   },
   {
@@ -884,19 +884,19 @@
   },
   {
    "id": "155",
-   "oracle_120b": "D",
+   "oracle_120b": "A",
    "oracle_qwen": "D",
    "key": "D",
-   "agree": true,
-   "correct_120b": true
+   "agree": false,
+   "correct_120b": false
   },
   {
    "id": "156",
-   "oracle_120b": "B",
+   "oracle_120b": "A",
    "oracle_qwen": "A",
    "key": "B",
-   "agree": false,
-   "correct_120b": true
+   "agree": true,
+   "correct_120b": false
   },
   {
    "id": "157",
@@ -916,8 +916,8 @@
   },
   {
    "id": "160",
-   "oracle_120b": "C",
-   "oracle_qwen": null,
+   "oracle_120b": "J",
+   "oracle_qwen": "C",
    "key": "D",
    "agree": false,
    "correct_120b": false
@@ -941,9 +941,9 @@
   {
    "id": "163",
    "oracle_120b": "F",
-   "oracle_qwen": null,
+   "oracle_qwen": "F",
    "key": "D",
-   "agree": false,
+   "agree": true,
    "correct_120b": false
   },
   {
@@ -956,10 +956,10 @@
   },
   {
    "id": "166",
-   "oracle_120b": "D",
+   "oracle_120b": "C",
    "oracle_qwen": "C",
    "key": "H",
-   "agree": false,
+   "agree": true,
    "correct_120b": false
   },
   {
@@ -1044,11 +1044,11 @@
   },
   {
    "id": "185",
-   "oracle_120b": "I",
-   "oracle_qwen": null,
+   "oracle_120b": "E",
+   "oracle_qwen": "D",
    "key": "E",
    "agree": false,
-   "correct_120b": false
+   "correct_120b": true
   },
   {
    "id": "190",
@@ -1061,9 +1061,9 @@
   {
    "id": "192",
    "oracle_120b": "B",
-   "oracle_qwen": null,
+   "oracle_qwen": "B",
    "key": "A",
-   "agree": false,
+   "agree": true,
    "correct_120b": false
   },
   {
@@ -1093,9 +1093,9 @@
   {
    "id": "198",
    "oracle_120b": "C",
-   "oracle_qwen": null,
+   "oracle_qwen": "C",
    "key": "H",
-   "agree": false,
+   "agree": true,
    "correct_120b": false
   },
   {
@@ -1116,11 +1116,11 @@
   },
   {
    "id": "200",
-   "oracle_120b": "J",
-   "oracle_qwen": "J",
+   "oracle_120b": "F",
+   "oracle_qwen": null,
    "key": "J",
-   "agree": true,
-   "correct_120b": true
+   "agree": false,
+   "correct_120b": false
   },
   {
    "id": "201",
@@ -1141,15 +1141,15 @@
   {
    "id": "203",
    "oracle_120b": "C",
-   "oracle_qwen": null,
+   "oracle_qwen": "C",
    "key": "A",
-   "agree": false,
+   "agree": true,
    "correct_120b": false
   },
   {
    "id": "204",
    "oracle_120b": "C",
-   "oracle_qwen": null,
+   "oracle_qwen": "A",
    "key": "A",
    "agree": false,
    "correct_120b": false
@@ -1189,7 +1189,7 @@
   {
    "id": "21",
    "oracle_120b": "D",
-   "oracle_qwen": null,
+   "oracle_qwen": "F",
    "key": "H",
    "agree": false,
    "correct_120b": false
@@ -1205,15 +1205,15 @@
   {
    "id": "213",
    "oracle_120b": "C",
-   "oracle_qwen": "A",
+   "oracle_qwen": "C",
    "key": "B",
-   "agree": false,
+   "agree": true,
    "correct_120b": false
   },
   {
    "id": "214",
    "oracle_120b": "B",
-   "oracle_qwen": "A",
+   "oracle_qwen": null,
    "key": "A",
    "agree": false,
    "correct_120b": false
@@ -1229,9 +1229,9 @@
   {
    "id": "218",
    "oracle_120b": "B",
-   "oracle_qwen": null,
+   "oracle_qwen": "B",
    "key": "C",
-   "agree": false,
+   "agree": true,
    "correct_120b": false
   },
   {
@@ -1252,11 +1252,11 @@
   },
   {
    "id": "222",
-   "oracle_120b": "B",
+   "oracle_120b": "E",
    "oracle_qwen": "B",
    "key": "B",
-   "agree": true,
-   "correct_120b": true
+   "agree": false,
+   "correct_120b": false
   },
   {
    "id": "224",
@@ -1293,7 +1293,7 @@
   {
    "id": "234",
    "oracle_120b": "J",
-   "oracle_qwen": null,
+   "oracle_qwen": "H",
    "key": "H",
    "agree": false,
    "correct_120b": false
@@ -1341,7 +1341,7 @@
   {
    "id": "246",
    "oracle_120b": "A",
-   "oracle_qwen": null,
+   "oracle_qwen": "D",
    "key": "D",
    "agree": false,
    "correct_120b": false
@@ -1428,11 +1428,11 @@
   },
   {
    "id": "263",
-   "oracle_120b": "C",
-   "oracle_qwen": null,
+   "oracle_120b": "D",
+   "oracle_qwen": "C",
    "key": "D",
    "agree": false,
-   "correct_120b": false
+   "correct_120b": true
   },
   {
    "id": "264",
@@ -1444,8 +1444,8 @@
   },
   {
    "id": "266",
-   "oracle_120b": "A",
-   "oracle_qwen": null,
+   "oracle_120b": "B",
+   "oracle_qwen": "A",
    "key": "C",
    "agree": false,
    "correct_120b": false
@@ -1461,21 +1461,13 @@
   {
    "id": "269",
    "oracle_120b": "E",
-   "oracle_qwen": null,
+   "oracle_qwen": "E",
    "key": "G",
-   "agree": false,
+   "agree": true,
    "correct_120b": false
   },
   {
    "id": "270",
-   "oracle_120b": "J",
-   "oracle_qwen": null,
-   "key": "J",
-   "agree": false,
-   "correct_120b": true
-  },
-  {
-   "id": "271",
    "oracle_120b": "J",
    "oracle_qwen": "J",
    "key": "J",
@@ -1483,19 +1475,27 @@
    "correct_120b": true
   },
   {
-   "id": "273",
-   "oracle_120b": "D",
-   "oracle_qwen": "A",
-   "key": "A",
+   "id": "271",
+   "oracle_120b": "H",
+   "oracle_qwen": "J",
+   "key": "J",
    "agree": false,
    "correct_120b": false
   },
   {
+   "id": "273",
+   "oracle_120b": "A",
+   "oracle_qwen": "A",
+   "key": "A",
+   "agree": true,
+   "correct_120b": true
+  },
+  {
    "id": "275",
    "oracle_120b": "D",
-   "oracle_qwen": null,
+   "oracle_qwen": "D",
    "key": "C",
-   "agree": false,
+   "agree": true,
    "correct_120b": false
   },
   {
@@ -1509,9 +1509,9 @@
   {
    "id": "277",
    "oracle_120b": "J",
-   "oracle_qwen": null,
+   "oracle_qwen": "J",
    "key": "C",
-   "agree": false,
+   "agree": true,
    "correct_120b": false
   },
   {
@@ -1524,15 +1524,15 @@
   },
   {
    "id": "282",
-   "oracle_120b": "D",
-   "oracle_qwen": null,
+   "oracle_120b": "C",
+   "oracle_qwen": "D",
    "key": "H",
    "agree": false,
    "correct_120b": false
   },
   {
    "id": "283",
-   "oracle_120b": "J",
+   "oracle_120b": "C",
    "oracle_qwen": null,
    "key": "A",
    "agree": false,
@@ -1548,7 +1548,7 @@
   },
   {
    "id": "288",
-   "oracle_120b": null,
+   "oracle_120b": "E",
    "oracle_qwen": null,
    "key": "A",
    "agree": false,
@@ -1580,18 +1580,18 @@
   },
   {
    "id": "293",
-   "oracle_120b": "E",
-   "oracle_qwen": null,
+   "oracle_120b": "G",
+   "oracle_qwen": "D",
    "key": "H",
    "agree": false,
    "correct_120b": false
   },
   {
    "id": "294",
-   "oracle_120b": "I",
+   "oracle_120b": "A",
    "oracle_qwen": "A",
    "key": "B",
-   "agree": false,
+   "agree": true,
    "correct_120b": false
   },
   {
@@ -1613,7 +1613,7 @@
   {
    "id": "298",
    "oracle_120b": "C",
-   "oracle_qwen": null,
+   "oracle_qwen": "A",
    "key": "D",
    "agree": false,
    "correct_120b": false
@@ -1661,9 +1661,9 @@
   {
    "id": "306",
    "oracle_120b": "A",
-   "oracle_qwen": "D",
+   "oracle_qwen": "A",
    "key": "D",
-   "agree": false,
+   "agree": true,
    "correct_120b": false
   },
   {
@@ -1692,11 +1692,11 @@
   },
   {
    "id": "318",
-   "oracle_120b": "C",
+   "oracle_120b": "E",
    "oracle_qwen": "E",
    "key": "E",
-   "agree": false,
-   "correct_120b": false
+   "agree": true,
+   "correct_120b": true
   },
   {
    "id": "32",
@@ -1757,9 +1757,9 @@
   {
    "id": "328",
    "oracle_120b": "E",
-   "oracle_qwen": null,
+   "oracle_qwen": "E",
    "key": "B",
-   "agree": false,
+   "agree": true,
    "correct_120b": false
   },
   {
@@ -1789,22 +1789,22 @@
   {
    "id": "331",
    "oracle_120b": "C",
-   "oracle_qwen": null,
+   "oracle_qwen": "D",
    "key": "I",
    "agree": false,
    "correct_120b": false
   },
   {
    "id": "332",
-   "oracle_120b": "E",
+   "oracle_120b": "I",
    "oracle_qwen": "I",
    "key": "E",
-   "agree": false,
-   "correct_120b": true
+   "agree": true,
+   "correct_120b": false
   },
   {
    "id": "333",
-   "oracle_120b": "A",
+   "oracle_120b": "D",
    "oracle_qwen": null,
    "key": "G",
    "agree": false,
@@ -1813,22 +1813,22 @@
   {
    "id": "334",
    "oracle_120b": "A",
-   "oracle_qwen": "A",
+   "oracle_qwen": "E",
    "key": "D",
-   "agree": true,
-   "correct_120b": false
-  },
-  {
-   "id": "339",
-   "oracle_120b": "F",
-   "oracle_qwen": "B",
-   "key": "J",
    "agree": false,
    "correct_120b": false
   },
   {
+   "id": "339",
+   "oracle_120b": "J",
+   "oracle_qwen": "B",
+   "key": "J",
+   "agree": false,
+   "correct_120b": true
+  },
+  {
    "id": "340",
-   "oracle_120b": "C",
+   "oracle_120b": "B",
    "oracle_qwen": null,
    "key": "D",
    "agree": false,
@@ -1837,7 +1837,7 @@
   {
    "id": "341",
    "oracle_120b": "J",
-   "oracle_qwen": null,
+   "oracle_qwen": "C",
    "key": "I",
    "agree": false,
    "correct_120b": false
@@ -1853,17 +1853,17 @@
   {
    "id": "343",
    "oracle_120b": "H",
-   "oracle_qwen": null,
+   "oracle_qwen": "H",
    "key": "F",
-   "agree": false,
+   "agree": true,
    "correct_120b": false
   },
   {
    "id": "346",
    "oracle_120b": "D",
-   "oracle_qwen": null,
+   "oracle_qwen": "D",
    "key": "D",
-   "agree": false,
+   "agree": true,
    "correct_120b": true
   },
   {
@@ -1877,9 +1877,9 @@
   {
    "id": "348",
    "oracle_120b": "C",
-   "oracle_qwen": null,
+   "oracle_qwen": "C",
    "key": "C",
-   "agree": false,
+   "agree": true,
    "correct_120b": true
   },
   {
@@ -1981,9 +1981,9 @@
   {
    "id": "369",
    "oracle_120b": "B",
-   "oracle_qwen": null,
+   "oracle_qwen": "B",
    "key": "B",
-   "agree": false,
+   "agree": true,
    "correct_120b": true
   },
   {
@@ -2093,26 +2093,26 @@
   {
    "id": "39",
    "oracle_120b": "D",
-   "oracle_qwen": null,
+   "oracle_qwen": "D",
    "key": "I",
-   "agree": false,
+   "agree": true,
    "correct_120b": false
   },
   {
    "id": "391",
-   "oracle_120b": "A",
+   "oracle_120b": "E",
    "oracle_qwen": null,
    "key": "A",
    "agree": false,
-   "correct_120b": true
+   "correct_120b": false
   },
   {
    "id": "392",
-   "oracle_120b": "B",
-   "oracle_qwen": null,
+   "oracle_120b": "C",
+   "oracle_qwen": "C",
    "key": "C",
-   "agree": false,
-   "correct_120b": false
+   "agree": true,
+   "correct_120b": true
   },
   {
    "id": "393",
@@ -2157,9 +2157,9 @@
   {
    "id": "4",
    "oracle_120b": "A",
-   "oracle_qwen": null,
+   "oracle_qwen": "A",
    "key": "A",
-   "agree": false,
+   "agree": true,
    "correct_120b": true
   },
   {
@@ -2173,15 +2173,15 @@
   {
    "id": "403",
    "oracle_120b": "B",
-   "oracle_qwen": null,
+   "oracle_qwen": "A",
    "key": "D",
    "agree": false,
    "correct_120b": false
   },
   {
    "id": "404",
-   "oracle_120b": "C",
-   "oracle_qwen": null,
+   "oracle_120b": "D",
+   "oracle_qwen": "B",
    "key": "A",
    "agree": false,
    "correct_120b": false
@@ -2228,11 +2228,11 @@
   },
   {
    "id": "414",
-   "oracle_120b": "D",
-   "oracle_qwen": "B",
+   "oracle_120b": "B",
+   "oracle_qwen": "D",
    "key": "B",
    "agree": false,
-   "correct_120b": false
+   "correct_120b": true
   },
   {
    "id": "415",
@@ -2252,7 +2252,7 @@
   },
   {
    "id": "418",
-   "oracle_120b": "B",
+   "oracle_120b": "H",
    "oracle_qwen": null,
    "key": "D",
    "agree": false,
@@ -2277,9 +2277,9 @@
   {
    "id": "421",
    "oracle_120b": "J",
-   "oracle_qwen": null,
+   "oracle_qwen": "J",
    "key": "B",
-   "agree": false,
+   "agree": true,
    "correct_120b": false
   },
   {
@@ -2309,15 +2309,15 @@
   {
    "id": "427",
    "oracle_120b": "J",
-   "oracle_qwen": null,
+   "oracle_qwen": "J",
    "key": "A",
-   "agree": false,
+   "agree": true,
    "correct_120b": false
   },
   {
    "id": "429",
    "oracle_120b": "D",
-   "oracle_qwen": null,
+   "oracle_qwen": "I",
    "key": "A",
    "agree": false,
    "correct_120b": false
@@ -2333,30 +2333,30 @@
   {
    "id": "434",
    "oracle_120b": "F",
-   "oracle_qwen": null,
+   "oracle_qwen": "F",
    "key": "F",
-   "agree": false,
+   "agree": true,
    "correct_120b": true
   },
   {
    "id": "435",
    "oracle_120b": "H",
-   "oracle_qwen": null,
+   "oracle_qwen": "H",
    "key": "H",
-   "agree": false,
+   "agree": true,
    "correct_120b": true
   },
   {
    "id": "438",
-   "oracle_120b": "D",
-   "oracle_qwen": null,
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
    "key": "D",
-   "agree": false,
-   "correct_120b": true
+   "agree": true,
+   "correct_120b": false
   },
   {
    "id": "439",
-   "oracle_120b": "B",
+   "oracle_120b": "F",
    "oracle_qwen": null,
    "key": "I",
    "agree": false,
@@ -2380,7 +2380,7 @@
   },
   {
    "id": "441",
-   "oracle_120b": "J",
+   "oracle_120b": "D",
    "oracle_qwen": null,
    "key": "E",
    "agree": false,
@@ -2389,9 +2389,9 @@
   {
    "id": "442",
    "oracle_120b": "E",
-   "oracle_qwen": "E",
+   "oracle_qwen": "H",
    "key": "I",
-   "agree": true,
+   "agree": false,
    "correct_120b": false
   },
   {
@@ -2437,9 +2437,9 @@
   {
    "id": "458",
    "oracle_120b": "B",
-   "oracle_qwen": null,
+   "oracle_qwen": "B",
    "key": "E",
-   "agree": false,
+   "agree": true,
    "correct_120b": false
   },
   {
@@ -2461,7 +2461,7 @@
   {
    "id": "462",
    "oracle_120b": "E",
-   "oracle_qwen": null,
+   "oracle_qwen": "J",
    "key": "J",
    "agree": false,
    "correct_120b": false
@@ -2533,9 +2533,9 @@
   {
    "id": "473",
    "oracle_120b": "C",
-   "oracle_qwen": "H",
+   "oracle_qwen": "C",
    "key": "C",
-   "agree": false,
+   "agree": true,
    "correct_120b": true
   },
   {
@@ -2557,7 +2557,7 @@
   {
    "id": "479",
    "oracle_120b": "C",
-   "oracle_qwen": null,
+   "oracle_qwen": "J",
    "key": "J",
    "agree": false,
    "correct_120b": false
@@ -2572,8 +2572,8 @@
   },
   {
    "id": "481",
-   "oracle_120b": "J",
-   "oracle_qwen": null,
+   "oracle_120b": "G",
+   "oracle_qwen": "J",
    "key": "I",
    "agree": false,
    "correct_120b": false
@@ -2588,11 +2588,11 @@
   },
   {
    "id": "486",
-   "oracle_120b": "H",
+   "oracle_120b": "F",
    "oracle_qwen": "H",
    "key": "H",
-   "agree": true,
-   "correct_120b": true
+   "agree": false,
+   "correct_120b": false
   },
   {
    "id": "487",
@@ -2605,7 +2605,7 @@
   {
    "id": "489",
    "oracle_120b": "I",
-   "oracle_qwen": null,
+   "oracle_qwen": "D",
    "key": "I",
    "agree": false,
    "correct_120b": true
@@ -2613,15 +2613,15 @@
   {
    "id": "49",
    "oracle_120b": "D",
-   "oracle_qwen": null,
+   "oracle_qwen": "D",
    "key": "B",
-   "agree": false,
+   "agree": true,
    "correct_120b": false
   },
   {
    "id": "491",
    "oracle_120b": "J",
-   "oracle_qwen": null,
+   "oracle_qwen": "A",
    "key": "J",
    "agree": false,
    "correct_120b": true
@@ -2629,9 +2629,9 @@
   {
    "id": "492",
    "oracle_120b": "I",
-   "oracle_qwen": null,
+   "oracle_qwen": "I",
    "key": "I",
-   "agree": false,
+   "agree": true,
    "correct_120b": true
   },
   {
@@ -2645,7 +2645,7 @@
   {
    "id": "494",
    "oracle_120b": "H",
-   "oracle_qwen": "I",
+   "oracle_qwen": "D",
    "key": "I",
    "agree": false,
    "correct_120b": false
@@ -2676,11 +2676,11 @@
   },
   {
    "id": "499",
-   "oracle_120b": "D",
+   "oracle_120b": "A",
    "oracle_qwen": null,
    "key": "A",
    "agree": false,
-   "correct_120b": false
+   "correct_120b": true
   },
   {
    "id": "5",
@@ -2692,11 +2692,11 @@
   },
   {
    "id": "500",
-   "oracle_120b": "E",
-   "oracle_qwen": null,
+   "oracle_120b": "B",
+   "oracle_qwen": "B",
    "key": "B",
-   "agree": false,
-   "correct_120b": false
+   "agree": true,
+   "correct_120b": true
   },
   {
    "id": "51",
@@ -2725,7 +2725,7 @@
   {
    "id": "55",
    "oracle_120b": "A",
-   "oracle_qwen": "D",
+   "oracle_qwen": "C",
    "key": "C",
    "agree": false,
    "correct_120b": false
@@ -2733,7 +2733,7 @@
   {
    "id": "56",
    "oracle_120b": "B",
-   "oracle_qwen": null,
+   "oracle_qwen": "C",
    "key": "C",
    "agree": false,
    "correct_120b": false
@@ -2749,9 +2749,9 @@
   {
    "id": "58",
    "oracle_120b": "A",
-   "oracle_qwen": null,
+   "oracle_qwen": "A",
    "key": "D",
-   "agree": false,
+   "agree": true,
    "correct_120b": false
   },
   {
@@ -2805,7 +2805,7 @@
   {
    "id": "69",
    "oracle_120b": "B",
-   "oracle_qwen": null,
+   "oracle_qwen": "D",
    "key": "D",
    "agree": false,
    "correct_120b": false
@@ -2845,7 +2845,7 @@
   {
    "id": "75",
    "oracle_120b": "C",
-   "oracle_qwen": null,
+   "oracle_qwen": "A",
    "key": "A",
    "agree": false,
    "correct_120b": false
@@ -2885,9 +2885,9 @@
   {
    "id": "81",
    "oracle_120b": "A",
-   "oracle_qwen": null,
+   "oracle_qwen": "A",
    "key": "C",
-   "agree": false,
+   "agree": true,
    "correct_120b": false
   },
   {
@@ -2900,11 +2900,11 @@
   },
   {
    "id": "85",
-   "oracle_120b": "B",
-   "oracle_qwen": null,
+   "oracle_120b": "C",
+   "oracle_qwen": "B",
    "key": "B",
    "agree": false,
-   "correct_120b": true
+   "correct_120b": false
   },
   {
    "id": "86",
@@ -2924,11 +2924,11 @@
   },
   {
    "id": "89",
-   "oracle_120b": "D",
-   "oracle_qwen": null,
+   "oracle_120b": "C",
+   "oracle_qwen": "C",
    "key": "D",
-   "agree": false,
-   "correct_120b": true
+   "agree": true,
+   "correct_120b": false
   },
   {
    "id": "9",
@@ -2965,9 +2965,9 @@
   {
    "id": "93",
    "oracle_120b": "E",
-   "oracle_qwen": null,
+   "oracle_qwen": "E",
    "key": "D",
-   "agree": false,
+   "agree": true,
    "correct_120b": false
   },
   {
@@ -2989,9 +2989,9 @@
   {
    "id": "98",
    "oracle_120b": "C",
-   "oracle_qwen": null,
+   "oracle_qwen": "C",
    "key": "D",
-   "agree": false,
+   "agree": true,
    "correct_120b": false
   },
   {
@@ -3036,7 +3036,7 @@
   },
   {
    "id": "103",
-   "oracle_120b": "E",
+   "oracle_120b": "C",
    "oracle_qwen": null,
    "key": "D",
    "agree": false,
@@ -3061,23 +3061,23 @@
   {
    "id": "11",
    "oracle_120b": "J",
-   "oracle_qwen": null,
+   "oracle_qwen": "J",
    "key": "G",
-   "agree": false,
+   "agree": true,
    "correct_120b": false
   },
   {
    "id": "113",
    "oracle_120b": "G",
-   "oracle_qwen": null,
+   "oracle_qwen": "G",
    "key": "G",
-   "agree": false,
+   "agree": true,
    "correct_120b": true
   },
   {
    "id": "118",
    "oracle_120b": "G",
-   "oracle_qwen": null,
+   "oracle_qwen": "F",
    "key": "F",
    "agree": false,
    "correct_120b": false
@@ -3093,7 +3093,7 @@
   {
    "id": "12",
    "oracle_120b": "C",
-   "oracle_qwen": null,
+   "oracle_qwen": "J",
    "key": "G",
    "agree": false,
    "correct_120b": false
@@ -3117,9 +3117,9 @@
   {
    "id": "125",
    "oracle_120b": "B",
-   "oracle_qwen": null,
+   "oracle_qwen": "B",
    "key": "B",
-   "agree": false,
+   "agree": true,
    "correct_120b": true
   },
   {
@@ -3260,7 +3260,7 @@
   },
   {
    "id": "169",
-   "oracle_120b": "B",
+   "oracle_120b": "D",
    "oracle_qwen": "J",
    "key": "J",
    "agree": false,
@@ -3268,11 +3268,11 @@
   },
   {
    "id": "171",
-   "oracle_120b": "H",
+   "oracle_120b": "G",
    "oracle_qwen": null,
    "key": "G",
    "agree": false,
-   "correct_120b": false
+   "correct_120b": true
   },
   {
    "id": "173",
@@ -3308,11 +3308,11 @@
   },
   {
    "id": "182",
-   "oracle_120b": "I",
+   "oracle_120b": "G",
    "oracle_qwen": "G",
    "key": "G",
-   "agree": false,
-   "correct_120b": false
+   "agree": true,
+   "correct_120b": true
   },
   {
    "id": "184",
@@ -3324,15 +3324,15 @@
   },
   {
    "id": "186",
-   "oracle_120b": "B",
+   "oracle_120b": "A",
    "oracle_qwen": "A",
    "key": "A",
-   "agree": false,
-   "correct_120b": false
+   "agree": true,
+   "correct_120b": true
   },
   {
    "id": "187",
-   "oracle_120b": "I",
+   "oracle_120b": "B",
    "oracle_qwen": null,
    "key": "F",
    "agree": false,
@@ -3340,7 +3340,7 @@
   },
   {
    "id": "188",
-   "oracle_120b": "G",
+   "oracle_120b": "I",
    "oracle_qwen": null,
    "key": "J",
    "agree": false,
@@ -3348,16 +3348,16 @@
   },
   {
    "id": "189",
-   "oracle_120b": "G",
+   "oracle_120b": "J",
    "oracle_qwen": null,
    "key": "J",
    "agree": false,
-   "correct_120b": false
+   "correct_120b": true
   },
   {
    "id": "19",
-   "oracle_120b": "F",
-   "oracle_qwen": null,
+   "oracle_120b": "B",
+   "oracle_qwen": "C",
    "key": "C",
    "agree": false,
    "correct_120b": false
@@ -3365,18 +3365,18 @@
   {
    "id": "191",
    "oracle_120b": "D",
-   "oracle_qwen": "D",
+   "oracle_qwen": null,
    "key": "I",
-   "agree": true,
+   "agree": false,
    "correct_120b": false
   },
   {
    "id": "193",
-   "oracle_120b": "F",
-   "oracle_qwen": null,
+   "oracle_120b": "D",
+   "oracle_qwen": "D",
    "key": "D",
-   "agree": false,
-   "correct_120b": false
+   "agree": true,
+   "correct_120b": true
   },
   {
    "id": "195",
@@ -3461,9 +3461,9 @@
   {
    "id": "226",
    "oracle_120b": "D",
-   "oracle_qwen": null,
+   "oracle_qwen": "D",
    "key": "D",
-   "agree": false,
+   "agree": true,
    "correct_120b": true
   },
   {
@@ -3484,7 +3484,7 @@
   },
   {
    "id": "230",
-   "oracle_120b": "H",
+   "oracle_120b": "C",
    "oracle_qwen": null,
    "key": "A",
    "agree": false,
@@ -3492,35 +3492,35 @@
   },
   {
    "id": "231",
-   "oracle_120b": "A",
+   "oracle_120b": "G",
    "oracle_qwen": "G",
    "key": "G",
-   "agree": false,
-   "correct_120b": false
+   "agree": true,
+   "correct_120b": true
   },
   {
    "id": "232",
    "oracle_120b": "I",
-   "oracle_qwen": null,
+   "oracle_qwen": "I",
    "key": "I",
-   "agree": false,
+   "agree": true,
    "correct_120b": true
   },
   {
    "id": "233",
-   "oracle_120b": "B",
+   "oracle_120b": "C",
    "oracle_qwen": "C",
    "key": "C",
-   "agree": false,
-   "correct_120b": false
+   "agree": true,
+   "correct_120b": true
   },
   {
    "id": "235",
-   "oracle_120b": "D",
-   "oracle_qwen": null,
+   "oracle_120b": "C",
+   "oracle_qwen": "C",
    "key": "C",
-   "agree": false,
-   "correct_120b": false
+   "agree": true,
+   "correct_120b": true
   },
   {
    "id": "236",
@@ -3541,14 +3541,14 @@
   {
    "id": "241",
    "oracle_120b": "A",
-   "oracle_qwen": null,
+   "oracle_qwen": "A",
    "key": "A",
-   "agree": false,
+   "agree": true,
    "correct_120b": true
   },
   {
    "id": "243",
-   "oracle_120b": "E",
+   "oracle_120b": "H",
    "oracle_qwen": null,
    "key": "B",
    "agree": false,
@@ -3589,7 +3589,7 @@
   {
    "id": "250",
    "oracle_120b": "F",
-   "oracle_qwen": null,
+   "oracle_qwen": "I",
    "key": "I",
    "agree": false,
    "correct_120b": false
@@ -3652,26 +3652,26 @@
   },
   {
    "id": "27",
-   "oracle_120b": "E",
-   "oracle_qwen": null,
+   "oracle_120b": "G",
+   "oracle_qwen": "A",
    "key": "E",
    "agree": false,
-   "correct_120b": true
+   "correct_120b": false
   },
   {
    "id": "272",
    "oracle_120b": "F",
-   "oracle_qwen": "F",
+   "oracle_qwen": "A",
    "key": "A",
-   "agree": true,
+   "agree": false,
    "correct_120b": false
   },
   {
    "id": "274",
    "oracle_120b": "J",
-   "oracle_qwen": null,
+   "oracle_qwen": "J",
    "key": "D",
-   "agree": false,
+   "agree": true,
    "correct_120b": false
   },
   {
@@ -3685,9 +3685,9 @@
   {
    "id": "279",
    "oracle_120b": "J",
-   "oracle_qwen": null,
+   "oracle_qwen": "J",
    "key": "L",
-   "agree": false,
+   "agree": true,
    "correct_120b": false
   },
   {
@@ -3701,7 +3701,7 @@
   {
    "id": "281",
    "oracle_120b": "G",
-   "oracle_qwen": null,
+   "oracle_qwen": "I",
    "key": "G",
    "agree": false,
    "correct_120b": true
@@ -3717,34 +3717,34 @@
   {
    "id": "285",
    "oracle_120b": "H",
-   "oracle_qwen": null,
+   "oracle_qwen": "D",
    "key": "D",
    "agree": false,
    "correct_120b": false
   },
   {
    "id": "287",
-   "oracle_120b": "C",
-   "oracle_qwen": null,
+   "oracle_120b": "A",
+   "oracle_qwen": "A",
    "key": "H",
-   "agree": false,
+   "agree": true,
    "correct_120b": false
   },
   {
    "id": "290",
    "oracle_120b": "D",
-   "oracle_qwen": null,
+   "oracle_qwen": "F",
    "key": "G",
    "agree": false,
    "correct_120b": false
   },
   {
    "id": "292",
-   "oracle_120b": "J",
+   "oracle_120b": "A",
    "oracle_qwen": null,
    "key": "A",
    "agree": false,
-   "correct_120b": false
+   "correct_120b": true
   },
   {
    "id": "295",
@@ -3757,17 +3757,17 @@
   {
    "id": "299",
    "oracle_120b": "A",
-   "oracle_qwen": "G",
+   "oracle_qwen": "A",
    "key": "G",
-   "agree": false,
+   "agree": true,
    "correct_120b": false
   },
   {
    "id": "30",
    "oracle_120b": "G",
-   "oracle_qwen": "G",
+   "oracle_qwen": null,
    "key": "E",
-   "agree": true,
+   "agree": false,
    "correct_120b": false
   },
   {
@@ -3804,11 +3804,11 @@
   },
   {
    "id": "31",
-   "oracle_120b": "B",
+   "oracle_120b": "A",
    "oracle_qwen": null,
    "key": "B",
    "agree": false,
-   "correct_120b": true
+   "correct_120b": false
   },
   {
    "id": "310",
@@ -3821,18 +3821,18 @@
   {
    "id": "312",
    "oracle_120b": "D",
-   "oracle_qwen": null,
+   "oracle_qwen": "D",
    "key": "D",
-   "agree": false,
+   "agree": true,
    "correct_120b": true
   },
   {
    "id": "313",
-   "oracle_120b": "E",
+   "oracle_120b": "D",
    "oracle_qwen": "E",
    "key": "E",
-   "agree": true,
-   "correct_120b": true
+   "agree": false,
+   "correct_120b": false
   },
   {
    "id": "315",
@@ -3885,14 +3885,14 @@
   {
    "id": "335",
    "oracle_120b": "J",
-   "oracle_qwen": "H",
+   "oracle_qwen": "J",
    "key": "H",
-   "agree": false,
+   "agree": true,
    "correct_120b": false
   },
   {
    "id": "336",
-   "oracle_120b": "G",
+   "oracle_120b": "A",
    "oracle_qwen": null,
    "key": "D",
    "agree": false,
@@ -3916,24 +3916,24 @@
   },
   {
    "id": "34",
-   "oracle_120b": "C",
-   "oracle_qwen": null,
+   "oracle_120b": "E",
+   "oracle_qwen": "C",
    "key": "C",
    "agree": false,
-   "correct_120b": true
+   "correct_120b": false
   },
   {
    "id": "344",
    "oracle_120b": "H",
-   "oracle_qwen": null,
+   "oracle_qwen": "H",
    "key": "H",
-   "agree": false,
+   "agree": true,
    "correct_120b": true
   },
   {
    "id": "345",
    "oracle_120b": "D",
-   "oracle_qwen": "H",
+   "oracle_qwen": "F",
    "key": "H",
    "agree": false,
    "correct_120b": false
@@ -4044,11 +4044,11 @@
   },
   {
    "id": "38",
-   "oracle_120b": "D",
+   "oracle_120b": "C",
    "oracle_qwen": "C",
    "key": "C",
-   "agree": false,
-   "correct_120b": false
+   "agree": true,
+   "correct_120b": true
   },
   {
    "id": "380",
@@ -4076,19 +4076,19 @@
   },
   {
    "id": "387",
-   "oracle_120b": "E",
-   "oracle_qwen": null,
+   "oracle_120b": "D",
+   "oracle_qwen": "E",
    "key": "E",
    "agree": false,
-   "correct_120b": true
+   "correct_120b": false
   },
   {
    "id": "388",
-   "oracle_120b": "A",
+   "oracle_120b": "C",
    "oracle_qwen": "C",
    "key": "C",
-   "agree": false,
-   "correct_120b": false
+   "agree": true,
+   "correct_120b": true
   },
   {
    "id": "390",
@@ -4165,23 +4165,23 @@
   {
    "id": "411",
    "oracle_120b": "E",
-   "oracle_qwen": null,
+   "oracle_qwen": "C",
    "key": "C",
    "agree": false,
    "correct_120b": false
   },
   {
    "id": "412",
-   "oracle_120b": "D",
-   "oracle_qwen": null,
+   "oracle_120b": "B",
+   "oracle_qwen": "D",
    "key": "D",
    "agree": false,
-   "correct_120b": true
+   "correct_120b": false
   },
   {
    "id": "416",
    "oracle_120b": "D",
-   "oracle_qwen": null,
+   "oracle_qwen": "B",
    "key": "B",
    "agree": false,
    "correct_120b": false
@@ -4204,27 +4204,27 @@
   },
   {
    "id": "426",
-   "oracle_120b": "E",
+   "oracle_120b": "J",
    "oracle_qwen": "J",
    "key": "J",
-   "agree": false,
-   "correct_120b": false
+   "agree": true,
+   "correct_120b": true
   },
   {
    "id": "428",
    "oracle_120b": "G",
-   "oracle_qwen": null,
+   "oracle_qwen": "G",
    "key": "G",
-   "agree": false,
+   "agree": true,
    "correct_120b": true
   },
   {
    "id": "43",
-   "oracle_120b": "E",
+   "oracle_120b": "B",
    "oracle_qwen": null,
    "key": "B",
    "agree": false,
-   "correct_120b": false
+   "correct_120b": true
   },
   {
    "id": "431",
@@ -4237,7 +4237,7 @@
   {
    "id": "432",
    "oracle_120b": "J",
-   "oracle_qwen": null,
+   "oracle_qwen": "I",
    "key": "E",
    "agree": false,
    "correct_120b": false
@@ -4245,9 +4245,9 @@
   {
    "id": "433",
    "oracle_120b": "G",
-   "oracle_qwen": null,
+   "oracle_qwen": "G",
    "key": "E",
-   "agree": false,
+   "agree": true,
    "correct_120b": false
   },
   {
@@ -4268,8 +4268,8 @@
   },
   {
    "id": "443",
-   "oracle_120b": "D",
-   "oracle_qwen": null,
+   "oracle_120b": "I",
+   "oracle_qwen": "G",
    "key": "G",
    "agree": false,
    "correct_120b": false
@@ -4309,9 +4309,9 @@
   {
    "id": "451",
    "oracle_120b": "D",
-   "oracle_qwen": null,
+   "oracle_qwen": "D",
    "key": "D",
-   "agree": false,
+   "agree": true,
    "correct_120b": true
   },
   {
@@ -4325,9 +4325,9 @@
   {
    "id": "454",
    "oracle_120b": "E",
-   "oracle_qwen": "E",
+   "oracle_qwen": "D",
    "key": "E",
-   "agree": true,
+   "agree": false,
    "correct_120b": true
   },
   {
@@ -4349,18 +4349,18 @@
   {
    "id": "457",
    "oracle_120b": "F",
-   "oracle_qwen": null,
+   "oracle_qwen": "F",
    "key": "G",
-   "agree": false,
+   "agree": true,
    "correct_120b": false
   },
   {
    "id": "459",
-   "oracle_120b": "G",
-   "oracle_qwen": null,
+   "oracle_120b": "J",
+   "oracle_qwen": "G",
    "key": "G",
    "agree": false,
-   "correct_120b": true
+   "correct_120b": false
   },
   {
    "id": "46",
@@ -4381,7 +4381,7 @@
   {
    "id": "464",
    "oracle_120b": "E",
-   "oracle_qwen": null,
+   "oracle_qwen": "B",
    "key": "C",
    "agree": false,
    "correct_120b": false
@@ -4397,9 +4397,9 @@
   {
    "id": "474",
    "oracle_120b": "C",
-   "oracle_qwen": null,
+   "oracle_qwen": "C",
    "key": "C",
-   "agree": false,
+   "agree": true,
    "correct_120b": true
   },
   {
@@ -4437,7 +4437,7 @@
   {
    "id": "484",
    "oracle_120b": "A",
-   "oracle_qwen": null,
+   "oracle_qwen": "I",
    "key": "B",
    "agree": false,
    "correct_120b": false
@@ -4445,7 +4445,7 @@
   {
    "id": "485",
    "oracle_120b": "A",
-   "oracle_qwen": "G",
+   "oracle_qwen": "F",
    "key": "F",
    "agree": false,
    "correct_120b": false
@@ -4461,7 +4461,7 @@
   {
    "id": "490",
    "oracle_120b": "F",
-   "oracle_qwen": null,
+   "oracle_qwen": "C",
    "key": "C",
    "agree": false,
    "correct_120b": false
@@ -4469,9 +4469,9 @@
   {
    "id": "496",
    "oracle_120b": "D",
-   "oracle_qwen": null,
+   "oracle_qwen": "D",
    "key": "A",
-   "agree": false,
+   "agree": true,
    "correct_120b": false
   },
   {
@@ -4509,9 +4509,9 @@
   {
    "id": "65",
    "oracle_120b": "B",
-   "oracle_qwen": null,
+   "oracle_qwen": "B",
    "key": "C",
-   "agree": false,
+   "agree": true,
    "correct_120b": false
   },
   {
@@ -4525,9 +4525,9 @@
   {
    "id": "68",
    "oracle_120b": "E",
-   "oracle_qwen": null,
+   "oracle_qwen": "E",
    "key": "E",
-   "agree": false,
+   "agree": true,
    "correct_120b": true
   },
   {
@@ -4596,17 +4596,17 @@
   },
   {
    "id": "97",
-   "oracle_120b": "F",
+   "oracle_120b": "J",
    "oracle_qwen": "I",
    "key": "J",
    "agree": false,
-   "correct_120b": false
+   "correct_120b": true
   }
  ],
  "math_accuracy": 0.69,
- "medical_agreed_accuracy": 0.8327645051194539,
- "medical_agreed_n": 293,
- "medical_120b_accuracy": 0.588,
+ "medical_agreed_accuracy": 0.768361581920904,
+ "medical_agreed_n": 354,
+ "medical_120b_accuracy": 0.602,
  "pass_math": false,
  "pass_medical": false
 }

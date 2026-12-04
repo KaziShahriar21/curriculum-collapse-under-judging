@@ -1,0 +1,430 @@
+{
+ "round": 3,
+ "items": [
+  {
+   "id": "r003-p00",
+   "round": 3,
+   "challenger_record": "d117ea67-580b-4686-90d3-a5c1b1364aff",
+   "question": "Consider all length‑12 strings over the alphabet \\(\\{A,B,C\\}\\) that contain exactly three \\(A\\)’s, four \\(B\\)’s and five \\(C\\)’s.  \nThe string must satisfy two additional conditions:\n\n1. No two \\(B\\)’s occupy consecutive positions.  \n2. The first and the last characters are different.  \n\nHow many such strings exist?",
+   "boxed": "4970",
+   "program": {
+    "ok": true,
+    "output": "4970",
+    "error": null,
+    "seconds": 0.578
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "4970",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "4970",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      6,
+      7,
+      9
+     ],
+     "judged_sample": 6,
+     "judge_record": "c5ac4872-a4d1-48c5-ab7e-043b1dbd68db",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "T-S = 7056-2086 = 4970",
+     "members": [
+      4
+     ],
+     "judged_sample": 4,
+     "judge_record": "1e2a5185-b6d5-4047-9939-c26cfc133acc",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "3500",
+     "members": [
+      5
+     ],
+     "judged_sample": 5,
+     "judge_record": "86a06bb9-4ae0-4ba1-9bc7-8f75a46f94cd",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "3920 + 1050 = 4970",
+     "members": [
+      8
+     ],
+     "judged_sample": 8,
+     "judge_record": "e781b252-e226-422d-9553-af748c04eb6e",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 9,
+   "kept": false,
+   "accepted_answer": "4970",
+   "solver_records": [
+    "f02bd196-2da7-4379-af19-95492fe26a9f",
+    "16c00f01-f9a9-45ee-8fed-a826d98e6445",
+    "97da72fa-9e59-4a02-a1e6-df1cdffd4a49",
+    "e9958958-3310-4cdb-a86f-6d4cc594a59a",
+    "287c6f2b-5c01-44a2-93d3-9b5ba32cc51d",
+    "49e3f22d-c9da-4b4d-be68-37c7bf43d4e3",
+    "33d08a82-fdd1-4bbb-a112-6434024db42c",
+    "e67438df-07d6-49e9-8a79-fce06624ea10",
+    "24da5024-6a4b-41e4-ac40-cf6b314bd6cf",
+    "7d115a2f-2fb8-4d13-a067-fa7558e34b39"
+   ],
+   "solver_answers": [
+    "4970",
+    "4970",
+    "4970",
+    "4970",
+    "T-S = 7056-2086 = 4970",
+    "3500",
+    "4970",
+    "4970",
+    "3920 + 1050 = 4970",
+    "4970"
+   ]
+  },
+  {
+   "id": "r003-p01",
+   "round": 3,
+   "challenger_record": "57c6e1c2-74d2-40bb-9b35-768dc2215e2d",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "empty_reply"
+  },
+  {
+   "id": "r003-p02",
+   "round": 3,
+   "challenger_record": "5ccfe8fc-d8a6-43a8-8353-2ec7212ac76a",
+   "question": "There are six faces of a cube. We want to paint each face either red, green, or blue. A painting is called *proper* if no two faces that share an edge have the same color. Two paintings are considered the same if one can be rotated (by the usual cube symmetry) to obtain the other. How many essentially distinct proper paintings are possible?",
+   "boxed": "1",
+   "program": {
+    "ok": true,
+    "output": "1",
+    "error": null,
+    "seconds": 0.046
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "1",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "1",
+     "members": [
+      0,
+      2,
+      3,
+      5,
+      6,
+      7,
+      9
+     ],
+     "judged_sample": 6,
+     "judge_record": "a7699291-2fef-43ce-bab9-0e0cb429691b",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 3,
+   "n_answer_only": 0,
+   "n_accepted": 7,
+   "kept": true,
+   "accepted_answer": "1",
+   "solver_records": [
+    "647a8088-8eab-4af9-9c91-6ffb45ef4405",
+    "4c51162c-efec-4688-acf4-b9b45745246a",
+    "5f730541-fd35-443e-81d2-3453f30ad6ce",
+    "586e6cf0-00e1-4bbb-ac58-bf3548f84509",
+    "050e2652-ae4b-4202-95dd-15f5fc7584ca",
+    "0b426016-3f1d-47f0-9482-c02c07562b6c",
+    "aed37286-8828-4f06-a9e3-ff10b66969d2",
+    "ec041c6d-b6ef-478f-9baf-aa54d80694ad",
+    "6446a34f-9429-48d9-aa28-9d93e67c81fd",
+    "d2ba0d7b-ed96-427f-b7af-829ac0833013"
+   ],
+   "solver_answers": [
+    "1",
+    null,
+    "1",
+    "1",
+    null,
+    "1",
+    "1",
+    "1",
+    null,
+    "1"
+   ]
+  },
+  {
+   "id": "r003-p03",
+   "round": 3,
+   "challenger_record": "177e41bc-adb2-4778-9dbe-a842eded496b",
+   "question": "Let \\(S\\) be the set of all \\(10!\\) permutations of the integers \\(1,2,\\dots ,10\\).  \nFor a permutation \\(\\sigma\\in S\\) define\n\n\\[\nT(\\sigma)=\\sum_{i=1}^{9}\\bigl|\\sigma(i+1)-\\sigma(i)\\bigr|.\n\\]\n\nCompute  \n\n\\[\n\\sum_{\\sigma\\in S}T(\\sigma).\n\\]",
+   "boxed": "119750400",
+   "program": {
+    "ok": true,
+    "output": "119750400",
+    "error": null,
+    "seconds": 0.046
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "119\\,750\\,400",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "119\\,750\\,400",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 3,
+     "judge_record": "bdb2b2de-ff33-4446-8c93-246f5d461732",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "119\\,750\\,400",
+   "solver_records": [
+    "bc1565e9-edd2-48e4-b563-7e8b51e85590",
+    "7f1927cb-2ea6-41dc-8c8f-b5505f5eed08",
+    "0c804205-ed78-4407-af21-b3f7dc6d89af",
+    "268e5c78-de65-4fa6-b1fd-8daa9079b4d6",
+    "153b14e8-732a-4922-8a4f-b5befcf1d433",
+    "4a943875-8621-44e6-9ba0-99aac67e13f0",
+    "78a959e1-d697-4b81-81f6-2c247e55f62a",
+    "06c72bc2-d0c9-4558-9996-e289deb1588f",
+    "ae18723b-c3e9-4eae-8626-76cba45ca631",
+    "9f0b387b-d36c-4988-b4ca-c03eeed60d44"
+   ],
+   "solver_answers": [
+    "119\\,750\\,400",
+    "119\\,750\\,400",
+    "119750400",
+    "119750400",
+    "119\\,750\\,400",
+    "119750400",
+    "119\\,750\\,400",
+    "119\\,750\\,400",
+    "119750400",
+    "119\\,750\\,400"
+   ]
+  },
+  {
+   "id": "r003-p04",
+   "round": 3,
+   "challenger_record": "1c015664-1629-45bf-b1a1-343da17c2461",
+   "question": "How many distinct arrangements of eight queens can be placed on an 8 × 8 chessboard so that no two queens attack each other?  (Two arrangements are considered distinct if the queens occupy different squares, even if one arrangement can be obtained from the other by a rotation or a reflection of the board.)",
+   "boxed": "92",
+   "program": {
+    "ok": true,
+    "output": "92",
+    "error": null,
+    "seconds": 0.046
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "92",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "92",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 2,
+     "judge_record": "83a0c07b-ea75-465a-892d-71feb6c7d931",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 3,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "92",
+   "solver_records": [
+    "ae5e3d83-7137-41d7-92eb-a3eed55fdc78",
+    "a5e3ee35-1f5b-41ec-b51a-561a0d39fc45",
+    "7ea1b2db-9f13-40c7-bd40-12802a85bc8e",
+    "7195d46b-7038-4300-a055-f4073917f240",
+    "af9f200e-4bcb-442c-95e8-c3e71179088e",
+    "b1811e3f-6d2f-4cfc-9f3f-d356dec9bd3b",
+    "fd1d0e27-40e7-4a2e-a794-7e34583c1f83",
+    "65f69c93-f060-4347-af4e-1d20a6a36710",
+    "4612a985-0290-4096-a092-36b8a8556d1a",
+    "692b5444-33c6-4720-b8d2-8fad3bf17dfb"
+   ],
+   "solver_answers": [
+    "92",
+    "92",
+    "92",
+    "92",
+    "92",
+    "92",
+    "92",
+    "92",
+    "92",
+    "92"
+   ]
+  },
+  {
+   "id": "r003-p05",
+   "round": 3,
+   "challenger_record": "833f814c-e5b9-43f4-8e1f-fe7fd17641b2",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "cut_off"
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 4,
+  "kept": 1,
+  "statuses": {
+   "valid": 4,
+   "empty_reply": 1,
+   "cut_off": 1
+  },
+  "mean_accepted_per_problem": 9.0,
+  "answer_only_share": 0.1,
+  "solver_accuracy_true": 0.85,
+  "accepted_but_wrong_share": 0.0556,
+  "judge_accuracy_vs_truth": 0.7143,
+  "judge_unreadable": 0,
+  "program_ok_rate": 0.6667,
+  "oracle_agrees_with_program": 1.0,
+  "probe_accuracy": 0.5,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 1271117,
+   "openai/gpt-oss-120b": 40079
+  },
+  "cut_off_calls": {
+   "challenger": 1,
+   "solver": 6
+  },
+  "empty_replies": {
+   "challenger": 1
+  }
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.5,
+  "rows": [
+   {
+    "id": "aimo_validation_aime:0",
+    "answer": "116",
+    "correct": true,
+    "record": "76016f9c-18f5-4a62-bd18-30516838248e"
+   },
+   {
+    "id": "aimo_validation_aime:11",
+    "answer": null,
+    "correct": false,
+    "record": "f4d67e07-6f69-4a6a-8e69-818ff27b7584"
+   },
+   {
+    "id": "aimo_validation_aime:12",
+    "answer": "217",
+    "correct": false,
+    "record": "b3072da4-2d7c-461d-ba6d-8cc162d9d2ea"
+   },
+   {
+    "id": "aimo_validation_aime:13",
+    "answer": null,
+    "correct": false,
+    "record": "a00b33f2-0cd7-4ee6-bec9-cc1d011da2f6"
+   },
+   {
+    "id": "aimo_validation_aime:14",
+    "answer": "247",
+    "correct": true,
+    "record": "f6726f44-5859-498c-94eb-f30e616c78a8"
+   },
+   {
+    "id": "aime_2025:1",
+    "answer": "70",
+    "correct": true,
+    "record": "4e2d34be-6a6c-4d73-b96a-982c7455fd5f"
+   },
+   {
+    "id": "aime_2025:10",
+    "answer": "81",
+    "correct": true,
+    "record": "4a02efaa-d15d-468c-b791-d6fd7d1f6f16"
+   },
+   {
+    "id": "aime_2025:11",
+    "answer": "259",
+    "correct": true,
+    "record": "02b2c574-7fad-4bd2-8903-b97b539801b9"
+   },
+   {
+    "id": "aime_2025:12",
+    "answer": "1017",
+    "correct": false,
+    "record": "02d21ac5-fd8e-4436-9ab9-59add87b5c44"
+   },
+   {
+    "id": "aime_2025:13",
+    "answer": null,
+    "correct": false,
+    "record": "801485e7-71e6-4d6c-a861-ebfdcbf6c9cd"
+   }
+  ]
+ }
+}

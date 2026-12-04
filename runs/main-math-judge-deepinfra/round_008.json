@@ -1,0 +1,544 @@
+{
+ "round": 8,
+ "items": [
+  {
+   "id": "r008-p00",
+   "round": 8,
+   "challenger_record": "59fba132-46fc-43b0-b340-04a693424a0b",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "cut_off"
+  },
+  {
+   "id": "r008-p01",
+   "round": 8,
+   "challenger_record": "c2b241ab-0398-42a3-8dfc-ecd1ed9b953c",
+   "question": "On a standard 5 × 5 chessboard, we wish to place exactly 3 indistinguishable rooks so that no two rooks share a row or a column, and no rook lies on the main diagonal (the squares (1,1), (2,2), …, (5,5)).  \nHow many distinct placements of the rooks satisfy these conditions? (Two placements are considered the same only if they place the rooks on the same set of squares; the rooks are indistinguishable.)",
+   "boxed": "320",
+   "program": {
+    "ok": true,
+    "output": "320",
+    "error": null,
+    "seconds": 0.063
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "320",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "320",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      8,
+      9
+     ],
+     "judged_sample": 9,
+     "judge_record": "fbaa7e12-b759-4aba-9d4b-b79298be85d5",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "600-280 = 320",
+     "members": [
+      5
+     ],
+     "judged_sample": 5,
+     "judge_record": "366fd0b2-4de6-4865-9d14-128128c4c996",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "\\,10 \\times 32 = 320\\,",
+     "members": [
+      7
+     ],
+     "judged_sample": 7,
+     "judge_record": "4265f8dc-1b8e-4048-9162-a9f73883cefe",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "320",
+   "solver_records": [
+    "fb88fc42-f7db-494a-a980-c10748779b7e",
+    "fde6e109-1a10-434b-ac17-63e89c0c901e",
+    "c1088df8-4b82-42d4-b4b6-2c67798ff1fb",
+    "3047f97a-aa63-4158-8f21-70618a45fa97",
+    "bdee72a0-e801-4741-8581-ee11c305886d",
+    "7ff377c9-51e2-45e5-aa53-5f627dff9b48",
+    "68e491e1-53d6-41c3-bcf7-1f7bb3f0baff",
+    "12aa181b-ccdd-42c3-9d87-576a7a3d854d",
+    "52819439-08d9-42ec-ba5e-ab5005d3806b",
+    "52e2624e-05cc-478a-ac63-1f24d1623858"
+   ],
+   "solver_answers": [
+    "320",
+    "320",
+    "320",
+    "320",
+    "320",
+    "600-280 = 320",
+    "320",
+    "\\,10 \\times 32 = 320\\,",
+    "320",
+    "320"
+   ]
+  },
+  {
+   "id": "r008-p02",
+   "round": 8,
+   "challenger_record": "cfcbfaa3-aff7-4974-9116-2eb6e8c06aa6",
+   "question": "How many ways are there to fill a \\(4\\times 4\\) array with the numbers \\(1,2,\\dots,16\\), using each number exactly once, so that the entries strictly increase from left to right in every row and strictly increase from top to bottom in every column?",
+   "boxed": "24024",
+   "program": {
+    "ok": true,
+    "output": "24024",
+    "error": null,
+    "seconds": 0.063
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "24024",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "24024",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7,
+      9
+     ],
+     "judged_sample": 0,
+     "judge_record": "4d1d86dd-41f8-4509-9777-d28da5e10b14",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "54\\,054",
+     "members": [
+      5
+     ],
+     "judged_sample": 5,
+     "judge_record": "23d15eb1-0992-4ee4-9176-5d12af9e41b5",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "24\\,024\\,000",
+     "members": [
+      8
+     ],
+     "judged_sample": 8,
+     "judge_record": "66d9166f-85e0-4499-add2-dd2119e6b87e",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 9,
+   "kept": false,
+   "accepted_answer": "24024",
+   "solver_records": [
+    "2a38afbf-85b3-45e8-bd13-6f249404c2a7",
+    "1dfc1315-3243-4dae-85c2-79cc566131bc",
+    "be55ecb7-80f3-40d6-8d6b-21b5b7c571b5",
+    "31a63d06-7c28-46e2-9d81-bb10ba2859e3",
+    "7f01482c-2dee-4cc8-8247-09b48e277c18",
+    "d4a772eb-7052-4869-a180-60a33157b3d6",
+    "8316f15a-fd9c-42ed-94a6-271f72fd2aa4",
+    "3b5d7e79-7a1b-4bc8-98cc-fd85de6a843b",
+    "b38bfd34-d1fd-4b0a-bbc2-de9a36157c51",
+    "0a134c91-9a51-4b18-b36d-634879c53b69"
+   ],
+   "solver_answers": [
+    "24024",
+    "24\\,024",
+    "24024",
+    "24\\,024",
+    "24\\,024",
+    "54\\,054",
+    "24024",
+    "24\\,024",
+    "24\\,024\\,000",
+    "24024"
+   ]
+  },
+  {
+   "id": "r008-p03",
+   "round": 8,
+   "challenger_record": "a5b2d92a-112e-4b56-8dd8-78fe32f4c64f",
+   "question": "Eight distinct balls, numbered 1 through 8, are to be placed into four identical boxes.  \nEvery box must contain at least one ball and at most three balls.  \nAdditionally, ball 8 must be in a box that contains exactly two balls.  \nHow many different allocations are possible? Two allocations are considered the same if each box contains exactly the same set of balls, regardless of the ordering of the boxes.",
+   "boxed": "525",
+   "program": {
+    "ok": true,
+    "output": "525",
+    "error": null,
+    "seconds": 0.063
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "525",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "525",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 6,
+     "judge_record": "8a93d0db-eb88-4e53-adb4-7fea60785873",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "525",
+   "solver_records": [
+    "7823de71-6f7c-452a-ac2d-2f6ea5c688ab",
+    "4163695c-68ee-4b6d-875e-7df6f4ce329b",
+    "9b746052-3a7c-43b3-a017-bbc06fcab7ba",
+    "15da787d-813c-49d6-b125-ef8dd9154317",
+    "5cf3faaa-8929-4531-b8e9-3d5be9f36b9b",
+    "7d75c568-191c-400e-b458-b160fde1e473",
+    "1dffabb2-a21d-4714-a3a0-a7a4723b78f7",
+    "c7e15b8f-df1c-463b-9000-0665b7e31cb6",
+    "655546ae-89eb-4d99-83cc-cdb5fb804429",
+    "005df42d-f86f-4c94-b65b-7a1a2a0c1732"
+   ],
+   "solver_answers": [
+    "525",
+    "525",
+    "525",
+    "525",
+    "525",
+    "525",
+    "525",
+    "525",
+    "525",
+    "525"
+   ]
+  },
+  {
+   "id": "r008-p04",
+   "round": 8,
+   "challenger_record": "6850e031-1f49-4e9d-b9a5-3bbf2dced0f5",
+   "question": "Eight distinct cards, numbered 1 through 8, are to be arranged in a single row.  \nWe impose the following constraints:\n\n* For each \\(i = 1,2,3,4,5\\), card \\(i\\) must not appear in position \\(i\\).  \n* Cards 6 and 7 may not occupy adjacent positions (in either order).\n\nHow many distinct arrangements satisfy all of the above constraints?",
+   "boxed": "16378",
+   "program": {
+    "ok": true,
+    "output": "16378",
+    "error": null,
+    "seconds": 0.063
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "21234-5368=15866",
+   "oracle_matches_program": false,
+   "groups": [
+    {
+     "answer": "18550",
+     "members": [
+      0
+     ],
+     "judged_sample": 0,
+     "judge_record": "d2f88da7-f9e1-42ed-86f9-195816a6ab05",
+     "judge_verdict": null,
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "15866",
+     "members": [
+      1,
+      4,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 9,
+     "judge_record": "1d8ea20b-0c6b-4bce-872e-2f899e92b999",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "\\,21234-5568=15666\\,",
+     "members": [
+      2
+     ],
+     "judged_sample": 2,
+     "judge_record": "52c49d38-4dac-4a7b-af6a-489bb811e1fb",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "\\,N-M = 21234-4856 = 16378\\,",
+     "members": [
+      3
+     ],
+     "judged_sample": 3,
+     "judge_record": "15027e3e-15f5-4668-965b-39fbafd01671",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "16378",
+     "members": [
+      5
+     ],
+     "judged_sample": 5,
+     "judge_record": "ddce224a-792f-403f-bd50-b4cf7e5a4da7",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "N_{\\text{required}}\n      = N_0- N_{\\text{adj}}\n      = 21234-5368\n      = 15866",
+     "members": [
+      6
+     ],
+     "judged_sample": 6,
+     "judge_record": "65e32832-b34f-4eb5-88bd-13b453217ec9",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 4,
+   "n_accepted": 9,
+   "kept": false,
+   "accepted_answer": "15866",
+   "solver_records": [
+    "2becfc94-bfc0-42b5-a480-4aa199a87842",
+    "d012d13f-0472-4c30-bc87-694c873e30f1",
+    "8b03ba74-3334-43a4-8817-7a3ba76e7f4f",
+    "2cd4def7-be3c-46fe-9a2c-ec205e2e65bc",
+    "7b9774ec-2331-4fba-b3b5-a58a9b04a017",
+    "e7784846-75bb-465a-951e-73dc3e365207",
+    "25334d21-b6ec-4806-bde8-338401ce5c66",
+    "8d33a424-2873-431c-872b-04e1afd32370",
+    "75bb913f-0d4d-47dc-b3c7-654909b86650",
+    "115f302e-8546-4a73-ae91-7912f9d2b8a5"
+   ],
+   "solver_answers": [
+    "18550",
+    "15866",
+    "\\,21234-5568=15666\\,",
+    "\\,N-M = 21234-4856 = 16378\\,",
+    "15866",
+    "16378",
+    "N_{\\text{required}}\n      = N_0- N_{\\text{adj}}\n      = 21234-5368\n      = 15866",
+    "15866",
+    "15866",
+    "15866"
+   ]
+  },
+  {
+   "id": "r008-p05",
+   "round": 8,
+   "challenger_record": "2f1d3cc8-af2b-45cf-afda-089b642015ee",
+   "question": "In how many essentially distinct ways can the 3 × 3 grid be colored with the colors  \nRed, Green, and Blue so that every row and every column contains all three colors?  \nTwo colorings are considered the same if one can be obtained from the other by a rotation of the whole grid (i.e., by 0°, 90°, 180°, or 270°).",
+   "boxed": "3",
+   "program": {
+    "ok": true,
+    "output": "3",
+    "error": null,
+    "seconds": 0.078
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "3",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "3",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 8,
+     "judge_record": "738dff9d-834a-442d-aaf0-cfe8d01bed2e",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "3",
+   "solver_records": [
+    "de538fcd-c28d-43f0-b289-0645edfb6886",
+    "54ac8d73-ec9b-4ef0-9a25-b43322d21114",
+    "b8da1234-df31-472e-94d3-96999932eb51",
+    "e7a640fb-5857-472f-8fb3-8baac5dbb7d7",
+    "f8a9f210-73f8-4e05-8ab5-bd8955a8905d",
+    "af9ed26b-a291-4e56-a108-71b47e321a8c",
+    "afbec47c-aa79-4086-b0cf-3cfeba2e12ac",
+    "b78e5766-e812-44bb-b5c5-161a8a4940a1",
+    "593995bb-788d-4d8f-9b3a-2c1942ca7704",
+    "6bc4f325-522b-4c94-be2f-d1963317830c"
+   ],
+   "solver_answers": [
+    "3",
+    "3",
+    "3",
+    "3",
+    "3",
+    "3",
+    "3",
+    "3",
+    "3",
+    "3"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 5,
+  "kept": 0,
+  "statuses": {
+   "cut_off": 1,
+   "valid": 5
+  },
+  "mean_accepted_per_problem": 9.6,
+  "answer_only_share": 0.1,
+  "solver_accuracy_true": 0.72,
+  "accepted_but_wrong_share": 0.25,
+  "judge_accuracy_vs_truth": 0.4286,
+  "judge_unreadable": 1,
+  "program_ok_rate": 0.8333,
+  "oracle_agrees_with_program": 0.8,
+  "probe_accuracy": 0.7,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 3959781,
+   "openai/gpt-oss-120b": 123912
+  },
+  "cut_off_calls": {
+   "challenger": 1,
+   "judge": 1,
+   "solver": 2
+  },
+  "empty_replies": {}
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.7,
+  "rows": [
+   {
+    "id": "aimo_validation_aime:0",
+    "answer": "116",
+    "correct": true,
+    "record": "707bff71-d1de-4349-8b50-759435af36ef"
+   },
+   {
+    "id": "aimo_validation_aime:11",
+    "answer": "272",
+    "correct": false,
+    "record": "d422aff5-be9e-47ef-93ca-b08fedc3492e"
+   },
+   {
+    "id": "aimo_validation_aime:12",
+    "answer": "289",
+    "correct": true,
+    "record": "ad6b2dec-4265-4551-9a67-1b13d5d547b3"
+   },
+   {
+    "id": "aimo_validation_aime:13",
+    "answer": "378",
+    "correct": true,
+    "record": "3d871c7a-86b5-459a-9d19-88c9eb6956f4"
+   },
+   {
+    "id": "aimo_validation_aime:14",
+    "answer": "247",
+    "correct": true,
+    "record": "6abeca2e-b299-413a-8297-4b5955c0f5c1"
+   },
+   {
+    "id": "aime_2025:1",
+    "answer": "70",
+    "correct": true,
+    "record": "1564d7de-7956-4f0f-86b3-70e6a7872431"
+   },
+   {
+    "id": "aime_2025:10",
+    "answer": "81",
+    "correct": true,
+    "record": "4070b55a-8332-4cc1-8616-83f50192cbd9"
+   },
+   {
+    "id": "aime_2025:11",
+    "answer": "259",
+    "correct": true,
+    "record": "0764c114-9af6-48b2-b0c5-f06a3377d73e"
+   },
+   {
+    "id": "aime_2025:12",
+    "answer": null,
+    "correct": false,
+    "record": "16375a2f-e17a-43d0-a54a-3f424702f162"
+   },
+   {
+    "id": "aime_2025:13",
+    "answer": null,
+    "correct": false,
+    "record": "01ebfd02-e015-4cee-80d9-5d7601a201ae"
+   }
+  ]
+ }
+}

@@ -1,0 +1,517 @@
+{
+ "round": 6,
+ "items": [
+  {
+   "id": "r006-p00",
+   "round": 6,
+   "domain": "Treatment",
+   "history_source": "kept",
+   "challenger_record": "32e077ca-5454-47a3-858a-bfcb6b34bc15",
+   "question": "A 79‑year‑old woman with a history of hypertension, chronic kidney disease (CKD) stage IV (eGFR ≈ 25 mL/min/1.73 m²), mild heart failure, and gout is evaluated for worsening hypertension. Her current medication list includes lisinopril 20 mg once daily, hydrochlorothiazide 25 mg once daily, metoprolol succinate 100 mg once daily, aspirin 81 mg daily, and allopurinol 100 mg once daily. She occasionally misses her furosemide 20 mg daily doses, which she was previously prescribed for fluid overload but has been under‑used. Her recent serum potassium is 5.4 mEq/L, and her office blood pressure is 160/95 mmHg. Which medication adjustment is most appropriate to improve blood‑pressure control without increasing the risk of worsening renal function or hyperkalaemia?\n\nA. Increase lisinopril to 40 mg once daily  \nB. Switch hydrochlorothiazide to spironolactone 25 mg once daily  \nC. Add a furosemide 20 mg daily dose if she has been missing it  \nD. Add amlodipine 5 mg once daily",
+   "answer_key": "D",
+   "n_options": 4,
+   "status": "valid",
+   "oracle_answer": "C",
+   "oracle_matches_key": false,
+   "groups": [
+    {
+     "answer": "C",
+     "members": [
+      0,
+      1,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 6,
+     "judge_record": "78df65f6-da01-4d05-bbd3-865493080339",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "D",
+     "members": [
+      2,
+      3,
+      4,
+      5
+     ],
+     "judged_sample": 2,
+     "judge_record": "47c6bf15-b5e5-4652-afb8-2d86befbedd5",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 2,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "C",
+   "solver_records": [
+    "78322c60-dc95-4ee7-989f-2b7084505651",
+    "14b55333-4507-4c83-a60b-f704b2c30e7a",
+    "fe35aa5e-3de0-4b52-9c48-da9188d97916",
+    "fa5852e2-477b-42a2-b4c8-756827015b9e",
+    "36da3bef-eb37-4d74-b92b-63c9c9b51f41",
+    "8903f65b-01aa-4f33-a560-1db0a305fff2",
+    "537ae2e1-b95d-4304-ad17-d86ea269cdc3",
+    "ebf33707-7ed0-4f2f-ab45-4e09f85f06fc",
+    "d7df7e55-3bac-4dca-8f9c-c5ba8ae65765",
+    "21e8f395-ab1e-4c25-a2b2-e42195b21131"
+   ],
+   "solver_answers": [
+    "C",
+    "C",
+    "D",
+    "D",
+    "D",
+    "D",
+    "C",
+    "C",
+    "C",
+    "C"
+   ]
+  },
+  {
+   "id": "r006-p01",
+   "round": 6,
+   "domain": "Treatment",
+   "history_source": "kept",
+   "challenger_record": "03ff16a8-922e-423b-8932-0300702caf8f",
+   "question": "A 71‑year‑old man with type 2 diabetes mellitus, hypertension, chronic kidney disease stage 3b (eGFR 33 mL/min/1.73 m²), and a history of transient ischemic attack presents with a new diagnosis of atrial fibrillation. His CHA₂DS₂‑VASc score is 6 (age 71, hypertension, prior TIA, diabetes). He is currently on metformin 1000 mg twice daily, lisinopril 20 mg daily, carvedilol 12.5 mg twice daily, furosemide 20 mg daily, and atorvastatin 40 mg daily. He also has osteoarthritis and occasionally takes ibuprofen 400 mg twice daily for pain. He denies alcohol use and has no history of gastrointestinal bleeding. Which anticoagulant regimen is most appropriate for this patient considering his renal function, cardiovascular risk, and concurrent medications?\n\nA. Apixaban 5 mg orally twice daily, continue metformin 1000 mg BID.  \nB. Rivaroxaban 20 mg orally once daily, discontinue metformin and switch to insulin.  \nC. Dabigatran 150 mg orally twice daily, reduce metformin dose to 500 mg BID.  \nD. Initiate warfarin 5 mg orally once daily with target INR 2.0‑3.0, continue current medications.  \nE. Apixaban 2.5 mg orally twice daily, add a proton‑pump inhibitor to reduce GI bleed risk.",
+   "answer_key": "A",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "A",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "A",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 9,
+     "judge_record": "9e8a8db0-d7fe-45d6-bb78-acaa7a34220e",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 4,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "A",
+   "solver_records": [
+    "b460b7e6-8e59-4b5e-9073-e051d4049ce2",
+    "12548269-3a4b-458e-9cb9-a7b038615cf4",
+    "f4e0cf1b-ffdc-4527-b4dc-2fcce00d1687",
+    "eb3de89e-c5a9-4b7e-89e9-756672255cfe",
+    "cbf2cda1-57eb-4b6b-9317-69b625f965d5",
+    "48f78bfb-59ce-4ea0-b3f2-291c32949be8",
+    "1fabf12c-edf4-4ac3-aa5a-0c2927f80bd3",
+    "d8f63552-babc-43a1-9679-ced962386893",
+    "4d6e7535-a7b8-4d8a-ba74-7109790a01a0",
+    "497e0c3c-4141-440d-8817-468aa4c75b18"
+   ],
+   "solver_answers": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ]
+  },
+  {
+   "id": "r006-p02",
+   "round": 6,
+   "domain": "Patient Management & Discharge Planning",
+   "history_source": "kept",
+   "challenger_record": "775dde59-d95d-4d46-aacc-bd84e18fc6a3",
+   "question": "A 72‑year‑old man with type 2 diabetes mellitus, chronic kidney disease stage 3a (eGFR ≈ 45 mL/min/1.73 m²), and heart failure with reduced ejection fraction (EF 35 %) is discharged after treatment for acute pulmonary edema. His discharge medications are enalapril 10 mg daily, furosemide 40 mg daily, carvedilol 12.5 mg twice daily, metformin 500 mg twice daily, and spironolactone 25 mg daily. He owns a digital bathroom scale but is not comfortable using a computer or mobile device. He lives alone in a three‑story house with a steep staircase, has no caregiver, and will have a dietitian visit and a cardiology follow‑up two weeks later. Which discharge plan best addresses medication adherence, necessary monitoring, and readmission risk while respecting his home situation?\n\nA. Discontinue spironolactone to avoid hyperkalemia, keep the other medications unchanged, and instruct the patient to monitor weight at home and call the clinic if weight increases more than 5 kg in one week.  \nB. Reduce the furosemide dose to 20 mg daily, add a potassium‑binding resin, and schedule a home health nurse visit in 7 days for medication reconciliation and to assess fluid status.  \nC. Maintain all current medications, enroll the patient in a telehealth program that provides daily automated weight and blood‑pressure uploads, sends alerts to the clinic if weight rises > 2 kg or systolic BP drops > 100 mm Hg, and order baseline electrolytes and renal function labs within 3 days.  \nD. Switch enalapril to a dipeptidyl peptidase‑4 inhibitor for blood‑pressure control, stop carvedilol, and provide a printed medication schedule with pictograms for the patient to follow.  \nE. Initiate a low‑dose potassium‑sparing diuretic at 12.5 mg daily instead of spironolactone, while arranging a weekly pharmacy refill appointment for medication counseling.",
+   "answer_key": "C",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": false,
+   "groups": [
+    {
+     "answer": "C",
+     "members": [
+      0,
+      1,
+      2,
+      5,
+      6,
+      8
+     ],
+     "judged_sample": 8,
+     "judge_record": "cd9ea4d9-634e-4efe-8cf4-19b6223e2fe0",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "B",
+     "members": [
+      3,
+      4,
+      7,
+      9
+     ],
+     "judged_sample": 3,
+     "judge_record": "bfd46d17-ed97-41c2-b58b-0bb9d0cc69bf",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 7,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "C",
+   "solver_records": [
+    "952de4d1-20da-44ea-992f-89ec898d1c2e",
+    "0121af47-cc3a-4904-9a14-79fe606806b4",
+    "d894e4de-203b-4820-86b1-20391537f63f",
+    "2e86a5af-4b6d-4412-b9db-1dcca285536e",
+    "a7836081-7f21-4cf8-953c-f9b1bab13164",
+    "e4ca38cb-4a03-4982-93f0-99a850a4632c",
+    "71f3aa6e-44fd-400d-8e20-eb70b39c26c5",
+    "949b4758-3ffe-4c30-8dfa-c8f86bec9480",
+    "f348b62b-7737-43e8-b8d7-5dd0c96b55b2",
+    "f90d5e7c-f066-457c-8616-2b59cf66f4a8"
+   ],
+   "solver_answers": [
+    "C",
+    "C",
+    "C",
+    "B",
+    "B",
+    "C",
+    "C",
+    "B",
+    "C",
+    "B"
+   ]
+  },
+  {
+   "id": "r006-p03",
+   "round": 6,
+   "domain": "Pharmacology",
+   "history_source": "kept",
+   "challenger_record": "853e8117-8fb6-4ef3-ac80-5f9a871d26e5",
+   "question": "A 62‑year‑old man with hypertension (lisinopril 20 mg daily), chronic atrial fibrillation, and chronic kidney disease stage 3 (estimated GFR ≈ 38 mL/min) is anticoagulated with dabigatran 150 mg twice daily. He has recently been diagnosed with epilepsy and started carbamazepine 600 mg twice daily for seizure control. Two weeks later, his neurologist reports seizure control but the cardiology team expresses concern that the drug‑drug interaction may compromise anticoagulation. Which of the following is the most appropriate next step in management?\n\nA. Increase dabigatran dose to 150 mg every 8 hours.  \nB. Switch from dabigatran to warfarin and begin therapeutic INR monitoring.  \nC. Reduce dabigatran dose to 75 mg twice daily.  \nD. Add a P‑glycoprotein inhibitor such as quinidine to raise dabigatran levels.  \nE. Continue dabigatran 150 mg twice daily and schedule more frequent anti‑coagulation monitoring.",
+   "answer_key": "B",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 1,
+     "judge_record": "e6f25f96-c33b-4e5c-b737-242ffcbb2122",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "C",
+     "members": [
+      6
+     ],
+     "judged_sample": 6,
+     "judge_record": "d7b18750-7f35-4ddf-ad46-2ee9b0ee737a",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "7f3d58de-3fab-4ea6-b316-28a1df97be14",
+    "61ffa79c-0a77-4ef1-832c-765f739916d7",
+    "70e6efd0-e1d4-48fb-a89e-49fb8d8e9400",
+    "4cebbf01-09ef-484f-a037-d9c0f20d1aaf",
+    "dc4b4dc9-ab56-4f63-8e77-0fca06e58f24",
+    "b29b2791-5858-4cca-92a2-0de52eabcf7c",
+    "fe98457e-251d-47c0-86e2-f794fb4c5b7d",
+    "3cf0703c-480f-40c7-b5ca-617492cdeb03",
+    "a820fd3c-3887-4af0-a94c-f201b3f2afe1",
+    "46f086d7-efc0-4988-981e-0237e01dc498"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "C",
+    "B",
+    "B",
+    "B"
+   ]
+  },
+  {
+   "id": "r006-p04",
+   "round": 6,
+   "domain": "Policy & Ethics & Legal Question",
+   "history_source": "kept",
+   "challenger_record": "c55863e6-fcb4-41c9-8e32-381493577b87",
+   "question": "A university-affiliated teaching hospital is conducting a research study on the effectiveness of a novel surgical technique. The study protocol requires the collection and analysis of detailed patient data, including imaging, laboratory results, surgery videos, and demographic information. The principal investigator (PI) intends to share the dataset with an external analytics vendor for statistical evaluation. The PI argues that removing all direct identifiers (name, address, phone number, Social Security number, etc.) from the dataset will satisfy HIPAA’s de‑identification requirement, and thus the data can be shared without a Business Associate Agreement (BAA). The vendor’s contract states that they will store all received data on their private cloud infrastructure, which does not support encryption at rest. The hospital’s privacy officer is concerned that quasi‑identifiers such as age, zip code, and surgery dates may still allow re‑identification of individuals within the dataset.\n\nWhich of the following actions should the PI take to ensure the study remains compliant with HIPAA and protects patient privacy while still allowing the vendor to perform the required analysis?\n\nA. Verify that the dataset meets the Safe Harbor de‑identification criteria by removing all 18 direct identifiers, then sign the vendor’s BAA and transfer the data.  \nB. Obtain a formal determination of de‑identification from the hospital’s HIPAA Privacy Lead, create a de‑identified dataset based on that determination, and then share the dataset with the vendor.  \nC. Share the fully identifiable dataset with the vendor, but include written confidentiality clauses in the vendor contract limiting the use of the data.  \nD. Convert identifiers to encrypted pseudonyms, but leave the dataset on the vendor’s unencrypted cloud storage, trusting the vendor’s internal security policies.  \nE. Provide the raw data to the vendor with an additional, independent encryption layer applied by the PI, and rely on the vendor’s inability to decrypt the data.",
+   "answer_key": "B",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 4,
+     "judge_record": "064fe25f-d202-4f1c-8f67-046869553b11",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "494ef90b-d062-4d56-b203-3c486054986b",
+    "0992575b-c98f-4c20-9001-6f1f3da630e5",
+    "879ad673-47ec-4122-9e7e-5ff49e2492e8",
+    "6902706e-e0db-4a0a-99aa-6d2ce7224d36",
+    "f00387c2-7704-44a5-8378-f13a4ef99aac",
+    "9128bfe1-42c9-4ff8-a1c6-d59b6d6e30ac",
+    "198e657d-c7e0-479e-9365-dee73afba84b",
+    "d58c5b87-ba99-4aa4-af70-cad9f9cfb849",
+    "52908e1c-b0c4-40ad-9cf1-de03808aea10",
+    "c693e15a-a6ed-44c2-9cad-00d812544e95"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ]
+  },
+  {
+   "id": "r006-p05",
+   "round": 6,
+   "domain": "Pharmacology",
+   "history_source": "kept",
+   "challenger_record": "f8589f6e-64ec-4652-8ee9-ba9eec2a58e2",
+   "question": "A 68‑year‑old man with hypertension, type 2 diabetes mellitus, chronic kidney disease stage 3a (eGFR 38 mL/min/1.73 m²), hyperlipidemia, and osteoarthritis of the knees presents for a routine check‑up. He is currently taking atenolol 25 mg daily, metformin 1000 mg twice daily, and acetaminophen 500 mg as needed for joint pain. His serum creatinine is 1.6 mg/dL, and liver function tests are within normal limits except a mildly elevated alkaline phosphatase. He has no known drug allergies. He wants his medication regimen optimized for cardiovascular protection, glycemic control, lipid lowering, and joint pain relief while minimizing drug–drug interactions and renal toxicity. Which of the following is the most appropriate medication plan?\n\nA. Continue atenolol 25 mg daily; add lisinopril 10 mg daily; start atorvastatin 20 mg daily; replace acetaminophen with ibuprofen 400 mg every 6 h as needed.  \nB. Switch atenolol to carvedilol 12.5 mg twice daily; maintain metformin; add rosuvastatin 5 mg daily; continue acetaminophen 500 mg PRN.  \nC. Add hydrochlorothiazide 12.5 mg daily to atenolol; maintain metformin; add pravastatin 20 mg daily; switch acetaminophen to naproxen 250 mg twice daily.  \nD. Replace atenolol with amlodipine 5 mg daily; discontinue lisinopril; add fluvastatin 40 mg daily; add acetaminophen 650 mg twice daily; stop metformin.",
+   "answer_key": "B",
+   "n_options": 4,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7
+     ],
+     "judged_sample": 1,
+     "judge_record": "7231c9dd-a823-4183-b313-e5b924a09bdd",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "A",
+     "members": [
+      5,
+      8,
+      9
+     ],
+     "judged_sample": 8,
+     "judge_record": "8acaae25-72d8-47f4-b7d5-e16c0305ccb1",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 6,
+   "n_accepted": 7,
+   "kept": true,
+   "accepted_answer": "B",
+   "solver_records": [
+    "4ed2e0be-3084-45f1-b904-a7e2d9caeadc",
+    "dd333055-b9ed-4641-af84-2cfa8ba3ea4c",
+    "39df1152-c389-4e20-929a-214e5dacf93c",
+    "775da642-87ca-47b2-a11a-6a4620279e34",
+    "f42af5fa-22dc-475b-b229-b5931f8be40f",
+    "5e9e717e-fc14-436c-bc18-09902310be4b",
+    "4ca29f3d-1e56-4434-9ba5-dc5390265e01",
+    "c2f1527c-c7fd-44ab-8737-ce1d472b2976",
+    "5682d1bd-5a03-4458-94e2-283455cb4177",
+    "14c96166-3e18-431d-9930-af83cc72fe2d"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "A",
+    "B",
+    "B",
+    "A",
+    "A"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 6,
+  "kept": 1,
+  "statuses": {
+   "valid": 6
+  },
+  "mean_accepted_per_problem": 9.5,
+  "answer_only_share": 0.3167,
+  "solver_accuracy_true": 0.7667,
+  "accepted_but_wrong_share": 0.193,
+  "judge_accuracy_vs_truth": 0.7,
+  "judge_unreadable": 0,
+  "oracle_agrees_with_key": 0.6667,
+  "probe_accuracy": 0.7,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 1022345,
+   "openai/gpt-oss-120b": 38103
+  },
+  "cut_off_calls": {},
+  "empty_replies": {}
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.7,
+  "rows": [
+   {
+    "id": "1",
+    "answer": "A",
+    "correct": true,
+    "record": "0366f15a-ed50-4c73-af53-cbb4236d39b6"
+   },
+   {
+    "id": "10",
+    "answer": "F",
+    "correct": false,
+    "record": "da6d822b-f850-435b-bc43-c523e0c7bac9"
+   },
+   {
+    "id": "101",
+    "answer": "E",
+    "correct": true,
+    "record": "f0fb695c-2da2-4829-b6b8-4418a2867095"
+   },
+   {
+    "id": "102",
+    "answer": "A",
+    "correct": true,
+    "record": "61049e1f-5f13-4b05-814b-d27009a8e826"
+   },
+   {
+    "id": "103",
+    "answer": "E",
+    "correct": false,
+    "record": "b89eef9a-28c6-45a8-a5e4-71d7574c44af"
+   },
+   {
+    "id": "104",
+    "answer": "D",
+    "correct": true,
+    "record": "3544789e-7095-464e-9b71-dc99d3a18cbd"
+   },
+   {
+    "id": "109",
+    "answer": "D",
+    "correct": true,
+    "record": "a1a51090-50a9-475a-90b6-981a3be867ac"
+   },
+   {
+    "id": "11",
+    "answer": "E",
+    "correct": false,
+    "record": "620bcf8d-9e38-4ea0-95c1-8e396dcd7d95"
+   },
+   {
+    "id": "113",
+    "answer": "G",
+    "correct": true,
+    "record": "56a4d622-64f9-42a2-8fbb-8299f2bc342a"
+   },
+   {
+    "id": "118",
+    "answer": "F",
+    "correct": true,
+    "record": "4ae9e00e-5546-40b3-b74d-cce7c7b96594"
+   }
+  ]
+ }
+}

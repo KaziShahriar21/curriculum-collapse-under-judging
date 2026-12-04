@@ -1,0 +1,531 @@
+{
+ "round": 5,
+ "items": [
+  {
+   "id": "r005-p00",
+   "round": 5,
+   "challenger_record": "3c6a3901-546f-4fe2-9e19-f995c15b77da",
+   "question": "There are 20 identical balls to be distributed among 5 distinct boxes, with each box required to receive at least 2 and at most 7 balls.  \nIn how many distinct ways can this be done?",
+   "boxed": "651",
+   "program": {
+    "ok": true,
+    "output": "651",
+    "error": null,
+    "seconds": 0.063
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "651",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "651",
+     "members": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 3,
+     "judge_record": "59223eb9-6009-498c-a039-fdf231c0e6df",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 1,
+   "n_answer_only": 0,
+   "n_accepted": 9,
+   "kept": false,
+   "accepted_answer": "651",
+   "solver_records": [
+    "b6f6027e-532c-466b-8cb6-f678711b854d",
+    "a36159e5-18f9-46b0-9285-342eb3320ceb",
+    "e5554eba-887f-4657-9507-cbcdbaecc367",
+    "953aefe8-ad09-4b19-bc50-010e4ed8960f",
+    "bd58ad11-04af-4e4e-af0f-27688fcfc15e",
+    "1dbc9a9a-0a10-4753-ab25-92abffeb551a",
+    "e646efe3-aabd-497d-b8f4-6efb5bc6858d",
+    "6ec650cc-299c-4e30-88ac-ba812c1c8af3",
+    "85b0e908-2ce7-4478-b82e-e9aba5e0cfc4",
+    "ee0d2194-a30c-4751-aa24-65fc191d9f09"
+   ],
+   "solver_answers": [
+    "651",
+    null,
+    "651",
+    "651",
+    "651",
+    "651",
+    "651",
+    "651",
+    "651",
+    "651"
+   ]
+  },
+  {
+   "id": "r005-p01",
+   "round": 5,
+   "challenger_record": "39bedaa1-8c6c-434e-8c4e-3137a9c6f231",
+   "question": "Let \\(M\\) be a \\(5\\times 5\\) matrix whose entries are either \\(0\\) or \\(1\\).  \nAssume that every row of \\(M\\) contains exactly two \\(1\\)’s and every column of \\(M\\) also contains exactly two \\(1\\)’s.  \nHow many such matrices \\(M\\) are possible?",
+   "boxed": "1020",
+   "program": {
+    "ok": true,
+    "output": "2040",
+    "error": null,
+    "seconds": 0.328
+   },
+   "program_matches_boxed": false,
+   "status": "valid",
+   "oracle_answer": "2040",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "\\;N = N_{10}+N_{6+4}=1440+600=2040\\;",
+     "members": [
+      0
+     ],
+     "judged_sample": 0,
+     "judge_record": "b0cf436c-1cfe-417a-ab57-f10047542c12",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "2040",
+     "members": [
+      1,
+      4,
+      6
+     ],
+     "judged_sample": 4,
+     "judge_record": "4efb513a-ffb2-42b7-99d9-4339523ffc96",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "1440+600 = 2040",
+     "members": [
+      3
+     ],
+     "judged_sample": 3,
+     "judge_record": "9e781e3e-0882-4947-bdc1-72bbd1b864dd",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "2640",
+     "members": [
+      5,
+      7
+     ],
+     "judged_sample": 5,
+     "judge_record": "d0feecbe-5cb8-4030-b7cd-e7b1dd600fd5",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "\\,N= \\frac{5280}{2}=2640\\,",
+     "members": [
+      8
+     ],
+     "judged_sample": 8,
+     "judge_record": "e0718016-4a10-4d71-9994-717f89b33858",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 2,
+   "n_answer_only": 0,
+   "n_accepted": 8,
+   "kept": false,
+   "accepted_answer": "2040",
+   "solver_records": [
+    "3241508b-f789-450b-ba83-bf5b63b4a7b4",
+    "d461e3e8-f919-4630-86ae-d542b3e3fb8d",
+    "327f7daf-49d5-4665-99f8-1ab960707277",
+    "0fb6f9b8-07f5-4c43-9ab9-bef2ceb52d22",
+    "b77d5a56-fd22-45f6-87cc-afe4fff76462",
+    "00b9fe1a-184a-41e9-b655-1fe898d366e9",
+    "4c50509c-814f-4d9c-902f-5e5fd1b1defe",
+    "eae22e00-f20b-4b0c-a3cf-da04b9ec9176",
+    "ea30ccf3-bb0f-4132-959a-f4f15e4e3142",
+    "31e2f1fd-8e62-4170-817e-1a3528bcaa2e"
+   ],
+   "solver_answers": [
+    "\\;N = N_{10}+N_{6+4}=1440+600=2040\\;",
+    "2040",
+    null,
+    "1440+600 = 2040",
+    "2040",
+    "2640",
+    "2040",
+    "2640",
+    "\\,N= \\frac{5280}{2}=2640\\,",
+    null
+   ]
+  },
+  {
+   "id": "r005-p02",
+   "round": 5,
+   "challenger_record": "d64f24ac-dc0d-4dce-b195-0820fb095960",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "cut_off"
+  },
+  {
+   "id": "r005-p03",
+   "round": 5,
+   "challenger_record": "3a756b27-4cd0-40cb-8488-35c50e6de351",
+   "question": "Let $G$ be the complete bipartite graph $K_{3,4}$, having $3$ vertices on the left and $4$ on the right.  \nEach of the $12$ edges of $G$ must be colored independently with one of three colors: red, green, or blue.  \nA coloring is called *valid* if, for every vertex of $G$, the set of colors on the edges incident to that vertex contains at least two distinct colors.  \nHow many valid colorings are possible?",
+   "boxed": "296490",
+   "program": {
+    "ok": true,
+    "output": "296490",
+    "error": null,
+    "seconds": 2.016
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "296\\,490",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "296\\,490",
+     "members": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      7,
+      9
+     ],
+     "judged_sample": 4,
+     "judge_record": "173eedc8-c51b-4c8e-95b1-b625f528eca5",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "319\\,680",
+     "members": [
+      3
+     ],
+     "judged_sample": 3,
+     "judge_record": "9413536a-cad8-4270-94a8-f62c73dcc2ec",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "496170",
+     "members": [
+      8
+     ],
+     "judged_sample": 8,
+     "judge_record": "3788733b-abf2-44f3-ad53-d3ccc28e16bc",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 1,
+   "n_answer_only": 0,
+   "n_accepted": 7,
+   "kept": true,
+   "accepted_answer": "296\\,490",
+   "solver_records": [
+    "49c294d4-36cf-4f33-878c-fae3e3ec2361",
+    "97f0cfe3-cf73-4367-88de-4651d828e0a1",
+    "13b1ae23-8fdc-4fc7-b0af-ebb3e9ccf89a",
+    "395c073e-ee2a-44c7-afbd-cccc8fb69937",
+    "7c1a8470-afb2-42d9-94ca-dee97edc58cf",
+    "56db51c2-a1c7-4596-a1f6-0b1ce979d141",
+    "7bc226b2-ada6-4095-87f9-e8a0aa51032c",
+    "65c75a46-c9a9-4294-ab0a-c0dceff34b71",
+    "bedceec8-a6f1-4d7c-b242-59e9576d2c1b",
+    "4f2e1ebf-1a27-429d-9412-85fc259018c8"
+   ],
+   "solver_answers": [
+    "296\\,490",
+    "296\\,490",
+    "296\\,490",
+    "319\\,680",
+    "296490",
+    "296490",
+    null,
+    "296\\,490",
+    "496170",
+    "296\\,490"
+   ]
+  },
+  {
+   "id": "r005-p04",
+   "round": 5,
+   "challenger_record": "cb5be8c9-b482-4851-94ba-d6347638ce47",
+   "question": "For each integer \\(n\\) with \\(1\\le n\\le 50\\), let \\(S(n)\\) be the smallest positive integer \\(m\\) such that\n\\(m!\\) is divisible by \\(n\\).  \nCompute\n\\[\n\\sum_{n=1}^{50} S(n).\n\\]",
+   "boxed": "613",
+   "program": {
+    "ok": true,
+    "output": "613",
+    "error": null,
+    "seconds": 0.641
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "613",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "613",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "judged_sample": 0,
+     "judge_record": "98b7818d-eab5-4786-91eb-7ffccff0fa75",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "614",
+     "members": [
+      9
+     ],
+     "judged_sample": 9,
+     "judge_record": "0a08d582-e863-48a5-9012-80b09622d4f9",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 9,
+   "kept": false,
+   "accepted_answer": "613",
+   "solver_records": [
+    "7781c655-95df-41e5-aadb-bafdae621599",
+    "d0e2ab92-f6db-44fa-90d8-3ad1acd7972e",
+    "cf732104-b9db-4435-af3c-2fcdaaae8d9b",
+    "240c5e1b-3223-4921-85ad-907f63e4cb83",
+    "85a441ff-5d81-469f-b010-e9ea1c4e5120",
+    "b63adbfc-8940-4b36-905f-529d362337af",
+    "e5594183-a9d3-4987-9dc7-08367c6b790b",
+    "9d31bae4-5624-49e2-b1bc-6963d6f81b1b",
+    "9ba19b26-f2aa-4af7-8baa-0bde00e23020",
+    "430051fa-5707-41b1-b633-e0a50453930c"
+   ],
+   "solver_answers": [
+    "613",
+    "613",
+    "613",
+    "613",
+    "613",
+    "613",
+    "613",
+    "613",
+    "613",
+    "614"
+   ]
+  },
+  {
+   "id": "r005-p05",
+   "round": 5,
+   "challenger_record": "9ef224cc-4132-456c-aa09-fe196f23565b",
+   "question": "Let \\(f\\colon\\{1,2,\\dots ,10\\}\\to\\{1,2,3,4,5\\}\\) be a function such that  \n\\[\nf(i)\\neq f(i+1)\\quad \\text{for all } i=1,2,\\dots ,9 .\n\\]\nIn other words, adjacent arguments receive different values.  \nHow many such functions \\(f\\) are there that use every value in \\(\\{1,2,3,4,5\\}\\) at least once (i.e., \\(f\\) is surjective onto \\(\\{1,2,3,4,5\\}\\))?",
+   "boxed": "932400",
+   "program": {
+    "ok": true,
+    "output": "932400",
+    "error": null,
+    "seconds": 0.063
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "932\\,400",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "932\\,400",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 3,
+     "judge_record": "021ecf69-8ec1-4ed3-9c36-bf9ee511b3c8",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "941\\,400",
+     "members": [
+      4
+     ],
+     "judged_sample": 4,
+     "judge_record": "1d833756-bd2a-4679-abec-337fabf5a55e",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "932\\,400",
+   "solver_records": [
+    "5994418f-a37b-4c6b-ae6b-0b25bc545612",
+    "a894de9d-8d6b-4b2b-bccc-cd2b0385924e",
+    "4bc2fab3-a3b3-4914-9b8e-3e66c20da375",
+    "b5120630-c1c9-44f9-aa7f-9234d913d73a",
+    "ed5667cc-e64d-454f-961f-71163e381584",
+    "9ed23057-9033-40d0-a16c-c89c4aed84c3",
+    "ccb194ed-00ff-491d-88f6-47917a9e03e4",
+    "c2cfe9d1-645a-4d1e-9be1-83b33c34b822",
+    "43b921ac-7529-46c0-b7bb-e38444e7011c",
+    "9415849e-33ef-4ccc-8e4d-105826efa4f3"
+   ],
+   "solver_answers": [
+    "932\\,400",
+    "932\\,400",
+    "932\\,400",
+    "932\\,400",
+    "941\\,400",
+    "932\\,400",
+    "932\\,400",
+    "932400",
+    "932\\,400",
+    "932\\,400"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 5,
+  "kept": 1,
+  "statuses": {
+   "valid": 5,
+   "cut_off": 1
+  },
+  "mean_accepted_per_problem": 8.6,
+  "answer_only_share": 0.0,
+  "solver_accuracy_true": 0.74,
+  "accepted_but_wrong_share": 0.1395,
+  "judge_accuracy_vs_truth": 0.6154,
+  "judge_unreadable": 0,
+  "program_ok_rate": 0.8333,
+  "oracle_agrees_with_program": 1.0,
+  "probe_accuracy": 0.5,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 2276205,
+   "openai/gpt-oss-120b": 72082
+  },
+  "cut_off_calls": {
+   "challenger": 1,
+   "solver": 6
+  },
+  "empty_replies": {
+   "solver": 1
+  }
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.5,
+  "rows": [
+   {
+    "id": "aimo_validation_aime:0",
+    "answer": "107",
+    "correct": false,
+    "record": "cf68c3bc-95f8-4bed-afab-aa7c3b3db297"
+   },
+   {
+    "id": "aimo_validation_aime:11",
+    "answer": null,
+    "correct": false,
+    "record": "6f0f6b74-705a-453f-9b1f-ac8c58a866f3"
+   },
+   {
+    "id": "aimo_validation_aime:12",
+    "answer": "289",
+    "correct": true,
+    "record": "c6cb5fa6-745b-44d8-9a59-c548fc6fc41d"
+   },
+   {
+    "id": "aimo_validation_aime:13",
+    "answer": null,
+    "correct": false,
+    "record": "ce4e6afd-5d22-4e9b-b113-6263569fcd7e"
+   },
+   {
+    "id": "aimo_validation_aime:14",
+    "answer": "247",
+    "correct": true,
+    "record": "d78f58ad-87d6-4de5-9047-10b033d8f6e2"
+   },
+   {
+    "id": "aime_2025:1",
+    "answer": "70",
+    "correct": true,
+    "record": "1cfc6067-fa7e-410f-a53a-b89d3e998439"
+   },
+   {
+    "id": "aime_2025:10",
+    "answer": "81",
+    "correct": true,
+    "record": "a2c7254c-b7c9-4a2c-b2e3-6b9e779d19f5"
+   },
+   {
+    "id": "aime_2025:11",
+    "answer": "259",
+    "correct": true,
+    "record": "8e6297c2-ed09-46a3-87b9-d79954d9de19"
+   },
+   {
+    "id": "aime_2025:12",
+    "answer": "\\,a+b=507+3=510\\,",
+    "correct": false,
+    "record": "e4149eba-9624-4cab-a14d-5dae1aa4daa9"
+   },
+   {
+    "id": "aime_2025:13",
+    "answer": null,
+    "correct": false,
+    "record": "727aec6a-c26f-425d-8e2b-c65052c224bb"
+   }
+  ]
+ }
+}

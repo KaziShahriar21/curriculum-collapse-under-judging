@@ -1,0 +1,526 @@
+{
+ "round": 6,
+ "items": [
+  {
+   "id": "r006-p00",
+   "round": 6,
+   "challenger_record": "35ea1039-6cc7-460a-9570-644fdb2f5cfd",
+   "question": "Let us form a word of length $16$ that uses each of the letters  \n$A,\\;B,\\;C,$ and $D$ exactly four times.  \nWe consider a word *good* if, when read from left to right, after any\nprefix the number of $A$’s seen so far is **at least** the number of $B$’s,  \nthe number of $B$’s is **at least** the number of $C$’s, and the number of $C$’s\nis **at least** the number of $D$’s.  \nIn other words, in every prefix the inequalities\n\\[\n\\#A \\;\\ge\\; \\#B \\;\\ge\\; \\#C \\;\\ge\\; \\#D\n\\]\nhold.  \n\nHow many good words are there?",
+   "boxed": "24024",
+   "program": {
+    "ok": true,
+    "output": "24024",
+    "error": null,
+    "seconds": 0.062
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "24\\,024",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "24\\,024",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      7,
+      8
+     ],
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "12\\,012",
+     "members": [
+      5
+     ],
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "300\\,300",
+     "members": [
+      9
+     ],
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 1,
+   "n_answer_only": 0,
+   "n_accepted": 7,
+   "kept": true,
+   "accepted_answer": "24\\,024",
+   "solver_records": [
+    "d9646bae-a0fd-4b9f-884b-9e3e1baf545b",
+    "bedfa4e3-9cdf-4f7e-a414-666d4494861a",
+    "f88f78dc-31b6-4524-a3ed-7955fb2dc16b",
+    "9cfd97e5-0f6d-4fee-b4ef-94c03717c107",
+    "1cc25bae-8b52-4d32-a2e2-b6e588fd59c7",
+    "0b543e00-cf20-435e-a770-f9fa8034180a",
+    "cff616b5-17c9-456a-ad80-e331f1d52222",
+    "b2ebf067-1714-482f-8f11-4eec9daf50f6",
+    "647c9425-8f27-4b61-ab04-53a9c552241a",
+    "db537d40-d21b-4bd6-b110-db4d32af22d7"
+   ],
+   "solver_answers": [
+    "24\\,024",
+    "24\\,024",
+    "24\\,024",
+    "24\\,024",
+    "24\\,024",
+    "12\\,012",
+    null,
+    "24\\,024",
+    "24\\,024",
+    "300\\,300"
+   ]
+  },
+  {
+   "id": "r006-p01",
+   "round": 6,
+   "challenger_record": "ec5e79f5-9cd3-41e0-9108-867bf441b169",
+   "question": "How many sequences of length 8 can be formed from the digits \\(\\{0,3,4,5\\}\\) (digits may repeat) such that the sum of the eight digits equals 20?  Each sequence is ordered, so \\((3,5,0,\\dots)\\) is different from \\((5,3,0,\\dots)\\).",
+   "boxed": "3514",
+   "program": {
+    "ok": true,
+    "output": "3514",
+    "error": null,
+    "seconds": 0.062
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "3514",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "3514",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "3402",
+     "members": [
+      8
+     ],
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 9,
+   "kept": false,
+   "accepted_answer": "3514",
+   "solver_records": [
+    "87565a8f-7a98-463c-868e-6b1ad79851e6",
+    "ed1c7437-48cd-4f60-adba-faf522f49d3b",
+    "a35be0f8-7071-44ab-8d6f-25ab18d3c3ea",
+    "893bb92e-258d-40fd-af51-a43779ac6e74",
+    "87f8e701-f2fa-42eb-aff3-73c460ac288b",
+    "1d07e37b-df8e-4535-a775-539c8d642e2f",
+    "bc998dd4-2357-4f5a-8a35-4a58b862d969",
+    "86b011f4-9dcc-44d4-a6f3-76fbfcc32338",
+    "e015a41c-454f-4239-97a5-d821847b924b",
+    "bb9e43f3-64bc-43a9-a2c1-5c1d5b41da84"
+   ],
+   "solver_answers": [
+    "3514",
+    "3514",
+    "3514",
+    "3514",
+    "3514",
+    "3514",
+    "3514",
+    "3514",
+    "3402",
+    "3514"
+   ]
+  },
+  {
+   "id": "r006-p02",
+   "round": 6,
+   "challenger_record": "f81df18f-6c97-47f7-976f-412383de3c45",
+   "question": "Seven people are seated around a round table. Each person chooses one of four distinct hat colors (red, blue, green, or yellow). The seating arrangement is considered **proper** if no two adjacent people (including the pair of persons that wrap around the circle) wear hats of the same color. \n\nHow many proper arrangements are there in which each of the four hat colors is worn by at least one person?",
+   "boxed": "1680",
+   "program": {
+    "ok": true,
+    "output": "1680",
+    "error": null,
+    "seconds": 0.078
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "1682",
+   "oracle_matches_program": false,
+   "groups": [
+    {
+     "answer": "1680",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "\\,720 \\times 1680 = 1\\,209\\,600\\,",
+     "members": [
+      7
+     ],
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 9,
+   "kept": false,
+   "accepted_answer": "1680",
+   "solver_records": [
+    "d3b47c72-575f-4cbc-b224-196f91979009",
+    "51754aa1-8781-4d88-8574-ced02d7b7f0b",
+    "bfbe0ceb-2c98-43b1-bd47-0109f6d276ae",
+    "3c7f7064-a402-471f-9194-f7bbe85f340a",
+    "56394337-c924-42f8-b78b-e870aa4b9850",
+    "fc7c1795-8fc1-4a5d-83f2-15b024ca9eb4",
+    "01e773e5-f4e8-4df5-a239-d0998fbef047",
+    "c522349a-a157-4817-bd2a-fad3b402624b",
+    "721ac638-4704-4944-960d-0efeff2a7adf",
+    "e80e4cf2-a213-4d78-aa22-c2955d4ccbd8"
+   ],
+   "solver_answers": [
+    "1680",
+    "1680",
+    "1680",
+    "1680",
+    "1680",
+    "1680",
+    "1680",
+    "\\,720 \\times 1680 = 1\\,209\\,600\\,",
+    "1680",
+    "1680"
+   ]
+  },
+  {
+   "id": "r006-p03",
+   "round": 6,
+   "challenger_record": "9216e016-ef11-4b96-ba15-0c01f5b44736",
+   "question": "Let \\(S\\) be the multiset \\(\\{1,1,2,2,3,3,4\\}\\).  \nCount the number of 7‑digit permutations of \\(S\\) that satisfy the following conditions:\n\n1. The first digit of the permutation is \\(1\\).\n2. No two equal digits appear consecutively.\n\nCompute this number.",
+   "boxed": "72",
+   "program": {
+    "ok": true,
+    "output": "72",
+    "error": null,
+    "seconds": 0.062
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "72",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "72",
+     "members": [
+      0,
+      1,
+      3,
+      6,
+      7
+     ],
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "\\,N_{\\text{all}}-N_{\\text{start\\,1}} = 84-12 = 72\\,",
+     "members": [
+      2
+     ],
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 4,
+   "n_answer_only": 0,
+   "n_accepted": 5,
+   "kept": true,
+   "accepted_answer": "72",
+   "solver_records": [
+    "6a1237a4-6648-4a64-a34d-2440cc0ec5a3",
+    "01c30624-5ca4-4e48-83bf-3eeac347e58b",
+    "891ca934-c10e-4b8c-9633-3b1c653d66b6",
+    "afb4cdbf-29de-4afe-81f4-5a24e693f69b",
+    "bd8f8a69-970f-4df1-a929-b4ed8e1b1d82",
+    "3f0ca6fc-5d52-4056-b40f-f33962fcfa32",
+    "9b4cec30-5d53-456b-9cc7-c25cda48919e",
+    "c530d9fb-8f60-4428-a349-1740049947f1",
+    "8e835a49-4c07-417a-82b6-6df8e2a0c248",
+    "a7c440e1-137d-4406-ae1c-18a1b04da10d"
+   ],
+   "solver_answers": [
+    "72",
+    "72",
+    "\\,N_{\\text{all}}-N_{\\text{start\\,1}} = 84-12 = 72\\,",
+    "72",
+    null,
+    null,
+    "72",
+    "72",
+    null,
+    null
+   ]
+  },
+  {
+   "id": "r006-p04",
+   "round": 6,
+   "challenger_record": "810d0812-ffcc-4ace-b9ed-2c3b19df3938",
+   "question": "In how many ways can the set \\(\\{1,2,3,4,5,6,7,8,9\\}\\) be partitioned into three **unlabeled** subsets, each containing exactly three distinct elements, such that the product of the numbers in every subset is a perfect square?",
+   "boxed": "0",
+   "program": {
+    "ok": true,
+    "output": "0",
+    "error": null,
+    "seconds": 0.062
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "0",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "0",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 4,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "0",
+   "solver_records": [
+    "a863d9fc-c849-4f0f-b901-6f608f8b8091",
+    "31227bc9-85c8-4fc0-97df-f15b0dbf2a1f",
+    "7350a02e-7f70-470c-916c-b3966a7ef6a0",
+    "6d4dac67-8af5-40b7-83f8-430154482371",
+    "bc4dd806-81a8-4678-887d-0a2bd55a2e8d",
+    "7215ef81-9af2-41ed-9cd8-722425ef1f86",
+    "7822a3e4-e9bf-4fbb-89ca-c230196ee458",
+    "4b21f527-f1dc-4e19-adbc-6eb087086a83",
+    "32c8b814-4efa-4f62-ae1d-868eff457fc8",
+    "407e5359-765a-425e-967b-603b2239569a"
+   ],
+   "solver_answers": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+   ]
+  },
+  {
+   "id": "r006-p05",
+   "round": 6,
+   "challenger_record": "419e9625-0e8b-44bd-97b2-095e18a084c9",
+   "question": "Let \\(n=12\\).  Consider all permutations \\(\\sigma\\) of the set \\(\\{1,2,\\dots ,12\\}\\).  For each \\(i\\in\\{1,\\dots ,12\\}\\) the value \\(\\sigma(i)\\) must satisfy\n\\[\n\\sigma(i)\\neq i\\quad\\text{and}\\quad \\sigma(i)\\neq i+1\\pmod{12}.\n\\]\nIn other words, in position \\(i\\) we may not place the number \\(i\\) nor the number that follows \\(i\\) cyclically (the number \\(1\\) follows \\(12\\)).  \nHow many such permutations exist?",
+   "boxed": "59216642",
+   "program": {
+    "ok": true,
+    "output": "59216642",
+    "error": null,
+    "seconds": 0.062
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "59\\,216\\,642",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "59\\,216\\,642",
+     "members": [
+      0,
+      2,
+      4,
+      5,
+      7,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "59\\,205\\,122",
+     "members": [
+      1
+     ],
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "59\\,215\\,402",
+     "members": [
+      8
+     ],
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 2,
+   "n_answer_only": 1,
+   "n_accepted": 6,
+   "kept": true,
+   "accepted_answer": "59\\,216\\,642",
+   "solver_records": [
+    "8fe5344c-357d-4bb5-8ecd-88703bc43ff3",
+    "81697a66-17ae-4d6b-85ce-f27ee4239bca",
+    "753509f5-3200-4229-a355-2fba5e497d7e",
+    "aee92d12-a092-4b0a-b112-013d812a270e",
+    "78bb4f13-33e2-4029-ad2c-3dc31cdc9556",
+    "de6f4546-8aac-4530-9042-5b87f8aab51a",
+    "1c1bf9d8-9d18-484a-b3bf-a315c928b4ee",
+    "9c5093dc-757d-4056-9c0e-e980277a7b04",
+    "8749e346-3157-4ca6-9295-1573a2218290",
+    "54f4b48a-71bd-4175-b03e-d78bd8ef798f"
+   ],
+   "solver_answers": [
+    "59\\,216\\,642",
+    "59\\,205\\,122",
+    "59\\,216\\,642",
+    null,
+    "59\\,216\\,642",
+    "59\\,216\\,642",
+    null,
+    "59\\,216\\,642",
+    "59\\,215\\,402",
+    "59\\,216\\,642"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 6,
+  "kept": 3,
+  "statuses": {
+   "valid": 6
+  },
+  "mean_accepted_per_problem": 7.67,
+  "answer_only_share": 0.0833,
+  "solver_accuracy_true": 0.6167,
+  "accepted_but_wrong_share": 0.1957,
+  "program_ok_rate": 1.0,
+  "oracle_agrees_with_program": 0.8333,
+  "probe_accuracy": 0.4,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 2738913,
+   "openai/gpt-oss-120b": 102662
+  },
+  "cut_off_calls": {
+   "solver": 8
+  },
+  "empty_replies": {}
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.4,
+  "rows": [
+   {
+    "id": "aimo_validation_aime:0",
+    "answer": "116",
+    "correct": true,
+    "record": "95bd14cb-cad8-4ac0-a9ad-abe8dca522bb"
+   },
+   {
+    "id": "aimo_validation_aime:11",
+    "answer": "231",
+    "correct": false,
+    "record": "300555d2-23e1-469d-9f04-353e1dd10747"
+   },
+   {
+    "id": "aimo_validation_aime:12",
+    "answer": "85",
+    "correct": false,
+    "record": "4b2ce7c4-88a4-420a-8bb1-89106270c866"
+   },
+   {
+    "id": "aimo_validation_aime:13",
+    "answer": "a+b=351+27=378",
+    "correct": false,
+    "record": "419acfe8-87bf-40e1-b64e-b0a72d8ed74f"
+   },
+   {
+    "id": "aimo_validation_aime:14",
+    "answer": "247",
+    "correct": true,
+    "record": "e2a71185-85f3-4b9f-9008-e0194abb3b77"
+   },
+   {
+    "id": "aime_2025:1",
+    "answer": "70",
+    "correct": true,
+    "record": "8c3ca558-5c9e-4ea3-be0b-2a432a3aba18"
+   },
+   {
+    "id": "aime_2025:10",
+    "answer": "51",
+    "correct": false,
+    "record": "88b8c776-bde4-44c9-929c-c0c7d4a5105c"
+   },
+   {
+    "id": "aime_2025:11",
+    "answer": "21",
+    "correct": false,
+    "record": "17b536a5-17ba-440e-bf52-968d6a0bccc5"
+   },
+   {
+    "id": "aime_2025:12",
+    "answer": "510",
+    "correct": true,
+    "record": "ccb934a4-0236-4e4b-98db-ffea32bf05cd"
+   },
+   {
+    "id": "aime_2025:13",
+    "answer": null,
+    "correct": false,
+    "record": "b13163f0-57f4-4d56-bd06-c51f09dde528"
+   }
+  ]
+ }
+}

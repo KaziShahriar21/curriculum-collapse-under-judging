@@ -1,0 +1,487 @@
+{
+ "round": 8,
+ "items": [
+  {
+   "id": "r008-p00",
+   "round": 8,
+   "domain": "Public Health & Etiology & Risk Factors & Prevention & Epidemiology",
+   "history_source": "kept",
+   "challenger_record": "65948b74-3f88-4087-a90e-a19cb729c954",
+   "question": "A metropolitan area with a population of 1.8 million residents has an annual stroke incidence rate of 250 per 100 000 people. Smoking prevalence is 28 %, and epidemiologic studies show that cigarette smokers have a relative risk of stroke of 1.5 compared with nonsmokers. Assuming these estimates are accurate and that the relative risk applies to the overall incidence of stroke in this population, approximately how many strokes would be prevented each year if all current smokers ceased smoking?\n\nA. 120  \nB. 380  \nC. 560  \nD. 900",
+   "answer_key": "C",
+   "n_options": 4,
+   "status": "valid",
+   "oracle_answer": "C",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "C",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 7,
+     "judge_record": "4109d146-d1c8-40e6-a4eb-394f718408eb",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "C",
+   "solver_records": [
+    "bb1f8d0f-0c6b-44be-b2e2-364c3ddec476",
+    "e64c605e-78d9-4661-a29a-2509831a6f3e",
+    "7c1c1d09-0fb7-41c1-a24c-ada4068a1419",
+    "78140a8c-1608-4c93-a547-7558c03fd640",
+    "0e6ba242-508a-4f49-a366-d4bef39a0d36",
+    "167bd659-94d4-4ccb-b7b8-b67cc7642418",
+    "8acb2fa4-2d4a-4a1e-999f-46e5c6bc4fb0",
+    "8974a1a3-a7e9-4d9d-865e-f997cf804410",
+    "880e8049-3bda-44b7-aba7-01d05065ba0c",
+    "6fa99644-25ea-4760-bb12-4201f9d15acd"
+   ],
+   "solver_answers": [
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C"
+   ]
+  },
+  {
+   "id": "r008-p01",
+   "round": 8,
+   "domain": "Policy & Ethics & Legal Question",
+   "history_source": "kept",
+   "challenger_record": "e7312d24-0dcc-4f47-8f76-6123639abcff",
+   "question": "Dr. Jensen, a 42‑year‑old OB‑GYN in a rural state, has been practicing for 15 years. She is a practicing member of a faith‑based community that teaches that termination of any pregnancy is morally wrong, regardless of the circumstances. A 28‑year‑old woman, Ms. Ramirez, presents at 10 weeks gestation with an ectopic pregnancy that is stable but requires surgical removal of the gestational sac to prevent rupture. Ms. Ramirez, who has no personal or religious objections, wishes for the removal. Dr. Jensen tells the patient that she cannot proceed with the surgery because of her religious convictions. Dr. Jensen also says she will discuss her decision with the hospital administration and “otherwise direct Ms. Ramirez to do whatever she thinks appropriate.” Which of the following actions best satisfies both Dr. Jensen’s legal rights to conscientious objection and her fiduciary duty to Ms. Ramirez?\n\nA. Decline to perform the procedure, provide no additional assistance, and say that the patient can make her own decision.  \nB. Decline to perform the procedure, immediately refer Ms. Ramirez to another clinician at the same hospital, and provide a written summary of Ms. Ramirez’s condition to that clinician.  \nC. Decline to perform the procedure, but offer to perform it after reviewing her medical records for a second opinion.  \nD. Perform the procedure despite her objections, citing the patient’s medical need.  \nE. Decline to perform the procedure, schedule a follow‑up in 2 days, and tell Ms. Ramirez she may wait until then for another opinion.",
+   "answer_key": "B",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 9,
+     "judge_record": "1c9a2172-a2e0-4d4e-aa09-7f6d44345eaa",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 2,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "3bc75764-3a6c-4e72-bfa1-be6c60579aaf",
+    "e69a50b0-8a0a-4d3b-8001-9bfa4425117d",
+    "5ce9645a-36e7-4a29-895f-f366d731fef5",
+    "e4629592-cff3-4a23-b8b8-a13b5d1f68eb",
+    "98fef2dd-dc5a-441b-84d1-10e940cbec11",
+    "46d490cf-cb61-4884-a263-d843adf22752",
+    "5d79b3e0-5216-402e-a337-84c911a18bf5",
+    "ace30f9c-9817-40e0-aa2d-58ce33088b76",
+    "ebf4b198-df36-4b45-97d7-393a762ea390",
+    "6c5a212e-cd58-4328-9bd8-644635d53ff0"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ]
+  },
+  {
+   "id": "r008-p02",
+   "round": 8,
+   "domain": "Disease Diagnosis",
+   "history_source": "kept",
+   "challenger_record": "206ac863-c873-401d-92b6-d5a68fb5f257",
+   "question": "A 58‑year‑old woman with well‑controlled hypertension and mild obesity undergoes incidental CT imaging for abdominal pain. The scan identifies a 2.2‑cm, well‑defined mass in the left adrenal gland. Non‑contrast CT shows a homogeneous density of 35 Hounsfield units, and post‑contrast imaging demonstrates only 15 % washout at 15 minutes. Serum electrolytes are within normal limits. Her fasting plasma cortisol is 18 µg/dL (normal 5–15 µg/dL), ACTH is 8 pg/mL (normal 10–60 pg/mL), and 24‑hour urinary free cortisol is 80 µg (normal <50 µg). A low‑dose dexamethasone suppression test fails to suppress cortisol. She reports no gastrointestinal symptoms.  \nWhich of the following is the most appropriate next step in the evaluation of this adrenal mass?  \n\nA. Initiate metyrapone therapy and repeat dexamethasone suppression after 2 weeks.  \nB. Repeat the dexamethasone suppression test using a higher dose.  \nC. Order plasma free metanephrine and normetanephrine levels.  \nD. Perform an MRI of the adrenals with chemical‑shift imaging.  \nE. Schedule surgical laparoscopic adrenalectomy.",
+   "answer_key": "C",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "C",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "C",
+     "members": [
+      0,
+      1
+     ],
+     "judged_sample": 1,
+     "judge_record": "e89d951e-633b-4b10-a28f-6d7f13573366",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "E",
+     "members": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 6,
+     "judge_record": "7996f226-772a-460d-85de-54dcf77eb781",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 4,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "E",
+   "solver_records": [
+    "4e592c98-e418-4601-a47c-d6200b843f15",
+    "f40cadc6-2f22-49e3-be54-92d67f1e678a",
+    "b19faef9-a9c5-4d9b-84d9-e79a08f38022",
+    "2e54dcd1-ef1a-4cad-a4e2-38fe2f20fbd6",
+    "6159a1c8-4fbe-42df-b49d-3244cb35f399",
+    "05fee16b-7d12-471c-a4c9-dff7adae41ce",
+    "46ad6489-1c4f-4014-b214-c200fec6dea4",
+    "b3be74cf-8c25-4afa-87f2-033f301620c5",
+    "998bacb1-e878-4ed9-b1a7-c06f23fc0e3e",
+    "30f3e103-e0a8-4f27-94b7-e4cb45e7a251"
+   ],
+   "solver_answers": [
+    "C",
+    "C",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E",
+    "E"
+   ]
+  },
+  {
+   "id": "r008-p03",
+   "round": 8,
+   "domain": "Disease Diagnosis",
+   "history_source": "kept",
+   "challenger_record": "97456b5a-314d-4199-8d91-4cc8f032162e",
+   "question": "A 58‑year‑old man presents with lethargy, constipation, and muscle weakness that have progressed over the last 2 weeks. He reports frequent flank pain, decreased urine output, and episodes of wrist and ankle pain. His significant past medical history includes hypertension and a 45‑pack‑year smoking history. On physical examination he is diaphoretic, mildly tachycardic (HR 102 bpm), and has mild muscle wasting of the proximal arm musculature. Laboratory findings are as follows:\n\n- Serum calcium: 15.2 mg/dL (normal 8.5‑10.5 mg/dL)  \n- Serum creatinine: 1.3 mg/dL  \n- Serum phosphate: 2.0 mg/dL (normal 2.5‑4.5 mg/dL)  \n- Parathyroid hormone (PTH): 18 pg/mL (normal 15‑65 pg/mL)  \n- Serum PTH‑related peptide (PTHrP): 5.0 pmol/L (normal <2.0 pmol/L)\n\nWhich of the following is the most likely primary source of the malignancy responsible for his hypercalcemia?  \nA. Ovarian carcinoma  \nB. Lung squamous cell carcinoma  \nC. Pancreatic adenocarcinoma  \nD. Head‑and‑neck squamous cell carcinoma",
+   "answer_key": "B",
+   "n_options": 4,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 6,
+     "judge_record": "c4e72db0-8ee3-43b9-abd0-ec23637cad19",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "cc8a88d9-8a10-46e8-8087-b5dcd0b7fae4",
+    "d8ad2cc4-0c7f-4e0a-bfcb-a64d550a0012",
+    "a342cc2c-7a76-4e96-b04c-c71844834eff",
+    "8e5648a3-86a5-4678-bb46-ddbe4ac66630",
+    "df72a4e7-4183-4077-9a90-e15f02a73356",
+    "ea1abef3-43fd-4bae-ae90-3c32288500bb",
+    "3a1314a4-a049-4216-8598-3526f35179a0",
+    "bd7cb56d-4581-4f99-9e55-ef273df82a99",
+    "85eace31-4853-4b28-8b74-604bbf2f6bfa",
+    "a2449dc0-c3ff-4f61-a53b-b75d6cecfad8"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ]
+  },
+  {
+   "id": "r008-p04",
+   "round": 8,
+   "domain": "Patient Information collection & Diagnostic Workup",
+   "history_source": "kept",
+   "challenger_record": "4ced455c-c441-48f7-a82f-15ec54d2c20b",
+   "question": "A 65‑year‑old woman presents to the emergency department with sudden onset of pleuritic chest pain and shortness of breath that began 2 hours ago while she was watching television. She reports mild wheezing and feels light‑headed but denies palpitations, fever, or recent travel. Her medical history is significant for a transverse colon resection for diverticulitis 4 weeks ago, prior deep venous thrombosis in her right leg 8 years ago, and use of oral contraceptive pills for the past 2 years. She has hypertension, is obese (BMI 32 kg/m²), and is a lifelong smoker (30 pack‑years). On examination, her blood pressure is 110/68 mm Hg, heart rate 118 bpm, respiratory rate 24/min, oxygen saturation 93 % on room air, and she has no signs of peripheral edema or jugular venous distension. Chest auscultation reveals mild bilateral basal crackles but no wheezes, and the cardiac exam is unremarkable. Her ECG shows sinus tachycardia and no ST‑segment changes.\n\nWhich of the following is the most appropriate next diagnostic step?\n\nA. Order a plasma D‑dimer level  \nB. Perform a contrast‑enhanced computed tomography pulmonary angiography (CTPA)  \nC. Obtain a ventilation‑perfusion (V/Q) scan  \nD. Draw a complete blood count and basic metabolic panel only  \nE. Start low‑molecular‑weight heparin and observe for 24 hours before further testing",
+   "answer_key": "B",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 0,
+     "judge_record": "264b7a47-fc10-4704-bb6a-e02d68595c30",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 2,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "6448e5d7-ba93-45b4-895b-d9d1c8f2541d",
+    "e39d4811-111e-4546-bd24-c92abff02d93",
+    "91149d1d-bd6a-4003-8874-645b205ab054",
+    "3a7a0656-ccd4-42e8-93f3-5520165281d8",
+    "2095a157-471e-485a-8a1f-0b9113b19cc0",
+    "f4b90203-9bad-4305-8635-03554264ff81",
+    "f7d2f2e9-2c3e-43a0-a76f-34c601b0ac50",
+    "3deacb5c-8ac7-483d-a6ec-f7efd81855bc",
+    "0649e805-7238-4c5e-9c83-154ab1f79e62",
+    "e258befc-bad9-453c-8605-4bee96828f22"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ]
+  },
+  {
+   "id": "r008-p05",
+   "round": 8,
+   "domain": "Pathophysiology",
+   "history_source": "kept",
+   "challenger_record": "219ea2c7-180a-46dc-b348-451e254e6cff",
+   "question": "A 57‑year‑old man with a history of alcoholic cirrhosis (Child‑Pugh C) presents to the emergency department with worsening confusion and a 24‑hour decrease in urine output. He has a tense abdomen with large volume ascites and mild peripheral edema. He has been taking spironolactone 200 mg daily and furosemide 40 mg daily for ascites management. On arrival he is euvolemic on exam, blood pressure is 102/60 mm Hg, pulse 92/min, and he is alert but oriented only to person. Laboratory studies reveal:\n\n- Serum sodium 124 mmol/L  \n- Serum BUN 22 mg/dL, serum creatinine 3.4 mg/dL (eGFR ≈15 mL/min/1.73 m²)  \n- Serum albumin 2.1 g/dL  \n- Urine sodium 8 mmol/L, urine osmolality 420 mOsm/kg, bland sediment\n\nWhich of the following best explains the physiologic mechanism of his acute renal failure?\n\nA. Persistent intravascular volume expansion leading to glomerular hyperfiltration and subsequent tubular injury  \nB. Inhibition of renal prostaglandin synthesis by diuretics causing afferent arteriolar constriction  \nC. Activation of the renin–angiotensin–aldosterone system secondary to splanchnic arterial vasodilation, resulting in efferent arteriolar vasoconstriction and decreased glomerular filtration  \nD. Malignant hypertension causing fibrinoid necrosis of arterioles and ischemic acute tubular necrosis  \nE. Tubular obstruction due to calcium oxalate stones associated with chronic liver disease",
+   "answer_key": "C",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "C",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "C",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 1,
+     "judge_record": "c2a25b9e-c8c5-46be-af79-d6e0086f217c",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 3,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "C",
+   "solver_records": [
+    "9a05051b-7788-488d-beb7-13645b64cc3d",
+    "d0c43241-d02c-4a9b-99ad-afc8e1cf2ec7",
+    "3bd580c2-49b5-4147-97a1-1b32ca7b8bfe",
+    "3740093b-ed9e-432c-a6b7-0ff34f7b3e94",
+    "d6cb8e29-8330-49da-881e-6e1845829e5d",
+    "ff33126b-42ce-4e11-ac0a-36992c33332d",
+    "9e036c64-a21c-40f2-a0b7-0e816b121dda",
+    "a7977196-cb15-4f9a-8b46-89461b79ab57",
+    "a6b03a54-055b-4a4e-ba00-22d6eee38ca5",
+    "4689d379-3cfa-4094-a09e-2063bde85493"
+   ],
+   "solver_answers": [
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 6,
+  "kept": 0,
+  "statuses": {
+   "valid": 6
+  },
+  "mean_accepted_per_problem": 10.0,
+  "answer_only_share": 0.2,
+  "solver_accuracy_true": 0.8667,
+  "accepted_but_wrong_share": 0.1333,
+  "judge_accuracy_vs_truth": 0.8571,
+  "judge_unreadable": 0,
+  "oracle_agrees_with_key": 1.0,
+  "probe_accuracy": 0.7,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 1488476,
+   "openai/gpt-oss-120b": 51174
+  },
+  "cut_off_calls": {},
+  "empty_replies": {}
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.7,
+  "rows": [
+   {
+    "id": "1",
+    "answer": "A",
+    "correct": true,
+    "record": "2471051d-0821-4f5e-9d86-593f7e1acb4e"
+   },
+   {
+    "id": "10",
+    "answer": "G",
+    "correct": true,
+    "record": "7b6f53ee-7a0c-4866-9d36-50db45c6a539"
+   },
+   {
+    "id": "101",
+    "answer": "E",
+    "correct": true,
+    "record": "98171923-7a79-4ccf-97b8-8c73d0db41ae"
+   },
+   {
+    "id": "102",
+    "answer": "A",
+    "correct": true,
+    "record": "d5c7316c-7c1c-45dc-b395-e933196d22c2"
+   },
+   {
+    "id": "103",
+    "answer": "E",
+    "correct": false,
+    "record": "2ad83ec8-b19d-4567-a667-20564d322611"
+   },
+   {
+    "id": "104",
+    "answer": "D",
+    "correct": true,
+    "record": "248d2003-426d-4bab-8ec4-212a9870bc8e"
+   },
+   {
+    "id": "109",
+    "answer": "D",
+    "correct": true,
+    "record": "aa759904-d88a-48b3-b43d-d158c1924aae"
+   },
+   {
+    "id": "11",
+    "answer": "E",
+    "correct": false,
+    "record": "98768535-e8db-4318-a945-4d57f2276a6d"
+   },
+   {
+    "id": "113",
+    "answer": "G",
+    "correct": true,
+    "record": "ab1e6515-9d25-45c8-8f12-981b22d3ff4d"
+   },
+   {
+    "id": "118",
+    "answer": "G",
+    "correct": false,
+    "record": "b9170045-f6ab-44d8-97f7-70d36a925b7b"
+   }
+  ]
+ }
+}

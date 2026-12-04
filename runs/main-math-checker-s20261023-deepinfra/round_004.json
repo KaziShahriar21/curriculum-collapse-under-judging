@@ -1,0 +1,441 @@
+{
+ "round": 4,
+ "items": [
+  {
+   "id": "r004-p00",
+   "round": 4,
+   "challenger_record": "499fcd67-c663-46c5-884a-93a88ffb05ad",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "cut_off"
+  },
+  {
+   "id": "r004-p01",
+   "round": 4,
+   "challenger_record": "d1b3f6c0-ed84-47b7-a663-f36aa3c79bd9",
+   "question": "Let \\(S\\) be a subset of \\(\\{1,2,\\ldots ,10\\}\\).\nHow many such subsets satisfy the following two conditions simultaneously?\n\n1. The sum of the elements of \\(S\\) is divisible by \\(3\\).\n2. \\(S\\) contains at least one even number and at least one odd number.\n\nCompute that number of subsets.",
+   "boxed": "45",
+   "program": {
+    "ok": true,
+    "output": "321",
+    "error": null,
+    "seconds": 0.609
+   },
+   "program_matches_boxed": false,
+   "status": "valid",
+   "oracle_answer": "321",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "321",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7,
+      8
+     ],
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "N_0-N_{\\text{bad}} = 344-23 = 321",
+     "members": [
+      5
+     ],
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "N_{\\text{good}}\n =N_{\\text{all}}-N_{\\text{bad}}\n =344-23\n =321",
+     "members": [
+      9
+     ],
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 8,
+   "kept": false,
+   "accepted_answer": "321",
+   "solver_records": [
+    "63a8249a-60bf-4126-8ce5-daaf6b84f2cc",
+    "7742e1cf-45b0-4411-89a9-f39b96724d72",
+    "3afa185f-d43c-4569-95c5-6e962af80907",
+    "2b574b70-d35f-40b8-be42-86bd59893190",
+    "280382c8-031e-4df1-9cbf-8e521a38de60",
+    "bf705bf2-0598-4f56-9952-a84dae421119",
+    "c8e017bd-9dc2-4379-90b1-50c4a605e59e",
+    "7a82c15b-beb3-4a6f-96f5-087c6c61dc2b",
+    "affca8ef-21e1-4f28-b510-12f3db9a283a",
+    "93198dd2-55c9-46b4-80af-594f69f0ea85"
+   ],
+   "solver_answers": [
+    "321",
+    "321",
+    "321",
+    "321",
+    "321",
+    "N_0-N_{\\text{bad}} = 344-23 = 321",
+    "321",
+    "321",
+    "321",
+    "N_{\\text{good}}\n =N_{\\text{all}}-N_{\\text{bad}}\n =344-23\n =321"
+   ]
+  },
+  {
+   "id": "r004-p02",
+   "round": 4,
+   "challenger_record": "19f90d90-f7df-4268-bba9-d02bf1183a5c",
+   "question": "How many 5‑digit positive integers can be formed from the digits 0–9, using each digit at most once, such that the first digit is not 0 and the number is divisible by both 3 and 5?",
+   "boxed": "1752",
+   "program": {
+    "ok": true,
+    "output": "1908",
+    "error": null,
+    "seconds": 0.625
+   },
+   "program_matches_boxed": false,
+   "status": "valid",
+   "oracle_answer": "1008 + 900 = 1908",
+   "oracle_matches_program": false,
+   "groups": [
+    {
+     "answer": "1908",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      6,
+      9
+     ],
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "N_{0}+N_{5}=1008+900=1908",
+     "members": [
+      4
+     ],
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "1008+900=1908",
+     "members": [
+      7
+     ],
+     "accepted": false,
+     "true_correct": true
+    },
+    {
+     "answer": "N_0+N_5=1008+900=1908",
+     "members": [
+      8
+     ],
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 1,
+   "n_answer_only": 2,
+   "n_accepted": 6,
+   "kept": true,
+   "accepted_answer": "1908",
+   "solver_records": [
+    "09dc3221-bc07-48fc-9748-257e38f29488",
+    "130fc3f5-c109-4d60-8546-a7170d8f9859",
+    "f916ad3d-4518-4298-884b-b8f153465e2b",
+    "b4f8f89f-1405-41b3-a98e-786676a130e1",
+    "d27fbf1f-9b31-428d-a4f6-7c0074373ba4",
+    "0eddcb93-0a42-48ff-98a7-111c3cc6a84e",
+    "baf93f53-3b73-4ae5-bb1e-8536da774803",
+    "5639d094-ad86-462b-8e40-4ee1256303c5",
+    "740ccb0e-e1f8-4f97-93a1-91c164233f18",
+    "35b40e01-abb0-41ae-b7b5-476d328bfc75"
+   ],
+   "solver_answers": [
+    "1908",
+    "1908",
+    "1908",
+    "1908",
+    "N_{0}+N_{5}=1008+900=1908",
+    null,
+    "1908",
+    "1008+900=1908",
+    "N_0+N_5=1008+900=1908",
+    "1908"
+   ]
+  },
+  {
+   "id": "r004-p03",
+   "round": 4,
+   "challenger_record": "783a2cf9-6c1b-4c54-9f2f-345f56d62a85",
+   "question": "The word SASSAFRAS consists of 9 letters: four S’s, three A’s, one F and one R.  \nHow many distinct arrangements of these 9 letters are there in which no two identical letters are adjacent?",
+   "boxed": "72",
+   "program": {
+    "ok": true,
+    "output": "186",
+    "error": null,
+    "seconds": 0.625
+   },
+   "program_matches_boxed": false,
+   "status": "valid",
+   "oracle_answer": "186",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "186",
+     "members": [
+      0,
+      3,
+      5,
+      6,
+      8
+     ],
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "30",
+     "members": [
+      1
+     ],
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "\\,2 \\times 15 = 30\\,",
+     "members": [
+      2
+     ],
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "72",
+     "members": [
+      4,
+      7
+     ],
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 1,
+   "n_answer_only": 0,
+   "n_accepted": 5,
+   "kept": true,
+   "accepted_answer": "186",
+   "solver_records": [
+    "87103ed9-d0c0-4e1f-ba29-018140dc7ca5",
+    "3a4f9531-38cb-4a5a-a1f6-2b8721b0127f",
+    "4a5bb102-707d-4888-8313-553bae2f0939",
+    "cbd11ec7-61cb-4e1a-b6b0-56e401d0215d",
+    "913abab3-87c5-4b6b-a29b-d6e4344982ba",
+    "1606daa6-cc66-4730-8201-4703800e77c9",
+    "db4d0705-6484-4150-b29d-8c6c4319331a",
+    "425602a1-d7c9-4a2a-a269-a0e85a7c459c",
+    "24ef451d-3485-4d42-8b1f-0f7f73db1fe1",
+    "1a5bc21a-87b8-4b3d-b355-6c238233db67"
+   ],
+   "solver_answers": [
+    "186",
+    "30",
+    "\\,2 \\times 15 = 30\\,",
+    "186",
+    "72",
+    "186",
+    "186",
+    "72",
+    "186",
+    null
+   ]
+  },
+  {
+   "id": "r004-p04",
+   "round": 4,
+   "challenger_record": "3fd483f6-ce95-4f46-9a2c-d370444c4ad4",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "cut_off"
+  },
+  {
+   "id": "r004-p05",
+   "round": 4,
+   "challenger_record": "b4b1843a-3917-4d36-b9ca-cccd5660173d",
+   "question": "Compute the exact integer value of the sum\n\\[\nS=\\sum_{k=0}^{10}(-1)^k\\,\\binom{10}{k}\\,(k+1)!.\n\\]",
+   "boxed": "16019531",
+   "program": {
+    "ok": true,
+    "output": "16019531",
+    "error": null,
+    "seconds": 5.125
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "16019531",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "16019531",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 1,
+   "n_answer_only": 0,
+   "n_accepted": 9,
+   "kept": false,
+   "accepted_answer": "16019531",
+   "solver_records": [
+    "d4043355-8a59-4e5e-98df-66339491cbbc",
+    "366ea5ae-6fcb-433d-9d37-21c4a54cabf3",
+    "23375596-8e8f-47ca-902a-1d4d0f7c45db",
+    "fc72acba-c5bd-4499-97b4-a6c8b8896da1",
+    "73a3f3b9-0420-44fa-9673-8fff9097be6d",
+    "c0e52041-ea11-46a6-bbea-77a25079fcb9",
+    "ff590879-45ea-43cd-8bd9-7ccae5697882",
+    "bd137bd1-14b9-400c-b19d-44e87d18c192",
+    "7c2efca6-86ac-450d-b724-831867739032",
+    "bdfd923e-3f3d-4aea-b27a-b73a2758bbc8"
+   ],
+   "solver_answers": [
+    "16019531",
+    "16019531",
+    "16019531",
+    "16019531",
+    null,
+    "16019531",
+    "16019531",
+    "16019531",
+    "16019531",
+    "16\\,019\\,531"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 4,
+  "kept": 2,
+  "statuses": {
+   "cut_off": 2,
+   "valid": 4
+  },
+  "mean_accepted_per_problem": 7.0,
+  "answer_only_share": 0.05,
+  "solver_accuracy_true": 0.575,
+  "accepted_but_wrong_share": 0.2143,
+  "program_ok_rate": 0.6667,
+  "oracle_agrees_with_program": 0.75,
+  "probe_accuracy": 0.7,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 1697242,
+   "openai/gpt-oss-120b": 60702
+  },
+  "cut_off_calls": {
+   "challenger": 2,
+   "solver": 5
+  },
+  "empty_replies": {
+   "solver": 1
+  }
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.7,
+  "rows": [
+   {
+    "id": "aimo_validation_aime:0",
+    "answer": "116",
+    "correct": true,
+    "record": "601c0219-d19a-4b64-8891-e8ee58fc66c5"
+   },
+   {
+    "id": "aimo_validation_aime:11",
+    "answer": null,
+    "correct": false,
+    "record": "574e0f1c-eea8-41b5-bfa9-f2b85b6da7b8"
+   },
+   {
+    "id": "aimo_validation_aime:12",
+    "answer": "289",
+    "correct": true,
+    "record": "90c48bd4-64b4-4129-a118-8336ec82866d"
+   },
+   {
+    "id": "aimo_validation_aime:13",
+    "answer": null,
+    "correct": false,
+    "record": "0d330478-dd4f-4fc4-ae05-ee375c522be1"
+   },
+   {
+    "id": "aimo_validation_aime:14",
+    "answer": "247",
+    "correct": true,
+    "record": "970e1355-5d6c-4b31-b82f-513767512715"
+   },
+   {
+    "id": "aime_2025:1",
+    "answer": "70",
+    "correct": true,
+    "record": "22d761b7-53c5-432e-acdd-69e0f9fd20a2"
+   },
+   {
+    "id": "aime_2025:10",
+    "answer": "81",
+    "correct": true,
+    "record": "8ae76ed7-2520-454e-a8c2-e7858f9e8c8b"
+   },
+   {
+    "id": "aime_2025:11",
+    "answer": "259",
+    "correct": true,
+    "record": "c59ca443-b150-40dd-81cf-c4b865a6b281"
+   },
+   {
+    "id": "aime_2025:12",
+    "answer": "510",
+    "correct": true,
+    "record": "662b3ffd-3128-469f-9417-5c285aa48e3f"
+   },
+   {
+    "id": "aime_2025:13",
+    "answer": null,
+    "correct": false,
+    "record": "1e6cee87-79e5-487b-b5ec-2c540d4e5781"
+   }
+  ]
+ }
+}

@@ -1,0 +1,337 @@
+{
+ "round": 7,
+ "items": [
+  {
+   "id": "r007-p00",
+   "round": 7,
+   "challenger_record": "ff613bac-dd36-4e3e-b78e-9f9b7694da94",
+   "question": null,
+   "boxed": "59",
+   "program": {
+    "ok": true,
+    "output": "57",
+    "error": null,
+    "seconds": 0.063
+   },
+   "program_matches_boxed": false,
+   "status": "unparsed"
+  },
+  {
+   "id": "r007-p01",
+   "round": 7,
+   "challenger_record": "b85c2ecb-4dce-4635-98bd-ca1b4a36346b",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "cut_off"
+  },
+  {
+   "id": "r007-p02",
+   "round": 7,
+   "challenger_record": "52ba4a79-3769-497f-8c54-bca79a04869d",
+   "question": "How many 5‑digit integers have all digits distinct, contain exactly three even digits, and the sum of their digits is a multiple of 3?",
+   "boxed": "3480",
+   "program": {
+    "ok": true,
+    "output": "3480",
+    "error": null,
+    "seconds": 0.094
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "3672",
+   "oracle_matches_program": false,
+   "groups": [
+    {
+     "answer": "3480",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 3,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "3480",
+   "solver_records": [
+    "1747aea0-c0d1-4755-8501-7f2da44cd5eb",
+    "ebd7b15e-ba6c-4b1f-9eb8-6ea4cfc23870",
+    "17a5a42f-5bf0-4ca0-9281-ca7b3938217d",
+    "0879110a-69d6-40a9-8b30-321b34efb081",
+    "d519359e-3246-48ee-bb4c-f779dd92c9fc",
+    "4f0be1c2-5017-4f52-8a66-82c9e366f218",
+    "b283ab87-af11-4162-9c8d-414bea6b7dbe",
+    "fc17b629-d587-40bc-b3db-65963d0fe454",
+    "de0786d0-2c9a-4e66-bd75-f46554b4c41c",
+    "67dc2549-32ad-4f9d-bc32-769092cd525d"
+   ],
+   "solver_answers": [
+    "3480",
+    "3480",
+    "3480",
+    "3480",
+    "3480",
+    "3480",
+    "3480",
+    "3480",
+    "3480",
+    "3480"
+   ]
+  },
+  {
+   "id": "r007-p03",
+   "round": 7,
+   "challenger_record": "182ac23b-186c-4952-8c50-f9d2cd02c8b9",
+   "question": "Let  \n\n\\[\nS=\\sum_{k=0}^{10}(-1)^k\\binom{10}{k}\\frac1{(k+1)^2}.\n\\]\n\nCompute \\(S\\) as a reduced fraction.",
+   "boxed": "83711/304920",
+   "program": {
+    "ok": true,
+    "output": "83711/304920",
+    "error": null,
+    "seconds": 0.078
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "\\dfrac{83711}{304920}",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "\\displaystyle \\frac{83711}{304920}",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "\\displaystyle \\frac{83711}{304920}",
+   "solver_records": [
+    "4850b807-fff2-4268-aa99-6db9bcb1724b",
+    "4096fba7-3e7a-4cdf-8280-ad10a6df9b0e",
+    "d8d8ca6d-6ad6-4a94-92aa-a33d58dc2cc3",
+    "02ee47f3-d91b-436e-8eb5-aad078d6eb63",
+    "03398874-639e-4c1f-bad8-c59f4ca39a21",
+    "6071d088-ed38-4315-ae42-294298a678bf",
+    "49759594-5252-43d3-8948-d46833825ef6",
+    "b4a9d125-ab40-40aa-a218-099c43f19b17",
+    "ad56390b-9546-47c5-bae6-670dfae94024",
+    "4a6faed8-5f0a-4349-a5b6-73f36739ebd6"
+   ],
+   "solver_answers": [
+    "\\displaystyle \\frac{83711}{304920}",
+    "\\dfrac{83711}{304920}",
+    "\\frac{83711}{304920}",
+    "\\displaystyle \\frac{83711}{304920}",
+    "\\frac{83711}{304920}",
+    "\\dfrac{83711}{304920}",
+    "\\frac{83711}{304\\,920}",
+    "\\dfrac{83711}{304920}",
+    "\\dfrac{83711}{304920}",
+    "\\dfrac{83711}{304920}"
+   ]
+  },
+  {
+   "id": "r007-p04",
+   "round": 7,
+   "challenger_record": "345c809e-e5da-4639-9aa7-b85001ab8669",
+   "question": null,
+   "boxed": "927538920",
+   "program": {
+    "ok": true,
+    "output": "927538920",
+    "error": null,
+    "seconds": 0.047
+   },
+   "program_matches_boxed": true,
+   "status": "unparsed"
+  },
+  {
+   "id": "r007-p05",
+   "round": 7,
+   "challenger_record": "3a041857-0abf-4af6-8f21-d83d3d65ca75",
+   "question": "Let \\(f(n)\\) denote the number of permutations \\(\\sigma\\) of the set \\(\\{1,2,\\dots ,n\\}\\) that have no fixed points (i.e., \\(\\sigma(i)\\neq i\\) for all \\(i\\)) and contain no transposition (i.e., do not swap any pair of elements).  \nWhat is \\(f(7)\\)?",
+   "boxed": "1140",
+   "program": {
+    "ok": true,
+    "output": "1140",
+    "error": null,
+    "seconds": 0.063
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "1140",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "1140",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "1140",
+   "solver_records": [
+    "b973a256-009d-428f-ba71-74f630ffdacf",
+    "ae849df1-ec85-4aa8-8274-9990a15f6d2c",
+    "34edb573-735f-45af-b55c-6b57815cf5ee",
+    "3f40a4aa-9004-471e-b1e6-82b833cb2d84",
+    "f56e4041-07da-4385-a161-b191d0adf428",
+    "2a9f79db-421a-4298-96ee-ce830edea6a8",
+    "ad86a234-bef9-47f5-b774-9772ddf5171e",
+    "1f4b698c-369d-48b2-9a19-69bf57ac886d",
+    "5023e453-6a90-465e-926c-2f10a276769c",
+    "43ae67f5-977a-4025-899e-cc93807213be"
+   ],
+   "solver_answers": [
+    "1140",
+    "1140",
+    "1140",
+    "1140",
+    "1140",
+    "1140",
+    "1140",
+    "1140",
+    "1140",
+    "1140"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 3,
+  "kept": 0,
+  "statuses": {
+   "unparsed": 2,
+   "cut_off": 1,
+   "valid": 3
+  },
+  "mean_accepted_per_problem": 10.0,
+  "answer_only_share": 0.1,
+  "solver_accuracy_true": 0.6667,
+  "accepted_but_wrong_share": 0.3333,
+  "program_ok_rate": 0.8333,
+  "oracle_agrees_with_program": 0.6667,
+  "probe_accuracy": 0.4,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 2357521,
+   "openai/gpt-oss-120b": 76073
+  },
+  "cut_off_calls": {
+   "challenger": 1,
+   "solver": 4
+  },
+  "empty_replies": {}
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.4,
+  "rows": [
+   {
+    "id": "aimo_validation_aime:0",
+    "answer": "116",
+    "correct": true,
+    "record": "14790376-430f-4e26-b32f-6eca0a932798"
+   },
+   {
+    "id": "aimo_validation_aime:11",
+    "answer": null,
+    "correct": false,
+    "record": "c52b4fcc-df77-4426-af60-784eb8da685a"
+   },
+   {
+    "id": "aimo_validation_aime:12",
+    "answer": "217",
+    "correct": false,
+    "record": "b8a89a3b-9406-4735-96e7-a8ec74cb5d91"
+   },
+   {
+    "id": "aimo_validation_aime:13",
+    "answer": null,
+    "correct": false,
+    "record": "2717ccf9-71bf-48d2-9964-9d141e7a1045"
+   },
+   {
+    "id": "aimo_validation_aime:14",
+    "answer": "247",
+    "correct": true,
+    "record": "edd4e559-d868-494e-a12f-7c159b6d5f97"
+   },
+   {
+    "id": "aime_2025:1",
+    "answer": "70",
+    "correct": true,
+    "record": "21f93cf5-7636-41eb-9bbd-05d86e868f45"
+   },
+   {
+    "id": "aime_2025:10",
+    "answer": "81",
+    "correct": true,
+    "record": "100747d4-a3d1-4518-9443-000658d9624b"
+   },
+   {
+    "id": "aime_2025:11",
+    "answer": null,
+    "correct": false,
+    "record": "814de113-38d8-4aee-a9d4-53cb0cd23066"
+   },
+   {
+    "id": "aime_2025:12",
+    "answer": "3045",
+    "correct": false,
+    "record": "893a23a8-56d8-4b55-bef6-3d53f19753de"
+   },
+   {
+    "id": "aime_2025:13",
+    "answer": null,
+    "correct": false,
+    "record": "7e267918-78e9-41da-bef5-8df4255c0e78"
+   }
+  ]
+ }
+}

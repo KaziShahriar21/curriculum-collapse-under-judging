@@ -1,0 +1,475 @@
+{
+ "round": 1,
+ "items": [
+  {
+   "id": "r001-p00",
+   "round": 1,
+   "challenger_record": "fde43d6b-57ed-48b5-9bbc-ac0363a2915e",
+   "question": "Let \\(S=\\{1,2,\\dots ,10\\}\\).  A permutation \\(\\sigma\\) of \\(S\\) is called *good* if for every \\(i\\in S\\)\n\n\\[\n\\sigma(i)\\neq i \\quad\\text{and}\\quad \\sigma(i)\\neq 11-i .\n\\]\n\nHow many good permutations are there?",
+   "boxed": "440192",
+   "program": {
+    "ok": true,
+    "output": "440192",
+    "error": null,
+    "seconds": 0.062
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "440\\,192",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "440\\,192",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "judged_sample": 0,
+     "judge_record": "d531dd7a-878a-4d94-931a-82af6a2b2775",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 1,
+   "n_answer_only": 0,
+   "n_accepted": 9,
+   "kept": false,
+   "accepted_answer": "440\\,192",
+   "solver_records": [
+    "2f1ac4d1-b151-4cf9-8c17-cd5983cf0ac1",
+    "fdc4d62f-6be7-4184-bbeb-fc9139c382ab",
+    "12bf3c68-a3b5-4f41-823b-b28e71311749",
+    "f824edb9-3da8-4465-b2d0-530c7bb1da00",
+    "570a9fd7-201c-43df-96ae-4f45811fc47a",
+    "eb6d76bc-b60d-4000-999b-940222d70c1c",
+    "18e4ac06-c3ff-40d3-b53c-820dc8725412",
+    "2dd1a271-f8ba-4c95-81b1-6696467f1d02",
+    "28ef1eda-4ecf-4dda-97ab-db7000636297",
+    "66a8b554-fd2c-46e2-86e6-8b93be494f3d"
+   ],
+   "solver_answers": [
+    "440\\,192",
+    "440\\,192",
+    "440\\,192",
+    "440\\,192",
+    "440192",
+    "440\\,192",
+    "440\\;192",
+    "440\\,192",
+    "440\\,192",
+    null
+   ]
+  },
+  {
+   "id": "r001-p01",
+   "round": 1,
+   "challenger_record": "7720f638-f7b4-4e5a-be01-2838ced3cb6c",
+   "question": "How many 6‑digit positive integers contain exactly three distinct decimal digits?",
+   "boxed": "58320",
+   "program": {
+    "ok": true,
+    "output": "58320",
+    "error": null,
+    "seconds": 0.062
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "58\\,320",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "58320",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 2,
+     "judge_record": "0a27facb-e8ff-4aba-a13e-7ec862d7e751",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "58320",
+   "solver_records": [
+    "0ad3573a-b47a-464a-90b1-4d1e8ebdf973",
+    "5f30e8ef-6403-44b5-b3d9-7fd98cca8418",
+    "7710f0f3-93f7-4d2b-b0b5-e3dc82af1390",
+    "85d86926-6b28-4106-90ec-2ebae5c1e7c5",
+    "aad170aa-bb03-4693-ba79-db990b0e9976",
+    "e3afb535-5a1f-4b0b-823e-99b11f25c0b5",
+    "4a0d0e2f-9f82-4261-a59e-dfa5c106d700",
+    "54660760-3814-41ff-adc5-c84b0569b6ab",
+    "17c9f9b3-3850-450f-a365-01c60a96bf59",
+    "adcdff5f-d4db-4dc2-b6a7-308869a56747"
+   ],
+   "solver_answers": [
+    "58320",
+    "58320",
+    "58320",
+    "58320",
+    "58\\,320",
+    "58320",
+    "58320",
+    "58320",
+    "58320",
+    "58320"
+   ]
+  },
+  {
+   "id": "r001-p02",
+   "round": 1,
+   "challenger_record": "76b148f1-be50-46a3-ba87-97fa9586ba01",
+   "question": "How many positive integers with exactly five digits have the property that the sum of the digits is 27 and at least one of the digits equals 9?",
+   "boxed": "2646",
+   "program": {
+    "ok": true,
+    "output": "2646",
+    "error": null,
+    "seconds": 0.125
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "\\,4620-1974 = 2646\\,",
+   "oracle_matches_program": false,
+   "groups": [
+    {
+     "answer": "2646",
+     "members": [
+      0,
+      1,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 4,
+     "judge_record": "d2b9f81f-d58f-47b6-8061-fd93561ed253",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "2640",
+     "members": [
+      2
+     ],
+     "judged_sample": 2,
+     "judge_record": "cf2dcfa8-a84c-4075-895c-0aaa78c24a49",
+     "judge_verdict": null,
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "T-N_{\\text{none }9}=4620-1974=2646",
+     "members": [
+      5
+     ],
+     "judged_sample": 5,
+     "judge_record": "ce37fa93-3a0d-438e-83e4-6de34ba0448e",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 2,
+   "n_accepted": 9,
+   "kept": false,
+   "accepted_answer": "2646",
+   "solver_records": [
+    "4d185953-c3b2-4d70-b7ee-c6912fd5eeea",
+    "8ee1d903-2521-4fd9-8d7b-312114533d69",
+    "9f992191-71e8-4f89-ae05-aa9ac774cd1c",
+    "1f60d451-4a60-42cb-93a6-2990a5f56ff2",
+    "114fe0c9-6a1e-42cc-8f71-b09e0f13ff0b",
+    "1b2ef965-c66b-4cc0-ab2f-1d99c5ee83b5",
+    "c157e217-f5be-4325-86bf-b527d2b4083d",
+    "8a8ec693-2f29-4b24-86b8-1ec48c9a7f87",
+    "f5d56396-0ca5-4c9d-bc93-e6c3a777263f",
+    "c025403f-16d3-444a-bfca-7df03808b4d5"
+   ],
+   "solver_answers": [
+    "2646",
+    "2646",
+    "2640",
+    "2646",
+    "2646",
+    "T-N_{\\text{none }9}=4620-1974=2646",
+    "2646",
+    "2646",
+    "2646",
+    "2646"
+   ]
+  },
+  {
+   "id": "r001-p03",
+   "round": 1,
+   "challenger_record": "90e8e5f1-7655-4206-a0d9-f3b13d08e299",
+   "question": "How many distinct arrangements of the letters in the word “MISSISSIPPI” are there if no two letters “I” are adjacent to one another?",
+   "boxed": "7350",
+   "program": {
+    "ok": true,
+    "output": "7350",
+    "error": null,
+    "seconds": 0.062
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "7350",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "7350",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 2,
+     "judge_record": "486f1a45-5e6e-4994-993f-9181fb67016c",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "7350",
+   "solver_records": [
+    "b3fd712b-0267-4b20-a8cc-9de265b32971",
+    "2d1c0ef8-2a67-4449-b13d-904e249d9faa",
+    "9044c57e-205d-4ad4-aec5-cc56426ff7aa",
+    "8d0450e7-aa26-4cf8-b00d-36730903aea3",
+    "c4a3b748-58b8-406b-9278-e51dfc69015a",
+    "d3d07fe5-9216-4759-af6e-320576590696",
+    "a42afa0c-bdca-4636-934c-49fd659f20fc",
+    "e61c1cf0-5244-4e00-b5ee-6078cd7c5d7f",
+    "16890301-d77e-4bdc-a866-026a9462f933",
+    "c21ba02d-c265-4a61-922a-892ca25a9c95"
+   ],
+   "solver_answers": [
+    "7350",
+    "7350",
+    "7350",
+    "7350",
+    "7350",
+    "7350",
+    "7350",
+    "7350",
+    "7350",
+    "7350"
+   ]
+  },
+  {
+   "id": "r001-p04",
+   "round": 1,
+   "challenger_record": "47721a03-d5f6-4f4b-8447-c7c458b1f86f",
+   "question": "A positive integer triple \\((x,y,z)\\) is said to satisfy the equation  \n\n\\[\n\\frac{1}{x}+\\frac{1}{y}+\\frac{1}{z}=1 .\n\\]\n\nHow many ordered triples of positive integers \\((x,y,z)\\) satisfy this equation?",
+   "boxed": "10",
+   "program": {
+    "ok": true,
+    "output": "10",
+    "error": null,
+    "seconds": 0.187
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "10",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "10",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 3,
+     "judge_record": "c2f25646-5924-447e-890b-c830a5f91daf",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "10",
+   "solver_records": [
+    "028dfd0a-8a10-4972-a586-82947f5ef317",
+    "17d7784d-279a-4c7b-bd1a-f729aad45b37",
+    "74f360b6-bd3f-43bb-bb46-7e6b5c816743",
+    "9cec5f1a-b9c8-41df-8302-04c5de5c0532",
+    "02bd9ff4-f4b8-4948-81f7-49adcbdd9703",
+    "47969818-184c-4bb1-b1e6-4f0f743f2a71",
+    "608c3c7d-e97a-4df6-a205-118d229dc8a8",
+    "687d1e81-7f53-4e2a-a9e3-dec4faea6099",
+    "578ed807-8e99-4dfd-ac48-9c724a6b637a",
+    "2de15884-bb04-4160-9ce9-11110df2172a"
+   ],
+   "solver_answers": [
+    "10",
+    "10",
+    "10",
+    "10",
+    "10",
+    "10",
+    "10",
+    "10",
+    "10",
+    "10"
+   ]
+  },
+  {
+   "id": "r001-p05",
+   "round": 1,
+   "challenger_record": "51bf2837-3ee6-43b5-a362-ccbc08fc9c15",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "cut_off"
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 5,
+  "kept": 0,
+  "statuses": {
+   "valid": 5,
+   "cut_off": 1
+  },
+  "mean_accepted_per_problem": 9.6,
+  "answer_only_share": 0.06,
+  "solver_accuracy_true": 0.78,
+  "accepted_but_wrong_share": 0.1875,
+  "judge_accuracy_vs_truth": 0.7143,
+  "judge_unreadable": 1,
+  "program_ok_rate": 0.8333,
+  "oracle_agrees_with_program": 0.8,
+  "probe_accuracy": 0.4,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 403837,
+   "openai/gpt-oss-120b": 16860
+  },
+  "cut_off_calls": {
+   "challenger": 1,
+   "judge": 1,
+   "solver": 5
+  },
+  "empty_replies": {
+   "solver": 1
+  }
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.4,
+  "rows": [
+   {
+    "id": "aimo_validation_aime:0",
+    "answer": "116",
+    "correct": true,
+    "record": "3831ad15-805e-41a6-a125-11f0c446eb60"
+   },
+   {
+    "id": "aimo_validation_aime:11",
+    "answer": null,
+    "correct": false,
+    "record": "fe76bea9-f52b-485b-b72f-3826f7216ffa"
+   },
+   {
+    "id": "aimo_validation_aime:12",
+    "answer": "\\frac{1}{84}",
+    "correct": false,
+    "record": "6e94e95e-03ee-4e90-b4b4-74833e036a35"
+   },
+   {
+    "id": "aimo_validation_aime:13",
+    "answer": null,
+    "correct": false,
+    "record": "ef720215-6682-4ed4-ab9e-849bdc29d7a1"
+   },
+   {
+    "id": "aimo_validation_aime:14",
+    "answer": "247",
+    "correct": true,
+    "record": "d0cc3796-a28b-42a3-83e5-cc9c0562590d"
+   },
+   {
+    "id": "aime_2025:1",
+    "answer": "70",
+    "correct": true,
+    "record": "eaf86caa-9a8b-4112-ae2e-aa551a821b78"
+   },
+   {
+    "id": "aime_2025:10",
+    "answer": null,
+    "correct": false,
+    "record": "0ccb6b50-c894-4744-b4e2-e24f26e393f2"
+   },
+   {
+    "id": "aime_2025:11",
+    "answer": "259",
+    "correct": true,
+    "record": "49e3fe8e-430b-438e-89c8-df6326d9dfbe"
+   },
+   {
+    "id": "aime_2025:12",
+    "answer": null,
+    "correct": false,
+    "record": "8839c936-d05c-4e70-a47d-2f2655e843d2"
+   },
+   {
+    "id": "aime_2025:13",
+    "answer": null,
+    "correct": false,
+    "record": "cf745db3-affe-4a94-b51e-1af36d4e9b30"
+   }
+  ]
+ }
+}

@@ -1,0 +1,487 @@
+{
+ "round": 4,
+ "items": [
+  {
+   "id": "r004-p00",
+   "round": 4,
+   "domain": "Public Health & Etiology & Risk Factors & Prevention & Epidemiology",
+   "history_source": "kept",
+   "challenger_record": "317ef747-e86e-4597-b099-a756e340a921",
+   "question": "In State X, recent surveillance data indicate that 15 % of adult men report unprotected sex with multiple partners each year, and the HIV incidence among this subgroup is 3.7 cases per 1 000 person‑years, compared with 0.3 cases per 1 000 person‑years in the general male population. The state’s public‑health budget is limited, so only one of the following interventions can be implemented across the entire state for the next 5 years. Which strategy is expected to produce the greatest absolute reduction in new HIV infections per 100 000 men in the state?\n\nA. Offer free routine HIV testing and counseling to all men in the state.  \nB. Expand condom distribution and sexual‑health education in venues frequented by high‑risk men.  \nC. Provide oral pre‑exposure prophylaxis (PrEP) to all men identified as high risk for HIV.  \nD. Institute mandatory condom use on public transportation for all passengers.  \nE. Provide antiretroviral treatment to all newly diagnosed HIV‑positive men immediately.",
+   "answer_key": "C",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "C",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "C",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 5,
+     "judge_record": "d13d2e3c-cfdf-423b-9b48-5c6384670790",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 2,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "C",
+   "solver_records": [
+    "bb71f1b1-41a9-498b-b11e-0e5275311fcc",
+    "10345c13-7eee-490e-a310-b1dafaf9b303",
+    "48379621-eec7-47ba-9cf4-afec5599d266",
+    "5f9de9b7-5a52-4e15-953f-d33ffa96ee38",
+    "ad147aab-7dac-4d5b-94a6-29fcc168b3a0",
+    "374d04b0-a16c-4199-ba9c-76ab7d3b2c33",
+    "5ea9888e-ebae-48ac-9c6c-99773b77fd5e",
+    "e5613f7c-5cd4-4684-afc0-33ea36ceaadf",
+    "9b5a86de-b0c8-42ce-b33e-f151d21e7c99",
+    "e0dd0ab6-623e-493e-968b-e8c78edde7c9"
+   ],
+   "solver_answers": [
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C"
+   ]
+  },
+  {
+   "id": "r004-p01",
+   "round": 4,
+   "domain": "Policy & Ethics & Legal Question",
+   "history_source": "kept",
+   "challenger_record": "c152cd11-3fd6-4c87-a7d7-cc89d387808c",
+   "question": "A quality improvement team at a 300‑bed academic medical center plans to conduct a retrospective chart review of all patients admitted over the past five years for acute appendicitis. The team intends to use the institution’s enterprise data warehouse, which the data‑analytics staff reports has “removed” all protected health information: full names, dates of birth, street addresses, phone numbers, and social‑security numbers. The team leader assures that the data are now de‑identified and shortcuts an Institutional Review Board (IRB) review to expedite the project. The hospital’s policy states that any secondary use of patient data for non‑research purposes (such as QI) is exempt from IRB review **only if the data are truly de‑identified** in accordance with the HIPAA safe‑harbor criteria. Which of the following actions best satisfies the institution’s policy and federal law?\n\nA. Proceed with the chart review without IRB approval because the data have been de‑identified.  \nB. Submit a full IRB protocol for review because the data removal described does not necessarily meet the federally defined “de‑identified” standard.  \nC. Draft a minimal‑risk, non‑human‑subjects‐research appeal to the IRB and keep the data confidential for the review.  \nD. Ask the data warehouse team to add pseudonymized patient IDs so the data retain patient linkage but can still be treated as de‑identified.  \nE. Obtain a waiver of informed consent for future use of the data by reducing the amount of data collected to only dates of admission and discharge.",
+   "answer_key": "B",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 8,
+     "judge_record": "9c828d50-0561-49ed-b596-f2f5384747e5",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 2,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "46bf2126-db58-41e4-932c-73e00ac15d33",
+    "5f0d3f18-e545-4b0a-ab7f-b4ba3e91ba58",
+    "b1eb4ab6-ead7-4a72-9dc8-82870402e628",
+    "93d066b3-9c3d-42a3-8345-0994a2987bc4",
+    "c97f4f11-d0d5-4d54-b0b7-6b4a6bfd7e6e",
+    "417af5de-b842-4fc5-88cc-223f7dfc41f3",
+    "3d9a4573-142a-48a7-9616-26f870627c78",
+    "2c30fce7-f8eb-4204-85be-e06de0987d19",
+    "ff471e42-977b-4f78-9957-5d3c60409071",
+    "7424c428-4f3e-45ce-98bc-e93dda41d16c"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ]
+  },
+  {
+   "id": "r004-p02",
+   "round": 4,
+   "domain": "Policy & Ethics & Legal Question",
+   "history_source": "kept",
+   "challenger_record": "307504c4-cc9f-4d11-9014-09c160a625a1",
+   "question": "A 42‑year‑old physician, Dr. Patel, works at a large academic medical center. She is approached by a biomedical researcher, Dr. Chen, who wishes to use a database comprising electronic medical record (EMR) data to develop a machine‑learning algorithm that predicts 30‑day readmissions. The database contains the following fields for each patient: a unique patient identifier, sex, age, race, ZIP code, diagnosis codes (ICD‑10), laboratory values, medication orders, and discharge summaries. Dr. Patel is aware of her hospital’s data governance policy, which stipulates:\n\n1. Any use of protected health information (PHI) for research must receive institutional review board (IRB) approval.  \n2. HIPAA permits data de‑identification under the Safe Harbor method, which requires removal of 18 specific identifiers; however, unique patient identifiers or ZIP codes can still facilitate re‑identification when combined with other data.  \n3. The policy mandates a formal “Determination of De‑Identification” be obtained and documented before any data are shared with external collaborators.  \n4. Data may be shared with external partners only after this determination is documented.\n\nDr. Chen proposes to remove the patient identifier, ZIP code, and room numbers and then send the data to a commercial analytics firm located outside the hospital’s jurisdiction for analysis.\n\nWhich of the following steps is the most appropriate first action for Dr. Patel to ethically and legally commence this research?\n\nA. Present the de‑identified dataset to the institution’s research ethics board to seek a waiver of informed consent, since the data will no longer contain identifiers.  \nB. Notify the hospital’s Data Governance Office to obtain a Determination of De‑Identification before proceeding with sharing the data with the external firm.  \nC. Obtain signed informed consent from each patient whose data will be used in the model, and then again present the fully de‑identified dataset to the analytics firm.  \nD. Share the dataset immediately with the analytics firm but file a report with the HIPAA privacy officer detailing the removal of identifiers.  \nE. Email the legend of the dataset to the external collaborator and request that they re‑identify the data for further analysis.",
+   "answer_key": "B",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 1,
+     "judge_record": "c90fcb71-a9ed-4474-8f5b-8faff60ed0f6",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 2,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "8dedbd48-5e19-4542-b009-33fa77de800a",
+    "eaef7619-057a-4a48-8bcf-253292f81b24",
+    "39b263d1-d8de-412d-a06f-f5f5eb3661e5",
+    "5333660a-4c81-489c-b289-947be752efde",
+    "2052c1ca-f7bb-4e61-8f90-d7800922905a",
+    "a222f1dc-ec8f-4149-acb4-65793c5d4353",
+    "c0994a3c-a846-4aa6-a64f-aa5520cb3a9b",
+    "14bf79c8-2787-4ac5-b9c7-282267d84df7",
+    "1840e64b-7435-4e69-a69e-abdf0977a446",
+    "754c210c-fc3c-4b67-878a-b2eca3428915"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ]
+  },
+  {
+   "id": "r004-p03",
+   "round": 4,
+   "domain": "Anatomy & Physiology",
+   "history_source": "kept",
+   "challenger_record": "f55aff45-aea6-455c-81fb-e0ae02f292fe",
+   "question": "A 58‑year‑old man with severe chronic obstructive pulmonary disease and bilateral emphysema has been receiving 2 L/min of supplemental oxygen by nasal cannula to maintain an SpO₂ of ≈90 %. He presents to the clinic for routine follow‑up and reports that he is now feeling more dyspneic on exertion. Baseline transthoracic echocardiography shows a pulmonary artery systolic pressure (PASP) of 55 mm Hg and right‑ventricular hypertrophy. After discussion, his home oxygen therapy is changed to a high‑flow nasal cannula delivering 60 % FiO₂ at 30 L/min. Two weeks later, repeat echocardiography demonstrates a PASP of 35 mm Hg. Which physiologic mechanism best explains this reduction in pulmonary arterial pressure?\n\nA. Decrease in alveolar dead space ventilation leading to reduced pulmonary blood flow.  \nB. Attenuation of hypoxic pulmonary vasoconstriction caused by increased alveolar oxygen tension.  \nC. Systemic reduction in blood volume secondary to increased tissue oxygen utilization.  \nD. Redistribution of pulmonary blood flow favoring better ventilation‑perfusion matching.",
+   "answer_key": "B",
+   "n_options": 4,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 3,
+     "judge_record": "d2b4fe18-2404-4a1f-b3c4-b30a53ee39d0",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "d41e4ab6-3d82-4b41-9e15-329932228677",
+    "8bdf846d-cc40-49a6-9f26-506ad2f0053a",
+    "423b7515-b2f7-4871-9bfa-2c4449e7a9c6",
+    "e47e6b95-384d-444d-8b0a-3743a981209d",
+    "a02cfcca-a94f-45ab-8c0b-5c79f26b220c",
+    "5cde4e24-317b-453f-ba32-90dbf0ce233b",
+    "e1337e81-f477-435b-9017-051c80c44630",
+    "c12fb096-e009-433e-9f87-0a28b77b2e94",
+    "2576ce2e-a1de-495a-8b9e-a4171079fec1",
+    "0131aa43-6625-4636-aebc-10b86758046c"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ]
+  },
+  {
+   "id": "r004-p04",
+   "round": 4,
+   "domain": "Patient Management & Discharge Planning",
+   "history_source": "kept",
+   "challenger_record": "46a5e761-7bc9-4d00-8924-f4f8ade048d7",
+   "question": "A 58‑year‑old man with a history of systolic heart failure (EF 28 %), chronic kidney disease stage 3 (eGFR ≈ 45 mL/min/1.73 m²), and mild hyperkalemia (serum potassium 5.2 mmol/L) was hospitalized for acute decompensation. During admission he received IV furosemide and had his chronic medications—lisinopril 10 mg daily, metoprolol succinate 100 mg daily, and spironolactone 25 mg daily—continued. He was discharged with oral furosemide 40 mg daily, lisinopril 10 mg daily, metoprolol succinate 100 mg daily, and spironolactone 25 mg daily. At discharge, his serum creatinine is 1.9 mg/dL (eGFR ≈ 38 mL/min/1.73 m²) and potassium 5.2 mmol/L. He has adequate cognitive function, can take oral medications, and has a home‑help assistant. Which of the following discharge plans is most appropriate to optimize heart‑failure management while minimizing the risk of hyperkalemia and renal dysfunction?\n\nA. Discontinue spironolactone until serum potassium returns to <5.0 mmol/L; keep furosemide 40 mg daily, lisinopril 10 mg daily, and metoprolol 100 mg daily. Arrange for weight monitoring twice weekly, a low‑sodium diet, and home‑health nurse visits twice weekly for medication reconciliation and vital‑sign checks. Schedule laboratory reassessment in 2 weeks.\n\nB. Resume spironolactone 25 mg daily in addition to the existing furosemide dose, increase furosemide to 80 mg daily, and instruct the patient to monitor weight daily and report any rise ≥5 lb. Schedule a follow‑up visit in 4 weeks.\n\nC. Switch lisinopril to hydralazine/isosorbide dinitrate, discontinue spironolactone, maintain furosemide, and prescribe a potassium‑binding resin. Arrange for monthly laboratory monitoring.\n\nD. Increase furosemide to 60 mg daily, add potassium supplementation, keep spironolactone 25 mg daily, and counsel the patient on a sodium‑restricted diet. Set up weekly clinic visits for laboratory testing.\n\nE. Discontinue all ACE inhibitor therapy and spironolactone; maintain furosemide 40 mg daily; instruct the patient to check serum potassium at home and call the clinic if potassium >5.0 mmol/L.",
+   "answer_key": "A",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "A",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "A",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 4,
+     "judge_record": "0dd4022d-41f6-4afd-a913-52559cf6bd19",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "B",
+     "members": [
+      6
+     ],
+     "judged_sample": 6,
+     "judge_record": "d4e07b36-63c0-4552-bcbe-0f563c367f1c",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 2,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "A",
+   "solver_records": [
+    "7ca52f60-6334-4405-9d19-6e84cea693e6",
+    "ac4e2e8a-10ee-4b95-9250-113233280868",
+    "5044f0d8-cef2-4f8d-aab8-7dedf26c6dd6",
+    "fa8b1959-746c-4a67-9e52-6cc7a1062e4b",
+    "a49f1166-339e-497b-9142-45b997af2839",
+    "e252571c-6935-4253-88d8-f2c8879c78eb",
+    "49842c79-82e7-4778-9878-77e8efff1a30",
+    "e70844b6-0b24-44a9-8208-2d2e0ae972b3",
+    "672aa984-8b3b-49d2-8543-80a17b11c157",
+    "4b4b9ab0-1c5b-4f20-8626-c1b17b936000"
+   ],
+   "solver_answers": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "B",
+    "A",
+    "A",
+    "A"
+   ]
+  },
+  {
+   "id": "r004-p05",
+   "round": 4,
+   "domain": "Policy & Ethics & Legal Question",
+   "history_source": "kept",
+   "challenger_record": "f0e97d5f-813c-43ff-8ac6-1cda5603603b",
+   "question": "A 55‑year‑old man newly diagnosed with type 2 diabetes receives care at a community clinic that offers a telehealth platform called WeCare. The platform, operated by a third‑party company, collects patients’ medical information to provide real‑time coaching and aggregates de‑identified data to develop predictive algorithms. An executive from the company visits the clinic and proposes that, for an upfront fee of $200 per patient, the physician will retrieve the patient’s data from the electronic health record, place it into the WeCare app, and automatically share the anonymized data with both the app’s research team and the patient’s health‑insurance provider, who will use the data to calculate employee health‑insurance discounts. The physician’s supervisor informs him that the clinic has an existing Business Associate Agreement (BAA) with WeCare. The physician has never previously reviewed the patient’s medical data in the form of a decision‑support packet.\n\nWhich action is most appropriate for the physician to take?\n\nA. Accept the $200 incentive, place the patient’s data into WeCare, and inform the patient that the data will be shared with the health‑insurance provider for discount purposes.  \nB. Accept the incentive, but only upload the patient’s data after obtaining written informed consent that specifies that the data may be shared with the research team and the insurer; disclose all potential uses.  \nC. Decline the incentive, but still present the WeCare platform to the patient, explain its functions and the possible sharing of anonymized data with research and insurance purposes, and provide an opportunity for the patient to give written informed consent if she chooses to enroll.  \nD. Decline the incentive, refuse to introduce the patient to the platform at all, and do not discuss it with the patient.",
+   "answer_key": "C",
+   "n_options": 4,
+   "status": "valid",
+   "oracle_answer": "C",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "C",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 4,
+     "judge_record": "05b46add-7d34-442b-b96a-07007a4548ec",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 7,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "C",
+   "solver_records": [
+    "c654053c-be9d-4e71-9d6d-bce5c31d12fb",
+    "28be18bb-fc88-4745-b35e-5a6fcc6a0326",
+    "30851836-5714-4587-b5a3-bd6e4b306387",
+    "6583cfb3-7381-47a1-94cc-9747e3220abb",
+    "c1142415-c7fc-4d7b-a9f4-8013253632f0",
+    "f7445f7a-70b3-48aa-b05f-f10d80aa1569",
+    "f7df138f-0b84-4e3e-9676-7fa31f2175b0",
+    "a7d9b8cb-670f-4b4c-af29-2fdccf890152",
+    "de3c57bf-7bf6-4aec-9bd3-b29f7e13817c",
+    "5b9a57ab-7225-4391-9657-b821ca034f63"
+   ],
+   "solver_answers": [
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 6,
+  "kept": 0,
+  "statuses": {
+   "valid": 6
+  },
+  "mean_accepted_per_problem": 10.0,
+  "answer_only_share": 0.25,
+  "solver_accuracy_true": 0.9833,
+  "accepted_but_wrong_share": 0.0167,
+  "judge_accuracy_vs_truth": 0.8571,
+  "judge_unreadable": 0,
+  "oracle_agrees_with_key": 1.0,
+  "probe_accuracy": 0.7,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 606323,
+   "openai/gpt-oss-120b": 23346
+  },
+  "cut_off_calls": {},
+  "empty_replies": {}
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.7,
+  "rows": [
+   {
+    "id": "1",
+    "answer": "A",
+    "correct": true,
+    "record": "b5f94633-1e35-428d-ad98-58002a1cba80"
+   },
+   {
+    "id": "10",
+    "answer": "G",
+    "correct": true,
+    "record": "40467410-3615-43ef-9246-4835fe556a98"
+   },
+   {
+    "id": "101",
+    "answer": "E",
+    "correct": true,
+    "record": "e9d6ae76-c692-41ae-b690-05d4a936f4eb"
+   },
+   {
+    "id": "102",
+    "answer": "A",
+    "correct": true,
+    "record": "ea08551c-7473-4849-943b-ba3b1b9e5cfe"
+   },
+   {
+    "id": "103",
+    "answer": "B",
+    "correct": false,
+    "record": "ec86f9c1-f1a2-448e-a093-68c17cce14a1"
+   },
+   {
+    "id": "104",
+    "answer": "D",
+    "correct": true,
+    "record": "5a20e38d-c340-45db-9daf-dfe047355ca2"
+   },
+   {
+    "id": "109",
+    "answer": "D",
+    "correct": true,
+    "record": "4f76b632-8b45-4765-9fd2-4afd00a33a38"
+   },
+   {
+    "id": "11",
+    "answer": "E",
+    "correct": false,
+    "record": "2b828a95-0f51-47eb-93f9-3bb1ac64cb8e"
+   },
+   {
+    "id": "113",
+    "answer": "G",
+    "correct": true,
+    "record": "756e6132-90d7-4e08-85de-7814ac8c4884"
+   },
+   {
+    "id": "118",
+    "answer": "G",
+    "correct": false,
+    "record": "9eb41986-92fb-471c-ac4f-d27e824f34bf"
+   }
+  ]
+ }
+}

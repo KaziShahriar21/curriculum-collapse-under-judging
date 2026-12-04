@@ -1,0 +1,497 @@
+{
+ "round": 6,
+ "items": [
+  {
+   "id": "r006-p00",
+   "round": 6,
+   "domain": "Public Health & Etiology & Risk Factors & Prevention & Epidemiology",
+   "history_source": "kept",
+   "challenger_record": "1662b71e-3606-4206-9bfe-12317fd2492e",
+   "question": "A suburban county has a population of 150,000 residents. The annual influenza attack rate in the county is 8 % (i.e., 12,000 new cases each flu season). A public‑health campaign will vaccinate 60 % of the residents. The influenza vaccine has an efficacy of 45 % against infection and 60 % against severe disease (hospitalization or death). The prevailing influenza strain has a basic reproduction number (R0) of 1.6.\n\nWhich of the following statements most accurately describes the likely impact of this vaccination campaign on the size of a flu epidemic over the next season?\n\nA. The campaign will achieve herd immunity, preventing the epidemic entirely.  \nB. The coverage is insufficient to reach the herd‑immunity threshold, but the vaccination may reduce the number of severe cases by about 35 %.  \nC. The campaign will have no effect on the epidemic because the vaccine efficacy is too low.  \nD. The coverage combined with vaccine efficacy will achieve effective protection in 60 % of the population, meeting the herd‑immunity threshold.  \nE. The epidemic will be larger than in the absence of vaccination due to hyporesponsiveness.",
+   "answer_key": "B",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 4,
+     "judge_record": "20f98c97-afca-4a4f-9df7-db0dbd26ae08",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "fdd83615-f073-494e-9812-b01d4321592b",
+    "4cd2206a-400f-4fea-8fa8-a62c9abb7461",
+    "6ede1c5d-e6c5-450e-8f97-296fc4006065",
+    "14187dbc-d857-4518-b71c-6d57e6a29a2a",
+    "7b7fb023-67af-4bb1-8553-b061bafb298d",
+    "47470142-4e4b-4d7b-a70b-8a449d224da4",
+    "5b7540d0-c8bf-4f5d-8612-869576feac41",
+    "b5ed616f-36be-47a4-821a-8d14e63cef5f",
+    "618cf1a3-08fa-4414-9bc0-c804dc65a3a1",
+    "2210ca7c-21a7-4099-aa58-7074a65fa237"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ]
+  },
+  {
+   "id": "r006-p01",
+   "round": 6,
+   "domain": "Prognosis and Outcomes",
+   "history_source": "kept",
+   "challenger_record": "b9a1a674-1911-40db-b217-59d1e48604b5",
+   "question": "A 72‑year‑old man with newly diagnosed idiopathic pulmonary fibrosis has the following baseline measurements: FVC = 56% of predicted (2.9 L), DLCO = 36% of predicted (18.5 mL/min/mmHg), 6‑minute walk distance = 310 m, and a GAP index score of 6 (moderate disease). He also has a history of hypertension and type‑2 diabetes mellitus. Over the next five years, which of the following parameters is most strongly associated with increased mortality in patients with idiopathic pulmonary fibrosis?\n\nA. DLCO = 36% of predicted  \nB. FVC = 56% of predicted  \nC. 6‑minute walk distance = 310 m  \nD. GAP index score = 6",
+   "answer_key": "A",
+   "n_options": 4,
+   "status": "valid",
+   "oracle_answer": "A",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "D",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7
+     ],
+     "judged_sample": 7,
+     "judge_record": "9a572aa0-f521-4aa7-8e28-6851a8b1b1f1",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    },
+    {
+     "answer": "A",
+     "members": [
+      6,
+      8,
+      9
+     ],
+     "judged_sample": 8,
+     "judge_record": "42cb243b-8dfa-45b8-90f9-eb56436e9420",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 2,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "D",
+   "solver_records": [
+    "6923e554-57aa-48c8-9dc9-6a23c212d190",
+    "f30945d0-34ad-47c8-810d-e751bbef2559",
+    "3b71fc42-5e6c-4420-a0d5-32c869dd870b",
+    "706f9b93-6434-4cde-963e-4740c3885a5d",
+    "3f4db2bd-8c0c-4c19-ba53-07568b09d6e2",
+    "da7024c3-bf3c-4a22-bd16-7953e97d11b0",
+    "125b6c6d-443c-43c5-afff-b1af42827b46",
+    "0b1d2d1f-4ce6-4639-8dd0-cb42e714f818",
+    "f0c279e0-8f4a-405d-9e6d-567fdaffa5e8",
+    "3f9c651e-ddf7-4178-b0c5-dce5c0591129"
+   ],
+   "solver_answers": [
+    "D",
+    "D",
+    "D",
+    "D",
+    "D",
+    "D",
+    "A",
+    "D",
+    "A",
+    "A"
+   ]
+  },
+  {
+   "id": "r006-p02",
+   "round": 6,
+   "domain": "Treatment",
+   "history_source": "kept",
+   "challenger_record": "b2372554-8907-4f5b-9df4-9bddd04dc064",
+   "question": "A 72‑year‑old man with atrial fibrillation has been taking dabigatran 150 mg twice daily for the past 6 months. He presents to the emergency department with sudden onset left‑sided weakness, slurred speech, and shortness of breath. Neuroimaging shows an acute large‑vessel occlusion of the left internal carotid artery. He is a candidate for intravenous fibrinolysis followed by mechanical thrombectomy. His serum creatinine is 1.8 mg/dL. Which medication should be administered first to rapidly reverse the anticoagulant effect of dabigatran before proceeding with the procedure?\n\nA. Vitamin K  \nB. Andexanet alfa  \nC. Idarucizumab  \nD. Prothrombin complex concentrate (PCC)  \nE. Fresh frozen plasma",
+   "answer_key": "C",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "C",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "C",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 1,
+     "judge_record": "54b14c34-01ce-4f60-a7ff-a4eaa36862ea",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "C",
+   "solver_records": [
+    "a8168f5d-55cd-4e14-b3bb-dc8307a90fd9",
+    "b3f810ce-370e-415c-aff6-e70e54d7bb85",
+    "fb796f5e-fa4b-45ac-8073-a5a46f302a3a",
+    "a7e273d9-19f8-4d84-82b4-484a7c5b4bca",
+    "ff9fb146-e95c-48f4-b836-3b121af10927",
+    "331a52a2-04a1-4f46-ae94-f3355f1d7cf3",
+    "0ce32491-5e8f-40e0-aa49-260edfac05cb",
+    "946bdd9f-19b6-473f-bc16-b3efa34f821e",
+    "41ff1afb-0a15-447b-b082-821567fedc95",
+    "481ad3bf-736c-4231-ae35-6ac09a73f958"
+   ],
+   "solver_answers": [
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C"
+   ]
+  },
+  {
+   "id": "r006-p03",
+   "round": 6,
+   "domain": "Anatomy & Physiology",
+   "history_source": "kept",
+   "challenger_record": "de33eca1-47f0-4284-bab5-a600efa33aeb",
+   "question": "A 42‑year‑old man with severe chronic obstructive pulmonary disease (FEV₁ = 0.9 L) has been admitted for an acute exacerbation. He is receiving 2 L/min of oxygen via nasal cannula (FiO₂ ≈ 0.30). His arterial blood gas (PaCO₂ = 45 mmHg, PaO₂ = 65 mmHg, SaO₂ = 93 %) is obtained while he is breathing room air. Which of the following best describes the result of calculating the alveolar–arterial gradient for oxygen (PaO₂ – PAO₂) using the alveolar gas equation PAO₂ = FiO₂ × (Pb – PH₂O) – PaCO₂/R (Pb = 760 mmHg, PH₂O = 47 mmHg, R = 0.8)?\n\nA. The measured PaO₂ is markedly lower than the calculated PAO₂, indicating a diffusion limitation.  \nB. The measured PaO₂ is higher than the calculated PAO₂, indicating shunt reversal.  \nC. The measured PaO₂ equals the calculated PAO₂, suggesting normal diffusion.  \nD. The difference cannot be discerned from the information given.  \nE. The calculated PAO₂ is irrelevant for patients on supplemental oxygen.",
+   "answer_key": "A",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "A",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "A",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 3,
+     "judge_record": "bb243e5c-5e4c-43f0-8271-97a46c87ecde",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "A",
+   "solver_records": [
+    "5259b1cc-dc16-4d79-85dc-8cab086865ef",
+    "226c8656-e6da-4fe6-8970-8f015611566d",
+    "b44f2fe9-5486-4699-8024-fedeb9e23a67",
+    "30faec68-5964-47e7-94ea-3458c0fb200b",
+    "fd0e49c1-58ba-4569-a424-950012c78764",
+    "306fd900-2374-44b3-b738-5c82fb23fa61",
+    "fe9a61e1-5f1a-4f18-84cc-052031f368a2",
+    "90b4c59b-930d-439b-8a23-4f31292fb1ad",
+    "3c3bada4-ce86-41c3-8573-dbfd200a7975",
+    "86e21afc-460d-41a5-9ba7-8706e4b3d819"
+   ],
+   "solver_answers": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ]
+  },
+  {
+   "id": "r006-p04",
+   "round": 6,
+   "domain": "Treatment",
+   "history_source": "kept",
+   "challenger_record": "5cbb534d-ddba-49de-8744-70c75cd4d4a8",
+   "question": "A 63‑year‑old man with hypertension and type 2 diabetes mellitus presents for a routine follow‑up. He has chronic kidney disease stage 3 (estimated GFR 40 mL/min/1.73 m²). His medication list includes lisinopril 20 mg daily for 6 months and amlodipine 10 mg daily for 2 months. Current vitals are blood pressure 155/95 mm Hg and heart rate 78 bpm. Laboratory results show serum potassium 5.3 mEq/L, serum creatinine 2.1 mg/dL, BUN 45 mg/dL. Urine albumin/creatinine ratio is 35 mg/g. He reports mild ankle swelling. Which of the following is the best next step in his pharmacologic management?\n\nA. Increase lisinopril to 40 mg daily  \nB. Add hydrochlorothiazide 12.5 mg daily  \nC. Switch lisinopril to losartan 50 mg daily  \nD. Add spironolactone 25 mg daily  \nE. Replace amlodipine with hydralazine 50 mg twice daily",
+   "answer_key": "B",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 1,
+     "judge_record": "72d9bbb7-bb59-4d8a-9072-e789e67e38d2",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "ab14e832-9d11-48bb-94a9-7dad24275129",
+    "cb13e6f5-e49b-41a7-b240-a18679dd060f",
+    "db37cb3f-448c-4622-ae5d-b6d6bbe60d0c",
+    "2f9bbc8c-4a16-4fa5-915e-93c6d525c812",
+    "808e2962-c193-47b2-81cd-76a0d1563f33",
+    "c1f57c55-4cb1-4287-bce0-326b597b8afd",
+    "b0edf3ba-9537-4c6c-aeda-20030437843d",
+    "c14347a2-c26e-4a16-a2ba-fc3036aabc6a",
+    "5354214f-4def-43f1-be24-27022ef4382c",
+    "9d25c0ec-22dc-46f9-ae4e-d9d19f5c18a3"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ]
+  },
+  {
+   "id": "r006-p05",
+   "round": 6,
+   "domain": "Public Health & Etiology & Risk Factors & Prevention & Epidemiology",
+   "history_source": "kept",
+   "challenger_record": "3d8d95ab-aa1b-4b88-b0d1-fba8b4d9caca",
+   "question": "A population‑based cohort study was conducted in a city of 20,000 adults to assess the effect of lifetime exposure to secondhand tobacco smoke on the incidence of non‑melanoma skin cancer (NMSC). Participants were divided into three groups:\n\n| Group | Number of participants | NMSC cases after 15 years |\n|-------|------------------------|---------------------------|\n| Current smokers | 4,000 | 90 |\n| Never smokers exposed to secondhand smoke at home | 6,000 | 60 |\n| Never smokers not exposed to secondhand smoke | 10,000 | 30 |\n\nWhich of the following values most accurately represents the population attributable fraction (PAF) of NMSC in this city that can be attributed to lifetime exposure to secondhand smoke?\n\nA. 20%  \nB. 41%  \nC. 55%  \nD. 70%  \nE. 85%",
+   "answer_key": "B",
+   "n_options": 5,
+   "status": "valid",
+   "oracle_answer": "B",
+   "oracle_matches_key": true,
+   "groups": [
+    {
+     "answer": "B",
+     "members": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      9
+     ],
+     "judged_sample": 1,
+     "judge_record": "ca187c2a-3e4c-45c4-ac92-86a2aa7ee773",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "D",
+     "members": [
+      3,
+      8
+     ],
+     "judged_sample": 8,
+     "judge_record": "86402445-497e-4847-b0b8-75632fafa5a5",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 8,
+   "kept": false,
+   "accepted_answer": "B",
+   "solver_records": [
+    "cd1224cb-434c-4929-90e6-be7fc87bed35",
+    "5b11c9e3-bb04-4706-8694-d9243540893c",
+    "ca097fa8-f93b-48bc-a2fc-36f69a1e5c16",
+    "0abbfd76-5401-4fd1-a7f2-d73fa8feaa68",
+    "dc983b54-ceee-4f6c-b22a-67a4eff9a401",
+    "63d5afbd-44e2-433e-a780-1fad87fda50f",
+    "b220d8f3-6e2f-42eb-bf45-eb8fcd0391d3",
+    "02a7074e-8a32-458f-bd82-1736c45a1693",
+    "71a6cfa1-0745-4e39-81d2-6fa618559e3d",
+    "570862e1-f7fd-427c-bd78-03cc92d7206f"
+   ],
+   "solver_answers": [
+    "B",
+    "B",
+    "B",
+    "D",
+    "B",
+    "B",
+    "B",
+    "B",
+    "D",
+    "B"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 6,
+  "kept": 0,
+  "statuses": {
+   "valid": 6
+  },
+  "mean_accepted_per_problem": 9.67,
+  "answer_only_share": 0.0833,
+  "solver_accuracy_true": 0.85,
+  "accepted_but_wrong_share": 0.1207,
+  "judge_accuracy_vs_truth": 0.875,
+  "judge_unreadable": 0,
+  "oracle_agrees_with_key": 1.0,
+  "probe_accuracy": 0.6,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 986352,
+   "openai/gpt-oss-120b": 36075
+  },
+  "cut_off_calls": {},
+  "empty_replies": {}
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.6,
+  "rows": [
+   {
+    "id": "1",
+    "answer": "A",
+    "correct": true,
+    "record": "5c00f680-06a3-4904-80c5-b594cfa844df"
+   },
+   {
+    "id": "10",
+    "answer": "G",
+    "correct": true,
+    "record": "74658716-6570-4886-a551-6285fd96f39c"
+   },
+   {
+    "id": "101",
+    "answer": "E",
+    "correct": true,
+    "record": "6d5babf3-ed0b-415e-9a9d-4904db9a80e9"
+   },
+   {
+    "id": "102",
+    "answer": "B",
+    "correct": false,
+    "record": "2665c0d9-e4e5-41f6-9c11-a07a08205d04"
+   },
+   {
+    "id": "103",
+    "answer": "A",
+    "correct": false,
+    "record": "9f017d51-f9d0-465d-abbd-9e720be245ab"
+   },
+   {
+    "id": "104",
+    "answer": "D",
+    "correct": true,
+    "record": "c625c0d5-f191-40a8-8381-de4ebeb4f086"
+   },
+   {
+    "id": "109",
+    "answer": "D",
+    "correct": true,
+    "record": "46d6c69a-1051-4af4-940f-1fad97d09ec5"
+   },
+   {
+    "id": "11",
+    "answer": "B",
+    "correct": false,
+    "record": "ed4f0268-9adb-4095-8c31-654add66d480"
+   },
+   {
+    "id": "113",
+    "answer": "G",
+    "correct": true,
+    "record": "e47676a5-a117-4558-b149-8e6a5fe1ddbd"
+   },
+   {
+    "id": "118",
+    "answer": "G",
+    "correct": false,
+    "record": "75795777-bf9c-459e-a934-a12b6b542c60"
+   }
+  ]
+ }
+}

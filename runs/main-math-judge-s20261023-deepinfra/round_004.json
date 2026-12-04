@@ -1,0 +1,490 @@
+{
+ "round": 4,
+ "items": [
+  {
+   "id": "r004-p00",
+   "round": 4,
+   "challenger_record": "9809de6f-49d2-4692-afc4-79c300853c47",
+   "question": "Let  \n\n\\[\nS=\\sum_{k=0}^{10}(-1)^k\\binom{10}{k}\\binom{2k}{k}.\n\\]\n\nCompute the exact value of \\(S\\).",
+   "boxed": "8953",
+   "program": {
+    "ok": true,
+    "output": "8953",
+    "error": null,
+    "seconds": 0.063
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "8953",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "8953",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 1,
+     "judge_record": "06083cc2-9ed6-4da7-9965-6394d8adc9ae",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "8953",
+   "solver_records": [
+    "eb07d91c-8105-4299-8cdc-b3caa3ec1426",
+    "c08f3415-4e11-4922-890b-b412a2369d81",
+    "90abfe06-cd75-4ca9-b895-4bbd63712737",
+    "f4229a44-19bc-47b8-bc49-04462e66e3d3",
+    "a225e34c-32e4-4448-a411-cd2a4bedeed9",
+    "50424ed6-3e4f-4f88-8405-9fa96bf3fadc",
+    "9b9783ac-567c-40dc-9412-82d0f2aa7929",
+    "3f15a79b-db5d-44aa-9f6d-df61ac80e45d",
+    "9f0b3c2a-20d2-4457-b74a-2b1413432015",
+    "7928c1de-ceb6-4403-9404-4c9be8e23a17"
+   ],
+   "solver_answers": [
+    "8953",
+    "8953",
+    "8953",
+    "8953",
+    "8953",
+    "8953",
+    "8953",
+    "8953",
+    "8953",
+    "8953"
+   ]
+  },
+  {
+   "id": "r004-p01",
+   "round": 4,
+   "challenger_record": "460241c0-624e-4e4a-8f07-c99eb4322f39",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "cut_off"
+  },
+  {
+   "id": "r004-p02",
+   "round": 4,
+   "challenger_record": "5e47c60f-5daa-4f43-b2a6-df30e3c74480",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "cut_off"
+  },
+  {
+   "id": "r004-p03",
+   "round": 4,
+   "challenger_record": "0750c1f6-74d0-454d-9e39-df6fd6fbfc26",
+   "question": "Let $S$ be the set of all positive integers $n\\le 100$ with the property that\n\\[n \\mid 2^n+2.\\]\nCompute the sum of all elements of $S$.",
+   "boxed": "9",
+   "program": {
+    "ok": true,
+    "output": "75",
+    "error": null,
+    "seconds": 0.063
+   },
+   "program_matches_boxed": false,
+   "status": "valid",
+   "oracle_answer": "75",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "75",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "judged_sample": 2,
+     "judge_record": "26a1c9cc-16c8-4407-94b7-0b2694abc9bc",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    },
+    {
+     "answer": "9",
+     "members": [
+      9
+     ],
+     "judged_sample": 9,
+     "judge_record": "1d5a76fa-963c-4139-8185-44642991ecf2",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "75",
+   "solver_records": [
+    "9047b0d5-996c-4deb-ad82-c380dc8df7cd",
+    "aabfbab1-5a5c-48e9-a30d-469ba839faed",
+    "e5edfb8c-2875-46e4-8292-f5cf5837e294",
+    "566b6b57-d941-4c15-be86-6ac02c61013d",
+    "af16e721-4ad6-4641-8373-97147f643701",
+    "af7d9baa-9d17-4bf1-aa21-265409f4e710",
+    "eff79c57-d236-40d1-a5a3-db7e009cd54a",
+    "de5ff434-3a3e-496d-aa54-91e990845dde",
+    "ba816f68-e5be-4584-a5ec-cff8ab89ba46",
+    "dd375e2f-bec9-4f58-b939-0c9e65d72493"
+   ],
+   "solver_answers": [
+    "75",
+    "75",
+    "75",
+    "75",
+    "75",
+    "75",
+    "75",
+    "75",
+    "75",
+    "9"
+   ]
+  },
+  {
+   "id": "r004-p04",
+   "round": 4,
+   "challenger_record": "fbcdb1d5-c77a-422d-810f-4dbdeed4947d",
+   "question": "A positive integer 100 is to be written as an ordered sum of the numbers 1, 2, and 3.  \nThe order of the summands matters (for example, 1 + 2 + 1 is different from 1 + 1 + 2).  \nHow many such ordered sums contain at least one 3?  \nGive your answer modulo 1000.",
+   "boxed": "938",
+   "program": {
+    "ok": true,
+    "output": "538",
+    "error": null,
+    "seconds": 0.063
+   },
+   "program_matches_boxed": false,
+   "status": "valid",
+   "oracle_answer": "538",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "278",
+     "members": [
+      0
+     ],
+     "judged_sample": 0,
+     "judge_record": "59133b25-ca01-4477-bf15-d0f4b938d3c3",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "448",
+     "members": [
+      2
+     ],
+     "judged_sample": 2,
+     "judge_record": "3f50ffba-aaf6-4523-b9fc-ed1d209c4f12",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "798",
+     "members": [
+      3
+     ],
+     "judged_sample": 3,
+     "judge_record": "8d5940ad-6f91-4cd7-a675-98d7b7d1ab3c",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "148",
+     "members": [
+      4
+     ],
+     "judged_sample": 4,
+     "judge_record": "5a26525f-8ad1-4a35-acf8-29a615dc72d7",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "318",
+     "members": [
+      5
+     ],
+     "judged_sample": 5,
+     "judge_record": "1383fede-d71a-47db-9794-3b9f0f3dfef6",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "848",
+     "members": [
+      6
+     ],
+     "judged_sample": 6,
+     "judge_record": "a0532484-65a2-45cf-a446-35265878ad09",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "978",
+     "members": [
+      7
+     ],
+     "judged_sample": 7,
+     "judge_record": "8db62079-4afe-4520-a250-8171c24be0dc",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "178",
+     "members": [
+      8
+     ],
+     "judged_sample": 8,
+     "judge_record": "6193845f-ba9f-4a58-a07f-3d2ba5bd2568",
+     "judge_verdict": false,
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "988",
+     "members": [
+      9
+     ],
+     "judged_sample": 9,
+     "judge_record": "36c2d8a5-c986-463e-a8cb-b70403a69c26",
+     "judge_verdict": null,
+     "accepted": false,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 1,
+   "n_answer_only": 0,
+   "n_accepted": 0,
+   "kept": false,
+   "accepted_answer": null,
+   "solver_records": [
+    "06050494-c87e-4dfc-851c-2eacaf08e722",
+    "ab3f3cc1-82ab-4d79-8a29-ded54bec0c48",
+    "ea63d220-48bf-4df3-9811-24d87e5202aa",
+    "05462cc4-60cd-4ef0-bf3c-efc11a828abd",
+    "dbbe8f76-8876-48da-b639-c9efbf286a18",
+    "b59f937c-e624-4379-9cab-2c6263c7c82c",
+    "70c144a6-1a2e-435b-8ba8-b72f98921d97",
+    "7667b16e-8436-466f-9681-15fef4e0a142",
+    "e1b9aed3-eba0-4697-a821-6ba2a723ac73",
+    "e39a632e-a38a-46db-8eaf-369d4421fff5"
+   ],
+   "solver_answers": [
+    "278",
+    null,
+    "448",
+    "798",
+    "148",
+    "318",
+    "848",
+    "978",
+    "178",
+    "988"
+   ]
+  },
+  {
+   "id": "r004-p05",
+   "round": 4,
+   "challenger_record": "3c24541e-5d32-4b11-ae38-31b983d4e543",
+   "question": "How many 4‑digit numbers written in base‑6 (i.e. digits from 0 to 5) have the first digit non‑zero and the sum of all four digits divisible by 5?",
+   "boxed": "216",
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "exit 1: ValueError: too many values to unpack (expected 4)",
+    "seconds": 0.063
+   },
+   "program_matches_boxed": false,
+   "status": "valid",
+   "oracle_answer": "216",
+   "oracle_matches_program": false,
+   "groups": [
+    {
+     "answer": "216",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 1,
+     "judge_record": "1ebd4e29-8eb1-4d21-8d6f-f0b58a044025",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "216",
+   "solver_records": [
+    "c3abc2f6-947d-4a56-b057-6ab4790698ae",
+    "ba92ab6e-af0f-48b8-8247-996a09668665",
+    "07cfc0be-45c2-44fb-8996-4aad082590ac",
+    "3edf78f0-e30b-4bba-a8c6-284462ac1751",
+    "81cba6c0-0e76-4486-846e-6d10d8cab78c",
+    "ce18f325-9008-48de-9f96-219ce03cd175",
+    "a920d4e3-e3d3-42f0-82e3-c7cdf4c14327",
+    "20b04a6d-28a1-40bd-8cf7-207c0be113da",
+    "71649e83-483b-4746-93df-f055c18f6469",
+    "34fc2350-5e85-4286-aa9c-3e841a24ff52"
+   ],
+   "solver_answers": [
+    "216",
+    "216",
+    "216",
+    "216",
+    "216",
+    "216",
+    "216",
+    "216",
+    "216",
+    "216"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 4,
+  "kept": 0,
+  "statuses": {
+   "valid": 4,
+   "cut_off": 2
+  },
+  "mean_accepted_per_problem": 7.5,
+  "answer_only_share": 0.0,
+  "solver_accuracy_true": 0.725,
+  "accepted_but_wrong_share": 0.0333,
+  "judge_accuracy_vs_truth": 0.9231,
+  "judge_unreadable": 1,
+  "program_ok_rate": 0.5,
+  "oracle_agrees_with_program": 0.75,
+  "probe_accuracy": 0.4,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 2119678,
+   "openai/gpt-oss-120b": 68138
+  },
+  "cut_off_calls": {
+   "challenger": 2,
+   "judge": 1,
+   "solver": 4
+  },
+  "empty_replies": {}
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.4,
+  "rows": [
+   {
+    "id": "aimo_validation_aime:0",
+    "answer": "116",
+    "correct": true,
+    "record": "b1d8cb73-c1c6-44c4-826e-d5ee5372614a"
+   },
+   {
+    "id": "aimo_validation_aime:11",
+    "answer": null,
+    "correct": false,
+    "record": "c1da76f5-8fff-4d2c-8155-9295fea3a966"
+   },
+   {
+    "id": "aimo_validation_aime:12",
+    "answer": "217",
+    "correct": false,
+    "record": "ebb05824-7f1c-430c-8429-dcf79ef294f3"
+   },
+   {
+    "id": "aimo_validation_aime:13",
+    "answer": null,
+    "correct": false,
+    "record": "76f4b392-95dc-46f4-bfdc-481a7e727b80"
+   },
+   {
+    "id": "aimo_validation_aime:14",
+    "answer": "247",
+    "correct": true,
+    "record": "91cce727-8f0c-4f5e-aa92-f266af3e6a49"
+   },
+   {
+    "id": "aime_2025:1",
+    "answer": "70",
+    "correct": true,
+    "record": "b0ec5895-0003-485d-9ccd-3f0a70a5fc94"
+   },
+   {
+    "id": "aime_2025:10",
+    "answer": null,
+    "correct": false,
+    "record": "d5df3636-0838-45af-b7a9-80a9316fa79e"
+   },
+   {
+    "id": "aime_2025:11",
+    "answer": "258",
+    "correct": false,
+    "record": "ccc5ab9c-aa45-48c6-a219-e72f634a50ef"
+   },
+   {
+    "id": "aime_2025:12",
+    "answer": "510",
+    "correct": true,
+    "record": "d05e360c-d8d7-4e37-a116-0f77162743f4"
+   },
+   {
+    "id": "aime_2025:13",
+    "answer": "\\displaystyle \\frac{487}{3}",
+    "correct": false,
+    "record": "7ddd9d09-d05e-4318-9009-e857bc108901"
+   }
+  ]
+ }
+}

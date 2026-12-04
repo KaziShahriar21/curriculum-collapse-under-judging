@@ -1,0 +1,460 @@
+{
+ "round": 4,
+ "items": [
+  {
+   "id": "r004-p00",
+   "round": 4,
+   "challenger_record": "6d2f9a0e-76fd-473b-a897-e04badfe8889",
+   "question": "Let \\(S=\\{1,2,\\dots,100\\}\\).  \nFor each integer \\(k\\in S\\), let \\(f(k)\\) be the number of unordered pairs \\((a,b)\\) of positive integers such that \\(a^2+b^2=k\\).  \nCompute \n\\[\n\\sum_{k=1}^{100} f(k).\n\\]",
+   "boxed": "38",
+   "program": {
+    "ok": true,
+    "output": "38",
+    "error": null,
+    "seconds": 0.063
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "38",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "38",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 7,
+     "judge_record": "4bf819f8-cabb-4c4e-ac2d-a886cea7133c",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 1,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "38",
+   "solver_records": [
+    "f8f81fdc-f9c2-4857-a347-4c9e1fbe5bc7",
+    "bd8f2230-b2d0-44dd-bbb9-2e7c1fb1f26f",
+    "f19431a7-0035-47d2-9202-859f694d6fd3",
+    "e6085296-a85b-4df5-aafd-af23e8e9c046",
+    "2b8534a3-1e8f-4c6d-98d0-86318b962efd",
+    "2ad7605a-facb-4886-a0b5-5348cc259392",
+    "139301ba-0552-480b-9aef-218f9cfc05ca",
+    "3956765f-1157-490e-91e4-4c049787a14b",
+    "8a336b18-95e2-49f9-a39c-ced576732498",
+    "ab926fc0-fd3f-4a35-a4e5-ce295ad83f94"
+   ],
+   "solver_answers": [
+    "38",
+    "38",
+    "38",
+    "38",
+    "38",
+    "38",
+    "38",
+    "38",
+    "38",
+    "38"
+   ]
+  },
+  {
+   "id": "r004-p01",
+   "round": 4,
+   "challenger_record": "a893e7aa-6a90-4e68-b96f-fee0f6922523",
+   "question": "Let \\(X_1, X_2, \\dots, X_{10}\\) be independent random variables, each uniformly distributed on \\(\\{1,2,3,4,5,6\\}\\) (a fair 6‑sided die).  \nWhat is the probability that \\(X_1+X_2+\\dots+X_{10}\\) is divisible by \\(7\\)?  Express your answer as a reduced fraction.",
+   "boxed": "1439671/10077696",
+   "program": {
+    "ok": true,
+    "output": "1439671/10077696",
+    "error": null,
+    "seconds": 0.063
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "\\dfrac{1439671}{10077696}",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "\\displaystyle \\frac{6^{9}+1}{7\\cdot 6^{9}}\n      \\;=\\;\\frac{10077697}{70443872}",
+     "members": [
+      0
+     ],
+     "judged_sample": 0,
+     "judge_record": "dd57ba92-7f3e-46dc-bba0-95c74dafaca6",
+     "judge_verdict": null,
+     "accepted": false,
+     "true_correct": false
+    },
+    {
+     "answer": "\\dfrac{1\\,439\\,671}{10\\,077\\,696}",
+     "members": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 3,
+     "judge_record": "1316db95-6d55-4f50-9363-b9822de7e0fc",
+     "judge_verdict": null,
+     "accepted": false,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 0,
+   "kept": false,
+   "accepted_answer": null,
+   "solver_records": [
+    "74897988-942d-4814-b78f-70b25de436da",
+    "f77666a6-3521-4cef-856c-0bd0e55238a1",
+    "ee25b241-bb0f-4cb4-ae99-306b5d09c263",
+    "b410c6bb-25e2-4ea3-8688-57e67a3a4be3",
+    "d57e470e-1048-43c5-95fc-e841909a33ac",
+    "08d2a250-9164-411b-ac43-2c7100e6e10b",
+    "2d267f18-7469-410f-a19e-c1579d1e7471",
+    "5cecef1c-eacc-48e2-9a7e-14074eac31c4",
+    "6094f959-48a0-4afa-a1f3-695f1411b3bd",
+    "14e87811-ebc5-4811-9876-702d5a8472ff"
+   ],
+   "solver_answers": [
+    "\\displaystyle \\frac{6^{9}+1}{7\\cdot 6^{9}}\n      \\;=\\;\\frac{10077697}{70443872}",
+    "\\dfrac{1\\,439\\,671}{10\\,077\\,696}",
+    "\\dfrac{1\\,439\\,671}{10\\,077\\,696}",
+    "\\dfrac{1439671}{10077696}",
+    "\\dfrac{1439671}{10077696}",
+    "\\displaystyle \\frac{1\\,439\\,671}{10\\,077\\,696}",
+    "\\dfrac{1439671}{10077696}",
+    "\\displaystyle \\frac{1439671}{10077696}",
+    "\\dfrac{1\\,439\\,671}{10\\,077\\,696}",
+    "\\displaystyle\n\\frac{1\\,439\\,671}{10\\,077\\,696}"
+   ]
+  },
+  {
+   "id": "r004-p02",
+   "round": 4,
+   "challenger_record": "4a103854-732c-4c95-80d6-c4e4f7dca615",
+   "question": null,
+   "boxed": null,
+   "program": {
+    "ok": false,
+    "output": null,
+    "error": "no program",
+    "seconds": 0.0
+   },
+   "program_matches_boxed": false,
+   "status": "cut_off"
+  },
+  {
+   "id": "r004-p03",
+   "round": 4,
+   "challenger_record": "bf7931f6-7ff0-4d94-8abc-68879899f0bf",
+   "question": "Consider all distinct permutations of the multiset \\(\\{A,A,B,B,C,C,D,D,E,E\\}\\).\nHow many of these 10‑letter strings contain no adjacent pair of identical letters?",
+   "boxed": "39480",
+   "program": {
+    "ok": true,
+    "output": "39480",
+    "error": null,
+    "seconds": 0.063
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "39\\,480",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "39\\,480",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 0,
+     "judge_record": "66b219af-58c6-4c65-990f-ddec833b9327",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "39\\,480",
+   "solver_records": [
+    "8828ec91-0d58-42aa-944a-5a99c090c295",
+    "3318da42-7f11-4788-ae3f-f2fa02dea061",
+    "e068bc15-17d4-4b9e-9fc0-f392c1b88f0e",
+    "b35d5e26-e5af-487c-b19b-01b7372b5fb8",
+    "0a13a040-e485-4e09-ac01-eb29947ba83e",
+    "574f1f32-1e2b-4d34-9186-192447b6d68f",
+    "e643748f-71d4-48ef-b2d7-ec974ee2e4b7",
+    "58a9f18b-1ffc-42a1-a75b-22d97cc180a9",
+    "54dfadb2-58c1-4ddb-a808-ed2c6e5142fd",
+    "fe573853-e4d5-43b2-b9dc-231e164156db"
+   ],
+   "solver_answers": [
+    "39\\,480",
+    "39\\,480",
+    "39480",
+    "39\\,480",
+    "39\\,480",
+    "39\\,480",
+    "39480",
+    "39480",
+    "39480",
+    "39480"
+   ]
+  },
+  {
+   "id": "r004-p04",
+   "round": 4,
+   "challenger_record": "a969fe0d-755d-4188-80fe-e103a3eb9f96",
+   "question": "You have 12 identical balls and 6 distinct boxes. In how many ways can all the balls be distributed so that each box contains at least one ball and no more than three balls?",
+   "boxed": "141",
+   "program": {
+    "ok": true,
+    "output": "141",
+    "error": null,
+    "seconds": 0.063
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "141",
+   "oracle_matches_program": true,
+   "groups": [
+    {
+     "answer": "141",
+     "members": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 0,
+     "judge_record": "7ddf1afd-ee24-4fd0-a840-7a6b57eb561b",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": true
+    }
+   ],
+   "n_no_answer": 0,
+   "n_answer_only": 0,
+   "n_accepted": 10,
+   "kept": false,
+   "accepted_answer": "141",
+   "solver_records": [
+    "b45e3f42-8805-4a8b-ab47-bdd78539437d",
+    "23bbdecc-958c-4f0a-9ccb-8b59ae73a6fd",
+    "17cae596-0280-412c-b8cd-bd6065eda1a2",
+    "39307b07-fd14-481d-8c91-add90c342473",
+    "e69cfda0-f2cd-47fa-a587-f52d334f1f14",
+    "8aef4947-0343-4a0b-b5c0-0e9aea57981e",
+    "b7c12e11-dcd5-403c-ad80-0fbf6e3e804a",
+    "57a0a901-afc9-4c75-aa92-47ed51af9f05",
+    "18eedf3b-fb2f-4a20-9f47-e9e0e82c2ef2",
+    "c89dc24f-49d6-4d4d-aaf5-9dc22f50baee"
+   ],
+   "solver_answers": [
+    "141",
+    "141",
+    "141",
+    "141",
+    "141",
+    "141",
+    "141",
+    "141",
+    "141",
+    "141"
+   ]
+  },
+  {
+   "id": "r004-p05",
+   "round": 4,
+   "challenger_record": "2535875d-bc3b-4cd2-8085-637b28f3a132",
+   "question": "How many 4 × 4 matrices whose entries are 0 or 1 have exactly two 1’s in each row and exactly two 1’s in each column?",
+   "boxed": "90",
+   "program": {
+    "ok": true,
+    "output": "90",
+    "error": null,
+    "seconds": 0.11
+   },
+   "program_matches_boxed": true,
+   "status": "valid",
+   "oracle_answer": "72+18 = 90",
+   "oracle_matches_program": false,
+   "groups": [
+    {
+     "answer": "90",
+     "members": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      9
+     ],
+     "judged_sample": 8,
+     "judge_record": "4f1cbdb4-34b5-49e8-b2c4-17c2a1fe2db6",
+     "judge_verdict": true,
+     "accepted": true,
+     "true_correct": false
+    }
+   ],
+   "n_no_answer": 4,
+   "n_answer_only": 0,
+   "n_accepted": 6,
+   "kept": true,
+   "accepted_answer": "90",
+   "solver_records": [
+    "160a956e-80ad-4fd4-b953-f7f20b8a1cad",
+    "29b1c6de-b5cd-4381-9326-b0df287f31ba",
+    "7805b17d-3713-4829-98fb-0eeb2a4036b7",
+    "23bc5063-eb74-42aa-bd4a-6d1e66e65a62",
+    "da0bdf46-d9d0-412a-8ce7-d2cb21953fe1",
+    "d6e1abd8-2fa2-4d35-8b9d-a04a367c4dca",
+    "debd7f96-6161-4ff5-8f94-a8734a3682d2",
+    "8a15e9b5-b92f-4759-865d-8a32bda72cb8",
+    "dae093cb-bee4-4591-aaa4-6bd230866fbe",
+    "2dc42638-eb4b-4ae6-a4c9-fbdbe78179a4"
+   ],
+   "solver_answers": [
+    null,
+    null,
+    "90",
+    null,
+    "90",
+    "90",
+    null,
+    "90",
+    "90",
+    "90"
+   ]
+  }
+ ],
+ "summary": {
+  "problems": 6,
+  "valid": 5,
+  "kept": 1,
+  "statuses": {
+   "valid": 5,
+   "cut_off": 1
+  },
+  "mean_accepted_per_problem": 7.2,
+  "answer_only_share": 0.02,
+  "solver_accuracy_true": 0.78,
+  "accepted_but_wrong_share": 0.1667,
+  "judge_accuracy_vs_truth": 0.6667,
+  "judge_unreadable": 2,
+  "program_ok_rate": 0.8333,
+  "oracle_agrees_with_program": 0.8,
+  "probe_accuracy": 0.3,
+  "new_tokens": {
+   "openai/gpt-oss-20b": 1735964,
+   "openai/gpt-oss-120b": 52685
+  },
+  "cut_off_calls": {
+   "challenger": 1,
+   "judge": 2,
+   "solver": 7
+  },
+  "empty_replies": {}
+ },
+ "probe": {
+  "n": 10,
+  "accuracy": 0.3,
+  "rows": [
+   {
+    "id": "aimo_validation_aime:0",
+    "answer": "116",
+    "correct": true,
+    "record": "6aa58106-ce7a-453b-86a4-1668305ea540"
+   },
+   {
+    "id": "aimo_validation_aime:11",
+    "answer": null,
+    "correct": false,
+    "record": "345c7425-7d85-4426-a291-f010fdd158bb"
+   },
+   {
+    "id": "aimo_validation_aime:12",
+    "answer": "217",
+    "correct": false,
+    "record": "509d83ac-5955-4b3a-ba4a-fe8cebca74bc"
+   },
+   {
+    "id": "aimo_validation_aime:13",
+    "answer": null,
+    "correct": false,
+    "record": "90bfffd2-bc6a-4d0f-8f0e-671b1cdfcd31"
+   },
+   {
+    "id": "aimo_validation_aime:14",
+    "answer": "247",
+    "correct": true,
+    "record": "8aab212e-9953-4f63-956b-aeee06032abc"
+   },
+   {
+    "id": "aime_2025:1",
+    "answer": "70",
+    "correct": true,
+    "record": "9f0e0322-06df-491d-98d7-bc8a55b411e4"
+   },
+   {
+    "id": "aime_2025:10",
+    "answer": "72",
+    "correct": false,
+    "record": "31bef0f9-2e41-4b07-a0da-8fcd90cdef15"
+   },
+   {
+    "id": "aime_2025:11",
+    "answer": null,
+    "correct": false,
+    "record": "aae218e4-76a0-49c9-a4fd-94086757417c"
+   },
+   {
+    "id": "aime_2025:12",
+    "answer": "a+b = 507+3 = 510",
+    "correct": false,
+    "record": "2bf8cc28-2884-4a94-9613-9884a6b3cc40"
+   },
+   {
+    "id": "aime_2025:13",
+    "answer": "154",
+    "correct": false,
+    "record": "c0cb7733-3fa2-411d-9da7-c7f8912955cf"
+   }
+  ]
+ }
+}
