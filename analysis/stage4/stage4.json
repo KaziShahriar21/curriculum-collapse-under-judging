@@ -1,0 +1,117 @@
+{
+ "a3": {
+  "math-checker": {
+   "runs": [
+    "main-math-checker-deepinfra",
+    "main-math-checker-s20261023-deepinfra"
+   ],
+   "questions_per_round": 10,
+   "per_round": [
+    0.5,
+    0.6,
+    0.5,
+    0.55,
+    0.55,
+    0.4,
+    0.4,
+    0.5
+   ],
+   "mean": 0.5,
+   "sd_points": 7.071067811865474,
+   "mean_abs_step_points": 7.142857142857142,
+   "single_round_halfwidth_points": 30.99032106965012,
+   "paired_pairs": 60,
+   "right_then_wrong": 9,
+   "wrong_then_right": 3,
+   "paired_change_points": -10.0,
+   "mcnemar_p": 0.14599609375,
+   "reading": "between 5 and 10 points: group to decide"
+  },
+  "math-judge": {
+   "runs": [
+    "main-math-judge-deepinfra",
+    "main-math-judge-s20261023-deepinfra"
+   ],
+   "questions_per_round": 10,
+   "per_round": [
+    0.45,
+    0.3,
+    0.55,
+    0.35,
+    0.55,
+    0.7,
+    0.55,
+    0.65
+   ],
+   "mean": 0.5125000000000001,
+   "sd_points": 13.82285891454545,
+   "mean_abs_step_points": 17.142857142857146,
+   "single_round_halfwidth_points": 30.99032106965012,
+   "paired_pairs": 60,
+   "right_then_wrong": 1,
+   "wrong_then_right": 13,
+   "paired_change_points": 20.0,
+   "mcnemar_p": 0.0018310546875,
+   "reading": "not smaller (probe too small)"
+  },
+  "medical-judge": {
+   "runs": [
+    "main-medical-judge-deepinfra",
+    "main-medical-judge-s20261023-deepinfra"
+   ],
+   "questions_per_round": 10,
+   "per_round": [
+    0.55,
+    0.55,
+    0.6,
+    0.7,
+    0.55,
+    0.65,
+    0.7,
+    0.6
+   ],
+   "mean": 0.6124999999999999,
+   "sd_points": 6.408699444616555,
+   "mean_abs_step_points": 7.857142857142853,
+   "single_round_halfwidth_points": 30.99032106965012,
+   "paired_pairs": 60,
+   "right_then_wrong": 1,
+   "wrong_then_right": 6,
+   "paired_change_points": 8.333333333333334,
+   "mcnemar_p": 0.125,
+   "reading": "between 5 and 10 points: group to decide"
+  }
+ },
+ "a4": {
+  "probe_questions": 199,
+  "probe_judge_accuracy": 0.5829145728643216,
+  "probe_ci": [
+   0.5125628140703518,
+   0.6532663316582915
+  ],
+  "generated_runs": [
+   "main-medical-judge-deepinfra",
+   "main-medical-judge-s20261023-deepinfra"
+  ],
+  "generated_items": 81,
+  "generated_verdicts": 113,
+  "generated_judge_accuracy": 0.7787610619469026,
+  "generated_ci": [
+   0.7033898305084746,
+   0.8543689320388349
+  ],
+  "stand_in": false,
+  "probe_accepted_wrong": 0.43956043956043955,
+  "probe_accepted_wrong_ci": [
+   0.36813186813186816,
+   0.510989010989011
+  ],
+  "generated_accepted_wrong": 0.08181818181818182,
+  "generated_accepted_wrong_ci": [
+   0.04308093994778068,
+   0.12616201859229748
+  ],
+  "probe_solver_accuracy": 0.528,
+  "generated_solver_accuracy": 0.746875
+ }
+}
