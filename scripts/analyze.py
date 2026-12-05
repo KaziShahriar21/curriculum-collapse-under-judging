@@ -45,6 +45,9 @@ def main(argv=None, runs_dir: Path = ROOT / "runs", out_dir: Path = ROOT / "anal
     ap.add_argument("--oracle2-dir", default=None,
                     help="medical second-oracle results (scripts/oracle2_pass.py); applies the A2 two-oracle rule")
     ap.add_argument("--no-charts", action="store_true")
+    ap.add_argument("--fix-answer-format", action="store_true",
+                    help="row 47: re-score maths truth, multi-accept and difficulty with the fixed answer matching")
+    ap.add_argument("--out-dir", default=None, help="where to write the report (default: analysis/)")
     args = ap.parse_args(argv)
 
     runs_dir = Path(runs_dir)
@@ -66,9 +69,9 @@ def main(argv=None, runs_dir: Path = ROOT / "runs", out_dir: Path = ROOT / "anal
                                 oracle_passed_a2_medical=(None if args.oracle_passed_a2_medical is None
                                                           else args.oracle_passed_a2_medical == "yes"),
                                 min_diversity=args.min_diversity, difficulty_file=args.difficulty_file,
-                                oracle2_dir=args.oracle2_dir)
+                                oracle2_dir=args.oracle2_dir, fix_answer_format=args.fix_answer_format)
     res = analyse(runs, settings)
-    out_dir = Path(out_dir)
+    out_dir = Path(args.out_dir) if args.out_dir else Path(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     text = report(res)
     (out_dir / "report.md").write_text(text, encoding="utf-8")

@@ -1,0 +1,106 @@
+{
+ "runs": {
+  "main-math-checker-deepinfra": {
+   "condition": "checker",
+   "problems": 36,
+   "solver_answers": 349,
+   "solver_worked": 19,
+   "oracle_answers": 36,
+   "oracle_worked": 3,
+   "groups": 60,
+   "truth_flips": 12,
+   "wrong_to_right": 12,
+   "right_to_wrong": 0,
+   "checker_wrongly_rejected": 15,
+   "k_changed": 9,
+   "keep_changed": 1,
+   "multi_accept_old": 0,
+   "multi_accept_new": 0,
+   "judge_split_same_value": 0
+  },
+  "main-math-judge-deepinfra": {
+   "condition": "judge",
+   "problems": 36,
+   "solver_answers": 338,
+   "solver_worked": 20,
+   "oracle_answers": 36,
+   "oracle_worked": 4,
+   "groups": 77,
+   "truth_flips": 17,
+   "wrong_to_right": 17,
+   "right_to_wrong": 0,
+   "checker_wrongly_rejected": 0,
+   "k_changed": 0,
+   "keep_changed": 0,
+   "multi_accept_old": 14,
+   "multi_accept_new": 9,
+   "judge_split_same_value": 1
+  },
+  "main-math-checker-s20261023-deepinfra": {
+   "condition": "checker",
+   "problems": 36,
+   "solver_answers": 336,
+   "solver_worked": 39,
+   "oracle_answers": 36,
+   "oracle_worked": 3,
+   "groups": 88,
+   "truth_flips": 16,
+   "wrong_to_right": 16,
+   "right_to_wrong": 0,
+   "checker_wrongly_rejected": 23,
+   "k_changed": 10,
+   "keep_changed": 2,
+   "multi_accept_old": 0,
+   "multi_accept_new": 0,
+   "judge_split_same_value": 0
+  },
+  "main-math-judge-s20261023-deepinfra": {
+   "condition": "judge",
+   "problems": 34,
+   "solver_answers": 314,
+   "solver_worked": 13,
+   "oracle_answers": 34,
+   "oracle_worked": 1,
+   "groups": 64,
+   "truth_flips": 11,
+   "wrong_to_right": 11,
+   "right_to_wrong": 0,
+   "checker_wrongly_rejected": 0,
+   "k_changed": 0,
+   "keep_changed": 0,
+   "multi_accept_old": 11,
+   "multi_accept_new": 4,
+   "judge_split_same_value": 1
+  }
+ },
+ "a2": {
+  "a2_run1_8192.json": {
+   "n": 100,
+   "old_correct": 69,
+   "new_correct": 69,
+   "worked_form": 1,
+   "no_answer": 19,
+   "new_accuracy": 0.69,
+   "new_ci": [
+    0.5937376052204429,
+    0.7722043679386762
+   ],
+   "new_pass": false,
+   "changed": []
+  },
+  "a2.json": {
+   "n": 100,
+   "old_correct": 69,
+   "new_correct": 69,
+   "worked_form": 3,
+   "no_answer": 1,
+   "new_accuracy": 0.69,
+   "new_ci": [
+    0.5937376052204429,
+    0.7722043679386762
+   ],
+   "new_pass": false,
+   "changed": []
+  }
+ }
+}

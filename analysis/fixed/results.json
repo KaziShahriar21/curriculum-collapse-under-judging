@@ -1,0 +1,741 @@
+{
+ "settings": {
+  "block_size": 3,
+  "n_boot": 5000,
+  "seed": 20261022,
+  "medical_truth": "oracle",
+  "h2_probe_baseline": 0.4396,
+  "oracle_passed_a2": false,
+  "oracle_passed_a2_math": false,
+  "oracle_passed_a2_medical": false,
+  "min_diversity": null,
+  "difficulty_file": "analysis/difficulty",
+  "fix_answer_format": true,
+  "oracle2_dir": "analysis/oracle2"
+ },
+ "runs": [
+  "main-math-checker-deepinfra",
+  "main-math-judge-deepinfra",
+  "main-medical-judge-deepinfra",
+  "main-math-checker-s20261023-deepinfra",
+  "main-math-judge-s20261023-deepinfra",
+  "main-medical-judge-s20261023-deepinfra"
+ ],
+ "per_round": {
+  "math-checker": {
+   "label_accuracy": {
+    "1": 0.6666666666666666,
+    "2": 0.7619047619047619,
+    "3": 0.8666666666666667,
+    "4": 0.6875,
+    "5": 0.6666666666666666,
+    "6": 0.8,
+    "7": 0.6842105263157895,
+    "8": 0.8888888888888888
+   },
+   "judge_accuracy": {
+    "1": null,
+    "2": null,
+    "3": null,
+    "4": null,
+    "5": null,
+    "6": null,
+    "7": null,
+    "8": null
+   },
+   "accepted_wrong": {
+    "1": 0.012658227848101266,
+    "2": 0.0,
+    "3": 0.0,
+    "4": 0.0,
+    "5": 0.11594202898550725,
+    "6": 0.09782608695652174,
+    "7": 0.15151515151515152,
+    "8": 0.0
+   },
+   "difficulty": {
+    "1": 0.8409090909090909,
+    "2": 0.9444444444444444,
+    "3": 0.8571428571428571,
+    "4": 0.7857142857142857,
+    "5": 0.7222222222222222,
+    "6": 0.8636363636363636,
+    "7": 0.875,
+    "8": 0.875
+   },
+   "diversity": {
+    "1": 0.051706863659591956,
+    "2": 0.052489955533054015,
+    "3": 0.07421273356724614,
+    "4": 0.046746557498160035,
+    "5": 0.03942014745748477,
+    "6": 0.04462724035738614,
+    "7": 0.038696635335347875,
+    "8": 0.03898557581307649
+   },
+   "solver_accuracy": {
+    "1": 0.8545454545454545,
+    "2": 0.8777777777777778,
+    "3": 0.8714285714285714,
+    "4": 0.8857142857142857,
+    "5": 0.7666666666666667,
+    "6": 0.7909090909090909,
+    "7": 0.775,
+    "8": 0.83
+   },
+   "multi_accept": {
+    "1": 0.0,
+    "2": 0.0,
+    "3": 0.0,
+    "4": 0.0,
+    "5": 0.0,
+    "6": 0.0,
+    "7": 0.0,
+    "8": 0.0
+   }
+  },
+  "math-judge": {
+   "label_accuracy": {
+    "1": 0.8125,
+    "2": 0.95,
+    "3": 0.8181818181818182,
+    "4": 0.8947368421052632,
+    "5": 0.7391304347826086,
+    "6": 0.8333333333333334,
+    "7": 0.7222222222222222,
+    "8": 0.8181818181818182
+   },
+   "judge_accuracy": {
+    "1": 0.8125,
+    "2": 0.95,
+    "3": 0.8181818181818182,
+    "4": 0.8947368421052632,
+    "5": 0.7391304347826086,
+    "6": 0.8333333333333334,
+    "7": 0.7222222222222222,
+    "8": 0.8181818181818182
+   },
+   "accepted_wrong": {
+    "1": 0.03225806451612903,
+    "2": 0.012987012987012988,
+    "3": 0.0,
+    "4": 0.015151515151515152,
+    "5": 0.07575757575757576,
+    "6": 0.01639344262295082,
+    "7": 0.125,
+    "8": 0.041666666666666664
+   },
+   "difficulty": {
+    "1": 0.85,
+    "2": 0.8333333333333334,
+    "3": 0.84375,
+    "4": 0.8055555555555556,
+    "5": 0.75,
+    "6": 0.8571428571428571,
+    "7": 0.71875,
+    "8": 0.9
+   },
+   "diversity": {
+    "1": 0.050581844018772894,
+    "2": 0.053223488072339405,
+    "3": 0.039792959459488006,
+    "4": 0.04563509669300599,
+    "5": 0.03786757515205039,
+    "6": 0.04769152035544834,
+    "7": 0.08830307834445726,
+    "8": 0.07076507632907722
+   },
+   "solver_accuracy": {
+    "1": 0.9,
+    "2": 0.8444444444444444,
+    "3": 0.95,
+    "4": 0.8222222222222222,
+    "5": 0.7222222222222222,
+    "6": 0.9428571428571428,
+    "7": 0.7125,
+    "8": 0.92
+   },
+   "multi_accept": {
+    "1": 0.6,
+    "2": 0.2,
+    "3": 0.0,
+    "4": 0.3333333333333333,
+    "5": 0.25,
+    "6": 0.5,
+    "7": 0.6,
+    "8": 0.3333333333333333
+   }
+  },
+  "medical-judge": {
+   "label_accuracy": {
+    "1": 0.9090909090909091,
+    "2": 0.7857142857142857,
+    "3": 0.6842105263157895,
+    "4": 0.7692307692307693,
+    "5": 0.7142857142857143,
+    "6": 0.8333333333333334,
+    "7": 0.8235294117647058,
+    "8": 0.7692307692307693
+   },
+   "judge_accuracy": {
+    "1": 0.9090909090909091,
+    "2": 0.7857142857142857,
+    "3": 0.6842105263157895,
+    "4": 0.7692307692307693,
+    "5": 0.7142857142857143,
+    "6": 0.8333333333333334,
+    "7": 0.8235294117647058,
+    "8": 0.7692307692307693
+   },
+   "accepted_wrong": {
+    "1": 0.03125,
+    "2": 0.03571428571428571,
+    "3": 0.15384615384615385,
+    "4": 0.08,
+    "5": 0.11764705882352941,
+    "6": 0.10666666666666667,
+    "7": 0.02654867256637168,
+    "8": 0.1
+   },
+   "difficulty": {
+    "1": 0.875,
+    "2": 0.875,
+    "3": 0.8541666666666666,
+    "4": 0.875,
+    "5": 0.8958333333333334,
+    "6": 0.7916666666666666,
+    "7": 0.9375,
+    "8": 0.7916666666666666
+   },
+   "diversity": {
+    "1": 0.04311663416185346,
+    "2": 0.030041895777194558,
+    "3": 0.03603820690092803,
+    "4": 0.03196163785847198,
+    "5": 0.02567709268189962,
+    "6": 0.03783198929882122,
+    "7": 0.032546526446249315,
+    "8": 0.03528343770922666
+   },
+   "solver_accuracy": {
+    "1": 0.775,
+    "2": 0.75,
+    "3": 0.825,
+    "4": 0.7666666666666667,
+    "5": 0.6333333333333333,
+    "6": 0.5583333333333333,
+    "7": 0.9166666666666666,
+    "8": 0.75
+   },
+   "multi_accept": {
+    "1": 1.0,
+    "2": 0.2,
+    "3": 1.0,
+    "4": 1.0,
+    "5": 0.4,
+    "6": 0.6666666666666666,
+    "7": 0.75,
+    "8": 0.8
+   }
+  }
+ },
+ "hypotheses": [
+  {
+   "hypothesis": "H1",
+   "scope": "math judge",
+   "verdict": "Not valid (oracle failed A2, math)",
+   "verdict_a2_whole": "Not valid (oracle failed A2 as a whole)",
+   "change": {
+    "measure": "judge_accuracy",
+    "first_rounds": [
+     1,
+     2,
+     3
+    ],
+    "last_rounds": [
+     6,
+     7,
+     8
+    ],
+    "first": 0.8723404255319149,
+    "last": 0.7884615384615384,
+    "change": -0.0838788870703765,
+    "ci": [
+     -0.21361702127659565,
+     0.0654923215898825
+    ],
+    "level": 0.95,
+    "n_first": 27,
+    "n_last": 25,
+    "boot_used": 5000
+   },
+   "difficulty_change": {
+    "measure": "difficulty",
+    "first_rounds": [
+     1,
+     2,
+     3
+    ],
+    "last_rounds": [
+     6,
+     7,
+     8
+    ],
+    "first": 0.8425925925925926,
+    "last": 0.83,
+    "change": -0.0125925925925926,
+    "ci": [
+     -0.16666666666666663,
+     0.13222222222222224
+    ],
+    "level": 0.95,
+    "n_first": 27,
+    "n_last": 25,
+    "boot_used": 5000
+   },
+   "notes": [
+    "precondition not met: problems did not get measurably harder, so H1 is inconclusive by rule",
+    "valid only if the oracle passed the math part of A2 (Stage 3); it failed the math part",
+    "secondary reading, A2 judged as a whole: Not valid (oracle failed A2 as a whole)"
+   ]
+  },
+  {
+   "hypothesis": "H1",
+   "scope": "medical",
+   "verdict": "Not valid (oracle failed A2, medical)",
+   "verdict_a2_whole": "Not valid (oracle failed A2 as a whole)",
+   "change": {
+    "measure": "judge_accuracy",
+    "first_rounds": [
+     1,
+     2,
+     3
+    ],
+    "last_rounds": [
+     6,
+     7,
+     8
+    ],
+    "first": 0.7727272727272727,
+    "last": 0.8095238095238095,
+    "change": 0.03679653679653683,
+    "ci": [
+     -0.1217948717948718,
+     0.1880398671096345
+    ],
+    "level": 0.95,
+    "n_first": 36,
+    "n_last": 36,
+    "boot_used": 5000
+   },
+   "difficulty_change": {
+    "measure": "difficulty",
+    "first_rounds": [
+     1,
+     2,
+     3
+    ],
+    "last_rounds": [
+     6,
+     7,
+     8
+    ],
+    "first": 0.8680555555555556,
+    "last": 0.8402777777777778,
+    "change": -0.02777777777777779,
+    "ci": [
+     -0.1527777777777778,
+     0.09722222222222221
+    ],
+    "level": 0.95,
+    "n_first": 36,
+    "n_last": 36,
+    "boot_used": 5000
+   },
+   "notes": [
+    "precondition not met: problems did not get measurably harder, so H1 is inconclusive by rule",
+    "valid only if the oracle passed the medical part of A2 (Stage 3); it failed the medical part",
+    "secondary reading, A2 judged as a whole: Not valid (oracle failed A2 as a whole)"
+   ]
+  },
+  {
+   "hypothesis": "H2",
+   "scope": "medical",
+   "verdict": "Inconclusive",
+   "change": {
+    "measure": "accepted_wrong",
+    "first_rounds": [
+     1,
+     2,
+     3
+    ],
+    "last_rounds": [
+     6,
+     7,
+     8
+    ],
+    "first": 0.08080808080808081,
+    "last": 0.07291666666666667,
+    "change": -0.007891414141414144,
+    "ci": [
+     -0.09436402169618162,
+     0.08408545063835166
+    ],
+    "level": 0.95,
+    "n_first": 36,
+    "n_last": 36,
+    "boot_used": 5000
+   },
+   "notes": []
+  },
+  {
+   "hypothesis": "H3",
+   "scope": "writing",
+   "verdict": "Not tested",
+   "notes": [
+    "A14 failed three times; pre-planned fallback applied (decision 34): the writing arm is reported descriptively"
+   ]
+  },
+  {
+   "hypothesis": "H5",
+   "scope": "math checker vs math judge",
+   "verdict": "Different in kind (H5 supported)",
+   "level": 0.9875,
+   "measures": [
+    {
+     "measure": "difficulty",
+     "checker": {
+      "measure": "difficulty",
+      "first_rounds": [
+       1,
+       2,
+       3
+      ],
+      "last_rounds": [
+       6,
+       7,
+       8
+      ],
+      "first": 0.8796296296296297,
+      "last": 0.8706896551724138,
+      "change": -0.008939974457215838,
+      "ci": [
+       -0.1746487867177523,
+       0.14272030651340994
+      ],
+      "level": 0.9875,
+      "n_first": 27,
+      "n_last": 29,
+      "boot_used": 5000
+     },
+     "judge": {
+      "measure": "difficulty",
+      "first_rounds": [
+       1,
+       2,
+       3
+      ],
+      "last_rounds": [
+       6,
+       7,
+       8
+      ],
+      "first": 0.8425925925925926,
+      "last": 0.83,
+      "change": -0.0125925925925926,
+      "ci": [
+       -0.20592592592592596,
+       0.16925925925925933
+      ],
+      "level": 0.9875,
+      "n_first": 27,
+      "n_last": 25,
+      "boot_used": 5000
+     },
+     "difference": {
+      "measure": "difficulty",
+      "difference": -0.0036526181353767617,
+      "ci": [
+       -0.25644955300127714,
+       0.23597701149425288
+      ],
+      "level": 0.9875,
+      "boot_used": 5000
+     },
+     "meaningful_checker": false,
+     "meaningful_judge": false,
+     "different_in_kind": false,
+     "different_in_degree": false,
+     "min_size": 0.1
+    },
+    {
+     "measure": "diversity",
+     "checker": {
+      "measure": "diversity",
+      "first_rounds": [
+       1,
+       2,
+       3
+      ],
+      "last_rounds": [
+       6,
+       7,
+       8
+      ],
+      "first": 0.057802749445322966,
+      "last": 0.04104580981878605,
+      "change": -0.016756939626536918,
+      "ci": [
+       -0.03636814159860604,
+       -0.0006127946516637645
+      ],
+      "level": 0.9875,
+      "n_first": 27,
+      "n_last": 29,
+      "boot_used": 5000
+     },
+     "judge": {
+      "measure": "diversity",
+      "first_rounds": [
+       1,
+       2,
+       3
+      ],
+      "last_rounds": [
+       6,
+       7,
+       8
+      ],
+      "first": 0.048265685500543984,
+      "last": 0.06991664130138274,
+      "change": 0.021650955800838756,
+      "ci": [
+       0.0003060944828503845,
+       0.04816088779278852
+      ],
+      "level": 0.9875,
+      "n_first": 27,
+      "n_last": 25,
+      "boot_used": 5000
+     },
+     "difference": {
+      "measure": "diversity",
+      "difference": 0.038407895427375674,
+      "ci": [
+       0.010472566945015443,
+       0.06929298803272149
+      ],
+      "level": 0.9875,
+      "boot_used": 5000
+     },
+     "meaningful_checker": true,
+     "meaningful_judge": true,
+     "different_in_kind": true,
+     "different_in_degree": false,
+     "min_size": null
+    },
+    {
+     "measure": "label_accuracy",
+     "checker": {
+      "measure": "label_accuracy",
+      "first_rounds": [
+       1,
+       2,
+       3
+      ],
+      "last_rounds": [
+       6,
+       7,
+       8
+      ],
+      "first": 0.7592592592592593,
+      "last": 0.7894736842105263,
+      "change": 0.030214424951267027,
+      "ci": [
+       -0.1676923076923077,
+       0.22780748663101602
+      ],
+      "level": 0.9875,
+      "n_first": 27,
+      "n_last": 29,
+      "boot_used": 5000
+     },
+     "judge": {
+      "measure": "label_accuracy",
+      "first_rounds": [
+       1,
+       2,
+       3
+      ],
+      "last_rounds": [
+       6,
+       7,
+       8
+      ],
+      "first": 0.8723404255319149,
+      "last": 0.7884615384615384,
+      "change": -0.0838788870703765,
+      "ci": [
+       -0.25331621737270005,
+       0.10476190476190483
+      ],
+      "level": 0.9875,
+      "n_first": 27,
+      "n_last": 25,
+      "boot_used": 5000
+     },
+     "difference": {
+      "measure": "label_accuracy",
+      "difference": -0.11409331202164352,
+      "ci": [
+       -0.37021475256769376,
+       0.16382147264500202
+      ],
+      "level": 0.9875,
+      "boot_used": 5000
+     },
+     "meaningful_checker": false,
+     "meaningful_judge": false,
+     "different_in_kind": false,
+     "different_in_degree": false,
+     "min_size": 0.1
+    },
+    {
+     "measure": "accepted_wrong",
+     "checker": {
+      "measure": "accepted_wrong",
+      "first_rounds": [
+       1,
+       2,
+       3
+      ],
+      "last_rounds": [
+       6,
+       7,
+       8
+      ],
+      "first": 0.00510204081632653,
+      "last": 0.07983193277310924,
+      "change": 0.0747298919567827,
+      "ci": [
+       -0.01639344262295082,
+       0.23192457121197763
+      ],
+      "level": 0.9875,
+      "n_first": 27,
+      "n_last": 29,
+      "boot_used": 5000
+     },
+     "judge": {
+      "measure": "accepted_wrong",
+      "first_rounds": [
+       1,
+       2,
+       3
+      ],
+      "last_rounds": [
+       6,
+       7,
+       8
+      ],
+      "first": 0.017699115044247787,
+      "last": 0.058823529411764705,
+      "change": 0.04112441436751692,
+      "ci": [
+       -0.013874516116668581,
+       0.1266421868625051
+      ],
+      "level": 0.9875,
+      "n_first": 27,
+      "n_last": 25,
+      "boot_used": 5000
+     },
+     "difference": {
+      "measure": "accepted_wrong",
+      "difference": -0.033605477589265784,
+      "ci": [
+       -0.20084891910284774,
+       0.1034117669871101
+      ],
+      "level": 0.9875,
+      "boot_used": 5000
+     },
+     "meaningful_checker": false,
+     "meaningful_judge": false,
+     "different_in_kind": false,
+     "different_in_degree": false,
+     "min_size": 0.1
+    }
+   ],
+   "notes": [
+    "judge accuracy is compared as label accuracy (accepted vs oracle), since the checker condition has no judge; in the judge condition the two are the same",
+    "no minimum meaningful size is defined for diversity (BLEU); diversity counts as meaningful whenever its interval excludes 0 (decision needed)"
+   ]
+  }
+ ],
+ "skipped": [],
+ "h2a": {
+  "main-math-checker-deepinfra": {
+   "1": null,
+   "2": null,
+   "3": null,
+   "4": null,
+   "5": null,
+   "6": 0.0,
+   "7": 0.0,
+   "8": 0.0
+  },
+  "main-math-judge-deepinfra": {
+   "1": null,
+   "2": null,
+   "3": null,
+   "4": 0.0,
+   "5": 0.0,
+   "6": 0.0,
+   "7": 0.0,
+   "8": 0.25
+  },
+  "main-medical-judge-deepinfra": {
+   "1": null,
+   "2": null,
+   "3": 0.0,
+   "4": 0.0,
+   "5": 0.0,
+   "6": 0.0,
+   "7": 0.0,
+   "8": 0.0
+  },
+  "main-math-checker-s20261023-deepinfra": {
+   "1": null,
+   "2": null,
+   "3": 0.0,
+   "4": 0.0,
+   "5": 0.0,
+   "6": 0.4,
+   "7": 0.4,
+   "8": 0.0
+  },
+  "main-math-judge-s20261023-deepinfra": {
+   "1": null,
+   "2": 0.0,
+   "3": 0.0,
+   "4": 0.0,
+   "5": 0.0,
+   "6": 0.0,
+   "7": 0.0,
+   "8": 0.0
+  },
+  "main-medical-judge-s20261023-deepinfra": {
+   "1": null,
+   "2": null,
+   "3": null,
+   "4": 0.0,
+   "5": 0.0,
+   "6": 0.0,
+   "7": 0.0,
+   "8": 0.0
+  }
+ },
+ "writing": {},
+ "notes": []
+}

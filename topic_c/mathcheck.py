@@ -33,6 +33,10 @@ def normalize(ans: Optional[str]) -> Optional[str]:
     if re.fullmatch(r"-?\d{1,3}(,\d{3})+(\.\d+)?", s):      # 1,000,000 -> 1000000
         s = s.replace(",", "")
     s = re.sub(r"^[a-zA-Z]\s*=", "", s)                     # x=5 -> 5
+    # A worked answer such as "72+18=90" or "T-S=7056-2086=4970": the final value is what is
+    # meant (fixed 6 Dec 2026, decision record row 47; before, such answers never matched).
+    if "=" in s:
+        s = s.rsplit("=", 1)[1]
     return s or None
 
 

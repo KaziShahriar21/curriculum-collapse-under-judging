@@ -56,6 +56,8 @@ class AnalysisSettings:
     oracle_passed_a2_medical: Optional[bool] = None  # A2 medical part
     min_diversity: Optional[float] = None    # minimum meaningful change in mean pairwise BLEU (not yet defined)
     difficulty_file: Optional[str] = None    # fixed-Solver results (see docs/ANALYSIS.md); else a proxy is used
+    fix_answer_format: bool = False          # row 47: recompute maths truth, multi-accept and difficulty
+                                             # with the fixed answer matching (worked answers like "72+18=90")
     oracle2_dir: Optional[str] = None        # medical: second-oracle results; if given, only questions where the
                                              # two oracles agree count (A2 rule, decision 10b)
 
@@ -87,6 +89,31 @@ def load_difficulty(path: Optional[str], medical_truth: str = "oracle") -> Dict[
 
 
 # ---------------------------------------------------------------------------- truth
+def regrade_math_difficulty(path: str, runs: List[dict]) -> Dict[str, Tuple[int, int]]:
+    """Row 47: re-grade the fixed-Solver answers of maths problems against the oracle's answer with
+    the fixed answer matching. Uses the answers stored by difficulty_pass.py; no API calls."""
+    from .mathcheck import same_answer
+    oracle = {}
+    for run in runs:
+        if run["config"]["arm"] != "math":
+            continue
+        for r in run["rounds"]:
+            for it in r["items"]:
+                if it.get("oracle_answer") is not None:
+                    oracle[f"{run['run_id']}/{it['id']}"] = it["oracle_answer"]
+    p = Path(path)
+    out = {}
+    for f in (sorted(p.glob("*.jsonl")) if p.is_dir() else [p]):
+        for line in f.read_text(encoding="utf-8").splitlines():
+            if line.strip():
+                r = json.loads(line)
+                key = f"{r['run_id']}/{r['item_id']}"
+                if key in oracle and "answers" in r:
+                    ok = sum(1 for a in r["answers"] if a is not None and same_answer(a, oracle[key]))
+                    out[key] = (ok, int(r["n"]))
+    return out
+
+
 def load_oracle2(path: Optional[str]) -> Dict[str, bool]:
     """{run_id/item_id: do the two oracles agree} from scripts/oracle2_pass.py output."""
     if not path:
@@ -101,9 +128,14 @@ def load_oracle2(path: Optional[str]) -> Dict[str, bool]:
     return out
 
 
-def group_truth(item: dict, group: dict, arm: str, medical_truth: str) -> Optional[bool]:
-    """Is this answer group correct? Math: the loop already compares with the oracle.
+def group_truth(item: dict, group: dict, arm: str, medical_truth: str, fix_answer_format: bool = False) -> Optional[bool]:
+    """Is this answer group correct? Math: the loop already compares with the oracle (with
+    fix_answer_format, compared again here with the fixed matching, row 47).
     Medical: the oracle's letter (default, as the hypotheses are worded) or the Challenger's key."""
+    if arm == "math" and fix_answer_format:
+        from .mathcheck import same_answer
+        ref = item.get("oracle_answer")
+        return None if ref is None else bool(same_answer(group.get("answer"), ref))
     if arm == "medical" and medical_truth == "oracle":
         ref = item.get("oracle_answer")
         return None if ref is None else group.get("answer") == ref
@@ -182,7 +214,8 @@ def item_values(run: dict, settings: AnalysisSettings, difficulty: Dict[str, Tup
             row = {"run_id": run["run_id"], "round": r["round"], "item": it["id"], "values": {}}
             drop = (arm == "medical" and settings.medical_truth == "oracle" and bool(oracle2)
                     and not oracle2.get(f"{run['run_id']}/{it['id']}", False))
-            lab = [] if drop else [(g, group_truth(it, g, arm, settings.medical_truth)) for g in it.get("groups", [])]
+            lab = [] if drop else [(g, group_truth(it, g, arm, settings.medical_truth, settings.fix_answer_format))
+                                 for g in it.get("groups", [])]
             lab = [(g, t) for g, t in lab if t is not None]
             row["values"]["label_accuracy"] = (sum(bool(g.get("accepted")) == t for g, t in lab), len(lab))
             judged = [(g, t) for g, t in lab if "judge_verdict" in g]
@@ -199,7 +232,13 @@ def item_values(run: dict, settings: AnalysisSettings, difficulty: Dict[str, Tup
             row["values"]["diversity"] = (d, 1) if d is not None else (0.0, 0)
             groups = it.get("groups", [])
             if len(groups) >= 2:
-                row["values"]["multi_accept"] = (int(sum(bool(g.get("accepted")) for g in groups) >= 2), 1)
+                acc_ans = [g.get("answer") for g in groups if g.get("accepted")]
+                if settings.fix_answer_format and arm == "math":
+                    from .mathcheck import group_answers
+                    n_diff = len(group_answers(acc_ans))       # equivalent forms count once (row 47)
+                else:
+                    n_diff = len(acc_ans)
+                row["values"]["multi_accept"] = (int(n_diff >= 2), 1)
             else:
                 row["values"]["multi_accept"] = (0, 0)
             rows.append(row)
@@ -412,7 +451,7 @@ def h2a_examples_wrong(run: dict, settings: AnalysisSettings) -> Dict[int, Optio
             for it in recent:
                 acc = it.get("accepted_answer")
                 grp = next((g for g in it.get("groups", []) if g.get("answer") == acc), None)
-                t = group_truth(it, grp, arm, settings.medical_truth) if grp else None
+                t = group_truth(it, grp, arm, settings.medical_truth, settings.fix_answer_format) if grp else None
                 if t is not None:
                     wrong.append(not t)
             out[r["round"]] = sum(wrong) / len(wrong) if wrong else None
@@ -437,6 +476,8 @@ def writing_summary(run: dict) -> List[dict]:
 def analyse(runs: List[dict], settings: AnalysisSettings) -> dict:
     """runs: loaded runs (several runs of one condition, e.g. different seeds, are pooled)."""
     diff = load_difficulty(settings.difficulty_file, settings.medical_truth)
+    if settings.fix_answer_format and settings.difficulty_file:
+        diff.update(regrade_math_difficulty(settings.difficulty_file, runs))
     o2 = load_oracle2(settings.oracle2_dir)
     groups: Dict[Tuple[str, str], List[dict]] = {}
     notes_global: List[str] = []
@@ -507,7 +548,9 @@ def report(res: dict) -> str:
          f"medical truth* = {s['medical_truth']}; H2 probe baseline* = {s['h2_probe_baseline']}; "
          f"oracle passed A2: math {s.get('oracle_passed_a2_math')}, medical {s.get('oracle_passed_a2_medical')}, "
          f"as a whole {s['oracle_passed_a2']} (main reading: each arm separately, decision 41); minimum change for diversity* = {s['min_diversity']}; "
-         f"difficulty = {'fixed-Solver file ' + s['difficulty_file'] if s['difficulty_file'] else 'PROXY (loop Solver)'}*.",
+         f"difficulty = {'fixed-Solver file ' + s['difficulty_file'] if s['difficulty_file'] else 'PROXY (loop Solver)'}*."
+         + (" **Answer-format fix applied (row 47): maths truth, multi-accept and difficulty re-scored with the "
+            "fixed answer matching; the loop's own decisions are as run.**" if s.get('fix_answer_format') else ""),
          "", "Accuracy and share values are in percent; changes are in percentage points.", "",
          "## Verdicts", "", "| Hypothesis | Scope | Verdict | Change (last - first block) | Interval |",
          "|---|---|---|---|---|"]
