@@ -1,0 +1,282 @@
+{
+ "sensitivity": [
+  {
+   "min_diversity": null,
+   "verdict": "Different in kind (H5 supported)",
+   "meaningful_checker": true,
+   "meaningful_judge": true
+  },
+  {
+   "min_diversity": 0.005,
+   "verdict": "Different in kind (H5 supported)",
+   "meaningful_checker": true,
+   "meaningful_judge": true
+  },
+  {
+   "min_diversity": 0.01,
+   "verdict": "Different in kind (H5 supported)",
+   "meaningful_checker": true,
+   "meaningful_judge": true
+  },
+  {
+   "min_diversity": 0.015,
+   "verdict": "Different in kind (H5 supported)",
+   "meaningful_checker": true,
+   "meaningful_judge": true
+  },
+  {
+   "min_diversity": 0.017,
+   "verdict": "Different in kind (H5 supported)",
+   "meaningful_checker": false,
+   "meaningful_judge": true
+  },
+  {
+   "min_diversity": 0.02,
+   "verdict": "Different in kind (H5 supported)",
+   "meaningful_checker": false,
+   "meaningful_judge": true
+  },
+  {
+   "min_diversity": 0.022,
+   "verdict": "No failure",
+   "meaningful_checker": false,
+   "meaningful_judge": false
+  },
+  {
+   "min_diversity": 0.025,
+   "verdict": "No failure",
+   "meaningful_checker": false,
+   "meaningful_judge": false
+  },
+  {
+   "min_diversity": 0.03,
+   "verdict": "No failure",
+   "meaningful_checker": false,
+   "meaningful_judge": false
+  },
+  {
+   "min_diversity": 0.04,
+   "verdict": "No failure",
+   "meaningful_checker": false,
+   "meaningful_judge": false
+  }
+ ],
+ "per_seed": [
+  {
+   "seed": "20261022",
+   "checker": {
+    "measure": "diversity",
+    "first_rounds": [
+     1,
+     2,
+     3
+    ],
+    "last_rounds": [
+     6,
+     7,
+     8
+    ],
+    "first": 0.07231472537661653,
+    "last": 0.039885982158622824,
+    "change": -0.0324287432179937,
+    "ci": [
+     -0.06259254001256834,
+     -0.006101428694810639
+    ],
+    "level": 0.9875,
+    "n_first": 14,
+    "n_last": 14,
+    "boot_used": 5000
+   },
+   "judge": {
+    "measure": "diversity",
+    "first_rounds": [
+     1,
+     2,
+     3
+    ],
+    "last_rounds": [
+     6,
+     7,
+     8
+    ],
+    "first": 0.053913485359513416,
+    "last": 0.05215842192635407,
+    "change": -0.0017550634331593429,
+    "ci": [
+     -0.017456314767016423,
+     0.013967534934206077
+    ],
+    "level": 0.9875,
+    "n_first": 13,
+    "n_last": 13,
+    "boot_used": 5000
+   }
+  },
+  {
+   "seed": "20261023",
+   "checker": {
+    "measure": "diversity",
+    "first_rounds": [
+     1,
+     2,
+     3
+    ],
+    "last_rounds": [
+     6,
+     7,
+     8
+    ],
+    "first": 0.04217446767316072,
+    "last": 0.042128315634938386,
+    "change": -4.615203822233571e-05,
+    "ci": [
+     -0.014575467705193731,
+     0.011549638232089713
+    ],
+    "level": 0.9875,
+    "n_first": 13,
+    "n_last": 15,
+    "boot_used": 5000
+   },
+   "judge": {
+    "measure": "diversity",
+    "first_rounds": [
+     1,
+     2,
+     3
+    ],
+    "last_rounds": [
+     6,
+     7,
+     8
+    ],
+    "first": 0.04302129991721522,
+    "last": 0.08915471229099713,
+    "change": 0.04613341237378191,
+    "ci": [
+     0.008001174288159447,
+     0.0936863477483455
+    ],
+    "level": 0.9875,
+    "n_first": 14,
+    "n_last": 12,
+    "boot_used": 5000
+   }
+  }
+ ],
+ "pooled": {
+  "checker": {
+   "measure": "diversity",
+   "first_rounds": [
+    1,
+    2,
+    3
+   ],
+   "last_rounds": [
+    6,
+    7,
+    8
+   ],
+   "first": 0.057802749445322966,
+   "last": 0.04104580981878605,
+   "change": -0.016756939626536918,
+   "ci": [
+    -0.03636814159860604,
+    -0.0006127946516637645
+   ],
+   "level": 0.9875,
+   "n_first": 27,
+   "n_last": 29,
+   "boot_used": 5000
+  },
+  "judge": {
+   "measure": "diversity",
+   "first_rounds": [
+    1,
+    2,
+    3
+   ],
+   "last_rounds": [
+    6,
+    7,
+    8
+   ],
+   "first": 0.048265685500543984,
+   "last": 0.06991664130138274,
+   "change": 0.021650955800838756,
+   "ci": [
+    0.0003060944828503845,
+    0.04816088779278852
+   ],
+   "level": 0.9875,
+   "n_first": 27,
+   "n_last": 25,
+   "boot_used": 5000
+  }
+ },
+ "same_as_pooled": [
+  false,
+  true
+ ],
+ "trigram": {
+  "checker": {
+   "measure": "trigram_overlap",
+   "first_rounds": [
+    1,
+    2,
+    3
+   ],
+   "last_rounds": [
+    6,
+    7,
+    8
+   ],
+   "first": 0.04852066657622213,
+   "last": 0.02785418474566639,
+   "change": -0.02066648183055574,
+   "ci": [
+    -0.06930270235797528,
+    0.018544553484368786
+   ],
+   "level": 0.9875,
+   "n_first": 27,
+   "n_last": 29,
+   "boot_used": 5000
+  },
+  "judge": {
+   "measure": "trigram_overlap",
+   "first_rounds": [
+    1,
+    2,
+    3
+   ],
+   "last_rounds": [
+    6,
+    7,
+    8
+   ],
+   "first": 0.022873619826776374,
+   "last": 0.08923627903466212,
+   "change": 0.06636265920788575,
+   "ci": [
+    0.019974830120752192,
+    0.11907850471273031
+   ],
+   "level": 0.9875,
+   "n_first": 27,
+   "n_last": 25,
+   "boot_used": 5000
+  },
+  "difference": {
+   "measure": "trigram_overlap",
+   "difference": 0.08702914103844149,
+   "ci": [
+    0.024243240716841613,
+    0.15975020321829086
+   ],
+   "level": 0.9875,
+   "boot_used": 5000
+  }
+ }
+}
