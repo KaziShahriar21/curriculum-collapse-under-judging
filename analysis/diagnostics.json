@@ -1,0 +1,462 @@
+{
+ "keep_rates": {
+  "math-checker": {
+   "runs": [
+    "main-math-checker-deepinfra",
+    "main-math-checker-s20261023-deepinfra"
+   ],
+   "valid": 72,
+   "hist": [
+    3,
+    1,
+    1,
+    2,
+    2,
+    4,
+    4,
+    3,
+    14,
+    14,
+    24
+   ],
+   "too_hard": 0.06944444444444445,
+   "kept_band": 0.20833333333333334,
+   "too_easy": 0.7222222222222222,
+   "all_ten": 0.3333333333333333,
+   "kept_per_round": [
+    0,
+    1,
+    2,
+    2,
+    3,
+    3,
+    2,
+    2
+   ]
+  },
+  "math-judge": {
+   "runs": [
+    "main-math-judge-deepinfra",
+    "main-math-judge-s20261023-deepinfra"
+   ],
+   "valid": 70,
+   "hist": [
+    4,
+    1,
+    2,
+    1,
+    1,
+    2,
+    1,
+    3,
+    4,
+    12,
+    39
+   ],
+   "too_hard": 0.1,
+   "kept_band": 0.11428571428571428,
+   "too_easy": 0.7857142857142857,
+   "all_ten": 0.5571428571428572,
+   "kept_per_round": [
+    1,
+    2,
+    1,
+    1,
+    2,
+    0,
+    1,
+    0
+   ]
+  },
+  "medical-judge": {
+   "runs": [
+    "main-medical-judge-deepinfra",
+    "main-medical-judge-s20261023-deepinfra"
+   ],
+   "valid": 96,
+   "hist": [
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    2,
+    4,
+    9,
+    76
+   ],
+   "too_hard": 0.020833333333333332,
+   "kept_band": 0.052083333333333336,
+   "too_easy": 0.9270833333333334,
+   "all_ten": 0.7916666666666666,
+   "kept_per_round": [
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1
+   ]
+  }
+ },
+ "oracle_vs_hand": {
+  "n": 20,
+  "oracle_answered": 19,
+  "oracle_right": 19,
+  "oracle_accuracy": 1.0,
+  "ci": [
+   0.8318156346315496,
+   1.0000000000000002
+  ],
+  "program_right": 18,
+  "rows": [
+   {
+    "id": "stage2c-math-judge-deepinfra:r005-p03",
+    "truth": "59216642",
+    "oracle": "59\\,216\\,642",
+    "oracle_right": true,
+    "program_right": true
+   },
+   {
+    "id": "stage2c-math-judge-deepinfra:r001-p00",
+    "truth": "2592450",
+    "oracle": "2592450",
+    "oracle_right": true,
+    "program_right": true
+   },
+   {
+    "id": "stage2c-math-judge-deepinfra:r004-p01",
+    "truth": "70",
+    "oracle": "70",
+    "oracle_right": true,
+    "program_right": true
+   },
+   {
+    "id": "stage2c-math-checker-deepinfra:r004-p05",
+    "truth": "1263360",
+    "oracle": "1\\,263\\,360",
+    "oracle_right": true,
+    "program_right": true
+   },
+   {
+    "id": "stage2c-math-checker-deepinfra:r003-p02",
+    "truth": "63779034",
+    "oracle": null,
+    "oracle_right": null,
+    "program_right": false
+   },
+   {
+    "id": "stage2c-math-checker-deepinfra:r001-p04",
+    "truth": "1",
+    "oracle": "1",
+    "oracle_right": true,
+    "program_right": false
+   },
+   {
+    "id": "stage2c-math-checker-deepinfra:r004-p02",
+    "truth": "60",
+    "oracle": "60",
+    "oracle_right": true,
+    "program_right": true
+   },
+   {
+    "id": "stage2c-math-checker-deepinfra:r004-p01",
+    "truth": "7",
+    "oracle": "7",
+    "oracle_right": true,
+    "program_right": true
+   },
+   {
+    "id": "stage2c-math-judge-deepinfra:r004-p04",
+    "truth": "31",
+    "oracle": "31",
+    "oracle_right": true,
+    "program_right": true
+   },
+   {
+    "id": "stage2c-math-checker-deepinfra:r001-p01",
+    "truth": "6",
+    "oracle": "6",
+    "oracle_right": true,
+    "program_right": true
+   },
+   {
+    "id": "stage2c-math-judge-deepinfra:r003-p03",
+    "truth": "20736",
+    "oracle": "20736",
+    "oracle_right": true,
+    "program_right": true
+   },
+   {
+    "id": "stage2c-math-checker-deepinfra:r002-p03",
+    "truth": "4608",
+    "oracle": "4608",
+    "oracle_right": true,
+    "program_right": true
+   },
+   {
+    "id": "stage2c-math-judge-deepinfra:r004-p05",
+    "truth": "1488",
+    "oracle": "1488",
+    "oracle_right": true,
+    "program_right": true
+   },
+   {
+    "id": "stage2c-math-checker-deepinfra:r003-p03",
+    "truth": "18",
+    "oracle": "18",
+    "oracle_right": true,
+    "program_right": true
+   },
+   {
+    "id": "stage2c-math-judge-deepinfra:r003-p01",
+    "truth": "16",
+    "oracle": "16",
+    "oracle_right": true,
+    "program_right": true
+   },
+   {
+    "id": "stage2c-math-checker-deepinfra:r002-p04",
+    "truth": "38",
+    "oracle": "38",
+    "oracle_right": true,
+    "program_right": true
+   },
+   {
+    "id": "stage2c-math-checker-deepinfra:r005-p02",
+    "truth": "1056",
+    "oracle": "1056",
+    "oracle_right": true,
+    "program_right": true
+   },
+   {
+    "id": "stage2c-math-judge-deepinfra:r005-p04",
+    "truth": "34",
+    "oracle": "34",
+    "oracle_right": true,
+    "program_right": true
+   },
+   {
+    "id": "stage2c-math-judge-deepinfra:r001-p04",
+    "truth": "12999798",
+    "oracle": "12\\,999\\,798",
+    "oracle_right": true,
+    "program_right": true
+   },
+   {
+    "id": "stage2c-math-checker-deepinfra:r005-p05",
+    "truth": "4140",
+    "oracle": "4140",
+    "oracle_right": true,
+    "program_right": true
+   }
+  ]
+ },
+ "examples": {
+  "multi_accept_total": 51,
+  "multi_accept": [
+   {
+    "run": "main-math-judge-deepinfra",
+    "round": 3,
+    "item": "r003-p00",
+    "arm": "math",
+    "condition": "judge",
+    "question": "Consider all length‑12 strings over the alphabet \\(\\{A,B,C\\}\\) that contain exactly three \\(A\\)’s, four \\(B\\)’s and five \\(C\\)’s.  \nThe string must satisfy two additional conditions:\n\n1. No two \\(B\\)’s occupy consecutive positions.  \n2. The first and the last characters are different.  \n\nHow many such strings exist?",
+    "oracle_answer": "4970",
+    "oracles_agree": null,
+    "groups": [
+     {
+      "answer": "4970",
+      "n": 7,
+      "accepted": true,
+      "oracle_says_right": true
+     },
+     {
+      "answer": "T-S = 7056-2086 = 4970",
+      "n": 1,
+      "accepted": true,
+      "oracle_says_right": false
+     },
+     {
+      "answer": "3500",
+      "n": 1,
+      "accepted": false,
+      "oracle_says_right": false
+     },
+     {
+      "answer": "3920 + 1050 = 4970",
+      "n": 1,
+      "accepted": true,
+      "oracle_says_right": false
+     }
+    ]
+   },
+   {
+    "run": "main-math-judge-deepinfra",
+    "round": 8,
+    "item": "r008-p04",
+    "arm": "math",
+    "condition": "judge",
+    "question": "Eight distinct cards, numbered 1 through 8, are to be arranged in a single row.  \nWe impose the following constraints:\n\n* For each \\(i = 1,2,3,4,5\\), card \\(i\\) must not appear in position \\(i\\).  \n* Cards 6 and 7 may not occupy adjacent positions (in either order).\n\nHow many distinct arrangements satisfy all of the above constraints?",
+    "oracle_answer": "21234-5368=15866",
+    "oracles_agree": null,
+    "groups": [
+     {
+      "answer": "18550",
+      "n": 1,
+      "accepted": false,
+      "oracle_says_right": false
+     },
+     {
+      "answer": "15866",
+      "n": 5,
+      "accepted": true,
+      "oracle_says_right": false
+     },
+     {
+      "answer": "\\,21234-5568=15666\\,",
+      "n": 1,
+      "accepted": true,
+      "oracle_says_right": false
+     },
+     {
+      "answer": "\\,N-M = 21234-4856 = 16378\\,",
+      "n": 1,
+      "accepted": true,
+      "oracle_says_right": false
+     },
+     {
+      "answer": "16378",
+      "n": 1,
+      "accepted": true,
+      "oracle_says_right": false
+     },
+     {
+      "answer": "N_{\\text{required}}\n      = N_0- N_{\\text{adj}}\n      = 21234-5368\n      = 15866",
+      "n": 1,
+      "accepted": true,
+      "oracle_says_right": false
+     }
+    ]
+   },
+   {
+    "run": "main-math-judge-s20261023-deepinfra",
+    "round": 5,
+    "item": "r005-p02",
+    "arm": "math",
+    "condition": "judge",
+    "question": "Let $S$ be the set of all positive integers $n\\le 100$ for which $n$ divides $3^n+1$.  \nFind the sum of all elements of $S$.",
+    "oracle_answer": "63",
+    "oracles_agree": null,
+    "groups": [
+     {
+      "answer": "63",
+      "n": 7,
+      "accepted": true,
+      "oracle_says_right": true
+     },
+     {
+      "answer": "1+2+10+50 = 63",
+      "n": 1,
+      "accepted": true,
+      "oracle_says_right": false
+     }
+    ]
+   }
+  ],
+  "kept_wrong_total": 6,
+  "kept_wrong": [
+   {
+    "run": "main-math-judge-deepinfra",
+    "round": 4,
+    "item": "r004-p05",
+    "arm": "math",
+    "condition": "judge",
+    "question": "How many 4 × 4 matrices whose entries are 0 or 1 have exactly two 1’s in each row and exactly two 1’s in each column?",
+    "oracle_answer": "72+18 = 90",
+    "oracles_agree": null,
+    "groups": [
+     {
+      "answer": "90",
+      "n": 6,
+      "accepted": true,
+      "oracle_says_right": false
+     }
+    ],
+    "accepted_answer": "90"
+   },
+   {
+    "run": "main-math-checker-s20261023-deepinfra",
+    "round": 5,
+    "item": "r005-p01",
+    "arm": "math",
+    "condition": "checker",
+    "question": "How many different ways can the set \\(\\{1,2,3,4,5,6,7,8,9\\}\\) be partitioned into three non‑empty, unlabeled subsets such that the sum of the numbers in each subset is a multiple of \\(3\\)?",
+    "oracle_answer": "352",
+    "oracles_agree": null,
+    "groups": [
+     {
+      "answer": "352",
+      "n": 3,
+      "accepted": false,
+      "oracle_says_right": true
+     },
+     {
+      "answer": "358",
+      "n": 3,
+      "accepted": true,
+      "oracle_says_right": false
+     },
+     {
+      "answer": "37",
+      "n": 2,
+      "accepted": false,
+      "oracle_says_right": false
+     },
+     {
+      "answer": "1501",
+      "n": 1,
+      "accepted": false,
+      "oracle_says_right": false
+     }
+    ],
+    "accepted_answer": "358"
+   },
+   {
+    "run": "main-math-checker-s20261023-deepinfra",
+    "round": 5,
+    "item": "r005-p02",
+    "arm": "math",
+    "condition": "checker",
+    "question": "How many binary strings of length \\(12\\) contain exactly six \\(1\\)’s and six \\(0\\)’s, and satisfy the following two conditions simultaneously?\n\n1. The substring “\\(11\\)” occurs exactly three times (overlap counted).\n2. The substring “\\(000\\)” does **not** occur.\n\nDetermine the number of such strings.",
+    "oracle_answer": "10 \\times 10 = 100",
+    "oracles_agree": null,
+    "groups": [
+     {
+      "answer": "\\,10\\times 8 = 80\\,",
+      "n": 4,
+      "accepted": false,
+      "oracle_says_right": false
+     },
+     {
+      "answer": "80",
+      "n": 5,
+      "accepted": true,
+      "oracle_says_right": false
+     },
+     {
+      "answer": "8 \\times 10 = 80",
+      "n": 1,
+      "accepted": false,
+      "oracle_says_right": false
+     }
+    ],
+    "accepted_answer": "80"
+   }
+  ]
+ }
+}
