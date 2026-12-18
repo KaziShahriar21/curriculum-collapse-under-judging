@@ -1,0 +1,33 @@
+{
+ "model": "olmo-3-7b-think",
+ "hf": "allenai/Olmo-3-7B-Think",
+ "preset": "smoke",
+ "tasks": {
+  "judge": {
+   "n": 12,
+   "seconds": 282.7762784957886,
+   "cut_off": 2,
+   "errors": 0,
+   "mean_out_tokens": 5047,
+   "finished_without_think_close": 0
+  },
+  "solver": {
+   "n": 16,
+   "seconds": 276.75869059562683,
+   "cut_off": 0,
+   "errors": 0,
+   "mean_out_tokens": 5188,
+   "finished_without_think_close": 0
+  },
+  "challenger": {
+   "n": 3,
+   "seconds": 282.196799993515,
+   "cut_off": 2,
+   "errors": 0,
+   "mean_out_tokens": 15580,
+   "finished_without_think_close": 0
+  }
+ },
+ "load_seconds": 160.07101368904114,
+ "total_seconds": 1008.3123505115509
+}

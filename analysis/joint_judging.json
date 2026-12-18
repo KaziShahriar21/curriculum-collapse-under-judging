@@ -1,0 +1,82 @@
+{
+ "math|separate": {
+  "problems": 105,
+  "multi": 32,
+  "acc_wrong": 45,
+  "acc": 787,
+  "right": 804,
+  "right_acc": 742,
+  "unparsed": 0
+ },
+ "math|joint": {
+  "problems": 105,
+  "multi": 3,
+  "acc_wrong": 8,
+  "acc": 743,
+  "right": 804,
+  "right_acc": 735,
+  "unparsed": 31
+ },
+ "math|original (DeepInfra)": {
+  "problems": 35,
+  "multi": 13,
+  "acc_wrong": 18,
+  "acc": 266,
+  "right": 268,
+  "right_acc": 248,
+  "unparsed": 0
+ },
+ "math|joint (readable only)": {
+  "problems": 95,
+  "multi": 3,
+  "acc_wrong": 8,
+  "acc": 743,
+  "right": 756,
+  "right_acc": 735,
+  "unparsed": 0
+ },
+ "math|serving check": {
+  "groups": 318,
+  "same": 276
+ },
+ "medical|separate": {
+  "problems": 111,
+  "multi": 82,
+  "acc_wrong": 209,
+  "acc": 757,
+  "right": 576,
+  "right_acc": 548,
+  "unparsed": 0
+ },
+ "medical|joint": {
+  "problems": 111,
+  "multi": 0,
+  "acc_wrong": 83,
+  "acc": 542,
+  "right": 576,
+  "right_acc": 459,
+  "unparsed": 0
+ },
+ "medical|original (DeepInfra)": {
+  "problems": 37,
+  "multi": 26,
+  "acc_wrong": 63,
+  "acc": 245,
+  "right": 192,
+  "right_acc": 182,
+  "unparsed": 0
+ },
+ "medical|joint (readable only)": {
+  "problems": 111,
+  "multi": 0,
+  "acc_wrong": 83,
+  "acc": 542,
+  "right": 576,
+  "right_acc": 459,
+  "unparsed": 0
+ },
+ "medical|serving check": {
+  "groups": 243,
+  "same": 209
+ }
+}

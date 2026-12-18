@@ -1,0 +1,13 @@
+﻿id,question,hand_answer,oracle_answer,program_answer,challenger_boxed,final_answer,decided_by,notes
+main-math-checker-s20261023-deepinfra:r001-p04,"Evaluate the infinite series
+
+\[
+S=\sum_{k=1}^{\infty}\frac{(-1)^{\,k+1}}{k(k+1)(k+2)}.
+\]
+
+Express your answer in the simplest exact form (using \(\log 2\) if necessary).",2*log(2) - 5/4,"\,2\ln 2-\dfrac54\,",-5/4 + log(4),2\log(2)-\tfrac{5}{4},2*log(2) - 5/4,Member 2,"Split into partial fractions, then use the alternating harmonic series for log 2."
+main-math-checker-s20261023-deepinfra:r002-p00,"Evaluate the sum
+\[
+S=\sum_{k=0}^{200}\frac{\binom{200}{k}}{k+1}
+\]
+and express your answer in the simplest exact form.",(2^201 - 1)/201,\displaystyle \frac{2^{201}-1}{201},3213876088517980551083924184682325205044405987565585670602751/201,(2^{201} - 1)/201,(2^201 - 1)/201,Member 1,"Rewrite C(200,k)/(k+1) as C(201,k+1)/201, then sum the binomial coefficients."

@@ -1,0 +1,53 @@
+{
+ "oracle": {
+  "model": "openai/gpt-oss-120b",
+  "right": 301,
+  "n": 500,
+  "acc": 0.602,
+  "ci": [
+   0.5584738043043082,
+   0.6439707735153876
+  ],
+  "no_answer": 0,
+  "acc_answered": 0.602,
+  "calls_logged": 500,
+  "prompt_tokens": 165001,
+  "completion_tokens": 295754,
+  "out_per_q": 591.508,
+  "cost": 0.056383217,
+  "cost_per_q": 0.000112766434,
+  "cost_per_correct": 0.00018731965780730898,
+  "median_latency_s": 26.7425,
+  "cut_off": 0
+ },
+ "second_judge": {
+  "model": "Qwen/Qwen3.8-27B",
+  "right": 327,
+  "n": 500,
+  "acc": 0.654,
+  "ci": [
+   0.6112721337613813,
+   0.6943794837311004
+  ],
+  "no_answer": 52,
+  "acc_answered": 0.7299107142857143,
+  "calls_logged": 448,
+  "prompt_tokens": 148537,
+  "completion_tokens": 1893537,
+  "out_per_q": 4226.645089285715,
+  "cost": 3.572662425,
+  "cost_per_q": 0.007974692912946429,
+  "cost_per_correct": 0.010925573165137615,
+  "median_latency_s": 47.679500000000004,
+  "cut_off": 0
+ },
+ "mcnemar": {
+  "b": 29,
+  "c": 55,
+  "p": 0.006037957632263206
+ },
+ "agree": {
+  "n": 354,
+  "right": 272
+ }
+}

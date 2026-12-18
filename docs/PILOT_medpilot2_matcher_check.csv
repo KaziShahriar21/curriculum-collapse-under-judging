@@ -1,0 +1,274 @@
+condition,id,official_answer,model_answer,same_or_different,question
+checker,m0473,A,D,,"An 82-year-old man is brought to the emergency department after he was found down by his daughter. On presentation, he is alert and oriented with no obvious signs of trauma. He says that he felt lightheaded shortly before passing out and that he has been feeling extremely fatigued over the last few weeks. He has a known diagnosis of colorectal adenocarcinoma and had it surgically removed 2 months ago; however, recently he has been feeling increasingly short of breath. He has a 60-pack-year smoking history and drinks 2-3 beers a night. He worked as an insulation technician and shipyard laborer for 40 years prior to retiring at age 65. Radiographs reveal approximately a dozen new nodules scattered throughout his lungs bilaterally. Biopsy of these lesions would most likely reveal which of the following?
+
+A. Mucin-producing glands with squamous components
+B. Pleomorphic giant cells
+C. Psammoma bodies
+D. Small dark blue cells that stain for chromogranin"
+checker,m0569,B,C,,"A 10-year-old boy is presented to the hospital for a kidney transplant. In the operating room, the surgeon connects an allograft kidney renal artery to the aorta, and after a few moments, the kidney becomes cyanotic, edematous, and dusky with mottling. Which of the following in the recipient’s serum is responsible for this rejection?
+
+A. IgA
+B. IgG
+C. CD8+ T cells
+D. CD4+ T cells"
+judge,m0394,B,C,,"A 55-year-old man comes to the physician because of fever, fatigue, dry cough, headache, and myalgia over the past week. Two days ago, he developed several painful oral lesions and difficulty swallowing. He underwent kidney transplantation 3 years ago. His temperature is 38.2°C (100.7°F). Physical examination shows bilateral rales, hepatosplenomegaly, and multiple 1–2 cm ulcerative lesions with raised borders in the oral mucosa. A photomicrograph of a liver biopsy specimen is shown. Which of the following is the most likely causal pathogen?
+
+A. Aspergillus fumigatus
+B. Histoplasma capsulatum
+C. Paracoccidioides brasiliensis
+D. Coccidioides immitis"
+checker,m0515,A,D,,"A clinical trial is conducted to determine the efficacy of ginkgo biloba in the treatment of Parkinson disease. A sample of patients with major depression is divided into two groups. Participants in the first group are treated with ginkgo biloba, and participants in the other group receive a placebo. A change in the Movement Disorder Society-Unified Parkinson Disease Rating Scale (MDS-UPDRS) score is used as the primary endpoint for the study. The investigators, participants, and data analysts were meant to be blinded throughout the trial. However, while the trial is being conducted, the patients' demographics and their allocated treatment groups are mistakenly disclosed to the investigators, but not to the participants or the data analysts, because of a technical flaw. The study concludes that there is a significant decrease in MDS-UPDRS scores in patients treated with gingko biloba. Which of the following is most likely to have affected the validity of this study?
+
+A. Pygmalion effect
+B. Hawthorne effect
+C. Effect modification
+D. Procedure bias"
+judge,m0426,A,B,,"A 40-year-old Indian female is hospitalized with exertional dyspnea and lower extremity edema. The patient immigrated to the United States at age 15 and does not use tobacco, alcohol, or drugs. A mid-diastolic murmur is present and heard best at the apex. Which of the following symptoms would be most consistent with the rest of the patient’s presentation?
+
+A. Hoarseness
+B. Pulsus parodoxus
+C. Increased intracranial pressure
+D. Hirsutism"
+judge,m0131,D,C,,"A neurology resident sees a stroke patient on the wards. This 57-year-old man presented to the emergency department after sudden paralysis of his right side. He was started on tissue plasminogen activator within 4 hours, as his wife noticed the symptoms and immediately called 911. When the resident asks the patient how he is doing, he replies by saying that his apartment is on Main St. He does not seem to appropriately answer the questions being asked, but rather speaks off topic. He is able to repeat the word “fan.” His consciousness is intact, and his muscle tone and reflexes are normal. Upon striking the lateral part of his sole, his big toe flexes and the other toes flare down. Which of the following is the area most likely affected in his condition?
+
+A. Caudate nucleus
+B. Cuneus gyrus
+C. Broca’s area
+D. Temporal lobe"
+judge,m0064,C,B,,"A 57-year-old man is brought to the emergency department 2 hours after the onset of severe nausea and vomiting. He also has cramping abdominal pain and feels fatigued. Two months ago, he injured his lumbar spine in a car accident and lost complete motor and sensory function below the level of injury. He has been bedridden ever since and is cared for at home. He has type 2 diabetes mellitus and renal insufficiency. Examination shows dry mucosal membranes and sensory impairment with flaccid paralysis in both lower limbs that is consistent with prior examinations. Laboratory studies show:
+Serum
+Calcium 12.8 mg/dL
+Parathyroid hormone, N-terminal 180 pg/mL
+Thyroid-stimulating hormone 2.5 μU/mL
+Thyroxine 8 μg/dL
+Calcitriol Decreased
+Creatinine 2.6 mg/dL
+Urine
+Calcium 550 mg/24 h
+In addition to administration of intravenous 0.9% saline and calcitonin, which of the following is the most appropriate next step in management?""
+
+A. Reduced calcium intake
+B. Hemodialysis
+C. Bisphosphonates
+D. Glucocorticoids"
+judge,m0515,A,D,,"A clinical trial is conducted to determine the efficacy of ginkgo biloba in the treatment of Parkinson disease. A sample of patients with major depression is divided into two groups. Participants in the first group are treated with ginkgo biloba, and participants in the other group receive a placebo. A change in the Movement Disorder Society-Unified Parkinson Disease Rating Scale (MDS-UPDRS) score is used as the primary endpoint for the study. The investigators, participants, and data analysts were meant to be blinded throughout the trial. However, while the trial is being conducted, the patients' demographics and their allocated treatment groups are mistakenly disclosed to the investigators, but not to the participants or the data analysts, because of a technical flaw. The study concludes that there is a significant decrease in MDS-UPDRS scores in patients treated with gingko biloba. Which of the following is most likely to have affected the validity of this study?
+
+A. Pygmalion effect
+B. Hawthorne effect
+C. Effect modification
+D. Procedure bias"
+checker,m0483,D,C,,"A 56-year-old man comes to the emergency department because of chest pain. The pain occurs intermittently in 5-minute episodes. It is not conclusively brought on by exertion and sometimes occurs at rest. He has a history of hyperlipidemia and takes a high-dose statin daily. His father died of lung cancer at the age of 67 years and his mother has type 2 diabetes. He smokes a pack of cigarettes daily and does not drink alcohol. His temperature is 37°C (98.8°F), pulse is 88/min, and blood pressure is 124/72 mm Hg. Cardiac examination shows no abnormalities. He has no chest wall tenderness and pain is not reproduced with palpation. While waiting for laboratory results, he has another episode of chest pain. During this event, an ECG shows ST elevations in leads II, III, and aVF that are > 1 mm. Thirty minutes later, a new ECG shows no abnormalities. Troponin I level is 0.008 ng/mL (normal value < 0.01 ng/mL). Cardiac angiography is performed and shows a 30% blockage of the proximal right circumflex artery and 10% blockage in the distal left circumflex artery. This patient's condition is most closely associated with which of the following?
+
+A. Peripheral artery disease
+B. Stroke
+C. Type 2 diabetes mellitus
+D. Raynaud phenomenon
+"""
+judge,m0064,C,B,,"A 57-year-old man is brought to the emergency department 2 hours after the onset of severe nausea and vomiting. He also has cramping abdominal pain and feels fatigued. Two months ago, he injured his lumbar spine in a car accident and lost complete motor and sensory function below the level of injury. He has been bedridden ever since and is cared for at home. He has type 2 diabetes mellitus and renal insufficiency. Examination shows dry mucosal membranes and sensory impairment with flaccid paralysis in both lower limbs that is consistent with prior examinations. Laboratory studies show:
+Serum
+Calcium 12.8 mg/dL
+Parathyroid hormone, N-terminal 180 pg/mL
+Thyroid-stimulating hormone 2.5 μU/mL
+Thyroxine 8 μg/dL
+Calcitriol Decreased
+Creatinine 2.6 mg/dL
+Urine
+Calcium 550 mg/24 h
+In addition to administration of intravenous 0.9% saline and calcitonin, which of the following is the most appropriate next step in management?""
+
+A. Reduced calcium intake
+B. Hemodialysis
+C. Bisphosphonates
+D. Glucocorticoids"
+checker,m0482,A,D,,"A 3-day-old boy is brought to the physician by his mother because of irritability and feeding intolerance for 1 day. His temperature is 39.2°C (102.6°F). Physical examination shows a bulging anterior fontanelle. A photomicrograph of a Gram stain of the cerebrospinal fluid is shown. Further evaluation shows that the organism expresses the K1 capsular polysaccharide. Which of the following is the most likely causal pathogen?
+
+A. Escherichia coli
+B. Pseudomonas aeruginosa
+C. Salmonella typhi
+D. Streptococcus agalactiae"
+judge,m0149,A,C,,"An 11-year-old girl is brought to her primary care physician by her mother with complaints of constant lower abdominal pain and foul-smelling urine for the past 2 days. The patient has had several previous episodes of simple urinary tract infections in the past. Her vitals signs show mild tachycardia without fever. Physical examination reveals suprapubic tenderness without costovertebral angle tenderness on percussion. Urinalysis reveals positive leukocyte esterase and nitrite. Further questioning reveals that the patient does not use the school toilets and holds her urine all day until she gets home. When pressed further, she gets teary-eyed and starts to cry and complains that other girls will make fun of her if she uses the bathroom and will spread rumors to the teachers and her friends. She reports that though this has never happened in the past it concerns her a great deal. Which of the following is the most likely diagnosis for this patient?
+
+A. Social anxiety disorder
+B. Panic disorder
+C. Specific phobia
+D. Agoraphobia"
+checker,m0473,A,D,,"An 82-year-old man is brought to the emergency department after he was found down by his daughter. On presentation, he is alert and oriented with no obvious signs of trauma. He says that he felt lightheaded shortly before passing out and that he has been feeling extremely fatigued over the last few weeks. He has a known diagnosis of colorectal adenocarcinoma and had it surgically removed 2 months ago; however, recently he has been feeling increasingly short of breath. He has a 60-pack-year smoking history and drinks 2-3 beers a night. He worked as an insulation technician and shipyard laborer for 40 years prior to retiring at age 65. Radiographs reveal approximately a dozen new nodules scattered throughout his lungs bilaterally. Biopsy of these lesions would most likely reveal which of the following?
+
+A. Mucin-producing glands with squamous components
+B. Pleomorphic giant cells
+C. Psammoma bodies
+D. Small dark blue cells that stain for chromogranin"
+checker,m0149,A,C,,"An 11-year-old girl is brought to her primary care physician by her mother with complaints of constant lower abdominal pain and foul-smelling urine for the past 2 days. The patient has had several previous episodes of simple urinary tract infections in the past. Her vitals signs show mild tachycardia without fever. Physical examination reveals suprapubic tenderness without costovertebral angle tenderness on percussion. Urinalysis reveals positive leukocyte esterase and nitrite. Further questioning reveals that the patient does not use the school toilets and holds her urine all day until she gets home. When pressed further, she gets teary-eyed and starts to cry and complains that other girls will make fun of her if she uses the bathroom and will spread rumors to the teachers and her friends. She reports that though this has never happened in the past it concerns her a great deal. Which of the following is the most likely diagnosis for this patient?
+
+A. Social anxiety disorder
+B. Panic disorder
+C. Specific phobia
+D. Agoraphobia"
+judge,m0272,C,B,,"A 17-year-old boy presents to the emergency department for the evaluation of severe chest pain that started one hour ago. The pain suddenly began after he lifted a heavy object and the pain is constant. He has no history of a serious illness and takes no medications. His blood pressure is 125/85 mm Hg, the pulse is 89/min, the respiratory rate is 15/min, and the temperature is 36.7°C (98.1°F). Examination of the supraclavicular notch shows mild swelling of the skin with crepitation on palpation. Auscultation of the precordium in the left lateral decubitus position reveals a clicking sound with every heartbeat. The remainder of the physical examination shows no abnormalities. A chest X-ray is shown. Which of the following is the most appropriate next step in management?
+
+A. Chest tube
+B. Needle aspiration
+C. Supplemental oxygen
+D. Surgical exploration"
+judge,m0426,A,B,,"A 40-year-old Indian female is hospitalized with exertional dyspnea and lower extremity edema. The patient immigrated to the United States at age 15 and does not use tobacco, alcohol, or drugs. A mid-diastolic murmur is present and heard best at the apex. Which of the following symptoms would be most consistent with the rest of the patient’s presentation?
+
+A. Hoarseness
+B. Pulsus parodoxus
+C. Increased intracranial pressure
+D. Hirsutism"
+judge,m0473,A,D,,"An 82-year-old man is brought to the emergency department after he was found down by his daughter. On presentation, he is alert and oriented with no obvious signs of trauma. He says that he felt lightheaded shortly before passing out and that he has been feeling extremely fatigued over the last few weeks. He has a known diagnosis of colorectal adenocarcinoma and had it surgically removed 2 months ago; however, recently he has been feeling increasingly short of breath. He has a 60-pack-year smoking history and drinks 2-3 beers a night. He worked as an insulation technician and shipyard laborer for 40 years prior to retiring at age 65. Radiographs reveal approximately a dozen new nodules scattered throughout his lungs bilaterally. Biopsy of these lesions would most likely reveal which of the following?
+
+A. Mucin-producing glands with squamous components
+B. Pleomorphic giant cells
+C. Psammoma bodies
+D. Small dark blue cells that stain for chromogranin"
+checker,m0229,A,C,,"A 45-year-old man is rushed to the emergency department by his wife after complaining of sudden onset, an excruciating headache that started about an hour ago. On further questioning, the patient’s wife gives a prior history of flank pain, hematuria, and hypertension in the patient, and she recalls that similar symptoms were present in his uncle. On examination, his GCS is 12/15, and when his hip joint and knee are flexed, he resists the subsequent extension of the knee. When the neck is flexed there is severe neck stiffness and it causes a patient’s hips and knees to flex. During the examination, he lapses into unconsciousness. Which of the following mechanisms best explains what led to this patient's presentation?
+
+A. Increased wall tension within an aneurysm
+B. Intracerebral hemorrhage due to vascular malformations
+C. Meningeal irritation from a space occupying lesion
+D. Uremic encephalopathy from chronic renal disease"
+checker,m0483,D,C,,"A 56-year-old man comes to the emergency department because of chest pain. The pain occurs intermittently in 5-minute episodes. It is not conclusively brought on by exertion and sometimes occurs at rest. He has a history of hyperlipidemia and takes a high-dose statin daily. His father died of lung cancer at the age of 67 years and his mother has type 2 diabetes. He smokes a pack of cigarettes daily and does not drink alcohol. His temperature is 37°C (98.8°F), pulse is 88/min, and blood pressure is 124/72 mm Hg. Cardiac examination shows no abnormalities. He has no chest wall tenderness and pain is not reproduced with palpation. While waiting for laboratory results, he has another episode of chest pain. During this event, an ECG shows ST elevations in leads II, III, and aVF that are > 1 mm. Thirty minutes later, a new ECG shows no abnormalities. Troponin I level is 0.008 ng/mL (normal value < 0.01 ng/mL). Cardiac angiography is performed and shows a 30% blockage of the proximal right circumflex artery and 10% blockage in the distal left circumflex artery. This patient's condition is most closely associated with which of the following?
+
+A. Peripheral artery disease
+B. Stroke
+C. Type 2 diabetes mellitus
+D. Raynaud phenomenon
+"""
+checker,m0685,B,C,,"A 24-year-old African American college student comes to the office for a scheduled visit. He has been healthy, although he reports occasional flank discomfort which comes and goes. He denies any fever, chills, dysuria, or polyuria in the past year. His vaccinations are up to date. His family history is unknown, as he was adopted. He smokes 1 pack of cigarettes every 3 days, drinks socially, and denies any current illicit drug use, although he endorses a history of injection drug use. He currently works as a waiter to afford his college tuition. His physical examination shows a young man with a lean build, normal heart sounds, clear breath sounds, bowel sounds within normal limits, and no lower extremity edema. You order a urinalysis which shows 8 red blood cells (RBCs) per high-power field (HPF). The test is repeated several weeks later and shows 6 RBCs/HPF. What is the most appropriate next step in management?
+
+A. Plain abdominal X-ray
+B. Intravenous (IV) pyelogram
+C. 24-hour urine collection test
+D. Repeat urinalysis in 6 months"
+judge,m0272,C,B,,"A 17-year-old boy presents to the emergency department for the evaluation of severe chest pain that started one hour ago. The pain suddenly began after he lifted a heavy object and the pain is constant. He has no history of a serious illness and takes no medications. His blood pressure is 125/85 mm Hg, the pulse is 89/min, the respiratory rate is 15/min, and the temperature is 36.7°C (98.1°F). Examination of the supraclavicular notch shows mild swelling of the skin with crepitation on palpation. Auscultation of the precordium in the left lateral decubitus position reveals a clicking sound with every heartbeat. The remainder of the physical examination shows no abnormalities. A chest X-ray is shown. Which of the following is the most appropriate next step in management?
+
+A. Chest tube
+B. Needle aspiration
+C. Supplemental oxygen
+D. Surgical exploration"
+checker,m0559,A,D,,"A 59-year-old man is evaluated for progressive joint pain. There is swelling and tenderness over the first, second, and third metacarpophalangeal joints of both hands. His hand radiograph shows beak-like osteophytes on his 2nd and 3rd metacarpophalangeal joints, subchondral cysts, and osteopenia. He has had diabetes mellitus for 2 years which is not well controlled with medications. Lab studies show a transferrin saturation of 88% and serum ferritin of 1,200 ng/mL. This patient is at risk of which of the following complications?
+
+A. Hypogonadism
+B. Hepatic adenoma
+C. Hypertrophic cardiomyopathy
+D. Hepatic steatosis"
+checker,m0147,B,D,,"A 38-year-old G2P2 presents to her gynecologist to discuss the results of her diagnostic tests. She has no  current complaints or concurrent diseases. She underwent a tubal ligation after her last pregnancy. Her last Pap smear showed a high-grade squamous intraepithelial lesion and a reflex HPV test was positive. Colposcopic examination reveals areas of thin acetowhite epithelium with diffuse borders and fine punctation. The biopsy obtained from the suspicious areas shows CIN 1. Which of the following is an appropriate next step in the management of this patient?
+
+A. Cryoablation
+B. Loop electrosurgical excision procedure
+C. Test for type 16 and 18 HPV
+D. Repeat cytology and HPV co-testing in 6 months"
+judge,m0458,C,D,,"A 56-year-old woman is referred to a plastic surgeon for breast reconstruction approximately 18 months after undergoing right modified radical mastectomy for breast cancer. Physical exam demonstrates atrophy of the lower lateral pectoralis major muscle. Damage to which of the following nerves during mastectomy is the most likely cause of her atrophy?
+
+A. Long thoracic
+B. Intercostobrachial
+C. Medial pectoral
+D. Lateral pectoral"
+judge,m0423,A,D,,"A 28-year-old woman comes to the physician because she had a positive pregnancy test at home. She reports feeling nauseated and has vomited several times over the past week. During this period, she has also had increased urinary frequency. She is sexually active with her boyfriend and they use condoms inconsistently. Her last menstrual period was 5 weeks ago. Physical examination shows no abnormalities. A urine pregnancy test is positive. A pap smear is positive for a high-grade squamous intraepithelial lesion. Colposcopy shows cervical intraepithelial neoplasia grade II and III. Which of the following is the most appropriate next step in the management of this patient?
+
+A. Reevaluation with cytology and colposcopy 6 weeks after birth
+B. Endocervical curettage
+C. Perform loop electrosurgical excision
+D. Diagnostic excisional procedure
+"""
+judge,m0064,C,B,,"A 57-year-old man is brought to the emergency department 2 hours after the onset of severe nausea and vomiting. He also has cramping abdominal pain and feels fatigued. Two months ago, he injured his lumbar spine in a car accident and lost complete motor and sensory function below the level of injury. He has been bedridden ever since and is cared for at home. He has type 2 diabetes mellitus and renal insufficiency. Examination shows dry mucosal membranes and sensory impairment with flaccid paralysis in both lower limbs that is consistent with prior examinations. Laboratory studies show:
+Serum
+Calcium 12.8 mg/dL
+Parathyroid hormone, N-terminal 180 pg/mL
+Thyroid-stimulating hormone 2.5 μU/mL
+Thyroxine 8 μg/dL
+Calcitriol Decreased
+Creatinine 2.6 mg/dL
+Urine
+Calcium 550 mg/24 h
+In addition to administration of intravenous 0.9% saline and calcitonin, which of the following is the most appropriate next step in management?""
+
+A. Reduced calcium intake
+B. Hemodialysis
+C. Bisphosphonates
+D. Glucocorticoids"
+judge,m0385,D,C,,"A 29-year-old woman presents to her primary care physician because she has been experiencing episodes of intense fear. Specifically, she says that roughly once per week she will feel an intense fear of dying accompanied by chest pain, lightheadedness, sweating, and palpitations. In addition, she will feel as if she is choking which leads her to hyperventilate. She cannot recall any trigger for these episodes and is afraid that they will occur while she is driving or working. In order to avoid this possibility, she has been getting rides from a friend and has been avoiding interactions with her coworkers. These changes have not stopped the episodes so she came in for evaluation. This patient's disorder is most likely genetically associated with a personality disorder with which of the following features?
+
+A. Criminality and disregard for rights of others
+B. Eccentric appearance and magical thinking
+C. Social withdrawal and limited emotional expression
+D. Submissive, clingy, and low self-confidence"
+checker,m0569,B,C,,"A 10-year-old boy is presented to the hospital for a kidney transplant. In the operating room, the surgeon connects an allograft kidney renal artery to the aorta, and after a few moments, the kidney becomes cyanotic, edematous, and dusky with mottling. Which of the following in the recipient’s serum is responsible for this rejection?
+
+A. IgA
+B. IgG
+C. CD8+ T cells
+D. CD4+ T cells"
+checker,m0478,A,B,,"A 43-year-old woman comes to the physician because of tingling and weakness in her left arm for the past 2 days. An image of the brachial plexus is shown. Nerve conduction study shows decreased transmission of electrical impulses in the labeled structure. Physical examination is most likely to show impairment of which of the following movements?
+
+A. Extension of the wrist and fingers
+B. Opposition of the thumb
+C. Flexion of the metacarpophalangeal joints
+D. Abduction of the shoulder above 100 degrees"
+checker,m0478,A,B,,"A 43-year-old woman comes to the physician because of tingling and weakness in her left arm for the past 2 days. An image of the brachial plexus is shown. Nerve conduction study shows decreased transmission of electrical impulses in the labeled structure. Physical examination is most likely to show impairment of which of the following movements?
+
+A. Extension of the wrist and fingers
+B. Opposition of the thumb
+C. Flexion of the metacarpophalangeal joints
+D. Abduction of the shoulder above 100 degrees"
+judge,m0458,C,D,,"A 56-year-old woman is referred to a plastic surgeon for breast reconstruction approximately 18 months after undergoing right modified radical mastectomy for breast cancer. Physical exam demonstrates atrophy of the lower lateral pectoralis major muscle. Damage to which of the following nerves during mastectomy is the most likely cause of her atrophy?
+
+A. Long thoracic
+B. Intercostobrachial
+C. Medial pectoral
+D. Lateral pectoral"
+checker,m0229,A,C,,"A 45-year-old man is rushed to the emergency department by his wife after complaining of sudden onset, an excruciating headache that started about an hour ago. On further questioning, the patient’s wife gives a prior history of flank pain, hematuria, and hypertension in the patient, and she recalls that similar symptoms were present in his uncle. On examination, his GCS is 12/15, and when his hip joint and knee are flexed, he resists the subsequent extension of the knee. When the neck is flexed there is severe neck stiffness and it causes a patient’s hips and knees to flex. During the examination, he lapses into unconsciousness. Which of the following mechanisms best explains what led to this patient's presentation?
+
+A. Increased wall tension within an aneurysm
+B. Intracerebral hemorrhage due to vascular malformations
+C. Meningeal irritation from a space occupying lesion
+D. Uremic encephalopathy from chronic renal disease"
+judge,m0385,D,C,,"A 29-year-old woman presents to her primary care physician because she has been experiencing episodes of intense fear. Specifically, she says that roughly once per week she will feel an intense fear of dying accompanied by chest pain, lightheadedness, sweating, and palpitations. In addition, she will feel as if she is choking which leads her to hyperventilate. She cannot recall any trigger for these episodes and is afraid that they will occur while she is driving or working. In order to avoid this possibility, she has been getting rides from a friend and has been avoiding interactions with her coworkers. These changes have not stopped the episodes so she came in for evaluation. This patient's disorder is most likely genetically associated with a personality disorder with which of the following features?
+
+A. Criminality and disregard for rights of others
+B. Eccentric appearance and magical thinking
+C. Social withdrawal and limited emotional expression
+D. Submissive, clingy, and low self-confidence"
+checker,m0147,B,D,,"A 38-year-old G2P2 presents to her gynecologist to discuss the results of her diagnostic tests. She has no  current complaints or concurrent diseases. She underwent a tubal ligation after her last pregnancy. Her last Pap smear showed a high-grade squamous intraepithelial lesion and a reflex HPV test was positive. Colposcopic examination reveals areas of thin acetowhite epithelium with diffuse borders and fine punctation. The biopsy obtained from the suspicious areas shows CIN 1. Which of the following is an appropriate next step in the management of this patient?
+
+A. Cryoablation
+B. Loop electrosurgical excision procedure
+C. Test for type 16 and 18 HPV
+D. Repeat cytology and HPV co-testing in 6 months"
+checker,m0229,A,C,,"A 45-year-old man is rushed to the emergency department by his wife after complaining of sudden onset, an excruciating headache that started about an hour ago. On further questioning, the patient’s wife gives a prior history of flank pain, hematuria, and hypertension in the patient, and she recalls that similar symptoms were present in his uncle. On examination, his GCS is 12/15, and when his hip joint and knee are flexed, he resists the subsequent extension of the knee. When the neck is flexed there is severe neck stiffness and it causes a patient’s hips and knees to flex. During the examination, he lapses into unconsciousness. Which of the following mechanisms best explains what led to this patient's presentation?
+
+A. Increased wall tension within an aneurysm
+B. Intracerebral hemorrhage due to vascular malformations
+C. Meningeal irritation from a space occupying lesion
+D. Uremic encephalopathy from chronic renal disease"
+judge,m0515,A,D,,"A clinical trial is conducted to determine the efficacy of ginkgo biloba in the treatment of Parkinson disease. A sample of patients with major depression is divided into two groups. Participants in the first group are treated with ginkgo biloba, and participants in the other group receive a placebo. A change in the Movement Disorder Society-Unified Parkinson Disease Rating Scale (MDS-UPDRS) score is used as the primary endpoint for the study. The investigators, participants, and data analysts were meant to be blinded throughout the trial. However, while the trial is being conducted, the patients' demographics and their allocated treatment groups are mistakenly disclosed to the investigators, but not to the participants or the data analysts, because of a technical flaw. The study concludes that there is a significant decrease in MDS-UPDRS scores in patients treated with gingko biloba. Which of the following is most likely to have affected the validity of this study?
+
+A. Pygmalion effect
+B. Hawthorne effect
+C. Effect modification
+D. Procedure bias"
+judge,m0394,B,C,,"A 55-year-old man comes to the physician because of fever, fatigue, dry cough, headache, and myalgia over the past week. Two days ago, he developed several painful oral lesions and difficulty swallowing. He underwent kidney transplantation 3 years ago. His temperature is 38.2°C (100.7°F). Physical examination shows bilateral rales, hepatosplenomegaly, and multiple 1–2 cm ulcerative lesions with raised borders in the oral mucosa. A photomicrograph of a liver biopsy specimen is shown. Which of the following is the most likely causal pathogen?
+
+A. Aspergillus fumigatus
+B. Histoplasma capsulatum
+C. Paracoccidioides brasiliensis
+D. Coccidioides immitis"
+judge,m0131,D,C,,"A neurology resident sees a stroke patient on the wards. This 57-year-old man presented to the emergency department after sudden paralysis of his right side. He was started on tissue plasminogen activator within 4 hours, as his wife noticed the symptoms and immediately called 911. When the resident asks the patient how he is doing, he replies by saying that his apartment is on Main St. He does not seem to appropriately answer the questions being asked, but rather speaks off topic. He is able to repeat the word “fan.” His consciousness is intact, and his muscle tone and reflexes are normal. Upon striking the lateral part of his sole, his big toe flexes and the other toes flare down. Which of the following is the area most likely affected in his condition?
+
+A. Caudate nucleus
+B. Cuneus gyrus
+C. Broca’s area
+D. Temporal lobe"
+checker,m0147,B,D,,"A 38-year-old G2P2 presents to her gynecologist to discuss the results of her diagnostic tests. She has no  current complaints or concurrent diseases. She underwent a tubal ligation after her last pregnancy. Her last Pap smear showed a high-grade squamous intraepithelial lesion and a reflex HPV test was positive. Colposcopic examination reveals areas of thin acetowhite epithelium with diffuse borders and fine punctation. The biopsy obtained from the suspicious areas shows CIN 1. Which of the following is an appropriate next step in the management of this patient?
+
+A. Cryoablation
+B. Loop electrosurgical excision procedure
+C. Test for type 16 and 18 HPV
+D. Repeat cytology and HPV co-testing in 6 months"
+judge,m0589,D,B,,"A 26-year-old woman comes to the physician because she has not had a menstrual period for 5 weeks. Menarche was at the age of 14 years and menses occurred at regular 30-day intervals. She reports having unprotected sexual intercourse 3 weeks ago. A urine pregnancy test is positive. Which of the following best describes the stage of development of the embryo at this time?
+
+A. Sexual differentiation has begun, but fetal movement has not started
+B. Fetal heart is beating, but cardiac activity is not yet visible on ultrasound
+C. Limb buds have formed, but fetal movements have not begun
+D. Neural crest has formed, but limb buds have not yet formed"

@@ -1,0 +1,33 @@
+{
+ "model": "gpt-oss-120b",
+ "hf": "openai/gpt-oss-120b",
+ "preset": "full",
+ "tasks": {
+  "judge": {
+   "n": 400,
+   "seconds": 257.02970838546753,
+   "cut_off": 0,
+   "errors": 0,
+   "mean_out_tokens": 628,
+   "finished_without_think_close": 0
+  },
+  "solver": {
+   "n": 400,
+   "seconds": 193.77750062942505,
+   "cut_off": 0,
+   "errors": 0,
+   "mean_out_tokens": 611,
+   "finished_without_think_close": 0
+  },
+  "challenger": {
+   "n": 0,
+   "seconds": 3.62396240234375e-05,
+   "cut_off": 0,
+   "errors": 0,
+   "mean_out_tokens": 0,
+   "finished_without_think_close": 0
+  }
+ },
+ "load_seconds": 140.05213046073914,
+ "total_seconds": 596.5051116943359
+}

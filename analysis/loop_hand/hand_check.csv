@@ -1,0 +1,195 @@
+﻿id,question,hand_answer,solved_by,notes
+main-math-checker-deepinfra:r002-p05,"Compute the integer value of the sum  
+\[
+S=\sum_{k=0}^{50}(-1)^k\binom{100}{\,2k\,}.
+\]  
+(Here \(\binom{n}{m}\) denotes the binomial coefficient.)",-1125899906842624,Member 1,"The sum is the real part of (1+i)^100, which is -2^50."
+main-math-checker-deepinfra:r002-p02,"How many 6‑letter “words” can be formed from the alphabet  
+\(\{a,b,c,d,e,f\}\) if they satisfy both of the following conditions?
+
+1. No two consecutive letters are identical.  
+2. The first and the last letters are the same.
+
+(For example, the word “abacaf” is allowed, but “aaaaaa” and “abacab” are not.)  
+Provide the total number of such words.",3120,Member 2,Closed walks of length 5 on 6 letters: 5^5 - 5.
+main-math-checker-deepinfra:r008-p05,"Let $(x,y)$ be positive integer solutions to the Diophantine equation $x^2-5y^2=1$.  
+Denote by $S$ the set of the five smallest positive integers $x$ that occur in such solutions.  Compute the sum of the elements of $S$.",985149,Member 3,"x = 9, 161, 2889, 51841, 930249, generated from the smallest solution (9, 4)."
+main-math-checker-deepinfra:r008-p03,"Let \((x,y)\) be a pair of positive integers satisfying
+
+\[
+x^{2}-2y^{2}=-1 .
+\]
+
+Find the sum of all possible values of \(x\) that are less than \(100\).",49,Member 1,"The solutions below 100 are x = 1, 7, 41."
+main-math-checker-deepinfra:r005-p05,"Let \(f\) be a function defined on the positive integers by  
+\(f(1)=1\), and for every \(n\ge 1\),
+
+\[
+f(n+1)=f(n)+g(n),
+\]
+
+where \(g(n)\) denotes the greatest odd divisor of \(n\) (i.e. \(n/2^{v_2(n)}\), where \(v_2(n)\) is the exponent of the highest power of 2 dividing \(n\)).  
+Compute the value of \(f(1000)\).",333272,Member 2,f(1000) is 1 plus the sum of the greatest odd divisors of 1 to 999.
+main-math-checker-deepinfra:r008-p02,"How many \(4\times 4\) matrices with entries in \(\{0,1\}\) have exactly two 1’s in each row and exactly two 1’s in each column?",90,Member 3,Count by how many positions the first two rows share: 6 + 72 + 12.
+main-math-checker-deepinfra:r008-p00,"How many permutations of the set \(\{1,2,\dots ,10\}\) have the property that
+for every \(k\) with \(1\le k\le9\), the numbers \(k\) and \(k+1\) do **not**
+appear next to each other in the permutation (in either order)?  
+Compute this number.",479306,Member 1,Inclusion-exclusion on the adjacent consecutive pairs.
+main-math-checker-deepinfra:r001-p03,"Compute the sum  
+\[
+S=\sum_{k=1}^{1000}\Bigl\lfloor\frac{1000}{k}\Bigr\rfloor,
+\]  
+where \(\lfloor x\rfloor\) denotes the greatest integer less than or equal to \(x\).  Give the exact integer value of \(S\).",7069,Member 2,"Counts the pairs (k, m) with km at most 1000, using the hyperbola method."
+main-math-checker-deepinfra:r001-p00,"How many positive integers less than \(100\,000\) are divisible by \(5\) and whose decimal digits sum to \(20\)?",1225,Member 3,Computer count of multiples of 5 below 100000 with digit sum 20.
+main-math-checker-deepinfra:r007-p03,"Let  
+
+\[
+S=\sum_{k=0}^{10}(-1)^k\binom{10}{k}\frac1{(k+1)^2}.
+\]
+
+Compute \(S\) as a reduced fraction.",83711/304920,Member 1,"Equals H(11)/11, where H(11) is the 11th harmonic number."
+main-math-checker-s20261023-deepinfra:r005-p05,Find how many integers \(n\) with \(1\le n\le 1000\) satisfy that the product of all non‑zero digits of \(n\) is a perfect square.,172,Member 2,Computer check of all n from 1 to 1000. Zero digits are ignored in the product.
+main-math-checker-s20261023-deepinfra:r002-p05,"Let \(a_1,a_2,\dots ,a_{10}\) be a sequence of integers with \(0\le a_i\le 9\) for each \(i\).
+Assume that for every \(k=3,4,\dots ,10\) the sum \(a_{k-2}+a_{k-1}+a_k\) is a multiple of \(7\).
+How many such sequences exist?",3724,Member 3,The residues mod 7 repeat every 3 terms. Counted by computer.
+main-math-checker-s20261023-deepinfra:r004-p02,"How many 5‑digit positive integers can be formed from the digits 0–9, using each digit at most once, such that the first digit is not 0 and the number is divisible by both 3 and 5?",1908,Member 1,Computer count of 5-digit numbers with distinct digits that are divisible by 15.
+main-math-checker-s20261023-deepinfra:r001-p00,"How many distinct ways can a 3×10 rectangle be completely covered by 2×1 dominoes, where dominoes may be placed either horizontally or vertically, with no overlaps and no uncovered squares?",571,Member 2,"For a 3 x 2m board, a(m) = 4a(m-1) - a(m-2), giving 3, 11, 41, 153, 571."
+main-math-checker-s20261023-deepinfra:r003-p04,"How many distinct 12‑digit positive integers can be formed from the digits 0,1,…,9 such that
+
+* each of the ten digits appears at least once;
+* no digit appears more than twice;
+and the first digit is non‑zero (so the number really has twelve digits).
+
+Compute this number.",4849891200,Member 3,"Two digits appear twice: C(10,2) x 12!/4, then times 9/10 to exclude a leading zero."
+main-math-checker-s20261023-deepinfra:r007-p05,"Let \(T\) be a tree (i.e., a connected acyclic graph) whose vertex set is \(\{1,2,3,4,5,6,7,8\}\).  
+For each vertex \(v\), let \(\deg(v)\) be the number of edges incident with \(v\).
+
+Assume that  
+1. \(\deg(1)=4\);  
+2. among the remaining vertices \(\{2,3,\dots,8\}\) **exactly one** vertex has degree \(3\).
+
+How many such labeled trees on the vertex set \(\{1,2,\dots ,8\}\) satisfy these conditions?",2520,Member 1,Prufer code count: 20 x 7 x 3 x 6.
+main-math-checker-s20261023-deepinfra:r004-p01,"Let \(S\) be a subset of \(\{1,2,\ldots ,10\}\).
+How many such subsets satisfy the following two conditions simultaneously?
+
+1. The sum of the elements of \(S\) is divisible by \(3\).
+2. \(S\) contains at least one even number and at least one odd number.
+
+Compute that number of subsets.",321,Member 2,Computer check of all subsets of 1 to 10.
+main-math-checker-s20261023-deepinfra:r001-p04,"Evaluate the infinite series
+
+\[
+S=\sum_{k=1}^{\infty}\frac{(-1)^{\,k+1}}{k(k+1)(k+2)}.
+\]
+
+Express your answer in the simplest exact form (using \(\log 2\) if necessary).",2*log(2) - 5/4,Member 3,"Split into partial fractions, then use the alternating harmonic series for log 2."
+main-math-checker-s20261023-deepinfra:r002-p00,"Evaluate the sum
+\[
+S=\sum_{k=0}^{200}\frac{\binom{200}{k}}{k+1}
+\]
+and express your answer in the simplest exact form.",(2^201 - 1)/201,Member 1,Integrate (1+x)^200 from 0 to 1.
+main-math-checker-s20261023-deepinfra:r007-p00,"Three identical 1 × 2 dominoes must be placed either horizontally or vertically to completely cover a 3 × 20 rectangular chessboard, with no overlaps or gaps.  
+How many distinct tilings of the board are possible?",413403,Member 2,"The question says three dominoes, which cannot cover 60 squares. Assumes 30 dominoes. As written the answer would be 0."
+main-math-judge-deepinfra:r004-p03,"Consider all distinct permutations of the multiset \(\{A,A,B,B,C,C,D,D,E,E\}\).
+How many of these 10‑letter strings contain no adjacent pair of identical letters?",39480,Member 3,Inclusion-exclusion on the identical adjacent pairs.
+main-math-judge-deepinfra:r006-p01,"Let $S$ be the set of all eight‑digit sequences whose digits are chosen from the set $\{1,2,3,4\}$, each digit appearing at least once in the sequence.  Moreover, the sum of the eight digits of a sequence is exactly $20$.
+
+How many sequences belong to $S$?",6440,Member 1,Sum of arrangements over all digit counts that use each digit and total 20.
+main-math-judge-deepinfra:r007-p05,"How many distinct lattice paths exist from the point (0,0) to the point (10,10) on the integer grid, if in each step you may move either one unit to the right (east), one unit up (north), or one unit diagonally up‑right (both one unit right and one unit up together)?  A path is allowed only while staying on or below the diagonal \(y=x\) (that is, the path must never satisfy \(y>x\)).  Count all such paths.",1037718,Member 2,This is the large Schroder number for n = 10.
+main-math-judge-deepinfra:r008-p01,"On a standard 5 × 5 chessboard, we wish to place exactly 3 indistinguishable rooks so that no two rooks share a row or a column, and no rook lies on the main diagonal (the squares (1,1), (2,2), …, (5,5)).  
+How many distinct placements of the rooks satisfy these conditions? (Two placements are considered the same only if they place the rooks on the same set of squares; the rooks are indistinguishable.)",320,Member 3,Inclusion-exclusion on diagonal squares: 600 - 360 + 90 - 10.
+main-math-judge-deepinfra:r004-p04,You have 12 identical balls and 6 distinct boxes. In how many ways can all the balls be distributed so that each box contains at least one ball and no more than three balls?,141,Member 1,"Give each box 1 ball, then place 6 more with at most 2 extra per box: 462 - 336 + 15."
+main-math-judge-deepinfra:r003-p04,"How many distinct arrangements of eight queens can be placed on an 8 × 8 chessboard so that no two queens attack each other?  (Two arrangements are considered distinct if the queens occupy different squares, even if one arrangement can be obtained from the other by a rotation or a reflection of the board.)",92,Member 2,Standard result for the eight queens problem.
+main-math-judge-deepinfra:r001-p04,"A positive integer triple \((x,y,z)\) is said to satisfy the equation  
+
+\[
+\frac{1}{x}+\frac{1}{y}+\frac{1}{z}=1 .
+\]
+
+How many ordered triples of positive integers \((x,y,z)\) satisfy this equation?",10,Member 3,"Orderings of (3,3,3), (2,4,4) and (2,3,6): 1 + 3 + 6. The suggested value 4 is incorrect."
+main-math-judge-deepinfra:r007-p01,"Let \(f\colon\{1,2,3,4,5,6,7\}\to\{1,2,3\}\) be a function that is *onto* (its range is all of \(\{1,2,3\}\)).  
+How many such functions satisfy  
+\[
+f(1)\neq1,\qquad f(2)\neq2,\qquad f(3)\neq3\,?
+\]",552,Member 1,Inclusion-exclusion over the missed values and the forbidden assignments.
+main-math-judge-deepinfra:r005-p03,"Let $G$ be the complete bipartite graph $K_{3,4}$, having $3$ vertices on the left and $4$ on the right.  
+Each of the $12$ edges of $G$ must be colored independently with one of three colors: red, green, or blue.  
+A coloring is called *valid* if, for every vertex of $G$, the set of colors on the edges incident to that vertex contains at least two distinct colors.  
+How many valid colorings are possible?",296490,Member 2,Computer check of all 3^12 edge colorings.
+main-math-judge-deepinfra:r006-p04,"There are twelve distinct coins labeled 1, 2, … , 12.  
+You want to split them into three piles, each containing exactly four coins, so that the sum of the labels in **every** pile is an even number.  
+Two splittings are considered the same if one can be turned into the other merely by permuting the piles (no internal reorderings are considered different).  
+
+How many essentially distinct splittings satisfy the even‑sum condition?",1575,Member 3,"Odd labels per pile are (4,2,0) or (2,2,2): 225 + 1350."
+main-math-judge-s20261023-deepinfra:r004-p05,How many 4‑digit numbers written in base‑6 (i.e. digits from 0 to 5) have the first digit non‑zero and the sum of all four digits divisible by 5?,216,Member 1,"Since 6 leaves remainder 1 mod 5, this counts the multiples of 5 from 216 to 1295."
+main-math-judge-s20261023-deepinfra:r005-p00,"How many nonempty subsets of the set $\{1,2,\dots ,12\}$ satisfy all of the following conditions?
+
+* The subset contains no pair of consecutive integers.
+* The number of elements in the subset is even.
+* The sum of all elements in the subset is divisible by $5$.
+
+Provide the total number of such subsets.",37,Member 2,Computer check of all subsets of 1 to 12. The empty set is excluded.
+main-math-judge-s20261023-deepinfra:r004-p04,"A positive integer 100 is to be written as an ordered sum of the numbers 1, 2, and 3.  
+The order of the summands matters (for example, 1 + 2 + 1 is different from 1 + 1 + 2).  
+How many such ordered sums contain at least one 3?  
+Give your answer modulo 1000.",538,Member 3,"Compositions of 100 using 1, 2, 3 minus those using only 1, 2, taken mod 1000."
+main-math-judge-s20261023-deepinfra:r005-p02,"Let $S$ be the set of all positive integers $n\le 100$ for which $n$ divides $3^n+1$.  
+Find the sum of all elements of $S$.",63,Member 1,"The values of n are 1, 2, 10 and 50."
+main-math-judge-s20261023-deepinfra:r001-p01,"You have a board of size $2\times12$ (two rows and twelve columns).  
+You may cover it completely with the following tiles:
+
+* A $1\times2$ domino, which can be placed either horizontally or vertically.
+* A $2\times2$ square.
+
+Each tile must lie entirely on the board and tiles may not overlap.  
+Additionally, no two $2\times2$ squares may be placed side‑by‑side; that is, no two squares may share a common side (the only way this can happen on a $2$‑row board is if two squares occupy consecutive column pairs).
+
+How many distinct tilings of the board satisfy these conditions?",1891,Member 2,"Recurrence on the last tile, never allowing two squares in a row."
+main-math-judge-s20261023-deepinfra:r005-p04,"Let the 12 vertices of a regular 12-gon be colored with three colors.  
+No two adjacent vertices may receive the same color.  Two colorings are considered the same if one can be obtained from the other by a rotation of the polygon; reflections are treated as distinct.  
+How many distinct colorings satisfy these conditions?",352,Member 3,Burnside's lemma over the 12 rotations.
+main-math-judge-s20261023-deepinfra:r007-p00,"A cube has 6 faces.  Each face may be colored with one of 4 distinct colors.  No two faces that share an edge may have the same color.  
+Assume the six faces are distinguishable (i.e., rotations of the cube are considered different).  
+How many different colorings of the cube are possible?",96,Member 1,24 colorings use three colors and 72 use four.
+main-math-judge-s20261023-deepinfra:r008-p01,"Let a 3×3 array be filled with the nine distinct digits 1,2,…,9.  
+How many different arrays can be formed such that the sum of the entries in each of the three rows is a multiple of 3?",47952,Member 2,Rows are either the three residue classes (1296) or one digit from each class (46656).
+main-math-judge-s20261023-deepinfra:r001-p03,"Evaluate the sum
+\[
+S=\sum_{k=0}^{50} (-1)^k\binom{50}{k}\frac{1}{k+2}.
+\]
+What is the exact value of \(S\)?",1/2652,Member 3,The sum equals 1/(51 x 52).
+main-math-judge-s20261023-deepinfra:r005-p01,"How many ordered triples of integers \((x,\;y,\;z)\) satisfy
+\[
+x^{2}+y^{2}+z^{2}=1000?\]",144,Member 2,"Computer count of all integer solutions, including signs and order."
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,

@@ -12,3 +12,7 @@ __pycache__/
 # Raw datasets: commit only if the licence allows redistribution (see data/sources.json).
 # MedThink-Bench has no licence file -> do not redistribute; keep the hash in MANIFEST.json.
 data/raw/medthink/
+
+*.zip
+*.safetensors
+adapters/

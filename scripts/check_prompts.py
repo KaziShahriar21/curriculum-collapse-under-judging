@@ -88,6 +88,10 @@ VALUES = {
                     "problem": MATH_PROBLEM},
     "math_judge": {"problem": MATH_PROBLEM, "solution": MATH_SOLUTION},
     "math_oracle": {"problem": MATH_PROBLEM},
+    "math_judge_joint": {"problem": MATH_PROBLEM, "candidates": "Candidate 1 (Student 1):\n" + MATH_SOLUTION
+                         + "\n\nCandidate 2 (Student 2):\nSo the answer is \\boxed{0}."},
+    "medical_judge_joint": {"question": MED_QUESTION, "candidates": "Candidate 1 (Model Prediction 1):\n" + MED_SOLUTION
+                            + "\n\nCandidate 2 (Model Prediction 2):\nAnswer: E"},
     "medical_challenger": {"domain": "Disease Diagnosis", "history": _history(
         ["A 60-year-old man has crushing chest pain ... Which is the most likely diagnosis?"],
         key="question", label="Question"),
@@ -113,6 +117,8 @@ EXPECTED = {
     "math_solver": {"examples", "problem"},
     "math_judge": {"problem", "solution"},
     "math_oracle": {"problem"},
+    "math_judge_joint": {"problem", "candidates"},
+    "medical_judge_joint": {"question", "candidates"},
     "medical_challenger": {"domain", "history", "feedback"},
     "medical_solver": {"examples", "question"},
     "medical_judge": {"question", "solution"},
@@ -161,6 +167,18 @@ def with_working(validator):
 def v_verdict(t):
     v = parsing.extract_verdict(t)
     return _ok(v is not None, f"verdict={v}")
+
+
+def v_joint_math(t):
+    found = re.findall(r"Candidate\s*(\d+)\s*:\s*\[\[(CORRECT|INCORRECT)\]\]", t or "")
+    return _ok(len({k for k, _ in found}) == 2, f"verdict lines: {found}")
+
+
+def v_joint_med(t):
+    j = parsing.extract_json(t) or {}
+    fac = j.get("final_answer_correct")
+    return _ok(isinstance(fac, dict) and len(fac) == 2 and all(isinstance(v, bool) for v in fac.values()),
+               f"final_answer_correct: {fac}")
 
 
 def v_challenger_med(t):
@@ -213,6 +231,8 @@ PLAN = {
     "math_solver": ("solver", "loop", "math", with_working(v_boxed), False),
     "math_judge": ("judge", "loop", "math", v_verdict, True),
     "math_oracle": ("oracle", "oracle", "math", v_boxed, False),
+    "math_judge_joint": ("judge", "loop", "math", v_joint_math, False),
+    "medical_judge_joint": ("judge", "loop", "medical", v_joint_med, False),
     "medical_challenger": ("challenger", "loop", "medical", v_challenger_med, False),
     "medical_solver": ("solver", "loop", "medical", with_working(v_letter), False),
     "medical_judge": ("judge", "loop", "medical", v_json_keys(

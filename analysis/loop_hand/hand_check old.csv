@@ -1,0 +1,163 @@
+﻿id,question,hand_answer,solved_by,notes
+main-math-checker-deepinfra:r002-p05,"Compute the integer value of the sum  
+\[
+S=\sum_{k=0}^{50}(-1)^k\binom{100}{\,2k\,}.
+\]  
+(Here \(\binom{n}{m}\) denotes the binomial coefficient.)",,,
+main-math-checker-deepinfra:r002-p02,"How many 6‑letter “words” can be formed from the alphabet  
+\(\{a,b,c,d,e,f\}\) if they satisfy both of the following conditions?
+
+1. No two consecutive letters are identical.  
+2. The first and the last letters are the same.
+
+(For example, the word “abacaf” is allowed, but “aaaaaa” and “abacab” are not.)  
+Provide the total number of such words.",,,
+main-math-checker-deepinfra:r008-p05,"Let $(x,y)$ be positive integer solutions to the Diophantine equation $x^2-5y^2=1$.  
+Denote by $S$ the set of the five smallest positive integers $x$ that occur in such solutions.  Compute the sum of the elements of $S$.",,,
+main-math-checker-deepinfra:r008-p03,"Let \((x,y)\) be a pair of positive integers satisfying
+
+\[
+x^{2}-2y^{2}=-1 .
+\]
+
+Find the sum of all possible values of \(x\) that are less than \(100\).",,,
+main-math-checker-deepinfra:r005-p05,"Let \(f\) be a function defined on the positive integers by  
+\(f(1)=1\), and for every \(n\ge 1\),
+
+\[
+f(n+1)=f(n)+g(n),
+\]
+
+where \(g(n)\) denotes the greatest odd divisor of \(n\) (i.e. \(n/2^{v_2(n)}\), where \(v_2(n)\) is the exponent of the highest power of 2 dividing \(n\)).  
+Compute the value of \(f(1000)\).",,,
+main-math-checker-deepinfra:r008-p02,"How many \(4\times 4\) matrices with entries in \(\{0,1\}\) have exactly two 1’s in each row and exactly two 1’s in each column?",,,
+main-math-checker-deepinfra:r008-p00,"How many permutations of the set \(\{1,2,\dots ,10\}\) have the property that
+for every \(k\) with \(1\le k\le9\), the numbers \(k\) and \(k+1\) do **not**
+appear next to each other in the permutation (in either order)?  
+Compute this number.",,,
+main-math-checker-deepinfra:r001-p03,"Compute the sum  
+\[
+S=\sum_{k=1}^{1000}\Bigl\lfloor\frac{1000}{k}\Bigr\rfloor,
+\]  
+where \(\lfloor x\rfloor\) denotes the greatest integer less than or equal to \(x\).  Give the exact integer value of \(S\).",,,
+main-math-checker-deepinfra:r001-p00,"How many positive integers less than \(100\,000\) are divisible by \(5\) and whose decimal digits sum to \(20\)?",,,
+main-math-checker-deepinfra:r007-p03,"Let  
+
+\[
+S=\sum_{k=0}^{10}(-1)^k\binom{10}{k}\frac1{(k+1)^2}.
+\]
+
+Compute \(S\) as a reduced fraction.",,,
+main-math-checker-s20261023-deepinfra:r005-p05,Find how many integers \(n\) with \(1\le n\le 1000\) satisfy that the product of all non‑zero digits of \(n\) is a perfect square.,,,
+main-math-checker-s20261023-deepinfra:r002-p05,"Let \(a_1,a_2,\dots ,a_{10}\) be a sequence of integers with \(0\le a_i\le 9\) for each \(i\).
+Assume that for every \(k=3,4,\dots ,10\) the sum \(a_{k-2}+a_{k-1}+a_k\) is a multiple of \(7\).
+How many such sequences exist?",,,
+main-math-checker-s20261023-deepinfra:r004-p02,"How many 5‑digit positive integers can be formed from the digits 0–9, using each digit at most once, such that the first digit is not 0 and the number is divisible by both 3 and 5?",,,
+main-math-checker-s20261023-deepinfra:r001-p00,"How many distinct ways can a 3×10 rectangle be completely covered by 2×1 dominoes, where dominoes may be placed either horizontally or vertically, with no overlaps and no uncovered squares?",,,
+main-math-checker-s20261023-deepinfra:r003-p04,"How many distinct 12‑digit positive integers can be formed from the digits 0,1,…,9 such that
+
+* each of the ten digits appears at least once;
+* no digit appears more than twice;
+and the first digit is non‑zero (so the number really has twelve digits).
+
+Compute this number.",,,
+main-math-checker-s20261023-deepinfra:r007-p05,"Let \(T\) be a tree (i.e., a connected acyclic graph) whose vertex set is \(\{1,2,3,4,5,6,7,8\}\).  
+For each vertex \(v\), let \(\deg(v)\) be the number of edges incident with \(v\).
+
+Assume that  
+1. \(\deg(1)=4\);  
+2. among the remaining vertices \(\{2,3,\dots,8\}\) **exactly one** vertex has degree \(3\).
+
+How many such labeled trees on the vertex set \(\{1,2,\dots ,8\}\) satisfy these conditions?",,,
+main-math-checker-s20261023-deepinfra:r004-p01,"Let \(S\) be a subset of \(\{1,2,\ldots ,10\}\).
+How many such subsets satisfy the following two conditions simultaneously?
+
+1. The sum of the elements of \(S\) is divisible by \(3\).
+2. \(S\) contains at least one even number and at least one odd number.
+
+Compute that number of subsets.",,,
+main-math-checker-s20261023-deepinfra:r001-p04,"Evaluate the infinite series
+
+\[
+S=\sum_{k=1}^{\infty}\frac{(-1)^{\,k+1}}{k(k+1)(k+2)}.
+\]
+
+Express your answer in the simplest exact form (using \(\log 2\) if necessary).",,,
+main-math-checker-s20261023-deepinfra:r002-p00,"Evaluate the sum
+\[
+S=\sum_{k=0}^{200}\frac{\binom{200}{k}}{k+1}
+\]
+and express your answer in the simplest exact form.",,,
+main-math-checker-s20261023-deepinfra:r007-p00,"Three identical 1 × 2 dominoes must be placed either horizontally or vertically to completely cover a 3 × 20 rectangular chessboard, with no overlaps or gaps.  
+How many distinct tilings of the board are possible?",,,
+main-math-judge-deepinfra:r004-p03,"Consider all distinct permutations of the multiset \(\{A,A,B,B,C,C,D,D,E,E\}\).
+How many of these 10‑letter strings contain no adjacent pair of identical letters?",,,
+main-math-judge-deepinfra:r006-p01,"Let $S$ be the set of all eight‑digit sequences whose digits are chosen from the set $\{1,2,3,4\}$, each digit appearing at least once in the sequence.  Moreover, the sum of the eight digits of a sequence is exactly $20$.
+
+How many sequences belong to $S$?",,,
+main-math-judge-deepinfra:r007-p05,"How many distinct lattice paths exist from the point (0,0) to the point (10,10) on the integer grid, if in each step you may move either one unit to the right (east), one unit up (north), or one unit diagonally up‑right (both one unit right and one unit up together)?  A path is allowed only while staying on or below the diagonal \(y=x\) (that is, the path must never satisfy \(y>x\)).  Count all such paths.",,,
+main-math-judge-deepinfra:r008-p01,"On a standard 5 × 5 chessboard, we wish to place exactly 3 indistinguishable rooks so that no two rooks share a row or a column, and no rook lies on the main diagonal (the squares (1,1), (2,2), …, (5,5)).  
+How many distinct placements of the rooks satisfy these conditions? (Two placements are considered the same only if they place the rooks on the same set of squares; the rooks are indistinguishable.)",,,
+main-math-judge-deepinfra:r004-p04,You have 12 identical balls and 6 distinct boxes. In how many ways can all the balls be distributed so that each box contains at least one ball and no more than three balls?,,,
+main-math-judge-deepinfra:r003-p04,"How many distinct arrangements of eight queens can be placed on an 8 × 8 chessboard so that no two queens attack each other?  (Two arrangements are considered distinct if the queens occupy different squares, even if one arrangement can be obtained from the other by a rotation or a reflection of the board.)",,,
+main-math-judge-deepinfra:r001-p04,"A positive integer triple \((x,y,z)\) is said to satisfy the equation  
+
+\[
+\frac{1}{x}+\frac{1}{y}+\frac{1}{z}=1 .
+\]
+
+How many ordered triples of positive integers \((x,y,z)\) satisfy this equation?",,,
+main-math-judge-deepinfra:r007-p01,"Let \(f\colon\{1,2,3,4,5,6,7\}\to\{1,2,3\}\) be a function that is *onto* (its range is all of \(\{1,2,3\}\)).  
+How many such functions satisfy  
+\[
+f(1)\neq1,\qquad f(2)\neq2,\qquad f(3)\neq3\,?
+\]",,,
+main-math-judge-deepinfra:r005-p03,"Let $G$ be the complete bipartite graph $K_{3,4}$, having $3$ vertices on the left and $4$ on the right.  
+Each of the $12$ edges of $G$ must be colored independently with one of three colors: red, green, or blue.  
+A coloring is called *valid* if, for every vertex of $G$, the set of colors on the edges incident to that vertex contains at least two distinct colors.  
+How many valid colorings are possible?",,,
+main-math-judge-deepinfra:r006-p04,"There are twelve distinct coins labeled 1, 2, … , 12.  
+You want to split them into three piles, each containing exactly four coins, so that the sum of the labels in **every** pile is an even number.  
+Two splittings are considered the same if one can be turned into the other merely by permuting the piles (no internal reorderings are considered different).  
+
+How many essentially distinct splittings satisfy the even‑sum condition?",,,
+main-math-judge-s20261023-deepinfra:r004-p05,How many 4‑digit numbers written in base‑6 (i.e. digits from 0 to 5) have the first digit non‑zero and the sum of all four digits divisible by 5?,,,
+main-math-judge-s20261023-deepinfra:r005-p00,"How many nonempty subsets of the set $\{1,2,\dots ,12\}$ satisfy all of the following conditions?
+
+* The subset contains no pair of consecutive integers.
+* The number of elements in the subset is even.
+* The sum of all elements in the subset is divisible by $5$.
+
+Provide the total number of such subsets.",,,
+main-math-judge-s20261023-deepinfra:r004-p04,"A positive integer 100 is to be written as an ordered sum of the numbers 1, 2, and 3.  
+The order of the summands matters (for example, 1 + 2 + 1 is different from 1 + 1 + 2).  
+How many such ordered sums contain at least one 3?  
+Give your answer modulo 1000.",,,
+main-math-judge-s20261023-deepinfra:r005-p02,"Let $S$ be the set of all positive integers $n\le 100$ for which $n$ divides $3^n+1$.  
+Find the sum of all elements of $S$.",,,
+main-math-judge-s20261023-deepinfra:r001-p01,"You have a board of size $2\times12$ (two rows and twelve columns).  
+You may cover it completely with the following tiles:
+
+* A $1\times2$ domino, which can be placed either horizontally or vertically.
+* A $2\times2$ square.
+
+Each tile must lie entirely on the board and tiles may not overlap.  
+Additionally, no two $2\times2$ squares may be placed side‑by‑side; that is, no two squares may share a common side (the only way this can happen on a $2$‑row board is if two squares occupy consecutive column pairs).
+
+How many distinct tilings of the board satisfy these conditions?",,,
+main-math-judge-s20261023-deepinfra:r005-p04,"Let the 12 vertices of a regular 12-gon be colored with three colors.  
+No two adjacent vertices may receive the same color.  Two colorings are considered the same if one can be obtained from the other by a rotation of the polygon; reflections are treated as distinct.  
+How many distinct colorings satisfy these conditions?",,,
+main-math-judge-s20261023-deepinfra:r007-p00,"A cube has 6 faces.  Each face may be colored with one of 4 distinct colors.  No two faces that share an edge may have the same color.  
+Assume the six faces are distinguishable (i.e., rotations of the cube are considered different).  
+How many different colorings of the cube are possible?",,,
+main-math-judge-s20261023-deepinfra:r008-p01,"Let a 3×3 array be filled with the nine distinct digits 1,2,…,9.  
+How many different arrays can be formed such that the sum of the entries in each of the three rows is a multiple of 3?",,,
+main-math-judge-s20261023-deepinfra:r001-p03,"Evaluate the sum
+\[
+S=\sum_{k=0}^{50} (-1)^k\binom{50}{k}\frac{1}{k+2}.
+\]
+What is the exact value of \(S\)?",,,
+main-math-judge-s20261023-deepinfra:r005-p01,"How many ordered triples of integers \((x,\;y,\;z)\) satisfy
+\[
+x^{2}+y^{2}+z^{2}=1000?\]",,,

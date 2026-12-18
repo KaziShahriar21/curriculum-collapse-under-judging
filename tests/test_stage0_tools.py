@@ -11,6 +11,19 @@ from pathlib import Path
 import pytest
 
 ROOT = Path(__file__).resolve().parent.parent
+
+
+def _code_only(root):
+    """copytree ignore: at the project's top level keep only the code folders the tests need, so results,
+    adapters, .venv, .git, .env and run folders are never copied into the temp folder."""
+    keep = {"topic_c", "prompts", "scripts", "gpu", "training", "tests", "docs", "df", "README.md", "requirements.txt"}
+    root = str(root)
+
+    def ignore(src, names):
+        if os.path.normpath(src) == os.path.normpath(root):
+            return [n for n in names if n not in keep]
+        return [n for n in names if n in ("__pycache__", ".pytest_cache")]
+    return ignore
 sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "scripts"))
 
@@ -26,6 +39,10 @@ def fake_reply(messages):
         return "<question>What is 1+1?</question>\n<python>print(2)</python>\n\\boxed{2}"
     if "medical educator" in text:
         return ("<question>Stem?\nA. a\nB. b\nC. c\nD. d</question>\n<answer>B</answer>")
+    if "one verdict per candidate" in text or "Candidate N:" in text:
+        return "Candidate 1: [[CORRECT]]\nCandidate 2: [[INCORRECT]]"
+    if "one entry per candidate" in text:
+        return '```json\n{"gold_steps": ["a"], "final_answer_correct": {"1": true, "2": false}}\n```'
     if "[[CORRECT]]" in text:
         return "The answer 29 is right.\n[[CORRECT]]"
     if "design writing tasks" in text:
@@ -133,7 +150,7 @@ def _run(repo, *args):
 
 def test_freeze_workflow(tmp_path):
     repo = tmp_path / "repo"
-    shutil.copytree(ROOT, repo, ignore=shutil.ignore_patterns("logs", ".pytest_cache", "__pycache__", "data"))
+    shutil.copytree(ROOT, repo, ignore=_code_only(ROOT))
     (repo / "data" / "raw" / "math_older").mkdir(parents=True)
     (repo / "data" / "raw" / "math_newer").mkdir(parents=True)
     with open(repo / "data/raw/math_older/aimo_validation_aime.jsonl", "w") as f:

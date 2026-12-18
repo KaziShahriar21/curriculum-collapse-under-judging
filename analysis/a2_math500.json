@@ -1,0 +1,602 @@
+[
+ {
+  "id": "test/intermediate_algebra/966.json",
+  "gold": "16",
+  "level": 5,
+  "oracle": "16"
+ },
+ {
+  "id": "test/algebra/518.json",
+  "gold": "\\frac 34",
+  "level": 3,
+  "oracle": "\\frac{3}{4}"
+ },
+ {
+  "id": "test/intermediate_algebra/1508.json",
+  "gold": "-1",
+  "level": 5,
+  "oracle": "-1"
+ },
+ {
+  "id": "test/precalculus/96.json",
+  "gold": "\\frac{7}{4}",
+  "level": 3,
+  "oracle": "\\dfrac{7}{4}"
+ },
+ {
+  "id": "test/algebra/109.json",
+  "gold": "0",
+  "level": 2,
+  "oracle": "0"
+ },
+ {
+  "id": "test/counting_and_probability/765.json",
+  "gold": "110",
+  "level": 5,
+  "oracle": "110"
+ },
+ {
+  "id": "test/intermediate_algebra/752.json",
+  "gold": "3",
+  "level": 1,
+  "oracle": "3"
+ },
+ {
+  "id": "test/prealgebra/1834.json",
+  "gold": "\\sqrt{53}",
+  "level": 4,
+  "oracle": "\\sqrt{53}"
+ },
+ {
+  "id": "test/prealgebra/1865.json",
+  "gold": "12",
+  "level": 4,
+  "oracle": "12^{\\text{th}}\\text{ grade}"
+ },
+ {
+  "id": "test/number_theory/612.json",
+  "gold": "2",
+  "level": 1,
+  "oracle": "2"
+ },
+ {
+  "id": "test/precalculus/742.json",
+  "gold": "\\frac{9}{100}",
+  "level": 2,
+  "oracle": "\\frac{9}{100}"
+ },
+ {
+  "id": "test/geometry/465.json",
+  "gold": "120",
+  "level": 4,
+  "oracle": "150"
+ },
+ {
+  "id": "test/geometry/1108.json",
+  "gold": "(2,4)",
+  "level": 2,
+  "oracle": "(2, 4)"
+ },
+ {
+  "id": "test/intermediate_algebra/1791.json",
+  "gold": "-\\frac{3}{8}",
+  "level": 5,
+  "oracle": "-\\dfrac{3}{8}"
+ },
+ {
+  "id": "test/geometry/802.json",
+  "gold": "12",
+  "level": 2,
+  "oracle": "12"
+ },
+ {
+  "id": "test/number_theory/686.json",
+  "gold": "4",
+  "level": 2,
+  "oracle": "4"
+ },
+ {
+  "id": "test/algebra/1960.json",
+  "gold": "9",
+  "level": 4,
+  "oracle": "9"
+ },
+ {
+  "id": "test/number_theory/737.json",
+  "gold": "284",
+  "level": 5,
+  "oracle": "284"
+ },
+ {
+  "id": "test/geometry/477.json",
+  "gold": "216",
+  "level": 3,
+  "oracle": "216"
+ },
+ {
+  "id": "test/geometry/283.json",
+  "gold": "8",
+  "level": 4,
+  "oracle": "8"
+ },
+ {
+  "id": "test/intermediate_algebra/1462.json",
+  "gold": "331",
+  "level": 5,
+  "oracle": "331"
+ },
+ {
+  "id": "test/intermediate_algebra/1992.json",
+  "gold": "(0,9) \\cup (9,36)",
+  "level": 4,
+  "oracle": "(0,9)\\cup(9,36)"
+ },
+ {
+  "id": "test/prealgebra/1924.json",
+  "gold": "2k+2",
+  "level": 2,
+  "oracle": "2k+2"
+ },
+ {
+  "id": "test/number_theory/427.json",
+  "gold": "25",
+  "level": 5,
+  "oracle": "25"
+ },
+ {
+  "id": "test/number_theory/22.json",
+  "gold": "2",
+  "level": 3,
+  "oracle": "3"
+ },
+ {
+  "id": "test/algebra/2251.json",
+  "gold": "3",
+  "level": 2,
+  "oracle": "3"
+ },
+ {
+  "id": "test/algebra/1814.json",
+  "gold": "143",
+  "level": 2,
+  "oracle": "143"
+ },
+ {
+  "id": "test/intermediate_algebra/1063.json",
+  "gold": "1+274i",
+  "level": 4,
+  "oracle": "\\,1+274i\\,"
+ },
+ {
+  "id": "test/intermediate_algebra/1849.json",
+  "gold": "501",
+  "level": 5,
+  "oracle": "501"
+ },
+ {
+  "id": "test/intermediate_algebra/1126.json",
+  "gold": "16",
+  "level": 4,
+  "oracle": "16"
+ },
+ {
+  "id": "test/algebra/1425.json",
+  "gold": "2",
+  "level": 2,
+  "oracle": "2"
+ },
+ {
+  "id": "test/algebra/873.json",
+  "gold": "33",
+  "level": 4,
+  "oracle": "33"
+ },
+ {
+  "id": "test/geometry/538.json",
+  "gold": "(8,-2)",
+  "level": 4,
+  "oracle": "(8,-2)"
+ },
+ {
+  "id": "test/prealgebra/2019.json",
+  "gold": "4.5",
+  "level": 2,
+  "oracle": "4.5"
+ },
+ {
+  "id": "test/counting_and_probability/282.json",
+  "gold": "\\frac{1}{2}",
+  "level": 4,
+  "oracle": "\\frac12"
+ },
+ {
+  "id": "test/intermediate_algebra/1405.json",
+  "gold": "16 \\sqrt{3}",
+  "level": 4,
+  "oracle": "16\\sqrt{3}"
+ },
+ {
+  "id": "test/prealgebra/954.json",
+  "gold": "10",
+  "level": 5,
+  "oracle": "10"
+ },
+ {
+  "id": "test/algebra/1837.json",
+  "gold": "5",
+  "level": 5,
+  "oracle": "5"
+ },
+ {
+  "id": "test/number_theory/156.json",
+  "gold": "13",
+  "level": 4,
+  "oracle": "13"
+ },
+ {
+  "id": "test/number_theory/368.json",
+  "gold": "4343_6",
+  "level": 3,
+  "oracle": "4343_6"
+ },
+ {
+  "id": "test/intermediate_algebra/1300.json",
+  "gold": "16",
+  "level": 3,
+  "oracle": "16"
+ },
+ {
+  "id": "test/algebra/291.json",
+  "gold": "\\frac{2}{3}",
+  "level": 5,
+  "oracle": "\\dfrac{2}{3}"
+ },
+ {
+  "id": "test/number_theory/183.json",
+  "gold": "14",
+  "level": 3,
+  "oracle": "14"
+ },
+ {
+  "id": "test/number_theory/1002.json",
+  "gold": "1440",
+  "level": 5,
+  "oracle": "1440"
+ },
+ {
+  "id": "test/algebra/661.json",
+  "gold": "36",
+  "level": 3,
+  "oracle": "36"
+ },
+ {
+  "id": "test/prealgebra/378.json",
+  "gold": "10",
+  "level": 4,
+  "oracle": "10"
+ },
+ {
+  "id": "test/counting_and_probability/430.json",
+  "gold": "\\frac{1}{3}",
+  "level": 4,
+  "oracle": "\\dfrac13"
+ },
+ {
+  "id": "test/algebra/1332.json",
+  "gold": "9",
+  "level": 3,
+  "oracle": "9"
+ },
+ {
+  "id": "test/prealgebra/1436.json",
+  "gold": "6",
+  "level": 4,
+  "oracle": "6"
+ },
+ {
+  "id": "test/number_theory/769.json",
+  "gold": "9",
+  "level": 5,
+  "oracle": "9"
+ },
+ {
+  "id": "test/geometry/947.json",
+  "gold": "-\\frac{24}{25}",
+  "level": 5,
+  "oracle": "-\\dfrac{24}{25}"
+ },
+ {
+  "id": "test/algebra/1004.json",
+  "gold": "4",
+  "level": 1,
+  "oracle": "4"
+ },
+ {
+  "id": "test/precalculus/1056.json",
+  "gold": "288 \\pi",
+  "level": 4,
+  "oracle": "288\\pi"
+ },
+ {
+  "id": "test/algebra/170.json",
+  "gold": "11",
+  "level": 3,
+  "oracle": "11"
+ },
+ {
+  "id": "test/precalculus/1201.json",
+  "gold": "11",
+  "level": 3,
+  "oracle": "11"
+ },
+ {
+  "id": "test/algebra/2780.json",
+  "gold": "\\$18.90",
+  "level": 5,
+  "oracle": "18.90"
+ },
+ {
+  "id": "test/prealgebra/1044.json",
+  "gold": "5.4 \\text{ cents}",
+  "level": 5,
+  "oracle": "5.4"
+ },
+ {
+  "id": "test/intermediate_algebra/1168.json",
+  "gold": "16",
+  "level": 2,
+  "oracle": "16"
+ },
+ {
+  "id": "test/intermediate_algebra/1217.json",
+  "gold": "x^5 - x^4 + x^3 - x^2 + x - 1",
+  "level": 2,
+  "oracle": "x^{5}-x^{4}+x^{3}-x^{2}+x-1"
+ },
+ {
+  "id": "test/intermediate_algebra/894.json",
+  "gold": "2",
+  "level": 3,
+  "oracle": "2"
+ },
+ {
+  "id": "test/intermediate_algebra/1422.json",
+  "gold": "4",
+  "level": 3,
+  "oracle": "4"
+ },
+ {
+  "id": "test/intermediate_algebra/1410.json",
+  "gold": "\\frac65",
+  "level": 2,
+  "oracle": "\\dfrac{6}{5}"
+ },
+ {
+  "id": "test/geometry/434.json",
+  "gold": "28",
+  "level": 1,
+  "oracle": "68"
+ },
+ {
+  "id": "test/counting_and_probability/666.json",
+  "gold": "225",
+  "level": 2,
+  "oracle": "225"
+ },
+ {
+  "id": "test/intermediate_algebra/1779.json",
+  "gold": "15",
+  "level": 4,
+  "oracle": "15"
+ },
+ {
+  "id": "test/algebra/892.json",
+  "gold": "2",
+  "level": 5,
+  "oracle": "2"
+ },
+ {
+  "id": "test/number_theory/132.json",
+  "gold": "0",
+  "level": 1,
+  "oracle": "0"
+ },
+ {
+  "id": "test/algebra/1349.json",
+  "gold": "\\text{Evelyn}",
+  "level": 2,
+  "oracle": "\\text{Evelyn}"
+ },
+ {
+  "id": "test/geometry/473.json",
+  "gold": "864 \\mbox{ inches}^2",
+  "level": 4,
+  "oracle": "864"
+ },
+ {
+  "id": "test/prealgebra/572.json",
+  "gold": "0.15",
+  "level": 2,
+  "oracle": "0.15"
+ },
+ {
+  "id": "test/counting_and_probability/339.json",
+  "gold": "12",
+  "level": 4,
+  "oracle": "12"
+ },
+ {
+  "id": "test/intermediate_algebra/690.json",
+  "gold": "(1,-16,-4,43)",
+  "level": 4,
+  "oracle": "(1,\\,-16,\\,-4,\\,43)"
+ },
+ {
+  "id": "test/intermediate_algebra/662.json",
+  "gold": "1 \\pm \\sqrt{19}",
+  "level": 5,
+  "oracle": "1-\\sqrt{19},\\;1+\\sqrt{19}"
+ },
+ {
+  "id": "test/precalculus/356.json",
+  "gold": "y = -2x",
+  "level": 3,
+  "oracle": "y = -2x"
+ },
+ {
+  "id": "test/algebra/351.json",
+  "gold": "2",
+  "level": 3,
+  "oracle": "2"
+ },
+ {
+  "id": "test/intermediate_algebra/149.json",
+  "gold": "22",
+  "level": 1,
+  "oracle": "22"
+ },
+ {
+  "id": "test/prealgebra/105.json",
+  "gold": "\\text{east}",
+  "level": 1,
+  "oracle": "\\text{East}"
+ },
+ {
+  "id": "test/geometry/702.json",
+  "gold": "160",
+  "level": 5,
+  "oracle": "160\\text{ meters}"
+ },
+ {
+  "id": "test/precalculus/881.json",
+  "gold": "\\begin{pmatrix} -18 \\\\ -49 \\\\ 96 \\end{pmatrix}",
+  "level": 4,
+  "oracle": "\\begin{pmatrix}-18\\\\-49\\\\96\\end{pmatrix}"
+ },
+ {
+  "id": "test/geometry/627.json",
+  "gold": "17",
+  "level": 4,
+  "oracle": "17"
+ },
+ {
+  "id": "test/algebra/1519.json",
+  "gold": "\\frac{\\sqrt{3}}{3}",
+  "level": 3,
+  "oracle": "\\dfrac{\\sqrt3}{3}"
+ },
+ {
+  "id": "test/prealgebra/1298.json",
+  "gold": "15x - 80",
+  "level": 2,
+  "oracle": "15x - 80"
+ },
+ {
+  "id": "test/geometry/843.json",
+  "gold": "6\\sqrt{2}",
+  "level": 3,
+  "oracle": "6\\sqrt{2}"
+ },
+ {
+  "id": "test/prealgebra/2086.json",
+  "gold": "40",
+  "level": 4,
+  "oracle": "40"
+ },
+ {
+  "id": "test/prealgebra/1353.json",
+  "gold": "4",
+  "level": 5,
+  "oracle": "4"
+ },
+ {
+  "id": "test/algebra/2046.json",
+  "gold": "x^3+3x-6",
+  "level": 3,
+  "oracle": "x^3+3x-6"
+ },
+ {
+  "id": "test/intermediate_algebra/121.json",
+  "gold": "64",
+  "level": 4,
+  "oracle": "64"
+ },
+ {
+  "id": "test/geometry/353.json",
+  "gold": "\\sqrt{5}",
+  "level": 4,
+  "oracle": "\\sqrt{5}"
+ },
+ {
+  "id": "test/geometry/965.json",
+  "gold": "28",
+  "level": 5,
+  "oracle": "28"
+ },
+ {
+  "id": "test/counting_and_probability/1009.json",
+  "gold": "28",
+  "level": 5,
+  "oracle": "28"
+ },
+ {
+  "id": "test/counting_and_probability/159.json",
+  "gold": "28800",
+  "level": 5,
+  "oracle": "28800"
+ },
+ {
+  "id": "test/counting_and_probability/870.json",
+  "gold": "\\frac{1}{3}",
+  "level": 5,
+  "oracle": "\\dfrac13"
+ },
+ {
+  "id": "test/precalculus/1291.json",
+  "gold": "1 - 12i",
+  "level": 3,
+  "oracle": "1 - 12i"
+ },
+ {
+  "id": "test/counting_and_probability/188.json",
+  "gold": "\\frac{1}{2}",
+  "level": 5,
+  "oracle": "\\frac12"
+ },
+ {
+  "id": "test/algebra/187.json",
+  "gold": "3",
+  "level": 4,
+  "oracle": "3"
+ },
+ {
+  "id": "test/number_theory/13.json",
+  "gold": "64",
+  "level": 5,
+  "oracle": "64"
+ },
+ {
+  "id": "test/precalculus/1300.json",
+  "gold": "\\begin{pmatrix} -1/3 \\\\ 2/3 \\\\ 5/3 \\end{pmatrix}",
+  "level": 3,
+  "oracle": "\\begin{pmatrix} -\\frac13 \\\\[4pt] \\frac23 \\\\[4pt] \\frac53 \\end{pmatrix}"
+ },
+ {
+  "id": "test/prealgebra/1297.json",
+  "gold": "9",
+  "level": 5,
+  "oracle": "9"
+ },
+ {
+  "id": "test/number_theory/838.json",
+  "gold": "6",
+  "level": 5,
+  "oracle": "6"
+ },
+ {
+  "id": "test/intermediate_algebra/2046.json",
+  "gold": "2",
+  "level": 2,
+  "oracle": "x=2"
+ }
+]

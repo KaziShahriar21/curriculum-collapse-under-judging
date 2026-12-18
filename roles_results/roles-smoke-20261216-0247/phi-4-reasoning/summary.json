@@ -1,0 +1,33 @@
+{
+ "model": "phi-4-reasoning",
+ "hf": "microsoft/Phi-4-reasoning",
+ "preset": "smoke",
+ "tasks": {
+  "judge": {
+   "n": 12,
+   "seconds": 530.912011384964,
+   "cut_off": 8,
+   "errors": 0,
+   "mean_out_tokens": 11714,
+   "finished_without_think_close": 0
+  },
+  "solver": {
+   "n": 16,
+   "seconds": 97.93187379837036,
+   "cut_off": 0,
+   "errors": 0,
+   "mean_out_tokens": 1823,
+   "finished_without_think_close": 0
+  },
+  "challenger": {
+   "n": 3,
+   "seconds": 419.17331290245056,
+   "cut_off": 2,
+   "errors": 0,
+   "mean_out_tokens": 16075,
+   "finished_without_think_close": 0
+  }
+ },
+ "load_seconds": 210.08202028274536,
+ "total_seconds": 1264.1361391544342
+}

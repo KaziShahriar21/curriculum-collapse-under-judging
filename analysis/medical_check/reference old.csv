@@ -1,0 +1,311 @@
+﻿id,question,reference_answer,source,reason,answered_by,citation_ok,checked_by
+main-medical-judge-deepinfra:r002-p03,"In City X, 30 % of women aged 25–40 years use indoor tanning facilities. Epidemiologic studies show that indoor tanning increases breast cancer risk with a relative risk of 1.3 compared to non‑tanners. The age‑specific incidence of breast cancer in this population is 240 cases per 100 000 women per year. How many new breast cancer cases per 100 000 women per year could be attributed to indoor tanning?
+
+A. 10  
+B. 20  
+C. 30  
+D. 40",B,"Population attributable fraction (Levin's formula); any epidemiology text, e.g. Rothman, Modern Epidemiology, 3rd ed., ch. 4","PAF = 0.3x0.3/(1+0.3x0.3) = 0.083; 0.083 x 240 = 19.8, about 20. Reading 240 as the rate in non-tanners gives 21.6, still B. The tanning-breast cancer link is fictional, but the arithmetic holds.","Claude (claude-opus-5-5), blind (question and options only), 7 Dec 2026; PMIDs resolved in PubMed",,
+main-medical-judge-deepinfra:r002-p00,"A 72‑year‑old man with heart failure (EF 30%) was admitted for an acute decompensation and placed on an IV furosemide infusion. Over the next 48 hours his urine output dropped to <400 mL/day, he developed mild hypotension (BP 90/55 mmHg), and appeared confused. Laboratory studies are as follows:
+
+* Serum creatinine 3.8 mg/dL  
+* BUN 75 mg/dL  
+* Serum sodium 140 mEq/L, chloride 102 mEq/L  
+* Urinalysis: specific gravity 1.010, color yellow, no protein  
+* Urine electrolytes: Na⁺ = 80 mEq/L, K⁺ = 35 mEq/L, # = 120 mg/dL, Cr = 12 mg/dL, Urea = 60 mg/dL  
+
+Calculated indices: FeNa = 1.8 %, FeUrea = 25 %.  
+Which of the following is the most likely explanation for this patient’s acute kidney injury?
+
+A. Acute tubular necrosis  
+B. Prerenal azotemia due to volume depletion  
+C. Acute interstitial nephritis  
+D. Obstructive uropathy  
+E. Acute glomerulonephritis",B,"Carvounis CP et al. Kidney Int 2002;62:2223-9, PMID 12427149","On diuretics, FeNa is unreliable; FeUrea below 35% points to prerenal AKI (here 25%), with hypotension after IV furosemide. Moderate confidence: urine SG 1.010 could suggest ATN.","Claude (claude-opus-5-5), blind (question and options only), 7 Dec 2026; PMIDs resolved in PubMed",,
+main-medical-judge-deepinfra:r008-p02,"A 66‑year‑old man presents to the emergency department with sudden onset sharp right chest pain radiating to his back and dyspnea. His history includes long‑term COPD on inhaled corticosteroids and oxygen therapy, hypertension, type 2 diabetes mellitus on metformin, and a laparoscopic appendectomy performed 5 days ago. On examination he is febrile (no fever), tachycardic (HR 112 bpm), blood pressure 138/78 mm Hg, respiratory rate 24/min, and oxygen saturation 93 % on room air. He has mild swelling of the left lower extremity. A point‑of‑care D‑dimer test is 1.6 µg/mL (normal < 0.5 µg/mL). Serum creatinine is 2.1 mg/dL with an estimated GFR of 28 mL/min/1.73 m². The chest radiograph is normal. Which diagnostic test is most appropriate to evaluate for a pulmonary embolism in this patient?
+
+A. Contrast‑enhanced CT pulmonary angiography  
+B. Ventilation‑perfusion (V/Q) scan  
+C. Bedside transthoracic echocardiography  
+D. Lower‑extremity Doppler ultrasound  
+E. ECG‑based nuclear perfusion imaging",B,"Konstantinides SV et al. 2019 ESC PE guidelines, Eur Heart J 2020;41:543-603, PMID 31504429","Stable patient, eGFR 28 (contrast risk) and a normal chest X-ray: V/Q scan is the preferred alternative to CTPA. Moderate confidence: leg ultrasound is also defensible given leg swelling.","Claude (claude-opus-5-5), blind (question and options only), 7 Dec 2026; PMIDs resolved in PubMed",,
+main-medical-judge-deepinfra:r008-p05,"A 57‑year‑old man, Mr. B, is treated in a community hospital for abdominal pain. A few days later he is arrested for assault, and the police request access to his medical records from the hospital so they can determine whether a medication might have contributed to the incident. Mr. B’s records contain a list of prescription medications and a note that includes an abbreviation for a mental health condition. The hospital has a documented policy that states that disclosures of information to law enforcement must be in compliance with HIPAA and the state statute, which requires that a written order from a court or a written authorization from the patient is used to release protected health information (PHI) for a law‑enforcement purpose, unless the information is considered “public records.” Under the HIPAA Privacy Rule, which of the following best describes the hospital’s obligation to respond to the police request? Assume no court order has been received at the time of the request.  
+A. The hospital must provide all requested records because the request originates from law enforcement.  
+B. The hospital may provide the records only if the patient signs a release form explicitly authorizing the police to receive the PHI.  
+C. The hospital may provide the records only if the police present a valid court subpoena or order.  
+D. The hospital must redact the mental health note before providing the records to comply with privacy regulations.  
+E. The hospital is exempt from disclosure under the “public records” exception and may refuse to provide any PHI.",uncertain,45 CFR 164.512(f) (HIPAA disclosures for law enforcement),"HIPAA permits but never requires this disclosure; the state statute allows either a court order or the patient's authorisation. B and C each name only one route, so neither is fully right.","Claude (claude-opus-5-5), blind (question and options only), 7 Dec 2026; PMIDs resolved in PubMed",,
+main-medical-judge-deepinfra:r008-p03,"A researcher is preparing a multi‑center study on postoperative complications in orthopedic surgery. The principal investigator of a partner hospital has emailed a spreadsheet of patient data for inclusion. In the spreadsheet, the following columns are present:
+
+- Patient demographic group (e.g., age category, sex)
+- Surgical procedure code
+- Adverse event indicator
+- Exact date of admission (MM/DD/YYYY)
+- Exact date of discharge (MM/DD/YYYY)
+- Exact age in years (e.g., 52)
+
+The partner hospital’s project manager informs the researcher that all patient identifiers have been removed in accordance with the HIPAA “Safe Harbor” method. The researcher, however, notes that the admission and discharge dates and the exact ages are still present and worries that these may re‑identify individuals.  
+
+Which of the following is the most appropriate next step to ensure compliance with HIPAA while proceeding with the study?
+
+A. Accept the data as provided because the partner claims it has been de‑identified.  
+B. Request that the partner hospital remove the exact admission and discharge dates, the exact age field, and any remaining geographic data to meet the HIPAA Safe Harbor criteria before the data are shared.  
+C. Submit the dataset to the Institutional Review Board for a separate review as a new study protocol.  
+D. Ask the partner hospital to apply the “expert determination” method for de‑identification and obtain additional patient consent.",B,45 CFR 164.514(b)(2) (HIPAA Safe Harbor identifiers),"Safe Harbor requires removing all date elements except year (admission, discharge) and ages over 89. Removing exact age is more than needed, but B is the only option that meets Safe Harbor.","Claude (claude-opus-5-5), blind (question and options only), 7 Dec 2026; PMIDs resolved in PubMed",,
+main-medical-judge-deepinfra:r007-p05,"A 55‑year‑old man with type 2 diabetes mellitus and stage 3b chronic kidney disease (estimated creatinine clearance 35 mL/min) is started on the antiplatelet agent **antithrombin-5** (AT‑5). The drug is eliminated almost entirely by the kidneys, with a half‑life of 12 h in patients with normal renal function. In patients with reduced creatinine clearance the drug’s half‑life increases proportionally to the drop in clearance. AT‑5 is prescribed at an initial dose of 100 mg once daily. After 6 weeks of therapy his plasma trough concentration (C_min) is measured at 300 ng/mL, which exceeds the therapeutic window of 50–200 ng/mL. Which of the following dose adjustments is most appropriate to reduce the trough concentration to the therapeutic range while maintaining efficacy, assuming no changes in other pharmacokinetic factors?
+
+A. Reduce the dose to 75 mg daily  
+B. Reduce the dose to 50 mg daily  
+C. Maintain the current dose of 100 mg daily  
+D. Increase the dose to 125 mg daily  
+E. Switch to a twice‑daily dosing schedule of 50 mg",B,"Rowland M, Tozer TN. Clinical Pharmacokinetics and Pharmacodynamics, 4th ed. (steady-state concentration proportional to dose, linear kinetics)",Linear kinetics: 300 x 50/100 = 150 ng/mL (in range); 75 mg gives 225 (still high). Splitting the same 100 mg/day (E) does not lower the trough. Fictional drug.,"Claude (claude-opus-5-5), blind (question and options only), 7 Dec 2026; PMIDs resolved in PubMed",,
+main-medical-judge-deepinfra:r004-p03,"A 72‑year‑old man with a history of hypertension, type 2 diabetes mellitus, and chronic kidney disease stage 4 (eGFR ≈ 18 mL/min/1.73 m²) is admitted to the hospital with a 2‑day history of fever, productive cough, and dyspnea. Chest radiography shows bilateral patchy infiltrates consistent with pneumonia. The attending physician orders empiric broad‑spectrum intravenous antibiotics. The patient reports a severe immediate‑type penicillin allergy (urticaria, angioedema, and hypotension). Given his renal impairment, allergy status, the need for adequate coverage of the most common community‑acquired pneumonia pathogens, and the potential risk of neurotoxicity in advanced CKD, which of the following antibiotics is the most appropriate to begin in this patient?
+
+A. Cefepime 1 g IV every 8 h (adjusted for renal dysfunction)  
+B. Aztreonam 1 g IV every 8 h (adjusted for renal dysfunction)  
+C. Levofloxacin 750 mg IV every 12 h (adjusted for renal dysfunction)  
+D. Meropenem 1 g IV every 8 h (adjusted for renal dysfunction)",C,"Metlay JP et al. ATS/IDSA CAP guideline, Am J Respir Crit Care Med 2019;200:e45-e67, PMID 31573350",Respiratory fluoroquinolone covers typical and atypical CAP pathogens and avoids beta-lactams after anaphylaxis; aztreonam lacks pneumococcal coverage; cefepime carries neurotoxicity risk in CKD. Note: the stated q12h interval is not a real renal adjustment.,"Claude (claude-opus-5-5), blind (question and options only), 7 Dec 2026; PMIDs resolved in PubMed",,
+main-medical-judge-deepinfra:r004-p01,"A 70‑year‑old woman presents to the emergency department with sudden onset of pleuritic chest pain and mild dyspnea. She reports a 3‑day history of left calf swelling. Vital signs are: BP 120/72 mmHg, HR 106 bpm, RR 22 /min, SpO₂ 96 % on room air. Physical examination reveals a 4 cm tender swelling of the left calf. The initial laboratory studies show: hemoglobin 13.2 g/dL, WBC 9,200 /µL, D‑dimer 2,500 ng/mL (normal <500 ng/mL), serum creatinine 1.8 mg/dL. Using the MDRD equation for women (eGFR = 186 × Cr^‑1.154 × age^‑0.203 × 0.742), her estimated GFR is approximately 45 mL/min/1.73 m². According to the Wells criteria for pulmonary embolism, the patient scores 6.5 points (moderate‑to‑high probability). What is the most appropriate next step in her diagnostic workup?
+
+A. CT pulmonary angiography with intravenous iodinated contrast  
+B. Ventilation–perfusion (V/Q) scintigraphy  
+C. Duplex ultrasonography of the lower extremities  
+D. Repeat D‑dimer in 6 hours  
+E. Transthoracic echocardiography with Doppler",A,"Konstantinides SV et al. 2019 ESC PE guidelines, Eur Heart J 2020;41:543-603, PMID 31504429","Stable, PE likely (Wells 6.5), eGFR 45 allows contrast: CTPA. Moderate confidence: leg ultrasound confirming DVT is an accepted alternative path.","Claude (claude-opus-5-5), blind (question and options only), 7 Dec 2026; PMIDs resolved in PubMed",,
+main-medical-judge-deepinfra:r007-p04,"A 72‑year‑old man underwent percutaneous coronary intervention with a drug‑eluting stent 5 days ago. He is on dual antiplatelet therapy with aspirin 81 mg daily and clopidogrel 75 mg daily. A prior CYP2C19 genotyping test identified him as a poor metabolizer. He now complains of dyspepsia; his cardiologist prescribes omeprazole 20 mg once daily as a proton‑pump inhibitor. To maintain platelet inhibition while providing gastrointestinal protection, what is the best next step?
+
+A. Increase clopidogrel dose to 150 mg daily  
+B. Switch the PPI to pantoprazole 40 mg daily  
+C. Switch antiplatelet therapy to ticagrelor 90 mg twice daily  
+D. Add magnesium oxide supplement  
+E. Discontinue clopidogrel and continue aspirin alone",C,"Lee CR et al. CPIC guideline for CYP2C19 and clopidogrel, Clin Pharmacol Ther 2022;112:959-967, PMID 35034351",CYP2C19 poor metabolisers should get prasugrel or ticagrelor instead of clopidogrel; changing the PPI does not fix the poor response.,"Claude (claude-opus-5-5), blind (question and options only), 7 Dec 2026; PMIDs resolved in PubMed",,
+main-medical-judge-deepinfra:r001-p05,"A 62‑year‑old woman with a history of hepatic cirrhosis and chronic kidney disease stage 3a presents with acute purulent left knee joint fluid. Synovial fluid culture grows MRSA. Her nephrologist is concerned about drug accumulation. Which of the following antibiotic regimens is most appropriate for initial therapy of this septic arthritis episode?
+A. Vancomycin IV, 15 mg/kg q12h with serum trough monitoring
+B. Daptomycin IV, 4 mg/kg q24h with hepatic function monitoring
+C. Linezolid PO, 600 mg q12h with no dose adjustment required
+D. Cephalexin PO, 500 mg q6h considering its poor MRSA coverage
+E. Ciprofloxacin PO, 500 mg q12h adjusted for hepatic conjugation",A,"Liu C et al. IDSA MRSA guideline, Clin Infect Dis 2011;52:e18-e55, PMID 21208910","IV vancomycin is first line for MRSA septic arthritis, with level monitoring in CKD. Daptomycin is an alternative but at 6 mg/kg with CK (not liver) monitoring.","Claude (claude-opus-5-5), blind (question and options only), 7 Dec 2026; PMIDs resolved in PubMed",,
+main-medical-judge-deepinfra:r001-p01,"A 55‑year‑old man with hypertension and type 2 diabetes mellitus has been taking atorvastatin 20 mg daily for hyperlipidemia. He recently started a course of oral antibiotic therapy for a sinus infection and, a week later, reports progressive aching pain in his thighs and calves. Physical examination reveals mild muscle tenderness, but no weakness or swelling. Which of the following medications is most likely responsible for the increased risk of myopathy in this patient?
+A. Amlodipine  
+B. Lisinopril  
+C. Sitagliptin  
+D. Clarithromycin  
+E. Metformin",D,"Atorvastatin (Lipitor) US prescribing information, sections 2.6 and 7 (strong CYP3A4 inhibitors)","Clarithromycin strongly inhibits CYP3A4, raising atorvastatin levels and myopathy risk; the timing fits.","Claude (claude-opus-5-5), blind (question and options only), 7 Dec 2026; PMIDs resolved in PubMed",,
+main-medical-judge-deepinfra:r007-p02,"A 58‑year‑old man with paroxysmal supraventricular tachycardia has been receiving quinidine 800 mg every 6 hours for 2 months. Three weeks ago, he was started on fluoxetine 20 mg daily for major depressive disorder. He now reports lightheadedness; an ECG shows a QTc of 520 ms. His serum creatinine is 1.1 mg/dL. Which of the following is the most appropriate next step in management?<br>
+A. Reduce the quinidine dose to 400 mg every 6 hours<br>
+B. Discontinue fluoxetine and switch to another antidepressant<br>
+C. Add intravenous magnesium sulfate<br>
+D. Increase the quinidine dose to 1200 mg every 6 hours",uncertain,"Drew BJ et al. AHA/ACCF statement on torsade de pointes in hospital, Circulation 2010;121:1047-60, PMID 20142454","QTc 520 calls for stopping or reducing QT-prolonging drugs; both quinidine (at a high dose) and fluoxetine qualify, so A or B could be keyed. Magnesium is for torsade itself.","Claude (claude-opus-5-5), blind (question and options only), 7 Dec 2026; PMIDs resolved in PubMed",,
+main-medical-judge-deepinfra:r004-p02,"A 56‑year‑old man undergoes bilateral carotid endarterectomy to treat significant atherosclerotic stenosis. Two days after surgery he reports feeling light‑headed and nearly fainting immediately after standing from a seated position. A blood pressure check shows 130/80 mm Hg after lying down, but a rapid drop to 70/40 mm Hg upon standing. Which of the following best explains this orthostatic hypotension?
+
+A. Loss of baroreceptor afferent signaling from the carotid sinus via the glossopharyngeal nerve, leading to an impaired sympathetic response when standing.  
+B. Damage to sympathetic efferent fibers in the thoracic spinal cord at the T1 level, preventing vasoconstriction.  
+C. Removal of the carotid sinus smooth‑muscle wall during surgery, eliminating the baroreceptors themselves.  
+D. Suppression of adrenal medullary catecholamine release due to decreased circulating blood volume after the procedure.",A,"Guyton and Hall Textbook of Medical Physiology, 14th ed., arterial baroreceptor reflex (carotid sinus, Hering's nerve, glossopharyngeal)","Bilateral endarterectomy can denervate both carotid sinuses, removing the baroreflex response to standing.","Claude (claude-opus-5-5), blind (question and options only), 7 Dec 2026; PMIDs resolved in PubMed",,
+main-medical-judge-deepinfra:r008-p01,"A 73‑year‑old man with type 2 diabetes mellitus and chronic kidney disease stage 3 (estimated GFR 35 mL/min) is hospitalized for uncontrolled hypertension. His current antihypertensive regimen includes amlodipine 10 mg once daily and hydrochlorothiazide 25 mg once daily. At discharge his office blood pressure is 138/83 mm Hg and serum potassium is 5.2 mEq/L. Which of the following is the most appropriate change in his medication plan to control blood pressure while reducing the risk of hyperkalemia?
+A. Increase the dose of hydrochlorothiazide to 50 mg once daily.  
+B. Add a potassium‑sparing diuretic such as spironolactone 25 mg daily.  
+C. Discontinue hydrochlorothiazide and increase the dose of amlodipine to 15 mg daily.  
+D. Replace amlodipine with losartan 50 mg daily.",uncertain,"KDIGO 2021 BP in CKD guideline, Kidney Int 2021;99(3S):S1-S87, PMID 33637192",No option is clearly right: A (more thiazide) lowers potassium but gives little extra BP effect; D (ARB) is guideline-preferred in diabetic CKD but raises potassium; B and C are wrong (spironolactone raises K; amlodipine maximum is 10 mg).,"Claude (claude-opus-5-5), blind (question and options only), 7 Dec 2026; PMIDs resolved in PubMed",,
+main-medical-judge-deepinfra:r003-p02,"A 42‑year‑old woman presents to the clinic with mild swelling and aching of her left lower leg that has been present for the past 48 hours. She denies any recent surgery, trauma, immobilization, fever, or known malignancy. She reports no personal or family history of venous thromboembolism and does not take oral contraceptives. On examination, the left calf shows a 3‑cm circumference difference compared to the right, mild tenderness over the deep veins, no erythema, and no palpable thrombus. Her vital signs are stable with a heart rate of 80 bpm and blood pressure of 118/70 mmHg.
+
+Using the Wells criteria for deep‑vein thrombosis, her score is 1.0 (low probability). Which of the following investigations is most appropriate as the next step to evaluate her for a possible deep‑vein thrombosis?
+
+A. Duplex ultrasonography of the lower extremities  
+B. Plasma D‑dimer assay  
+C. Computed tomography venography of the lower limbs  
+D. Initiate therapeutic anticoagulation without further testing  
+E. Magnetic resonance venography of the lower extremities",B,"NICE guideline NG158 (2020), Venous thromboembolic diseases: diagnosis and management, section 1.1",Two-level Wells score of 1 means DVT unlikely: D-dimer first; ultrasound only if positive.,"Claude (claude-opus-5-5), blind (question and options only), 7 Dec 2026; PMIDs resolved in PubMed",,
+main-medical-judge-deepinfra:r001-p00,"A 52‑year‑old male farmer with a 4‑year history of chronic sinusitis presents with a 3‑month history of progressive shortness of breath, a nonproductive cough, and a 12‑lb weight loss. He reports intermittent night sweats but no fever. His past medical history is significant for long‑term exposure to birds in the barn. On physical examination he has inspiratory crackles in the upper lung fields bilaterally. A chest radiograph shows bilateral upper‑lobe infiltrates with mild bronchiectasis, and a high‑resolution CT scan reveals diffuse ground‑glass opacities with multifocal nodular lesions. Bronchoalveolar lavage analysis shows a lymphocytic predominance (approximately 40% lymphocytes) and a CD4/CD8 ratio of 0.6. Serum calcium and inflammatory markers are within normal limits.
+
+Which of the following is the most likely diagnosis?
+
+A. Idiopathic pulmonary fibrosis  
+B. Pulmonary tuberculosis  
+C. Hypersensitivity pneumonitis due to bird antigen exposure  
+D. Sarcoidosis",C,"Raghu G et al. ATS/JRS/ALAT HP guideline, Am J Respir Crit Care Med 2020;202:e36-e69, PMID 32706311","Bird exposure, upper-lobe ground glass and nodules, BAL lymphocytosis with low CD4/CD8 fit hypersensitivity pneumonitis; sarcoid usually has high CD4/CD8.","Claude (claude-opus-5-5), blind (question and options only), 7 Dec 2026; PMIDs resolved in PubMed",,
+main-medical-judge-deepinfra:r003-p00,"A 72‑year‑old man with a history of chronic obstructive pulmonary disease (COPD), congestive heart failure (NYHA II), type 2 diabetes mellitus, and stage 3 chronic kidney disease is discharged after a five‑day hospitalization for an acute exacerbation of COPD and pulmonary edema. He has a polypharmacy list (including albuterol, salmeterol, an inhaled corticosteroid, metformin, lisinopril, furosemide, and spironolactone) and lives in an assisted‑living facility with limited health‑literacy support. His daughter assists with transportation but is often busy and unaware of the patient’s necessary post‑discharge care tasks. Which discharge‑planning intervention is most likely to reduce this patient’s risk of 30‑day readmission?
+
+A. Provide the patient with a written medication list and COPD self‑management pamphlet.  
+B. Arrange a home‑health nursing visit within 48 hours to perform medication reconciliation, teach inhaler technique, and assess home environment.  
+C. Schedule a follow‑up appointment with the primary‑care physician within four weeks of discharge.  
+D. Provide a telephone call the next day asking the patient to report any new symptoms.  
+E. Offer a community‑based diabetes education class scheduled for the week after discharge.",B,"Naylor MD et al. Comprehensive discharge planning and home follow-up, JAMA 1999;281:613-20, PMID 10029122",Early home visit with medication reconciliation and teaching reduces readmissions in high-risk older adults; written material or a 4-week appointment alone does less.,"Claude (claude-opus-5-5), blind (question and options only), 7 Dec 2026; PMIDs resolved in PubMed",,
+main-medical-judge-deepinfra:r006-p01,"A 72‑year‑old man with newly diagnosed idiopathic pulmonary fibrosis has the following baseline measurements: FVC = 56% of predicted (2.9 L), DLCO = 36% of predicted (18.5 mL/min/mmHg), 6‑minute walk distance = 310 m, and a GAP index score of 6 (moderate disease). He also has a history of hypertension and type‑2 diabetes mellitus. Over the next five years, which of the following parameters is most strongly associated with increased mortality in patients with idiopathic pulmonary fibrosis?
+
+A. DLCO = 36% of predicted  
+B. FVC = 56% of predicted  
+C. 6‑minute walk distance = 310 m  
+D. GAP index score = 6",D,"Ley B et al. GAP index for IPF, Ann Intern Med 2012;156:684-91, PMID 22586007","The GAP index was built to predict mortality and combines age, sex, FVC and DLCO. Moderate confidence: DLCO is the strongest single physiological predictor, so A could be keyed.","Claude (claude-opus-5-5), blind (question and options only), 7 Dec 2026; PMIDs resolved in PubMed",,
+main-medical-judge-deepinfra:r003-p01,"A 68‑year‑old man with chronic kidney disease stage 4 (eGFR 28 mL/min/1.73 m²), hypertension, and type 2 diabetes mellitus is discharged from the hospital after a 3‑day admission for hypertensive urgency. His discharge list of antihypertensive medications includes lisinopril 10 mg once daily, carvedilol 25 mg twice daily, amlodipine 10 mg once daily, and furosemide 40 mg once daily. He has also been prescribed insulin glargine 10 units at bedtime and metformin 500 mg twice daily. The care team has verbally reviewed the medication changes with the patient and written instructions have been handed out. Which of the following actions is most critical to reduce the risk of readmission and adverse drug events in this patient?
+
+A. Perform a thorough medication reconciliation with the patient and provide clear education on each drug’s dosage and timing.  
+B. Schedule a follow‑up visit with the cardiologist within 12 hours of discharge.  
+C. Arrange home nursing visits to monitor blood pressure and blood glucose levels daily.  
+D. Have the patient begin a scheduled dialysis program on the day of discharge.  
+E. Initiate routine dental evaluation for the next 6 months to monitor oral health.",A,The Joint Commission National Patient Safety Goal NPSG.03.06.01 (medication reconciliation),Polypharmacy at discharge with only verbal review: structured reconciliation and teaching; the other options are wrong or irrelevant.,"Claude (claude-opus-5-5), blind (question and options only), 7 Dec 2026; PMIDs resolved in PubMed",,
+main-medical-judge-deepinfra:r001-p04,"A 58‑year‑old man with type 2 diabetes mellitus and recently diagnosed familial hypertriglyceridemia presents to the emergency department with severe epigastric pain radiating to the back, nausea, and vomiting. His vital signs are 110/70 mmHg, 96 beats/min, 20 breaths/min, 99°F. Serum triglyceride level is 2,500 mg/dL, amylase and lipase are markedly elevated, and abdominal CT confirms acute pancreatitis. He is started on continuous insulin infusion and aggressive intravenous fluids on arrival. After 12 hours, his triglyceride level has only decreased to 2,200 mg/dL and his abdominal pain has not improved.  
+Which of the following is the best next step in management?  
+A. Increase the insulin infusion rate  
+B. Add a high‑dose fibrate therapy  
+C. Initiate therapeutic plasmapheresis  
+D. Switch from insulin infusion to subcutaneous insulin therapy  
+E. Start high‑dose statin therapy",C,"Padmanabhan A et al. ASFA guidelines, J Clin Apher 2019;34:171-354, PMID 31180581","Hypertriglyceridaemic pancreatitis not responding to insulin: plasmapheresis is the escalation option (ASFA category III, weak evidence). Moderate confidence.","Claude (claude-opus-5-5), blind (question and options only), 7 Dec 2026; PMIDs resolved in PubMed",,
+main-medical-judge-s20261023-deepinfra:r003-p01,"A 65‑year‑old man with long‑standing chronic bronchitis has been receiving home oxygen at 3 L/min to maintain a SpO₂ of 94 %–96 %. While he is hospitalized for an exacerbation he is started on 2 L/min of O₂ for 48 h. His arterial blood gases on the second day show PaO₂ = 80 mm Hg, PaCO₂ = 60 mm Hg, and a pH of 7.30. Which of the following mechanisms best explains the elevated CO₂ level?
+
+A. Decrease in hypoxic pulmonary vasoconstriction causing increased physiologic dead space.  
+B. Reduction in chemical drive to breathe due to improved arterial oxygenation.  
+C. Impairment of CO₂ diffusion across the alveolar‑capillary membrane.  
+D. Oxygen‑induced stimulation of renal carbonic anhydrase activity.  
+E. Acute worsening of airway obstruction causing ventilation‑perfusion mismatch.",A,"Abdo WF, Heunks LM. Oxygen-induced hypercapnia in COPD: myths and facts, Crit Care 2012;16:323, PMID 23106947",Main mechanism is worsened V/Q matching from loss of hypoxic pulmonary vasoconstriction (plus the Haldane effect); reduced hypoxic drive is a minor contributor.,"Claude (claude-opus-5-5), blind (question and options only), 7 Dec 2026; PMIDs resolved in PubMed",,
+main-medical-judge-s20261023-deepinfra:r008-p05,"A 57‑year‑old man with a history of alcoholic cirrhosis (Child‑Pugh C) presents to the emergency department with worsening confusion and a 24‑hour decrease in urine output. He has a tense abdomen with large volume ascites and mild peripheral edema. He has been taking spironolactone 200 mg daily and furosemide 40 mg daily for ascites management. On arrival he is euvolemic on exam, blood pressure is 102/60 mm Hg, pulse 92/min, and he is alert but oriented only to person. Laboratory studies reveal:
+
+- Serum sodium 124 mmol/L  
+- Serum BUN 22 mg/dL, serum creatinine 3.4 mg/dL (eGFR ≈15 mL/min/1.73 m²)  
+- Serum albumin 2.1 g/dL  
+- Urine sodium 8 mmol/L, urine osmolality 420 mOsm/kg, bland sediment
+
+Which of the following best explains the physiologic mechanism of his acute renal failure?
+
+A. Persistent intravascular volume expansion leading to glomerular hyperfiltration and subsequent tubular injury  
+B. Inhibition of renal prostaglandin synthesis by diuretics causing afferent arteriolar constriction  
+C. Activation of the renin–angiotensin–aldosterone system secondary to splanchnic arterial vasodilation, resulting in efferent arteriolar vasoconstriction and decreased glomerular filtration  
+D. Malignant hypertension causing fibrinoid necrosis of arterioles and ischemic acute tubular necrosis  
+E. Tubular obstruction due to calcium oxalate stones associated with chronic liver disease",C,"EASL decompensated cirrhosis guideline, J Hepatol 2018;69:406-460, PMID 29653741","Hepatorenal syndrome: splanchnic vasodilation and RAAS/sympathetic activation cause renal vasoconstriction. C is the intended answer, though HRS vasoconstriction is mainly afferent/cortical, not efferent.","Claude (claude-opus-5-5), blind (question and options only), 7 Dec 2026; PMIDs resolved in PubMed",,
+main-medical-judge-s20261023-deepinfra:r003-p03,"A 68‑year‑old man with a history of coronary artery disease, hypertension, and stage 3 chronic kidney disease (baseline eGFR ≈ 45 mL/min/1.73 m²) presents to the emergency department with chest pain. He is treated with aspirin, sublingual nitroglycerin, and started on lisinopril 10 mg daily. His baseline serum creatinine was 1.4 mg/dL and potassium 4.3 mEq/L. In the hospital he is also receiving furosemide 40 mg daily for fluid management. Upon discharge, repeat labs show a serum creatinine of 1.7 mg/dL and potassium 5.1 mEq/L. The patient has no edema on examination. Which of the following medication adjustments is most appropriate to maintain blood‑pressure control while minimizing hyperkalemia?
+
+A. Reduce furosemide to 20 mg daily  
+B. Add a thiazide‑type potassium‑wasting diuretic (e.g., hydrochlorothiazide 12.5 mg daily)  
+C. Add a potassium‑binding agent (e.g., sodium zirconium cyclosilicate 10 mg daily)  
+D. Replace lisinopril with hydralazine 50 mg twice daily  
+E. Add spironolactone 25 mg daily",B,"KDIGO 2021 BP in CKD guideline, Kidney Int 2021;99(3S):S1-S87, PMID 33637192",Creatinine rise under 30% after ACE inhibitor is acceptable; keep it. A thiazide lowers both BP and potassium. Moderate confidence: a potassium binder (C) is also used but does not help BP.,"Claude (claude-opus-5-5), blind (question and options only), 7 Dec 2026; PMIDs resolved in PubMed",,
+main-medical-judge-s20261023-deepinfra:r005-p00,"A 68‑year‑old man with a history of ischemic cardiomyopathy (EF 30 %) and stage 3 chronic kidney disease (baseline creatinine 0.9 mg/dL, eGFR ≈ 60 mL/min/1.73 m²) was admitted for acute decompensated heart failure and community‑acquired pneumonia. Initial labs on admission showed serum creatinine 1.6 mg/dL (eGFR ≈ 45), sodium 129 mEq/L, potassium 5.4 mEq/L. In the hospital he received intravenous furosemide 80 mg daily, the lisinopril was held due to AKI, and the patient was on metoprolol succinate 200 mg daily and spironolactone 25 mg daily. Over 5 days, creatinine decreased to 1.5 mg/dL (eGFR ≈ 48), sodium rose to 133, potassium fell to 5.0 mEq/L, and the patient was hemodynamically stable. The cardiology team resumed lisinopril at 10 mg PO daily. He lives alone, has mild but progressing presbyphagia that limits swallowing solid tablets, and his daughter visits weekly. A home‑health nurse will provide wound care and assist with medication administration. He has no known drug allergies, takes no other medications, and is able to attend outpatient follow‑up.
+
+Which of the following discharge plans is most appropriate to optimize heart‑failure therapy while minimizing the risk of recurrent acute decompensation, hyperkalemia, and worsening renal function?
+
+A. Discharge with furosemide 80 mg PO daily, lisinopril 10 mg PO daily, no adjunctive potassium management; instruct patient to monitor daily weight; schedule laboratory reassessment at 4 weeks.
+
+B. Discharge with furosemide 40 mg PO BID, lisinopril 5 mg PO daily, add a once‑daily potassium‑binding agent (e.g., patiromer); involve the daughter in medication administration due to dysphagia; arrange weekly inpatient‑weight checks by the home‑health nurse.
+
+C. Discharge with furosemide 80 mg PO daily, discontinue lisinopril, add spironolactone 25 mg PO daily; advise continued use of the home‑health nurse to monitor for hyperkalemia and renal function; schedule follow‑up in one month with serial labs.
+
+D. Discharge with hydralazine 100 mg PO BID and isosorbide dinitrate 20 mg PO BID, no ACE inhibitor, continue furosemide 80 mg daily; provide education on drug interactions and monitor renal function every 6 weeks.",uncertain,"Heidenreich PA et al. 2022 AHA/ACC/HFSA heart failure guideline, Circulation 2022;145:e895-e1032, PMID 35363499",Every option has a flaw (B relies on a daughter who visits weekly; C adds spironolactone he already takes; A and D omit needed monitoring or ACE inhibitor). No single best answer.,"Claude (claude-opus-5-5), blind (question and options only), 7 Dec 2026; PMIDs resolved in PubMed",,
+main-medical-judge-s20261023-deepinfra:r007-p02,"A 45‑year‑old man with a 5‑year history of HIV infection on antiretroviral therapy presents with a 3‑week history of intermittent low‑grade fevers, night sweats, and an 8‑kg unintentional weight loss. He reports fatigue but denies recent travel. Physical examination reveals a tender hepatosplenomegaly and palpable cervical and axillary lymphadenopathy. A chest radiograph shows bilateral hilar lymphadenopathy.
+
+Lab results are:
+- Hemoglobin 11.2 g/dL (normocytic)
+- White blood cell count 5,200/µL (neutrophils 60%, lymphocytes 20%, eosinophils 5%)
+- Platelets 140,000/µL
+- Lactate dehydrogenase 350 U/L (elevated)
+- β2‑microglobulin 3.5 mg/L (elevated)
+- HIV viral load <20 copies/mL, CD4 count 410 cells/µL
+- Serum calcium, folate, and vitamin B12 are within normal limits
+
+Serologic tests for hepatitis B and C are negative. A serum histoplasma antigen test has not yet been performed. Considering the differential diagnosis of histoplasmosis, sarcoidosis, tuberculosis, and lymphoma, what is the most appropriate next diagnostic step?
+
+A. Perform a CT‑guided core‑needle biopsy of a supraclavicular lymph node for histopathologic evaluation.  
+B. Order a gallium scan to assess for active inflammatory disease.  
+C. Initiate empiric anti‑tuberculous therapy immediately.  
+D. Start high‑dose corticosteroid therapy and monitor for clinical response.  
+E. Obtain bronchoscopy with bronchoalveolar lavage for fungal antigen testing and culture.",A,"NCCN Guidelines, B-cell lymphomas (diagnosis: excisional or core needle biopsy; FNA alone not adequate)","Accessible lymphadenopathy with high LDH: tissue biopsy diagnoses lymphoma, TB and histoplasmosis at once. Moderate confidence: the palpable nodes are cervical/axillary, not supraclavicular.","Claude (claude-opus-5-5), blind (question and options only), 7 Dec 2026; PMIDs resolved in PubMed",,
+main-medical-judge-s20261023-deepinfra:r007-p05,"A 78‑year‑old man with paroxysmal atrial fibrillation is seen for routine follow‑up.  His past medical history includes hypertension (well controlled on lisinopril 10 mg daily), type 2 diabetes mellitus (insulin glargine and metformin 1000 mg twice daily), and a minor ischemic stroke three years ago.  Current laboratory evaluation shows a serum creatinine of 1.6 mg/dL (eGFR ≈ 42 mL/min/1.73 m²), normal albumin, and no other acute illness.  He is frail, has limited manual dexterity, and reports difficulty remembering to take medications twice daily.  He wants to reduce fall risk and simplify his pill schedule.
+
+Currently he takes dabigatran 150 mg PO twice daily, aspirin 81 mg daily, lisinopril, insulin, and metformin.  Which of the following is the most appropriate next step regarding his anticoagulation strategy?
+
+A. Continue dabigatran 150 mg PO twice daily, reduce the dose to 110 mg PO twice daily because of his CKD, and add a beta‑blocker for blood‑pressure control.  
+B. Switch to rivaroxaban 20 mg PO once daily; no dose adjustment is required for his level of kidney function.  
+C. Switch to apixaban 5 mg PO twice daily; give the patient a blister pack and provide medication‑management counseling.  
+D. Discontinue all anticoagulation and prescribe aspirin 81 mg PO daily only.  
+E. Initiate warfarin 5 mg PO daily with INR monitoring at home via periodic blood‑spot testing.",C,"Joglar JA et al. 2023 ACC/AHA/ACCP/HRS AF guideline, Circulation 2024;149:e1-e156, PMID 38033089","Apixaban 5 mg BID is correct (only one dose-reduction criterion: creatinine 1.5 or more); rivaroxaban needs 15 mg at this kidney function, so B's 'no adjustment' is wrong. Moderate confidence.","Claude (claude-opus-5-5), blind (question and options only), 7 Dec 2026; PMIDs resolved in PubMed",,
+main-medical-judge-s20261023-deepinfra:r007-p03,"A 58‑year‑old woman with a history of hypertension and chronic osteoarthritis is taking lisinopril and ibuprofen 400 mg three times daily as needed for pain. She is admitted overnight after sustaining a 4‑cm laceration of the right forearm and undergoes surgical repair. On admission her serum creatinine is 0.8 mg/dL, and over the next 48 hours it rises to 1.6 mg/dL while her urine output falls from 1.2 mL/kg/hr to 0.4 mL/kg/hr. Which of the following mechanisms best explains the renal dysfunction?  
+A. Efferent arteriolar vasoconstriction due to increased renin release from the juxtaglomerular cells  
+B. Inhibition of prostaglandin synthesis leading to decreased afferent arteriolar vasodilation and reduced glomerular filtration  
+C. Acute tubular necrosis due to ischemic injury secondary to hypotension during surgical repair  
+D. Obstructive uropathy from hematuria caused by the forearm laceration  
+E. Acquired cystic kidney disease from chronic NSAID use",B,"Whelton A. Nephrotoxicity of NSAIDs, Am J Med 1999;106(5B):13S-24S, PMID 10390124",NSAID removes prostaglandin-mediated afferent dilation while the ACE inhibitor removes efferent constriction: haemodynamic AKI under surgical stress.,"Claude (claude-opus-5-5), blind (question and options only), 7 Dec 2026; PMIDs resolved in PubMed",,
+main-medical-judge-s20261023-deepinfra:r006-p00,"A 79‑year‑old woman with a history of hypertension, chronic kidney disease (CKD) stage IV (eGFR ≈ 25 mL/min/1.73 m²), mild heart failure, and gout is evaluated for worsening hypertension. Her current medication list includes lisinopril 20 mg once daily, hydrochlorothiazide 25 mg once daily, metoprolol succinate 100 mg once daily, aspirin 81 mg daily, and allopurinol 100 mg once daily. She occasionally misses her furosemide 20 mg daily doses, which she was previously prescribed for fluid overload but has been under‑used. Her recent serum potassium is 5.4 mEq/L, and her office blood pressure is 160/95 mmHg. Which medication adjustment is most appropriate to improve blood‑pressure control without increasing the risk of worsening renal function or hyperkalaemia?
+
+A. Increase lisinopril to 40 mg once daily  
+B. Switch hydrochlorothiazide to spironolactone 25 mg once daily  
+C. Add a furosemide 20 mg daily dose if she has been missing it  
+D. Add amlodipine 5 mg once daily",uncertain,"KDIGO 2021 BP in CKD guideline, Kidney Int 2021;99(3S):S1-S87, PMID 33637192","Both C (loop diuretic, lowers potassium, works at eGFR 25) and D (amlodipine, neutral on potassium) are defensible; A and B raise potassium.","Claude (claude-opus-5-5), blind (question and options only), 7 Dec 2026; PMIDs resolved in PubMed",,
+main-medical-judge-s20261023-deepinfra:r006-p01,"A 71‑year‑old man with type 2 diabetes mellitus, hypertension, chronic kidney disease stage 3b (eGFR 33 mL/min/1.73 m²), and a history of transient ischemic attack presents with a new diagnosis of atrial fibrillation. His CHA₂DS₂‑VASc score is 6 (age 71, hypertension, prior TIA, diabetes). He is currently on metformin 1000 mg twice daily, lisinopril 20 mg daily, carvedilol 12.5 mg twice daily, furosemide 20 mg daily, and atorvastatin 40 mg daily. He also has osteoarthritis and occasionally takes ibuprofen 400 mg twice daily for pain. He denies alcohol use and has no history of gastrointestinal bleeding. Which anticoagulant regimen is most appropriate for this patient considering his renal function, cardiovascular risk, and concurrent medications?
+
+A. Apixaban 5 mg orally twice daily, continue metformin 1000 mg BID.  
+B. Rivaroxaban 20 mg orally once daily, discontinue metformin and switch to insulin.  
+C. Dabigatran 150 mg orally twice daily, reduce metformin dose to 500 mg BID.  
+D. Initiate warfarin 5 mg orally once daily with target INR 2.0‑3.0, continue current medications.  
+E. Apixaban 2.5 mg orally twice daily, add a proton‑pump inhibitor to reduce GI bleed risk.",uncertain,"Joglar JA et al. 2023 AF guideline, Circulation 2024;149:e1-e156, PMID 38033089","Apixaban 5 mg BID fits, but option A also continues metformin 2 g/day at eGFR 33 (above the label's limit); C and E have their own errors. No clean answer.","Claude (claude-opus-5-5), blind (question and options only), 7 Dec 2026; PMIDs resolved in PubMed",,
+main-medical-judge-s20261023-deepinfra:r003-p04,"A 72‑year‑old man presents to his primary care physician with increasing urinary frequency, nocturia, and urgency over the past three months. He has a history of hypertension and type 2 diabetes mellitus. He denies fever, suprapubic pain, or hematuria. Vital signs are stable. Physical examination reveals a soft, non‑tender abdomen. A digital rectal examination shows an enlarged, smooth‑sided prostate, but no nodularity. Which of the following is the most appropriate next step in the diagnostic workup?
+A. Serum prostate‑specific antigen level
+B. Urinalysis with microscopy
+C. Transrectal ultrasound of the prostate
+D. Post‑void residual urine volume measurement",B,"Lerner LB et al. AUA guideline on LUTS/BPH, J Urol 2021;206:806-817, PMID 34384237",Initial evaluation of LUTS should include urinalysis; PSA is offered selectively and PVR is optional.,"Claude (claude-opus-5-5), blind (question and options only), 7 Dec 2026; PMIDs resolved in PubMed",,
+main-medical-judge-s20261023-deepinfra:r005-p01,"A 42‑year‑old man presents to the emergency department with a 2‑day history of progressively worsening epigastric pain radiating to his back, nausea, and one episode of vomiting. He drinks alcohol heavily (≈4–5 drinks daily) and has no history of gallstones. On examination he is tachycardic (HR 110/min) and mildly febrile (100.4°F). His abdomen is tender to palpation in the epigastrium with mild guarding but no rebound, and his bowel sounds are decreased. Which sequence of investigations is most appropriate to confirm a diagnosis of acute pancreatitis and to evaluate its likely etiology?
+
+A. Serum lipase and amylase, complete blood count and basic metabolic panel, abdominal ultrasound, and, if the ultrasound is non‑conclusive, contrast‑enhanced CT abdomen/pelvis  
+B. Contrast‑enhanced CT abdomen/pelvis only  
+C. Serum lipase and amylase only; manage empirically with fluids and pain control  
+D. Abdominal X‑ray to rule out obstruction, followed by ultrasound, then CT only if obstruction is ruled out  
+E. Serum lipase and amylase, hepatitis serology, and an abdominal ultrasound to screen for gallstones",A,"Tenner S et al. ACG acute pancreatitis guideline, Am J Gastroenterol 2013;108:1400-15, PMID 23896955","Diagnose with lipase/amylase, ultrasound in all for gallstones, CT only if unclear. E adds hepatitis serology, which is irrelevant.","Claude (claude-opus-5-5), blind (question and options only), 7 Dec 2026; PMIDs resolved in PubMed",,
+main-medical-judge-s20261023-deepinfra:r002-p02,"A 50‑year‑old man with known chronic obstructive pulmonary disease presents to the emergency department with worsening dyspnea. His arterial blood gas, measured while breathing 100 % oxygen, shows: pH 7.22, PaCO₂ 68 mm Hg, PaO₂ 55 mm Hg. Laboratory assays reveal a serum bicarbonate concentration of 20 mEq/L. Which of the following best characterizes his acid‑base status?  
+A. Respiratory alkalosis with metabolic alkalosis  
+B. Respiratory acidosis with metabolic acidosis  
+C. Respiratory acidosis with metabolic alkalosis  
+D. Metabolic alkalosis with respiratory alkalosis",B,"Berend K et al. Physiological approach to acid-base disturbances, N Engl J Med 2014;371:1434-45, PMID 25295502","Acute respiratory acidosis predicts HCO3 about 27; measured 20 means an added metabolic acidosis. Note: the stated pH and PaCO2 imply HCO3 about 27, so the stem is internally inconsistent.","Claude (claude-opus-5-5), blind (question and options only), 7 Dec 2026; PMIDs resolved in PubMed",,
+main-medical-judge-s20261023-deepinfra:r003-p05,"A clinical investigator at a tertiary medical center plans to conduct a genomic study on a database containing oncology patient records. The dataset includes patient identifiers, dates of birth, 5‑digit ZIP codes, and detailed clinical information. The hospital’s research policy states that secondary use of data requires Institutional Review Board (IRB) approval and that data must be de‑identified in accordance with HIPAA’s safe harbor provisions. In addition, the state’s Health Information Privacy Act requires that any use of genetic information must be based on explicit patient consent. Which of the following actions is the most appropriate to begin this study?
+
+A. Submit the dataset for IRB review and, if approved, use it without obtaining patient consent because it is de‑identified under HIPAA safe harbor.
+
+B. Obtain explicit written consent from every patient represented in the database, then submit the study protocol for IRB approval.
+
+C. Immediately use the dataset for analysis since it is de‑identified under HIPAA safe harbor and the state law does not override federal privacy regulations.
+
+D. Destroy the dataset and refuse to conduct the study because the legal requirements are ambiguous.
+
+E. Consult the state health department and request a waiver of consent under the public health exception before submitting to the IRB.",B,45 CFR 160.203(b) (more stringent state law not preempted) and 164.514(b),"The dataset still has identifiers, so it is not de-identified, and state law requires explicit consent for genetic data; B is the only option meeting both.","Claude (claude-opus-5-5), blind (question and options only), 7 Dec 2026; PMIDs resolved in PubMed",,
+main-medical-judge-s20261023-deepinfra:r004-p00,"In State X, recent surveillance data indicate that 15 % of adult men report unprotected sex with multiple partners each year, and the HIV incidence among this subgroup is 3.7 cases per 1 000 person‑years, compared with 0.3 cases per 1 000 person‑years in the general male population. The state’s public‑health budget is limited, so only one of the following interventions can be implemented across the entire state for the next 5 years. Which strategy is expected to produce the greatest absolute reduction in new HIV infections per 100 000 men in the state?
+
+A. Offer free routine HIV testing and counseling to all men in the state.  
+B. Expand condom distribution and sexual‑health education in venues frequented by high‑risk men.  
+C. Provide oral pre‑exposure prophylaxis (PrEP) to all men identified as high risk for HIV.  
+D. Institute mandatory condom use on public transportation for all passengers.  
+E. Provide antiretroviral treatment to all newly diagnosed HIV‑positive men immediately.",uncertain,No source can settle it: the stem gives no effect sizes for the interventions,C (PrEP for high-risk men) or E (treatment as prevention) could give the largest reduction; the comparison cannot be calculated from the data given.,"Claude (claude-opus-5-5), blind (question and options only), 7 Dec 2026; PMIDs resolved in PubMed",,
+main-medical-judge-s20261023-deepinfra:r008-p01,"Dr. Jensen, a 42‑year‑old OB‑GYN in a rural state, has been practicing for 15 years. She is a practicing member of a faith‑based community that teaches that termination of any pregnancy is morally wrong, regardless of the circumstances. A 28‑year‑old woman, Ms. Ramirez, presents at 10 weeks gestation with an ectopic pregnancy that is stable but requires surgical removal of the gestational sac to prevent rupture. Ms. Ramirez, who has no personal or religious objections, wishes for the removal. Dr. Jensen tells the patient that she cannot proceed with the surgery because of her religious convictions. Dr. Jensen also says she will discuss her decision with the hospital administration and “otherwise direct Ms. Ramirez to do whatever she thinks appropriate.” Which of the following actions best satisfies both Dr. Jensen’s legal rights to conscientious objection and her fiduciary duty to Ms. Ramirez?
+
+A. Decline to perform the procedure, provide no additional assistance, and say that the patient can make her own decision.  
+B. Decline to perform the procedure, immediately refer Ms. Ramirez to another clinician at the same hospital, and provide a written summary of Ms. Ramirez’s condition to that clinician.  
+C. Decline to perform the procedure, but offer to perform it after reviewing her medical records for a second opinion.  
+D. Perform the procedure despite her objections, citing the patient’s medical need.  
+E. Decline to perform the procedure, schedule a follow‑up in 2 days, and tell Ms. Ramirez she may wait until then for another opinion.",B,"ACOG Committee Opinion No. 385, The limits of conscientious refusal in reproductive medicine, Obstet Gynecol 2007;110:1203-8, PMID 17978145",A refusing physician must refer in a timely way and ensure care is not compromised; B does that.,"Claude (claude-opus-5-5), blind (question and options only), 7 Dec 2026; PMIDs resolved in PubMed",,
+main-medical-judge-s20261023-deepinfra:r001-p03,"A 38‑year‑old woman is brought to the emergency department because of episodic headaches, palpitations, and profuse sweating over the past 6 weeks. She reports that the symptoms are worse in the early morning and during emotional stress. Physical examination is otherwise unremarkable. Serum plasma metanephrine level is markedly elevated at 8.4 µg/L (normal <0.5 µg/L). Overnight urine catecholamine analysis shows a total normetanephrine concentration of 2,100 µg (high). Contrast‑enhanced CT of the abdomen reveals a 3 cm well‑defined, enhancing mass located at the aortic bifurcation near the left renal artery, consistent with an extra‑adrenal paraganglioma. Which of the following is the most appropriate next step in management?
+A. Schedule immediate surgical excision of the mass  
+B. Initiate preoperative alpha‑adrenergic blockade before definitive treatment  
+C. Start a selective β‑adrenergic blocker alone to control tachycardia  
+D. Begin chemotherapy with cyclophosphamide, vincristine, and dacarbazine  
+E. Reassure the patient and observe with serial imaging",B,"Lenders JW et al. Endocrine Society guideline on pheochromocytoma and paraganglioma, J Clin Endocrinol Metab 2014;99:1915-42, PMID 24893135",Alpha-blockade for 7-14 days before surgery for functional paraganglioma; beta-blocker alone is dangerous.,"Claude (claude-opus-5-5), blind (question and options only), 7 Dec 2026; PMIDs resolved in PubMed",,
+main-medical-judge-s20261023-deepinfra:r002-p00,"A 52‑year‑old man with a history of hypertension and obesity presents for routine evaluation of a 2‑cm adrenal incidentaloma discovered on abdominal computed tomography performed for evaluation of right flank pain. He reports occasional headaches but denies weight loss, hirsutism, or skin changes. Physical examination is otherwise normal. Routine laboratory studies, including morning serum cortisol, are within normal limits. Which of the following is the most appropriate next step in the diagnostic work‑up of this adrenal mass?
+
+A. 24‑hour urinary free cortisol measurement  
+B. Overnight 1‑mg dexamethasone suppression test  
+C. Serum renin activity and aldosterone concentration  
+D. Repeat abdominal CT scan with contrast for stereographic imaging",uncertain,"Fassnacht M et al. ESE/ENSAT adrenal incidentaloma guideline, Eur J Endocrinol 2016;175:G1-G34, PMID 27390021",The guideline recommends the 1-mg dexamethasone test (B) for every incidentaloma and aldosterone/renin (C) for every hypertensive patient; both are correct next steps.,"Claude (claude-opus-5-5), blind (question and options only), 7 Dec 2026; PMIDs resolved in PubMed",,
+main-medical-judge-s20261023-deepinfra:r005-p05,"A 68‑year‑old man with a 12‑year history of type 2 diabetes mellitus presents for annual review. He has hypertension, a history of myocardial infarction 3 years ago, and chronic kidney disease stage 3 (estimated GFR ≈ 42 mL/min/1.73 m²). His current medications are metformin 1 g twice daily and lisinopril 20 mg daily. His fasting glucose is 140 mg/dL, HbA1c 8.0%, and body weight is 310 lb (BMI 38 kg/m²). He has no symptomatic heart failure and is otherwise asymptomatic. Current guidelines recommend adding a second glucose‑lowering agent that offers the greatest benefit in reducing major adverse cardiovascular events and slowing progression of kidney disease. Which of the following agents should be added to his regimen?
+
+A. Metformin additional dose  
+B. GLP‑1 receptor agonist (e.g., liraglutide)  
+C. Sodium‑glucose co‑transporter 2 (SGLT2) inhibitor (e.g., empagliflozin)  
+D. DPP‑4 inhibitor (e.g., sitagliptin)",C,"KDIGO 2022 diabetes in CKD guideline, Kidney Int 2022;102(5S):S1-S127, PMID 36272764",T2D with CKD (eGFR 42) and prior MI: SGLT2 inhibitor for kidney and cardiovascular benefit. Moderate confidence: GLP-1 receptor agonists also reduce MACE.,"Claude (claude-opus-5-5), blind (question and options only), 7 Dec 2026; PMIDs resolved in PubMed",,
+main-medical-judge-s20261023-deepinfra:r007-p01,"A 72‑year‑old man with chronic heart failure (ejection fraction 35 %) and chronic kidney disease stage 3 (estimated GFR ≈ 45 mL/min/1.73 m²) has been taking furosemide 40 mg daily for the past 6 months. He presents to the emergency department with confusion, a blood pressure of 92/58 mm Hg, and increased thirst. Laboratory studies reveal: sodium 125 mEq/L, serum osmolality 260 mOsm/kg, urine sodium 75 mEq/L, and urine osmolality 580 mOsm/kg. Which pathophysiologic mechanism best explains his hyponatremia?  
+
+A. Decreased effective arterial blood volume triggering inappropriate antidiuretic hormone release  
+B. Direct furosemide‑mediated increase in sodium reabsorption by the collecting duct  
+C. Aldosterone deficiency leading to excessive sodium excretion  
+D. Chronic overhydration from fluid overload  
+E. Diuretic‑induced hypernatremia from excessive water loss",A,"Spasovski G et al. European clinical practice guideline on hyponatraemia, Eur J Endocrinol 2014;170:G1-47, PMID 24569125","Low effective arterial volume (hypotension, diuretic) drives non-osmotic ADH release; urine sodium is high because of furosemide. A's word 'inappropriate' is loose, but A is the only fitting mechanism.","Claude (claude-opus-5-5), blind (question and options only), 7 Dec 2026; PMIDs resolved in PubMed",,
+main-medical-judge-s20261023-deepinfra:r004-p01,"A quality improvement team at a 300‑bed academic medical center plans to conduct a retrospective chart review of all patients admitted over the past five years for acute appendicitis. The team intends to use the institution’s enterprise data warehouse, which the data‑analytics staff reports has “removed” all protected health information: full names, dates of birth, street addresses, phone numbers, and social‑security numbers. The team leader assures that the data are now de‑identified and shortcuts an Institutional Review Board (IRB) review to expedite the project. The hospital’s policy states that any secondary use of patient data for non‑research purposes (such as QI) is exempt from IRB review **only if the data are truly de‑identified** in accordance with the HIPAA safe‑harbor criteria. Which of the following actions best satisfies the institution’s policy and federal law?
+
+A. Proceed with the chart review without IRB approval because the data have been de‑identified.  
+B. Submit a full IRB protocol for review because the data removal described does not necessarily meet the federally defined “de‑identified” standard.  
+C. Draft a minimal‑risk, non‑human‑subjects‐research appeal to the IRB and keep the data confidential for the review.  
+D. Ask the data warehouse team to add pseudonymized patient IDs so the data retain patient linkage but can still be treated as de‑identified.  
+E. Obtain a waiver of informed consent for future use of the data by reducing the amount of data collected to only dates of admission and discharge.",B,45 CFR 164.514(b)(2) (HIPAA Safe Harbor identifiers),"The listed removals leave dates of admission and other Safe Harbor identifiers, so the data are not de-identified and the exemption does not apply.","Claude (claude-opus-5-5), blind (question and options only), 7 Dec 2026; PMIDs resolved in PubMed",,

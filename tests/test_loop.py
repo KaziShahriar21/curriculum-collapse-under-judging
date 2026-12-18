@@ -1,4 +1,5 @@
 """Offline tests for the Stage 2 loop: safe runner, answer comparison, loop, reports."""
+import os
 import json
 import re
 import shutil
@@ -11,6 +12,19 @@ from pathlib import Path
 import pytest
 
 ROOT = Path(__file__).resolve().parent.parent
+
+
+def _code_only(root):
+    """copytree ignore: at the project's top level keep only the code folders the tests need, so results,
+    adapters, .venv, .git, .env and run folders are never copied into the temp folder."""
+    keep = {"topic_c", "prompts", "scripts", "gpu", "training", "tests", "docs", "df", "README.md", "requirements.txt"}
+    root = str(root)
+
+    def ignore(src, names):
+        if os.path.normpath(src) == os.path.normpath(root):
+            return [n for n in names if n not in keep]
+        return [n for n in names if n in ("__pycache__", ".pytest_cache")]
+    return ignore
 sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "scripts"))
 
@@ -108,8 +122,7 @@ class LoopFake:
 def frozen_root(tmp_path_factory):
     """A copy of the repo with math (synthetic) and medical (real, if available) data frozen."""
     root = tmp_path_factory.mktemp("repo") / "r"
-    shutil.copytree(ROOT, root, ignore=shutil.ignore_patterns("logs", ".pytest_cache", "__pycache__", "data",
-                                                              "runs", ".venv", ".git"))
+    shutil.copytree(ROOT, root, ignore=_code_only(ROOT))
     (root / "data/raw/math_older").mkdir(parents=True)
     (root / "data/raw/math_newer").mkdir(parents=True)
     with open(root / "data/raw/math_older/aimo_validation_aime.jsonl", "w") as f:

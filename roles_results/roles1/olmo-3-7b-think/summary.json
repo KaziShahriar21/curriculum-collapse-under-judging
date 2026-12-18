@@ -1,0 +1,16 @@
+{
+ "model": "olmo-3-7b-think",
+ "hf": "allenai/Olmo-3-7B-Think",
+ "preset": "full",
+ "tasks": {
+  "judge": {
+   "n": 400,
+   "seconds": 3977.938225507736,
+   "cut_off": 12,
+   "errors": 0,
+   "mean_out_tokens": 5548,
+   "finished_without_think_close": 0
+  }
+ },
+ "load_seconds": 130.06670427322388
+}

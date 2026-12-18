@@ -1,0 +1,99 @@
+{
+ "answered": 40,
+ "decided": 40,
+ "pending": [],
+ "unclear": [],
+ "oracle": {
+  "right": 38,
+  "n": 40,
+  "share": 0.95,
+  "ci": [
+   0.834958291820748,
+   0.9861796228538989
+  ]
+ },
+ "program": {
+  "right": 38,
+  "n": 38,
+  "share": 1.0,
+  "ci": [
+   0.90818706741616,
+   0.9999999999999999
+  ]
+ },
+ "boxed": {
+  "right": 30,
+  "n": 40,
+  "share": 0.75,
+  "ci": [
+   0.598057409330299,
+   0.8581303210445048
+  ]
+ },
+ "by_condition": {
+  "checker": {
+   "problems": 20,
+   "oracle": {
+    "right": 18,
+    "n": 20,
+    "share": 0.9,
+    "ci": [
+     0.6989617935882066,
+     0.9721341060158468
+    ]
+   },
+   "grader_vs_human": {
+    "right": 35,
+    "n": 49,
+    "share": 0.7142857142857143
+   },
+   "grader_vs_oracle": {
+    "right": 33,
+    "n": 49,
+    "share": 0.673469387755102
+   },
+   "checker_fixed_vs_human": {
+    "right": 49,
+    "n": 49,
+    "share": 1.0
+   },
+   "checker_changed_by_fix": {
+    "right": 14,
+    "n": 49,
+    "share": 0.2857142857142857
+   }
+  },
+  "judge": {
+   "problems": 20,
+   "oracle": {
+    "right": 20,
+    "n": 20,
+    "share": 1.0,
+    "ci": [
+     0.8388698745050667,
+     1.0
+    ]
+   },
+   "grader_vs_human": {
+    "right": 40,
+    "n": 47,
+    "share": 0.851063829787234
+   },
+   "grader_vs_oracle": {
+    "right": 40,
+    "n": 47,
+    "share": 0.851063829787234
+   },
+   "checker_fixed_vs_human": {
+    "right": 0,
+    "n": 0,
+    "share": null
+   },
+   "checker_changed_by_fix": {
+    "right": 0,
+    "n": 0,
+    "share": null
+   }
+  }
+ }
+}
